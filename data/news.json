@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T23:59:02.691Z",
-  "tookMs": 62648,
+  "generatedAt": "2026-11-29T00:01:27.934Z",
+  "tookMs": 25682,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -33,17 +33,17 @@
     "software": 70,
     "science": 246,
     "entertainment": 600,
-    "ports": 166,
+    "ports": 165,
     "pc": 169,
     "consoles": 450,
-    "hardware": 175,
+    "hardware": 177,
     "industry": 133,
     "updates": 25,
     "aimods": 21,
     "aisoft": 101,
     "cars": 471,
     "war": 521,
-    "total": 4099
+    "total": 4100
   },
   "sourceCount": 89,
   "sources": [
@@ -673,12 +673,6 @@
   ],
   "errors": [
     {
-      "source": "Playground",
-      "url": "https://www.playground.ru/rss/news.xml",
-      "error": "таймаут",
-      "reused": 10
-    },
-    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -694,15 +688,15 @@
       "error": "HTTP 404"
     },
     {
+      "source": "The A.V. Club",
+      "url": "https://www.avclub.com/rss",
+      "error": "HTTP 500",
+      "reused": 10
+    },
+    {
       "source": "r/emulation",
       "url": "https://www.reddit.com/r/emulation/new/.rss",
       "error": "HTTP 429"
-    },
-    {
-      "source": "Kolesa.ru",
-      "url": "https://www.kolesa.ru/export/rss.xml",
-      "error": "таймаут",
-      "reused": 10
     },
     {
       "source": "Kyiv Independent",
@@ -724,7 +718,7 @@
       "excerpt": "Kirby & The Amazing Mirror + Online. A native PC recompilation with online co-op for up to four players. Unofficial fan project; bring your own ROM.",
       "image": "",
       "publishedAt": "2026-11-28T23:52:05Z",
-      "addedAt": "2026-11-28T23:58:04.225Z",
+      "addedAt": "2026-11-29T00:01:07.509Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -737,20 +731,7 @@
       "excerpt": "TBOI Recomp — static recompilation of The Binding of Isaac: Repentance (PC x86) to native Android arm64",
       "image": "",
       "publishedAt": "2026-11-28T23:44:17Z",
-      "addedAt": "2026-11-28T23:58:04.225Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1472741945",
-      "title": "MAXAWER/victory-merged-amd: Optimized VIctory fork for AMD Radeon (RX 9070 XT): Xbox Series title natively on Windows, working ray tracing (RT on RDNA4), SteamVR first-person VR mod, mouse and keyboard. Bring your own copy.",
-      "url": "https://github.com/MAXAWER/victory-merged-amd",
-      "excerpt": "Optimized VIctory fork for AMD Radeon (RX 9070 XT): Xbox Series title natively on Windows, working ray tracing (RT on RDNA4), SteamVR first-person VR mod, mouse and keyboard. Bring your own copy.",
-      "image": "",
-      "publishedAt": "2026-11-28T23:33:09Z",
-      "addedAt": "2026-11-28T23:58:04.225Z",
+      "addedAt": "2026-11-29T00:01:07.509Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -763,7 +744,7 @@
       "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
       "image": "",
       "publishedAt": "2026-11-28T22:31:55Z",
-      "addedAt": "2026-11-28T23:58:03.867Z",
+      "addedAt": "2026-11-29T00:01:07.042Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -776,7 +757,7 @@
       "excerpt": "Clean-room Rust reimplementation of Touhou 8: Imperishable Night (Windows, Linux, android, browser)",
       "image": "",
       "publishedAt": "2026-11-28T23:30:01Z",
-      "addedAt": "2026-11-28T23:58:03.442Z",
+      "addedAt": "2026-11-29T00:01:06.521Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -789,7 +770,7 @@
       "excerpt": "A love letter to Alley Labs' Meteor Blitz (iOS, 2009), given away freely: remade in Rust via AI-assisted reverse engineering, for macOS, Windows, Linux, Steam Deck and the browser, with widescreen, high refresh rates, dynamic lighting, touch controls and achievements",
       "image": "",
       "publishedAt": "2026-11-28T22:55:19Z",
-      "addedAt": "2026-11-28T23:58:03.442Z",
+      "addedAt": "2026-11-29T00:01:06.521Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -808,7 +789,7 @@
       "source": "The Hollywood Reporter",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "12xqf1",
@@ -828,7 +809,7 @@
       "source": "Deadline",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "17xbona",
@@ -848,7 +829,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "ivyia5",
@@ -872,7 +853,7 @@
       "source": "Deadline",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "yn2x7r",
@@ -887,7 +868,7 @@
       "source": "VGC",
       "category": "industry",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "jv76s1",
@@ -907,7 +888,7 @@
       "source": "VGC",
       "category": "industry",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "3b2hno",
@@ -922,7 +903,7 @@
       "source": "The Hollywood Reporter",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "ago3iw",
@@ -942,7 +923,7 @@
       "source": "Rock Paper Shotgun",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "19duobc",
@@ -962,7 +943,7 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "ey96uo",
@@ -986,7 +967,47 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
+    },
+    {
+      "id": "1rygoti",
+      "title": "Приложения на базе ChatGPT массово оказались открытыми для всего интернета",
+      "url": "https://www.playground.ru/misc/news/prilozheniya_na_baze_chatgpt_massovo_okazalis_otkrytymi_dlya_vsego_interneta-1894711",
+      "excerpt": "Исследователи компании Pluto Security проверили, насколько надёжно хранятся данные в веб-приложениях, созданных через ChatGPT Sites - встроенный инструмент OpenAI для сборки и публикации сайтов. Результат оказался тревожным: в открытом доступе нашлись…",
+      "content": "Исследователи компании Pluto Security проверили, насколько надёжно хранятся данные в веб-приложениях, созданных через ChatGPT Sites - встроенный инструмент OpenAI для сборки и публикации сайтов. Результат оказался тревожным: в открытом доступе нашлись коммерческие предложения, персональные данные...",
+      "image": "https://i.playground.ru/e/YlvO08D4HC8O-iQqTWepjQ.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/YlvO08D4HC8O-iQqTWepjQ.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-28T22:07:53.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-11-29T00:01:02.252Z"
+    },
+    {
+      "id": "1um4m95",
+      "title": "В новом тизере \"Шрека 5\" впервые показали обновлённый дизайн Дракона и других персонажей",
+      "url": "https://www.playground.ru/misc/news/v_novom_tizere_shreka_5_vpervye_pokazali_obnovlyonnyj_dizajn_drakona_i_drugih_personazhej-1894710",
+      "excerpt": "DreamWorks опубликовала короткий тизер \"Шрека 5\", в котором впервые можно увидеть обновлённый внешний вид Дракона - давней героини франшизы и возлюбленной Осла. Десятисекундный ролик также демонстрирует новые образы нескольких других знакомых персонажей.",
+      "content": "DreamWorks опубликовала короткий тизер \"Шрека 5\", в котором впервые можно увидеть обновлённый внешний вид Дракона - давней героини франшизы и возлюбленной Осла. Десятисекундный ролик также демонстрирует новые образы нескольких других знакомых персонажей.",
+      "image": "https://i.playground.ru/e/ebnNbkvhEGc_Mfynyu5AYA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/ebnNbkvhEGc_Mfynyu5AYA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-28T22:06:06.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "17tb6fq",
@@ -1010,7 +1031,27 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
+    },
+    {
+      "id": "7i4i9j",
+      "title": "YouTube-блогер опасается потерять жильё из-за обвинений со стороны Build a Rocket Boy",
+      "url": "https://www.playground.ru/mindseye/news/youtube_bloger_opasaetsya_poteryat_zhilyo_iz_za_obvinenij_so_storony_build_a_rocket_boy-1894709",
+      "excerpt": "Британский YouTube-блогер CYBERBOI, против которого Build a Rocket Boy подала иск, заявил, что рискует потерять собственный дом независимо от исхода судебного разбирательства. Он категорически отрицает обвинения со стороны создателей MindsEye и считает их…",
+      "content": "Британский YouTube-блогер CYBERBOI, против которого Build a Rocket Boy подала иск, заявил, что рискует потерять собственный дом независимо от исхода судебного разбирательства. Он категорически отрицает обвинения со стороны создателей MindsEye и считает их необоснованными.",
+      "image": "https://i.playground.ru/e/XYBHv37FZDNQs8gElx9MMw.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/XYBHv37FZDNQs8gElx9MMw.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-28T21:59:14.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "92bjfi",
@@ -1030,7 +1071,7 @@
       "source": "Deadline",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1fokae5",
@@ -1050,7 +1091,7 @@
       "source": "Ukrainska Pravda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "fm65eu",
@@ -1070,7 +1111,7 @@
       "source": "Rock Paper Shotgun",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1ppy9tb",
@@ -1090,7 +1131,7 @@
       "source": "IGN",
       "category": "games",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1uiz8g0",
@@ -1114,31 +1155,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
-    },
-    {
-      "id": "1eqdrdy",
-      "title": "NBC yanks primetime ad calling for end of U.S. military aid to Israel",
-      "url": "https://www.avclub.com/nbc-yanks-primetime-ad-calling-for-end-of-u-s-military-aid-to-israel",
-      "excerpt": "NBC semi-accidentally stuck its hand into one of modern reality’s most relentlessly spinning woodchippers this week, running a primetime ad during Wednesday night’s Saturday Night Live Thanksgiving special calling for the end of U.S. military aid to Israel…",
-      "content": "NBC semi-accidentally stuck its hand into one of modern reality’s most relentlessly spinning woodchippers this week, running a primetime ad during Wednesday night’s Saturday Night Live Thanksgiving special calling for the end of U.S. military aid to Israel. Already yanked from rotation, the half-minute spot was put together by The Institute for Middle East Understanding Policy Project, and runs off a gut-punching juxtaposition: Showing a young American girl raising $400 to buy herself a bike over weeks of work, then cutting to a young Palestinian girl standing in rubble while missing part of her lower leg, with a message that the same amount is sent by the United States to Israel “Every Three Seconds.”\n\nIt’s a brutal body blow of a statement piece—which makes it fairly wild to learn, per Variety , that NBC’s higher ups didn’t know they were about to be making it in primetime, in between shots of Mikey Day mugging to the camera. The network has stated that it will “review its ad approval procedures” in the wake of the decision to run the ad, which we imagine will do exactly bupkiss to stop groups (like the Wiesenthal Center, which put out a statement condemning the ad for “collapsing a complex foreign policy into a single, emotionally charged image,” even though we’re pretty sure that’s political advertisers’ whole and entire job) from yelling at them.\n\nPer the government’s own Congressional Research Service , the United States sends Israel $3.3 billion in foreign military aid, and another $500 million in missile defense funds, every year—which, if you want to get picky, actually times out to $ 360 every three seconds. (The report also notes that “Israel is the largest cumulative recipient of U.S. foreign assistance since World War II,” as well as including the bone-dry assessment of some of the modern world’s ugliest arguments that “Over the last two decades, including during Israel’s ongoing conflict with Hamas, American public attitudes toward Israel as expressed in public-opinion polling have shifted somewhat when compared to previous eras.”)",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/11/28/nbc-ad-feature-2.jpg",
-      "images": [
-        {
-          "url": "https://www.avclub.com/wp-content/uploads/2026/11/28/nbc-ad-feature-2.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/11/28161123/nbc-ad-feature.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-28T21:17:10.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "m3tn3u",
@@ -1158,7 +1175,7 @@
       "source": "Deadline",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "j0v72d",
@@ -1178,7 +1195,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "uoxbuo",
@@ -1202,7 +1219,7 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "lb2cyt",
@@ -1217,7 +1234,7 @@
       "source": "The Hollywood Reporter",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "j39do9",
@@ -1237,7 +1254,27 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
+    },
+    {
+      "id": "q4672p",
+      "title": "В Fortnite анонсировали событие Out of Time",
+      "url": "https://www.playground.ru/fortnite/news/v_fortnite_anonsirovali_sobytie_out_of_time-1894704",
+      "excerpt": "Разработчики Fortnite представили событие Out of Time. Оно связано с загадочным Капитаном Икс, содержимым Мега-сундука и судьбой Семерых.",
+      "content": "Разработчики Fortnite представили событие Out of Time. Оно связано с загадочным Капитаном Икс, содержимым Мега-сундука и судьбой Семерых.",
+      "image": "https://i.playground.ru/e/YoUbJDmBJHztV9Qj6qxCWg.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/YoUbJDmBJHztV9Qj6qxCWg.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-28T20:50:44.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1kv5ymw",
@@ -1261,7 +1298,7 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1hk2uqe",
@@ -1281,7 +1318,7 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "nkli1v",
@@ -1296,7 +1333,7 @@
       "source": "TechCrunch AI",
       "category": "ai",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "s5sfh",
@@ -1316,7 +1353,7 @@
       "source": "Ukrinform",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "g67o7f",
@@ -1336,7 +1373,7 @@
       "source": "Ukrainska Pravda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "18pinq6",
@@ -1356,7 +1393,7 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1n1hryl",
@@ -1376,7 +1413,7 @@
       "source": "Deadline",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "mh26cn",
@@ -1396,7 +1433,7 @@
       "source": "Ukrinform",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1egicos",
@@ -1420,31 +1457,7 @@
       "source": "Nintendo Everything",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
-    },
-    {
-      "id": "1u3l0wv",
-      "title": "R.I.P. WWE star Bronson Reed",
-      "url": "https://www.avclub.com/bronson-reed-dies-wwe-star",
-      "excerpt": "Jermaine Haley has died. Better known to wrestling fans by his ring name, Bronson Reed, Haley spent several years as a member of wrestling promotion WWE, becoming one of its prominent rising stars of the 2020s. Although never ascending to the heights of the…",
-      "content": "Jermaine Haley has died. Better known to wrestling fans by his ring name, Bronson Reed, Haley spent several years as a member of wrestling promotion WWE, becoming one of its prominent rising stars of the 2020s. Although never ascending to the heights of the franchise’s primary championship, Haley was a regular fixture on the company’s shows—at least, when not sidelined by frequent injuries that interrupted multiple successful runs. Per a statement put out by WWE, he died on Friday due to “medical complications,” just a few weeks after suffering what was reported as a fairly serious injury during a match in Saudi Arabia on November 2. Per Variety , Haley was 38.\n\nBorn in Australia, Haley came up in that country and others’ wrestling promotions, performing stints (under names like Jonah Rock and J-Rock) in Japan, the U.K., Britain, and more. In 2019, having caught the attention of American bookers, he was signed to the WWE’s NXT brand, dedicated to developing up-and-coming wrestlers. (It was around the time he adopted the Bronson Reed name, after WWE execs were understandably hesitant to have a new wrestler with “Rock” in their name in their stable.) From there, Haley began working steadily, eventually hitting milestones like securing his own entrance music (telling interviewers that he wanted “it to feel like a Godzilla movie. There needed to be deep bass” to help accentuate his sizable frame) and eventually winning NXT’s championship title.\n\nReleased from his first WWE contract in 2021, Haley spent a year wrestling with Japan’s New Japan Pro-Wrestling, once again using the name Jonah. After returning to the States, and a brief stint with Impact Wrestling, Haley returned to WWE, where he’d be on contract for the rest of his life, gaining mainstream prominence as part of The Vision faction of wrestlers. He often spoke, in interviews, about the crises of confidence that arise from the wrestling life—especially for a performer who didn’t break big until his 30s—and credited his high school sweetheart and eventual wife, Paige, for encouraging him to continue pursuing his teenage dreams.\n\nIn its statement about its death, WWE wrote that “Jermaine was a larger-than-life figure in WWE, but more importantly, he was a phenomenal person, a devoted family man and a beloved colleague. Our thoughts and deepest condolences are with Jermaine’s entire family, including his pregnant wife, Paige, their daughter, as well as all his friends, co-workers and fans.”",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/11/28/bronson-reed-feature.jpg",
-      "images": [
-        {
-          "url": "https://www.avclub.com/wp-content/uploads/2026/11/28/bronson-reed-feature.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/11/28150217/bronson-reed-lead.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-28T20:10:09.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "wr0weh",
@@ -1464,7 +1477,7 @@
       "source": "The Verge Entertainment",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1cocpab",
@@ -1484,7 +1497,7 @@
       "source": "Phys.org",
       "category": "science",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1d45c9k",
@@ -1504,7 +1517,7 @@
       "source": "Car and Driver",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "17tin89",
@@ -1524,7 +1537,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "ge6id0",
@@ -1544,7 +1557,7 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1wakt3i",
@@ -1559,7 +1572,7 @@
       "source": "The Hollywood Reporter",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "wb9rjs",
@@ -1579,7 +1592,7 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1i2bnyl",
@@ -1594,7 +1607,7 @@
       "source": "InterMedia",
       "category": "entertainment",
       "lang": "ru",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1o02ej1",
@@ -1614,7 +1627,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "p7mxg7",
@@ -1634,7 +1647,7 @@
       "source": "VGC",
       "category": "industry",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1k5syyv",
@@ -1654,7 +1667,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1fz0pf9",
@@ -1678,7 +1691,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1p4zr7a",
@@ -1702,7 +1715,7 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1t8xhki",
@@ -1722,7 +1735,27 @@
       "source": "Motor1",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
+    },
+    {
+      "id": "1koxpgc",
+      "title": "19 млн примеров для ИИ: NVIDIA расширяет возможности Nemotron 3.5 Parse",
+      "url": "https://www.playground.ru/misc/news/19_mln_primerov_dlya_ii_nvidia_rasshiryaet_vozmozhnosti_nemotron_3_5_parse-1894687",
+      "excerpt": "NVIDIA открыла доступ к набору почти из 19 млн обучающих примеров для нейросети Nemotron 3.5 Parse, которая извлекает информацию из сложных документов. Модель способна даже восстанавливать числовые значения на графиках, если рядом нет подписей. Ранее...",
+      "content": "NVIDIA открыла доступ к набору почти из 19 млн обучающих примеров для нейросети Nemotron 3.5 Parse, которая извлекает информацию из сложных документов. Модель способна даже восстанавливать числовые значения на графиках, если рядом нет подписей. Ранее...",
+      "image": "https://i.playground.ru/e/Awj7jRdeDjg0zr1amwCWdw.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/Awj7jRdeDjg0zr1amwCWdw.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-28T18:59:24.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1ajngr",
@@ -1737,7 +1770,7 @@
       "source": "The Hollywood Reporter",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1044v8b",
@@ -1757,7 +1790,67 @@
       "source": "The Verge AI",
       "category": "ai",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
+    },
+    {
+      "id": "b3m4a1",
+      "title": "Объявлена дата выхода Winx Club Moonlight Quest",
+      "url": "https://www.playground.ru/winx_club_moonlight_quest/news/obyavlena_data_vyhoda_winx_club_moonlight_quest-1894684",
+      "excerpt": "Balio Studio объявила дату выхода приключенческой игры с открытым миром Winx Club Moonlight Quest. Ролик показывает Блум, превращения и полёты, восемь регионов Магического измерения и поиски страниц лунного гримуара.",
+      "content": "Balio Studio объявила дату выхода приключенческой игры с открытым миром Winx Club Moonlight Quest. Ролик показывает Блум, превращения и полёты, восемь регионов Магического измерения и поиски страниц лунного гримуара.",
+      "image": "https://i.playground.ru/e/bx1rOxuCwlqXFEGLqN0lFA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/bx1rOxuCwlqXFEGLqN0lFA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-28T18:53:49.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-11-29T00:01:02.252Z"
+    },
+    {
+      "id": "1hfyw9y",
+      "title": "Анонсирован ковбойский рогалик Cards n' Varmints",
+      "url": "https://www.playground.ru/cards_n_varmints/news/anonsirovan_kovbojskij_rogalik_cards_n_varmints-1894682",
+      "excerpt": "Авторы представили ковбойский рогалик Cards n' Varmints с карточными боями, системой профессий и управлением командой существ.",
+      "content": "Авторы представили ковбойский рогалик Cards n' Varmints с карточными боями, системой профессий и управлением командой существ.",
+      "image": "https://i.playground.ru/e/sGh19wUd-yTCpfekMrHGeg.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/sGh19wUd-yTCpfekMrHGeg.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-28T18:53:33.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-11-29T00:01:02.252Z"
+    },
+    {
+      "id": "19p293e",
+      "title": "Вышла тактическая ролевая игра Astral Throne 2: Age of the Phoenix",
+      "url": "https://www.playground.ru/astral_throne_ii_age_of_the_phoenix/news/vyshla_takticheskaya_rolevaya_igra_astral_throne_2_age_of_the_phoenix-1894681",
+      "excerpt": "Студия Zero Sun Games выпустила пошаговую тактическую ролевую игру с элементами роуглайта Astral Throne 2: Age of the Phoenix. Ролик демонстрирует отряд героев, тактические сражения, развитие навыков и путешествие по разным уголкам мира.",
+      "content": "Студия Zero Sun Games выпустила пошаговую тактическую ролевую игру с элементами роуглайта Astral Throne 2: Age of the Phoenix. Ролик демонстрирует отряд героев, тактические сражения, развитие навыков и путешествие по разным уголкам мира.",
+      "image": "https://i.playground.ru/e/g9nwx-Gkjn0eDJVsFSnKRA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/g9nwx-Gkjn0eDJVsFSnKRA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-28T18:53:15.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "rfey4m",
@@ -1777,7 +1870,47 @@
       "source": "Rock Paper Shotgun",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
+    },
+    {
+      "id": "1q9h867",
+      "title": "Энтузиасты сообщают, что Claude начал отказываться помогать с разработкой неофициальных ПК-портов GTA VI",
+      "url": "https://www.playground.ru/gta_6/news/entuziasty_soobschayut_chto_claude_nachal_otkazyvatsya_pomogat_s_razrabotkoj_neofitsialnyh_pk_portov_gta_vi-1894679",
+      "excerpt": "На фоне продолжающейся борьбы Take-Two Interactive с неофициальными ПК-портами Grand Theft Auto VI энтузиасты столкнулись с ещё одной проблемой. Пользователи в соц. сетях начали сообщать, что искусственный интеллект Claude от компании Anthropic отказывается…",
+      "content": "На фоне продолжающейся борьбы Take-Two Interactive с неофициальными ПК-портами Grand Theft Auto VI энтузиасты столкнулись с ещё одной проблемой. Пользователи в соц. сетях начали сообщать, что искусственный интеллект Claude от компании Anthropic отказывается выполнять задачи...",
+      "image": "https://i.playground.ru/e/BDWSjEt6noYovyZkS9KCKg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/BDWSjEt6noYovyZkS9KCKg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-28T18:50:01.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-11-29T00:01:02.252Z"
+    },
+    {
+      "id": "1ego2e5",
+      "title": "Фанаты запустили сайт для модников, где игроки в GTA 6 могут делиться своими образами Джейсона и Лусии",
+      "url": "https://www.playground.ru/gta_6/news/fanaty_zapustili_sajt_dlya_modnikov_gde_igroki_v_gta_6_mogut_delitsya_svoimi_obrazami_dzhejsona_i_lusii-1894675",
+      "excerpt": "В сети появился новый фанатский проект gtafits.com - удобная площадка для игроков Grand Theft Auto VI, которые любят экспериментировать с внешностью и гардеробом главных героев. Сервис создал энтузиаст под ником squishguin через неделю после выхода...",
+      "content": "В сети появился новый фанатский проект gtafits.com - удобная площадка для игроков Grand Theft Auto VI, которые любят экспериментировать с внешностью и гардеробом главных героев. Сервис создал энтузиаст под ником squishguin через неделю после выхода...",
+      "image": "https://i.playground.ru/e/fLV926-oNusYO9dqKVjFAQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/fLV926-oNusYO9dqKVjFAQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-28T18:40:25.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "tvhylb",
@@ -1792,7 +1925,7 @@
       "source": "The Hollywood Reporter",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1vsyntv",
@@ -1816,7 +1949,7 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "g12lsm",
@@ -1840,31 +1973,7 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
-    },
-    {
-      "id": "4t1tpn",
-      "title": "Staff Picks: An Ana Mendieta exhibit and Patrick Radden Keefe's London Falling",
-      "url": "https://www.avclub.com/recommendations-ana-mendieta-art-exhibit-patrick-radden-keefe-london-falling",
-      "excerpt": "In this week’s Staff Picks, our chief critics Monica Castillo and Saloni Gajjar recommend an eclectic art exhibit and the new book from the author of Say Nothing . Monica Castillo: Ana Mendieta at the Tate Modern It was over a decade ago when I first learned…",
-      "content": "In this week’s Staff Picks, our chief critics Monica Castillo and Saloni Gajjar recommend an eclectic art exhibit and the new book from the author of Say Nothing .\n\nMonica Castillo: Ana Mendieta at the Tate Modern\n\nIt was over a decade ago when I first learned about Ana Mendieta , the multidisciplinary Cuban-born artist. She was known for personal works of art that reflected her experience in exile, her reconnection with her culture after years in another country, and her exploration of themes of nature, the cycle of life, and the feminine experience. Although I’ve seen a number of her works over the years, I made the pilgrimage to the Tate Modern to catch their exhibition of her art, and I was not disappointed.\n\nI saw many pieces I had never seen before, including a number of short films she made of her ephemeral art, a hypnotic collection of surreal yet mundane images—like watching the waves of the ocean wash away her recently constructed sand art in a part of Florida that holds a lot of emotional weight for the Cuban American community. There were works she made with her students during her time as an art teacher, rarely seen paintings from her early years in college, and a recreation of one of her largest pieces, an indoor installation piece from her Silueta series that recreates a forest clearing from local trees, leaves, and dirt, with the outline of a human form in green moss.\n\nIt is not meant to be walked through–the staged nature is meant to be a place of reflection on our relationship with the natural world—but its expansive overgrowth in the Tate’s large gallery gave me time to think of the nature of playfulness in Mendieta’s work, an element that often gets overlooked in some of the more somber themes of her work and life story. I’m now the same age as she was when she died, and while it took the world too long to catch up with her brilliance, I’m thrilled her work is getting the attention it deserves. If you can’t make it across the pond for the Tate’s exhibit, the Museum of Modern Art in New York just announced their career retrospective of the artist, bringing 200 of her works under the same exhibition next year. I’ll see you in line.\n\nSaloni Gajjar: London Falling by Patrick Radden Keefe\n\nAs someone who devoured Patrick Radden Keefe’s Say Nothing, and because I was on a work trip to the U.K. a few weeks ago, I figured there was no better time to read the author’s latest, London Falling: A Mysterious Death In The Gilded City And A Family’s Search For Truth . (Keefe initially covered the subject matter in a 2024 New Yorker article that I hadn’t gotten to yet.) What I should have, but didn’t expect, was just how much the book would break my heart. Keefe uses a real-life tragedy as a gateway to probe into London’s dangerous underworld and, specifically, how certain gangsters are able to thrive in a city fueled by wealth, corruption, and ambition.\n\nKeefe unfolds the true events in London Falling like a suspenseful murder mystery, but it’s actually a meticulously researched, compelling piece of narrative non-fiction. It centers on the suspicious November 2019 death of 19-year-old Zac Brettler, who jumped from the balcony of a luxury building on the Thames riverbank, right across an MI5 office building. While Brettler was born and raised in London’s Maida Vale neighborhood, he lied about his identity to others without his family’s knowledge. When he was still a student at a private high school, Brettler pretended to be Zac Ismailov, the son of a non-existent Russian oligarch set to inherit millions. He hoped this would bring him into the orbit of businessmen and investors to start making money early. As his parents tell Keefe over several in-depth and moving interviews, Brettler became obsessed with being rich and grew somewhat distant from them, as well his brother, Joe, in his final few years.\n\nInstead, he started spending a lot of time with an older, well-dressed “entrepreneur,” Akbar Shamji, whose parents fled Uganda when Shamji was only 1-year-old. At some point, Shamji introduced Brettler to the debt collector and drug trafficker Verinder Sharma, a.k.a. Indian Dave (because he was born to Indian immigrants in Leicestershire, England). London Falling digs into each of their personal and familial backgrounds going back decades, and he also inspects London’s financial, religious, and immigration history, to reconstruct how the three men came together and wound up at Sharma’s apartment the night Brettler supposedly died by suicide.\n\nAs expected, London Falling is dense, but Keefe’s prose never feels labryinthine. On the contrary, he impressively tackles a plethora of viewpoints, none more so than Brettler’s parents, Rachelle and Matthew, who set out to learn why exactly their young son died and why the Metropolitan Police failed to figure it out. Keefe pulls from official records, police interview transcripts, emails, and security footage to piece together Brettler’s life and death in what is a terrific, terrifying, and traumatizing read. It’s no wonder A24 already has the rights to turn London Falling into a TV series.",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/11/25/8a573e68-a70a-4115-bee8-d9b495cf06d5.jpg",
-      "images": [
-        {
-          "url": "https://www.avclub.com/wp-content/uploads/2026/11/25/8a573e68-a70a-4115-bee8-d9b495cf06d5.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/11/28132808/MixCollage-28-Nov-2026-12-28-PM-5248.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-28T17:00:57.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "9t5924",
@@ -1884,31 +1993,7 @@
       "source": "Dexerto",
       "category": "rumors",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
-    },
-    {
-      "id": "1ucvsq0",
-      "title": "AVQ&A: What pop culture are you most thankful for this year?",
-      "url": "https://www.avclub.com/pop-culture-most-thankful-for-maddies-secret-adults-nerve-center",
-      "excerpt": "It’s time once again to chew on this post-Turkey Day query: What pop culture are you most thankful for this year? Nirvanna The Band The Show The Movie Like many people, I had not reached nirvana when I first saw Nirvanna The Band The Show The Movie . I had…",
-      "content": "It’s time once again to chew on this post-Turkey Day query: What pop culture are you most thankful for this year?\n\nNirvanna The Band The Show The Movie\n\nLike many people, I had not reached nirvana when I first saw Nirvanna The Band The Show The Movie . I had seen neither the TV show nor the web series, having remembered seeing the ads for the Vice series and being turned off by Matt Johnson’s fedora. But as soon as Matt and Jay McCarroll dove off the CN Tower in their rambunctious and addictively funny film version of their long-running project, I was hooked. My “Howdy Dodat” reaction to Nirvanna The Band extended to The Show , and its myriad technically impressive movie parodies and socially risky man-on-the-street segments. As cheap and inventive as it is endlessly quotable, Nirvanna The Band The Show The Movie is exactly the kind of Wet Hot Canadian cult classic that will inspire the next generation of comedy filmmakers. I couldn’t be more grateful. [Matt Schimkowitz]\n\nBig Walk\n\nYes, House House, the makers of Big Walk —the game where you and your bird-headed friends take a big walk together around a puzzle-filled and proximity-chat-driven island— used AI to fix a bug. It’s disappointing, but it probably wouldn’t be that big a deal if that game hadn’t shone so brightly as a bastion of elegant interpersonal intimacy. Resorting to AI feels especially egregious for the year’s most humanizing game. It’s a game all about communication, as William Hughes wrote over the summer , and about screwing with your buddies (which is one of the most loving forms of communication that we’ve ever come up with). The hours I spent wandering around looking for my pals in the dark, our helpful glowing orbs punted off of cliffs never to be found again, are some of the year’s most special, if only because they made the moments where we reunited all the more celebratory. I loved solving the game’s riddles, loved messing around with its open world, and loved the sentimentality that it welcomed from its very beginning all the way through its perfect end. Try as it might, a little lazy vibecoding can’t take that away. [Jacob Oller]\n\nMaddie’s Secret\n\nMore than probably anything that arrived in 2026, Maddie’s Secret must be the thing that I’ve spent the most time trying to get everyone in my orbit to tap into. At least twice have I done the thing where I put it on in my living room and spend a good portion of the runtime watching my friends watch the movie. There have been plenty of movies that I’ve enjoyed this year, but none that feel quite like John Early’s directorial debut . In an era where feature-length comedies can be a struggle to get made, watching something so singular was a unique, much-needed treat. While the influences of high-quality trash like Showgirls or made-for-TV camp like Death Of A Cheerleader are obvious in Maddie’s Secret , Early’s film never feels like it is retracing those steps. Rather, it’s taking some delicious ingredients and performing an act of fusion, creating something familiar yet unable to have been created by anyone but Early and his collaborators. This year, I’m thankful for something so self-assured, and so unafraid to get real, emotionally, even amid a premise that should be ridiculous. [Drew Gillis]\n\nDon’t Look Back In Anger\n\nAsk any longtime fan of the…let’s just call them tumultuous British rock band Oasis , and they’ll tell you a couple of things. One, none of us believed that the Live ‘25 reunion tour was something that could ever happen. (Until it did.) Two, none of us expected the actual event to be as moving and cathartic as it was, an immense and shockingly sincere trip through many of the band’s greatest hits that somehow turned out to be one of the most wholesome things any of us experienced that year. And while, yes, it’s obvious that documentary film Don’t Look Back In Anger is a carefully choreographed bit of Gallagher propaganda—it doesn’t delve much into the band’s chaotic history nor tell us much about the actual specifics of how the brothers healed the longstanding rift between them—it still manages to authentically recreate the reunion’s lightning in a bottle vibes.\n\nLess of a concert movie and more of an ode to the feeling music inspires in those that love it, creator Steven Knight and directors Will Lovelace and Dylan Southern smartly focus on the band’s fans and the raucous outpouring of emotion that getting one of their wildest dreams handed to them on a platter inspired. I went to two shows on this tour in two different countries and I still somehow walked out of the theater thinking, yes, that’s exactly how it wa s. [Lacy Baugher Milas]\n\nOnce Upon A Time In Harlem\n\nIn thinking about family gatherings and breaking bread with old friends, no movie captured the freewheeling spirit of a rollicking good time like Once Upon A Time In Harlem . Filmed about 50 years ago, the footage of a gathering of those who remembered and shaped the Harlem Renaissance sat in storage long after the director William Greaves died. It was his son, David Greaves, who would eventually finish the project his father started all those years ago. The result is now like a family heirloom, a collection of precious first-person accounts from the movers and shakers of one of the most exciting periods in American art. It’s nothing short of a small miracle that the footage survived, was restored, and stitched together so well it left many of us with a lingering sense of FOMO for missing out on such a lively party. For that, I am grateful that a whole new generation gets to hear these stories passed down from the very people who created them. [Monica Castillo]\n\nNerve Center\n\nI’ll be honest here and admit that, despite early initial enthusiasm , I was a bit underwhelmed by the first wave of The Onion ‘s InfoWars takeover, which felt like it was in a sometimes awkward tug of war with creative director Tim Heidecker’s own comedy brand. But I’ve since become a passionate and grateful member of “The Movement,” the audience for ridiculously funny follow-up project Nerve Center , which feels like the true fulfillment of the whole concept’s potential. Perpetual favorite Patti Harrison is perfect as “Morgan Kerrigan,” a TV host who knows she won’t get fooled again (because she’s been fooled so many times before), while David Brown is similarly great as confident tech guy co-host “Camden X.” Most importantly, the show is an ideal expression of creator Alan Resnick ‘s various comedy interests, blending outright absurdity and straight-faced idiocy with light touches of techno-horror that perfectly reflect our stupid world. I’m thankful every time a new episode drops online.\n\nAdults\n\nIn a year that obviously increased anxieties and fears about the world we live in, it was such a relief to have a laugh-out-loud hangout sitcom on my screen again. Every episode of Adults ‘ second season had me cracking up, and it reminded me that we can still have nice things. And by nice things, I mean whip-smart yet goofy humor brought to life by five rising stars in Amita Rao, Owen Thiele, Lucy Freyer, Malik Elassal, and Jack Innanen (who are surrounded by an excellent supporting cast). It really feels like co-creators Rebecca Shaw and Ben Kronengold dialed up the comedy in season two, paying homage to past TV comedies ( Friends , New Girl ) while crafting something entirely relevant for the current generation. The show’s only crime was being too short, but thankfully, FX has remedied that by renewing Adults for a 16-episode third season. [Saloni Gajjar]",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/11/28/MixCollage-27-Nov-2026-07-44-PM-6707.jpg",
-      "images": [
-        {
-          "url": "https://www.avclub.com/wp-content/uploads/2026/11/28/MixCollage-27-Nov-2026-07-44-PM-6707.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/11/27205004/MixCollage-27-Nov-2026-07-44-PM-5138.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-28T15:00:36.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "11wx5h4",
@@ -1923,31 +2008,7 @@
       "source": "Hacker News",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
-    },
-    {
-      "id": "1t6iv9g",
-      "title": "How could a tragedy animated as beautifully as In Waves feel so empty?",
-      "url": "https://www.avclub.com/in-waves-review-netflix-animation-aj-dungo-surfing-romance",
-      "excerpt": "Few films look like In Waves , but countless resemble it. Regardless of its proximity to real-life events, the tragic arc of a young man falling head-over-heels for a young woman defined mainly by her impending death carries with it a familiar and irritating…",
-      "content": "Few films look like In Waves , but countless resemble it. Regardless of its proximity to real-life events, the tragic arc of a young man falling head-over-heels for a young woman defined mainly by her impending death carries with it a familiar and irritating indie-film angst. Even though In Waves is based on AJ Dungo’s graphic memoir—which perhaps made its surfing-based connection between one man’s personal grief and the exploitation of Hawaiians more clearly—its animated reckoning with loss isn’t even unique this year; Tangles , which adapts Sarah Leavitt’s graphic memoir about her mother’s Alzheimer’s, contains many of the same narrative beats for its artist protagonist, down the the lure of a lucrative job in New York. This doesn’t preclude In Waves from working through its own pain, but it does mean that its rote sentimentality is fully swept away by its visual beauty.\n\nThis might seem counterintuitive, but Dungo’s spare source material allowed readers more space to bring themselves to its Point Break poetry. Director Phuong Mai Nguyen adds ample depth and slews of color to the original work, which is economical in both line and hue, painting a fuller world to compensate for any emotional emptiness. In Waves ‘ Blender-based animation isn’t photorealistic, but pays such close attention to details like ocean foam—which evokes the fizzy kinetic energy of the waves—and sunlight—which transforms the sea into rolling hills of pink—that it transports you to laidback Los Angeles more effectively than the most scrupulous live-action recreation. It’s when you’re settling into the sand, feeling the freezing water tug you out towards the horizon, that you realize that it’s the people populating this beach that are taking you out of the fiction.\n\nThere’s not much to shy artist-skater AJ (Will Sharpe), who literally bumps into cool surfer chick Kristen (Stephanie Hsu) at a high school dance. There’s even less to Kristen, though Hsu is able to inject more energy and emotion into her clunky dialogue; Sharpe, for his part, spends most of his focus on straining his voice into the shape and pitch of an L.A. teen. This doesn’t make it easy to buy their whirlwind romance, based purely upon an (eventually) shared love of surfing. While the animation can evoke the laidback, nearly drowsy, vibes of Hawaiian slacker fare like Every Day In Kaimuki , it also exacerbates the similarly aloof relationship dynamics between the pair.\n\nAfter their brief courtship gets intense, nodding to but not engaging with their different Asian family dynamics, Kristen gets her defining characteristic: cancer, lodged in the bones of her leg, and threatening to spread. As In Waves hops between her treatment in the past and AJ’s future as a beach-dwelling vanlifer, the rest of the story is easy enough to intuit. The clumsy movements of the narrative are only emphasized by the telegraphed palettes, lush and bright when looking back, cold and overcast when returning to the now. There’s not much subtlety to In Waves , but at least the obviousness of the aesthetic has an enjoyably chaotic sense of movement and a smeary-marker look that helps the character models fit into their environments. But during the film’s more cartoonish jaunts into an imagined black-and-white Hawaiian past, even that disappears, the larger shift in style as jarring to the story as these unprompted daydreams. The world of the film is so visually immersive, you don’t want to leave it behind, especially for something connected only tangentially to the plot.\n\nThese digressions, which played a larger part in Dungo’s book (originally an art-school project about surf culture that morphed when his partner was diagnosed with osteosarcoma), are lingering figments of a different kind of story, which would make for a different kind of film, one that unites the people who’ve historically taken solace in the sea. Instead, In Waves —with its chillwave score and tragedy-as-chemistry relationship—fits squarely into the well-trod coming-of-death romantic subgenre. The low-key performances keep us at arm’s length from the pain, and the predictability of what gets shown as the story progresses rejects true intimacy for something cleaner and simpler. Perhaps this is unsurprising, given that the Netflix release is only about 90 minutes with credits, going through the tearjerking motions with more efficiency than empathy. But outside of its weepy structure, captured in a last-hurrah road trip to snow-covered Seattle and in late-night drives through the bleary beams of SoCal streetlights, there’s a world more evocative than any of its inhabitants.\n\nDirector: Phuong Mai Nguyen\n\nWriter: Fanny Burdino, Samuel Doux\n\nStarring: Will Sharpe, Stephanie Hsu\n\nRelease Date: November 27, 2026; December 11, 2026 (Netflix)",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/11/12/in-waves-header.jpg",
-      "images": [
-        {
-          "url": "https://www.avclub.com/wp-content/uploads/2026/11/12/in-waves-header.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/11/12123048/in-waves-squared.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-28T12:00:13.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "o6uzw8",
@@ -1962,7 +2023,47 @@
       "source": "Simon Willison",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
+    },
+    {
+      "id": "d6gnmu",
+      "title": "Драйверы Nvidia перестали мучить SSD, но теперь пользователи жалуются на чёрные экраны",
+      "url": "https://3dnews.ru/1151905",
+      "excerpt": "Проблема чрезмерного использования ресурсов системного накопителя ранее была обнаружена в драйверах GeForce 621.14 и 621.24. Процесс Nvidia Display Container постоянно записывал данные в лог-файл nvlog.nvlgstg. Два предыдущих исправления драйверов проблему не…",
+      "content": "Проблема чрезмерного использования ресурсов системного накопителя ранее была обнаружена в драйверах GeForce 621.14 и 621.24. Процесс Nvidia Display Container постоянно записывал данные в лог-файл nvlog.nvlgstg. Два предыдущих исправления драйверов проблему не решили. Самый свежий драйвер GeForce Game Ready 621.40 WHQL победил износ SSD, но пользователи, установившие его, начали сообщать о появлении «черных экранов», мерцании изображения и внезапной потере видеосигнала. Источник изображения: VideoCardz",
+      "image": "https://3dnews.ru/assets/external/illustrations/2026/11/27/1151905/geforce-ssd-hotfix-videocardz-1.jpg",
+      "images": [
+        {
+          "url": "https://3dnews.ru/assets/external/illustrations/2026/11/27/1151905/geforce-ssd-hotfix-videocardz-1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-27T16:22:00.000Z",
+      "sourceId": "3dnews-hardware",
+      "source": "3DNews Железо",
+      "category": "hardware",
+      "lang": "ru",
+      "addedAt": "2026-11-29T00:01:02.252Z"
+    },
+    {
+      "id": "1l408yy",
+      "title": "Ubuntu будет внедрять ИИ, но совсем не как Windows: без облаков, слежки и навязчивых помощников",
+      "url": "https://3dnews.ru/1151888",
+      "excerpt": "Вопрос генеративного искусственного интеллекта вызывает дискуссии в сообществе сторонников открытого ПО. Одним из компромиссных решений, позволяющих использовать ИИ и не отступать от принципов сообщества, является применение локальных моделей — этот подход…",
+      "content": "Вопрос генеративного искусственного интеллекта вызывает дискуссии в сообществе сторонников открытого ПО. Одним из компромиссных решений, позволяющих использовать ИИ и не отступать от принципов сообщества, является применение локальных моделей — этот подход выбрали разработчики Ubuntu для интеграции ИИ в свою среду. В Ubuntu отсутствуют планы интегрировать ИИ в каждое приложение или «раскидывать разрозненные виджеты по всей десктопной среде», пояснил разработчик Дидье Рош (Didier Roche). Вместо этого предлагается создать «единую точку доступа, управляемую с клавиатуры или голосовыми командами». Она поможет связать приложения с локальным контекстом и ИИ-помощником, который будет активироваться только по прямому запросу пользователя. Реализовано это будет в виде приложения под названием Warty со стандартным интерфейсом.",
+      "image": "https://3dnews.ru/assets/external/illustrations/2026/11/27/1151888/ubuntu.png",
+      "images": [
+        {
+          "url": "https://3dnews.ru/assets/external/illustrations/2026/11/27/1151888/ubuntu.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-27T10:38:00.000Z",
+      "sourceId": "3dnews-hardware",
+      "source": "3DNews Железо",
+      "category": "hardware",
+      "lang": "ru",
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "1ktjpk",
@@ -1986,7 +2087,7 @@
       "source": "Ars Technica Science",
       "category": "science",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "sw4d0g",
@@ -2001,7 +2102,7 @@
       "source": "GitHub Blog",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "bi3luu",
@@ -2021,7 +2122,7 @@
       "source": "Steam Новинки",
       "category": "releases",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "xq2qxc",
@@ -2045,7 +2146,7 @@
       "source": "Ars Technica Tech",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "r0de57",
@@ -2065,7 +2166,7 @@
       "source": "Steam Новинки",
       "category": "releases",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "phvgm1",
@@ -2085,7 +2186,7 @@
       "source": "VG247",
       "category": "announces",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "pe6ey8",
@@ -2105,7 +2206,7 @@
       "source": "VG247",
       "category": "announces",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "qtvoxj",
@@ -2125,7 +2226,7 @@
       "source": "VG247",
       "category": "announces",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "kd95iw",
@@ -2145,7 +2246,7 @@
       "source": "VG247",
       "category": "announces",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "18qhiii",
@@ -2165,7 +2266,7 @@
       "source": "VG247",
       "category": "announces",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "ixsy6k",
@@ -2185,7 +2286,7 @@
       "source": "VG247",
       "category": "announces",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "7boq74",
@@ -2205,7 +2306,7 @@
       "source": "VG247",
       "category": "announces",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "uvflqb",
@@ -2225,7 +2326,7 @@
       "source": "VG247",
       "category": "announces",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "13c1h52",
@@ -2245,7 +2346,7 @@
       "source": "VG247",
       "category": "announces",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "ot8nmp",
@@ -2265,7 +2366,7 @@
       "source": "VG247",
       "category": "announces",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "jj9muj",
@@ -2285,7 +2386,7 @@
       "source": "Steam Новинки",
       "category": "releases",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "3afno",
@@ -2305,7 +2406,7 @@
       "source": "Steam Новинки",
       "category": "releases",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "f522me",
@@ -2325,7 +2426,7 @@
       "source": "Steam Новинки",
       "category": "releases",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "17dsmqh",
@@ -2345,7 +2446,7 @@
       "source": "Steam Новинки",
       "category": "releases",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "79hysh",
@@ -2365,7 +2466,7 @@
       "source": "Steam Новинки",
       "category": "releases",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "ntu5ht",
@@ -2385,7 +2486,7 @@
       "source": "Steam Новинки",
       "category": "releases",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "7m0xer",
@@ -2405,7 +2506,7 @@
       "source": "Steam Новинки",
       "category": "releases",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "11olzi5",
@@ -2425,7 +2526,7 @@
       "source": "Steam Новинки",
       "category": "releases",
       "lang": "en",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "130ljkl",
@@ -2445,7 +2546,7 @@
       "source": "BBC Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-11-28T23:58:00.043Z"
+      "addedAt": "2026-11-29T00:01:02.252Z"
     },
     {
       "id": "gh-1456316999",
@@ -23132,7 +23233,7 @@
       "url": "https://github.com/ZigZagBoi1/ScarlettPort",
       "excerpt": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
       "image": "",
-      "publishedAt": "2026-11-28T23:57:20Z",
+      "publishedAt": "2026-11-29T00:00:43Z",
       "addedAt": "2026-11-27T00:35:01.796Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -55374,6 +55475,19 @@
       "addedAt": "2026-11-25T04:09:28.716Z"
     },
     {
+      "id": "gh-1366749876",
+      "title": "plinkr/Wild9Recomp: Native PC port of the classic PlayStation 1 title `Wild 9`, powered by static recompilation. Features true widescreen, high-resolution rendering, PGXP correction, intro skipping, higher framerate support, multiple languages, controls and gameplay changes and an extensible mod system",
+      "url": "https://github.com/plinkr/Wild9Recomp",
+      "excerpt": "Native PC port of the classic PlayStation 1 title `Wild 9`, powered by static recompilation. Features true widescreen, high-resolution rendering, PGXP correction, intro skipping, higher framerate support, multiple languages, controls and gameplay changes and an extensible mod system",
+      "image": "",
+      "publishedAt": "2026-11-29T00:00:59Z",
+      "addedAt": "2026-11-24T20:57:06.577Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1422517871",
       "title": "Shagg88/Athelas: Play The Return of the King (PC and Xbox) and The Two Towers (Xbox) on a modern PC",
       "url": "https://github.com/Shagg88/Athelas",
@@ -55406,19 +55520,6 @@
       "excerpt": "Experimental native iOS port of inFAMOUS 2 (PS3), powered by ARM64 static recompilation and Metal.",
       "image": "",
       "publishedAt": "2026-11-24T20:42:22Z",
-      "addedAt": "2026-11-24T20:57:06.577Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1366749876",
-      "title": "plinkr/Wild9Recomp: Native PC port of the classic PlayStation 1 title `Wild 9`, powered by static recompilation. Features true widescreen, high-resolution rendering, PGXP correction, intro skipping, higher framerate support, multiple languages, controls and gameplay changes and an extensible mod system",
-      "url": "https://github.com/plinkr/Wild9Recomp",
-      "excerpt": "Native PC port of the classic PlayStation 1 title `Wild 9`, powered by static recompilation. Features true widescreen, high-resolution rendering, PGXP correction, intro skipping, higher framerate support, multiple languages, controls and gameplay changes and an extensible mod system",
-      "image": "",
-      "publishedAt": "2026-11-24T20:33:49Z",
       "addedAt": "2026-11-24T20:57:06.577Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -78804,6 +78905,21 @@
       "addedAt": "2026-11-23T12:20:09.887Z"
     },
     {
+      "id": "d5pyno",
+      "title": "Фронтмен группы 1975 Мэттью Хили станет отцом",
+      "url": "https://www.intermedia.ru/news/408300",
+      "excerpt": "Солист группы 1975 Мэттью Хили и его жена Габбриетт Бехтел готовятся стать родителями. Фотографии 37-летнего музыканта и 29-летней модели...",
+      "content": "Солист группы 1975 Мэттью Хили и его жена Габбриетт Бехтел готовятся стать родителями. Фотографии 37-летнего музыканта и 29-летней модели...",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-11-23T10:30:00.000Z",
+      "sourceId": "intermedia",
+      "source": "InterMedia",
+      "category": "entertainment",
+      "lang": "ru",
+      "addedAt": "2026-11-23T12:20:09.887Z"
+    },
+    {
       "id": "1a0an5s",
       "title": "Canadian scalper places 40+ Nvidia RTX 5090s on Facebook Marketplace for over $6,600 apiece",
       "url": "https://www.tomshardware.com/pc-components/gpus/canadian-scalper-places-40-nvidia-rtx-5090s-on-facebook-marketplace-for-over-usd6-600-apiece-ironically-still-cheaper-than-memory-expresss-10-000-cad-retail-price-purportedly-selling-every-unit-quite-quickly",
@@ -78841,6 +78957,26 @@
       "source": "Ukrinform",
       "category": "war",
       "lang": "uk",
+      "addedAt": "2026-11-23T12:20:09.887Z"
+    },
+    {
+      "id": "16ep6kv",
+      "title": "Passion CEO Nick Southgate Steps Aside for David Moulton, Moves to Exec Co-Chair Role (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/global/passion-ceo-nick-southgate-david-moulton-1236955721/",
+      "excerpt": "Factual prod-co group Passion, behind documentaries including the BAFTA-winning “Super/Man: The Christopher Reeve Story,” is restructuring its executive leadership team as it eyes a new phase of growth. CEO Nick Southgate, who has led the company for five…",
+      "content": "Factual prod-co group Passion, behind documentaries including the BAFTA-winning “Super/Man: The Christopher Reeve Story,” is restructuring its executive leadership team as it eyes a new phase of growth. CEO Nick Southgate, who has led the company for five years, is moving to an executive co-chair role alongside founder and executive chair Andrew Ruhemann. He will […]",
+      "image": "https://variety.com/wp-content/uploads/2026/11/Passion.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/11/Passion.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-23T10:23:24.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
       "addedAt": "2026-11-23T12:20:09.887Z"
     },
     {
@@ -78948,6 +79084,21 @@
       "addedAt": "2026-11-23T12:20:09.887Z"
     },
     {
+      "id": "15pmegs",
+      "title": "«Лекаря поневоле» покажут в РАМТе",
+      "url": "https://www.intermedia.ru/news/408289",
+      "excerpt": "Премьера спектакля «Лекарь поневоле» состоится 24 ноября 2024 года в Черной комнате РАМТа. Режиссер Владимир Богатырев поставил пьесу...",
+      "content": "Премьера спектакля «Лекарь поневоле» состоится 24 ноября 2024 года в Черной комнате РАМТа. Режиссер Владимир Богатырев поставил пьесу...",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-11-23T10:10:00.000Z",
+      "sourceId": "intermedia",
+      "source": "InterMedia",
+      "category": "entertainment",
+      "lang": "ru",
+      "addedAt": "2026-11-23T12:20:09.887Z"
+    },
+    {
       "id": "dxxvgc",
       "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
       "url": "https://z.ai/blog/glm-5.4",
@@ -78983,43 +79134,38 @@
       "addedAt": "2026-11-23T12:20:09.887Z"
     },
     {
-      "id": "1fwca27",
-      "title": "Queen's Domain review",
-      "url": "https://www.eurogamer.net/queens-domain-review",
-      "excerpt": "Where to start with Queen's Domain? It's tempting to begin with King's Field; after all, FromSoftware's seminal first-person action-RPG is an explicit inspiration for developer Freshly Baked Games. But 40 hours later, it feels like so much more. It's equally…",
-      "content": "Where to start with Queen's Domain? It's tempting to begin with King's Field; after all, FromSoftware's seminal first-person action-RPG is an explicit inspiration for developer Freshly Baked Games. But 40 hours later, it feels like so much more. It's equally tempting to invoke another FromSoftware game: Dark Souls. Queen's Domain owes an obvious debt to that game's celebrated level design: the dazzling interconnectedness of its vertiginous world. But that's not quite right either. The deeper you delve, the more there's something of the spirit of The Legend of Zelda, a touch of Metroidvania too. Until finally you concede that Queen's Domain, with its remarkable world of densely packed secrets, is very much its own.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/queens-domain-header_not_gta2.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "yhwhvy",
+      "title": "Ties That Bind Program Returns To Busan Through Partnerships With ACFM, KOFIC & Japan’s VIPO",
+      "url": "https://deadline.com/2026/11/ties-that-bind-busan-acfm-kofic-vipo-producer-program-1237231392/",
+      "excerpt": "EXCLUSIVE: Ties That Bind, the training and co-production program for European and Asian producers, is returning to Busan in South Korea through a partnership with Asian Contents & Film Market (ACFM), Korean Film Council (KOFIC) and Japan’s Visual Industry…",
+      "content": "EXCLUSIVE: Ties That Bind, the training and co-production program for European and Asian producers, is returning to Busan in South Korea through a partnership with Asian Contents & Film Market (ACFM), Korean Film Council (KOFIC) and Japan’s Visual Industry Promotion Organization (VIPO). In 2027, the first of two Ties That Bind workshops will take place […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/Ties-That-Bind1.jpg",
       "images": [
         {
-          "url": "https://assetsio.gnwcdn.com/queens-domain-header_not_gta2.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "url": "https://deadline.com/wp-content/uploads/2026/11/Ties-That-Bind1.jpg",
           "alt": ""
         }
       ],
-      "publishedAt": "2026-11-23T10:04:50.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
+      "publishedAt": "2026-11-23T10:02:56.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-11-23T12:20:09.887Z"
     },
     {
-      "id": "wl6bkv",
-      "title": "Документальная лента «Увидеть всё» собрала в прокате более 100 миллионов долларов и поставила рекорд жанра на Letterboxd",
-      "url": "https://dtf.ru/cinema/5430344-dokumentalnyy-film-uvidet-vsyo",
-      "excerpt": "Оценки от зрителей очень высокие.",
-      "content": "Оценки от зрителей очень высокие.",
-      "image": "https://leonardo.osnova.io/1313cb1e-f7a1-57aa-9538-8af0a2019807/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/1313cb1e-f7a1-57aa-9538-8af0a2019807/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-23T10:04:40.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
+      "id": "42vzii",
+      "title": "Russell Brand’s Wife Vows to “Honor” Prison Rules After Relaying Message From Rapist Through YouTube",
+      "url": "https://www.hollywoodreporter.com/news/general-news/russell-brand-wife-prison-message-youtube-video-rules-rape-1236760952/",
+      "excerpt": "The video, in which Russell Brand proclaims his innocence, has not been taken down by YouTube despite requests from the U.K. government and widespread public outcry.",
+      "content": "The video, in which Russell Brand proclaims his innocence, has not been taken down by YouTube despite requests from the U.K. government and widespread public outcry.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-11-23T10:02:06.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
       "addedAt": "2026-11-23T12:20:09.887Z"
     },
     {
@@ -79161,26 +79307,6 @@
       "addedAt": "2026-11-23T12:20:09.887Z"
     },
     {
-      "id": "1kr4awf",
-      "title": "Фанаты The Last of Us: Part II выпустили мультиплеерный мод с боями 4 на 4",
-      "url": "https://www.igromania.ru/news/170152/fanatyi-the-last-of-us-part-ii-vyipustili-multipleernyij-mod-s-boyami-4-na-4/",
-      "excerpt": "Фанаты выпустили модификацию Twelve Weeks для The Last of Us: Part II на PC. Она позволяет играть в мультиплеере. Геймерам предстоит сражаться в формате 4 на 4.",
-      "content": "Фанаты выпустили модификацию Twelve Weeks для The Last of Us: Part II на PC. Она позволяет играть в мультиплеере. Геймерам предстоит сражаться в формате 4 на 4.",
-      "image": "https://newcdn.igromania.ru//r/07cf980b7dccf0c2d09cb847a48174b9/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/23/3528fde5-86b7-4836-84f5-370c1cf786f2.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/07cf980b7dccf0c2d09cb847a48174b9/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/23/3528fde5-86b7-4836-84f5-370c1cf786f2.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-23T09:58:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-11-23T12:20:09.887Z"
-    },
-    {
       "id": "1d1wner",
       "title": "Activision refers itself as the home of Banjo-Kazooie in new job listing",
       "url": "https://www.videogameschronicle.com/news/activision-refers-itself-as-the-home-of-banjo-kazooie-in-new-job-listing/",
@@ -79218,26 +79344,6 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-11-23T12:20:09.887Z"
-    },
-    {
-      "id": "w2ijp",
-      "title": "Why can't you play darts in GTA 6 when you could in previous games? Because Rockstar \"didn't have the resources\" to do it to a standard it'd be happy with",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-no-darts-didnt-have-resources",
-      "excerpt": "If you've been a fan of Grand Theft Auto for a while, you might have noticed a strange absence in GTA 6 . While the game is packed full of different activities, the recurring pastime of darts is missing, having been present in GTA 5 , GTA Online , and GTA 4…",
-      "content": "If you've been a fan of Grand Theft Auto for a while, you might have noticed a strange absence in GTA 6 . While the game is packed full of different activities, the recurring pastime of darts is missing, having been present in GTA 5 , GTA Online , and GTA 4.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/grand-theft-auto-6-drinking.png?width=690&quality=85&format=jpg&auto=webp",
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/grand-theft-auto-6-drinking.png?width=690&quality=85&format=jpg&auto=webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-23T09:50:30.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
-      "lang": "en",
       "addedAt": "2026-11-23T12:20:09.887Z"
     },
     {
@@ -79418,26 +79524,6 @@
       "addedAt": "2026-11-23T12:20:09.887Z"
     },
     {
-      "id": "289mg1",
-      "title": "Activision patents AI voice system that learns from in-game chat and creates audio for NPCs who can even speak in place of you",
-      "url": "https://www.eurogamer.net/activision-ai-voice-chat-npc-patent",
-      "excerpt": "Call of Duty publisher Activision has filed for a new patent allowing it to train NPCs on real-world player voice chat. The patent describes an AI-driven system that listens in on player voice chat following key gameplay moments and later recreates it using…",
-      "content": "Call of Duty publisher Activision has filed for a new patent allowing it to train NPCs on real-world player voice chat. The patent describes an AI-driven system that listens in on player voice chat following key gameplay moments and later recreates it using in-game characters.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/modern-warfare-4-beta-shot-crop-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/modern-warfare-4-beta-shot-crop-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-23T09:27:50.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
-      "lang": "en",
-      "addedAt": "2026-11-23T12:20:09.887Z"
-    },
-    {
       "id": "1c1o0l7",
       "title": "В парламенте Финляндии поддержали строительство противотанковых заграждений на границе с Россией",
       "url": "https://meduza.io/news/2026/11/23/v-parlamente-finlyandii-podderzhali-stroitelstvo-protivotankovyh-zagrazhdeniy-na-granitse-s-rossiey",
@@ -79454,26 +79540,6 @@
       "sourceId": "meduza",
       "source": "Meduza",
       "category": "war",
-      "lang": "ru",
-      "addedAt": "2026-11-23T12:20:09.887Z"
-    },
-    {
-      "id": "rh5qdb",
-      "title": "Rockstar незаметно поменяла внешность персонажу GTA VI, который был похож на Мао Цзэдуна",
-      "url": "https://3dnews.ru/1151673/rockstar-nezametno-pomenyala-vneshnost-personagu-gta-vi-kotoriy-bil-pohog-na-mao-tszeduna",
-      "excerpt": "Изменение дизайна второстепенного персонажа перед релизом — событие зачастую заурядное, но в случае с нашумевшим криминальным боевиком в открытом мире GTA VI от Rockstar Games привлекло к себе особое внимание.",
-      "content": "Изменение дизайна второстепенного персонажа перед релизом — событие зачастую заурядное, но в случае с нашумевшим криминальным боевиком в открытом мире GTA VI от Rockstar Games привлекло к себе особое внимание.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/11/23/1151673/00.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/11/23/1151673/00.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-23T09:20:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-11-23T12:20:09.887Z"
     },
@@ -79538,26 +79604,6 @@
       "addedAt": "2026-11-23T12:20:09.887Z"
     },
     {
-      "id": "7d6r62",
-      "title": "В GTA 6 на релизе играло больше половины активных пользователей PS5 и Xbox, заявили аналитики",
-      "url": "https://www.igromania.ru/news/170151/v-gta-6-na-relize-igralo-bolshe-polovinyi-aktivnyih-polzovatelej-ps5-i-xbox-zayavili-analitiki/",
-      "excerpt": "В день релиза Grand Theft Auto VI привлекла больше половины активной аудитории PS5 и Xbox, заявили аналитики Circana.",
-      "content": "В день релиза Grand Theft Auto VI привлекла больше половины активной аудитории PS5 и Xbox, заявили аналитики Circana.",
-      "image": "https://newcdn.igromania.ru//r/418fb299f90018603736b63add003131/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/23/815a946b-bec9-455f-9fbf-2392efc80e8e.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/418fb299f90018603736b63add003131/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/23/815a946b-bec9-455f-9fbf-2392efc80e8e.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-23T09:08:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-11-23T12:20:09.887Z"
-    },
-    {
       "id": "1nzy1yn",
       "title": "Sugardew Island receiving a Nintendo Switch 2 Edition",
       "url": "https://nintendoeverything.com/sugardew-island-receiving-a-nintendo-switch-2-edition/",
@@ -79618,26 +79664,6 @@
       "sourceId": "meduza",
       "source": "Meduza",
       "category": "war",
-      "lang": "ru",
-      "addedAt": "2026-11-23T12:20:09.887Z"
-    },
-    {
-      "id": "ynijp4",
-      "title": "Разработчики «Ведьмака 4» рассказали о преемственности игры и подходе к квестам",
-      "url": "https://www.igromania.ru/news/170150/razrabotchiki-vedmaka-4-rasskazali-o-preemstvennosti-igryi-i-podhode-k-kvestam/",
-      "excerpt": "Нарративный директор «Ведьмак 4» Филипп Вебер и вице-президент CD Projekt RED по сюжету Марчин Блаха рассказали о подходе к разработке игры.",
-      "content": "Нарративный директор «Ведьмак 4» Филипп Вебер и вице-президент CD Projekt RED по сюжету Марчин Блаха рассказали о подходе к разработке игры.",
-      "image": "https://newcdn.igromania.ru//r/09acaaff9dea1d1b9edbcdf48b00d570/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/23/bc313a9b-ed6e-4004-bd55-71ece8ca75af.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/09acaaff9dea1d1b9edbcdf48b00d570/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/23/bc313a9b-ed6e-4004-bd55-71ece8ca75af.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-23T08:44:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-11-23T12:20:09.887Z"
     },
@@ -79714,46 +79740,6 @@
       "source": "Motor1",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-11-23T12:20:09.887Z"
-    },
-    {
-      "id": "lrfkxm",
-      "title": "Новые анимации, улучшенная боевая система и три уровня сложности: отечественный хоррор «Аспис» получил масштабный апдейт",
-      "url": "https://dtf.ru/games/5430078-obnovlenie-horrora-aspis-novye-animatsii-i-uluchshennaya-boevaya-sistema",
-      "excerpt": "Среди других улучшений — поддержка Vulkan.",
-      "content": "Среди других улучшений — поддержка Vulkan.",
-      "image": "https://leonardo.osnova.io/de201c10-d7d7-5361-803f-de1a6ca26591/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/de201c10-d7d7-5361-803f-de1a6ca26591/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-23T08:26:33.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-11-23T12:20:09.887Z"
-    },
-    {
-      "id": "1s2j228",
-      "title": "Circana: 19 ноября больше половины активных пользователей PlayStation и Xbox играли в GTA VI",
-      "url": "https://dtf.ru/gameindustry/5430094-gta-vi-igra-na-playstation-i-xbox",
-      "excerpt": "Средняя продолжительность сессии составила восемь часов.",
-      "content": "Средняя продолжительность сессии составила восемь часов.",
-      "image": "https://leonardo.osnova.io/4964af02-0939-571b-814d-6f40ccbab3f8/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/4964af02-0939-571b-814d-6f40ccbab3f8/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-23T08:01:31.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-11-23T12:20:09.887Z"
     },
     {
