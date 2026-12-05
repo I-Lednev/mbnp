@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T03:35:30.301Z",
-  "tookMs": 8158,
+  "generatedAt": "2026-12-05T03:49:04.024Z",
+  "tookMs": 7432,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -25,7 +25,7 @@
   },
   "counts": {
     "ai": 291,
-    "games": 588,
+    "games": 590,
     "announces": 42,
     "mobile": 0,
     "releases": 42,
@@ -40,10 +40,10 @@
     "industry": 95,
     "updates": 42,
     "aimods": 22,
-    "aisoft": 114,
+    "aisoft": 116,
     "cars": 408,
     "war": 467,
-    "total": 3884
+    "total": 3888
   },
   "sourceCount": 89,
   "sources": [
@@ -690,13 +690,13 @@
     {
       "source": "r/emulation",
       "url": "https://www.reddit.com/r/emulation/new/.rss",
-      "error": "HTTP 429"
+      "error": "HTTP 404"
     },
     {
       "source": "80.lv",
       "url": "https://80.lv/feed/",
       "error": "лента пуста",
-      "reused": 3
+      "reused": 2
     },
     {
       "source": "Kyiv Independent",
@@ -722,6 +722,76 @@
     }
   ],
   "items": [
+    {
+      "id": "q61d5n",
+      "title": "Новый мультфильм «Человек-паук» о Майлзе Моралесе получил первый тизер",
+      "url": "https://www.igromania.ru/news/170448/novyij-multfilm-chelovek-pauk-o-majlze-moralese-poluchil-pervyij-tizer/",
+      "excerpt": "Sony Pictures представила первый тизер мультфильма «Человек-паук: За пределами Вселенной» (Spider-Man: Beyond the Spider-Verse), который завершит трилогию о Майлзе Моралесе.",
+      "content": "Sony Pictures представила первый тизер мультфильма «Человек-паук: За пределами Вселенной» (Spider-Man: Beyond the Spider-Verse), который завершит трилогию о Майлзе Моралесе.",
+      "image": "https://newcdn.igromania.ru//r/6e5bb389c32bc8727a0bebf01dd6aa19/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/5/48eba777-126a-4193-bf2c-a337bea6ad7f.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/6e5bb389c32bc8727a0bebf01dd6aa19/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/5/48eba777-126a-4193-bf2c-a337bea6ad7f.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T03:37:37.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-05T03:48:56.592Z"
+    },
+    {
+      "id": "c6i04v",
+      "title": "Джефф Кили пообещал показать на The Game Awards 2026 технологию, которая \"буквально изменит будущее\"",
+      "url": "https://www.playground.ru/misc/news/dzheff_kili_poobeschal_pokazat_na_the_game_awards_2026_tehnologiyu_kotoraya_bukvalno_izmenit_buduschee-1896528",
+      "excerpt": "Ведущий и организатор The Game Awards Джефф Кили заинтриговал зрителей необычным анонсом предстоящей церемонии. По его словам, во время мероприятия представят новую технологию, которая \"буквально изменит ваше будущее\".",
+      "content": "Ведущий и организатор The Game Awards Джефф Кили заинтриговал зрителей необычным анонсом предстоящей церемонии. По его словам, во время мероприятия представят новую технологию, которая \"буквально изменит ваше будущее\".",
+      "image": "https://i.playground.ru/e/-ta76Id2OxSTZjtHOjjddg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/-ta76Id2OxSTZjtHOjjddg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T03:31:24.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-05T03:48:56.592Z"
+    },
+    {
+      "id": "16hd8di",
+      "title": "Dispatches from O'Reilly: Inside a software factory",
+      "url": "https://stackoverflow.blog/2026/11/20/dispatches-from-o-reilly-inside-a-software-factory/",
+      "excerpt": "Go from vibe coding to generating clean, maintainable code.",
+      "content": "Go from vibe coding to generating clean, maintainable code.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-11-20T17:18:38.000Z",
+      "sourceId": "stackoverflow",
+      "source": "Stack Overflow",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-05T03:48:56.592Z"
+    },
+    {
+      "id": "1eme3sj",
+      "title": "Trying to get our Arms around AI efficiency",
+      "url": "https://stackoverflow.blog/2026/11/20/trying-to-get-our-arms-around-ai-efficiency/",
+      "excerpt": "Ryan sits down with Alex Spinelli, Senior Vice President of AI and Developer Platforms at Arm, for a conversation about bringing ML capabilities to edge devices, adapting software tools to meet the unique demands of autonomous agents, and the critical…",
+      "content": "Ryan sits down with Alex Spinelli, Senior Vice President of AI and Developer Platforms at Arm, for a conversation about bringing ML capabilities to edge devices, adapting software tools to meet the unique demands of autonomous agents, and the critical importance of prioritizing functional safety as artificial intelligence transitions into the physical world of robotics.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-11-20T08:40:00.000Z",
+      "sourceId": "stackoverflow",
+      "source": "Stack Overflow",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-05T03:48:56.592Z"
+    },
     {
       "id": "gh-1451727988",
       "title": "eliasm4r/WondersBeyondRecomp: WondersBeyondRecomp: PokéPark 2: Wonders Beyond running natively on PC (static recompilation of the Wii game, up to 240 fps, 21:9, HD textures)",
@@ -767,7 +837,7 @@
       "url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp",
       "excerpt": "A PC port of the Original Xbox game Breakdown (Namco, 2004), built by static recompilation. No game code or assets included; you supply your own copy",
       "image": "",
-      "publishedAt": "2026-12-05T03:29:22Z",
+      "publishedAt": "2026-12-05T03:45:47Z",
       "addedAt": "2026-12-05T03:35:25.749Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -2430,8 +2500,8 @@
       "id": "132irwz",
       "title": "C64 3D first person game written in assembly by an LLM",
       "url": "https://github.com/needlestack/lest-c64",
-      "excerpt": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 107 # Comments: 41",
-      "content": "Article URL: https://github.com/needlestack/lest-c64\n\nComments URL: https://news.ycombinator.com/item?id=50765708\n\nPoints: 107\n\n# Comments: 41",
+      "excerpt": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 109 # Comments: 41",
+      "content": "Article URL: https://github.com/needlestack/lest-c64\n\nComments URL: https://news.ycombinator.com/item?id=50765708\n\nPoints: 109\n\n# Comments: 41",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-04T19:33:25.000Z",
@@ -2881,8 +2951,8 @@
       "id": "1tm7r4h",
       "title": "The spectrum between coding and vibe coding",
       "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "excerpt": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 156 # Comments: 99",
-      "content": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\n\nComments URL: https://news.ycombinator.com/item?id=50763084\n\nPoints: 156\n\n# Comments: 99",
+      "excerpt": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 157 # Comments: 100",
+      "content": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\n\nComments URL: https://news.ycombinator.com/item?id=50763084\n\nPoints: 157\n\n# Comments: 100",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-04T16:33:53.000Z",
@@ -7491,8 +7561,8 @@
       "id": "jedqng",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
-      "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 801 # Comments: 564",
-      "content": "Article URL: https://an.dywa.ng/ecc.html\n\nComments URL: https://news.ycombinator.com/item?id=50762585\n\nPoints: 801\n\n# Comments: 564",
+      "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 804 # Comments: 567",
+      "content": "Article URL: https://an.dywa.ng/ecc.html\n\nComments URL: https://news.ycombinator.com/item?id=50762585\n\nPoints: 804\n\n# Comments: 567",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-04T16:00:11.000Z",
@@ -64562,7 +64632,7 @@
       "url": "https://github.com/fabegalo/ps3-native",
       "excerpt": "An open-source PlayStation 3 recompilation project bringing original games and the authentic XMB to modern PCs. Experimental and actively developed.",
       "image": "",
-      "publishedAt": "2026-12-04T14:38:42Z",
+      "publishedAt": "2026-12-05T03:39:10Z",
       "addedAt": "2026-11-29T22:54:08.812Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
