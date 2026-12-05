@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T12:35:44.069Z",
-  "tookMs": 10468,
+  "generatedAt": "2026-12-05T13:16:16.424Z",
+  "tookMs": 62652,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 288,
-    "games": 592,
+    "ai": 291,
+    "games": 593,
     "announces": 42,
     "mobile": 0,
     "releases": 42,
     "rumors": 9,
-    "software": 75,
-    "science": 214,
+    "software": 76,
+    "science": 216,
     "entertainment": 600,
-    "ports": 165,
-    "pc": 132,
-    "consoles": 439,
-    "hardware": 144,
+    "ports": 170,
+    "pc": 133,
+    "consoles": 442,
+    "hardware": 146,
     "industry": 95,
     "updates": 40,
     "aimods": 22,
-    "aisoft": 113,
-    "cars": 412,
-    "war": 463,
-    "total": 3887
+    "aisoft": 114,
+    "cars": 415,
+    "war": 465,
+    "total": 3911
   },
   "sourceCount": 89,
   "sources": [
@@ -673,6 +673,12 @@
   ],
   "errors": [
     {
+      "source": "Playground",
+      "url": "https://www.playground.ru/rss/news.xml",
+      "error": "таймаут",
+      "reused": 10
+    },
+    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -719,16 +725,661 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/ukraine/rss",
       "error": "HTTP 403"
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "error": "лента пуста",
+      "reused": 10
     }
   ],
   "items": [
+    {
+      "id": "gh-1484661702",
+      "title": "reynelfe/H-P-1-PIEDRA-FILOSOFAL-RECOMP: Recompilación e ingeniería inversa de Harry Potter y la Piedra Filosofal (PS1). No incluye datos del juego.",
+      "url": "https://github.com/reynelfe/H-P-1-PIEDRA-FILOSOFAL-RECOMP",
+      "excerpt": "Recompilación e ingeniería inversa de Harry Potter y la Piedra Filosofal (PS1). No incluye datos del juego.",
+      "image": "",
+      "publishedAt": "2026-12-05T13:07:41Z",
+      "addedAt": "2026-12-05T13:15:17.646Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1448312553",
+      "title": "CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp: Native Windows PC recompilation of OutRun Online Arcade (Xbox 360/XBLA) using ReXGlue. Requires your own copy.",
+      "url": "https://github.com/CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp",
+      "excerpt": "Native Windows PC recompilation of OutRun Online Arcade (Xbox 360/XBLA) using ReXGlue. Requires your own copy.",
+      "image": "",
+      "publishedAt": "2026-12-05T12:44:26Z",
+      "addedAt": "2026-12-05T13:15:17.646Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1483930851",
+      "title": "dedsec-reth0/mafia2-ios: Mafia II (2010) running natively on iPhone: statically recompiled, DXVK → MoltenVK → Metal, touch controls, haptics, a launcher in the game's own style. Bring your own copy of the game.",
+      "url": "https://github.com/dedsec-reth0/mafia2-ios",
+      "excerpt": "Mafia II (2010) running natively on iPhone: statically recompiled, DXVK → MoltenVK → Metal, touch controls, haptics, a launcher in the game's own style. Bring your own copy of the game.",
+      "image": "",
+      "publishedAt": "2026-12-05T13:15:08Z",
+      "addedAt": "2026-12-05T13:15:16.561Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1464649491",
+      "title": "Drashi/sacred-native: Sacred Gold running natively on Apple Silicon Macs and Linux (ARM64 and x86_64). Bring your own copy of Sacred Gold 2.28.",
+      "url": "https://github.com/Drashi/sacred-native",
+      "excerpt": "Sacred Gold running natively on Apple Silicon Macs and Linux (ARM64 and x86_64). Bring your own copy of Sacred Gold 2.28.",
+      "image": "",
+      "publishedAt": "2026-12-05T13:14:40Z",
+      "addedAt": "2026-12-05T13:15:16.561Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1481458598",
+      "title": "wagenheimer/kings-valley-1: Open-source King's Valley (MSX, 1985) reconstruction in C#: native cartridge extraction, room viewer and an experimental gameplay lab. Research preview, no ROM included.",
+      "url": "https://github.com/wagenheimer/kings-valley-1",
+      "excerpt": "Open-source King's Valley (MSX, 1985) reconstruction in C#: native cartridge extraction, room viewer and an experimental gameplay lab. Research preview, no ROM included.",
+      "image": "",
+      "publishedAt": "2026-12-05T12:58:29Z",
+      "addedAt": "2026-12-05T13:15:16.561Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "e4r07t",
+      "title": "Лавров вновь сослался на фальшивый разговор Макрона и Бернэма и заявил, что РФ никогда не согласится на вступление Украины в НАТО",
+      "url": "https://novayagazeta.eu/articles/2026/12/05/lavrov-vnov-soslalsia-na-falshivyi-razgovor-makrona-i-bernema-i-zaiavil-chto-rf-nikogda-ne-soglasitsia-na-vstuplenie-ukrainy-v-nato-news",
+      "excerpt": "Министр иностранных дел России Сергей Лавров на Дохийском форуме в Катаре назвал приписываемый Макрону и Бернэму разговор отражением их реальной политической позиции. Он также заявил , что членство Украины в НАТО для Москвы неприемлемо: «Нет, никогда. Мы…",
+      "content": "Министр иностранных дел России Сергей Лавров на Дохийском форуме в Катаре назвал приписываемый Макрону и Бернэму разговор отражением их реальной политической позиции. Он также заявил , что членство Украины в НАТО для Москвы неприемлемо: «Нет, никогда. Мы никогда не примем это».\n🔵 О фальшивой «стенограмме». Лавров вновь использовал опубликованный в интернете текст как «точное отражение» намерений лидеров Франции и Великобритании. Министр обвинил европейцев в зацикленности на себе и нежелании работать с теми, кто им не нравится.\n«По поводу этого разговора — если вы проанализируете озвученные в нем позиции — разве это не то, чего хотят Париж и Лондон? Я уверен, что это очень точное изложение их реального курса. Они не хотят никакого урегулирования на Украине Они хотят использовать Украину для того, чтобы нанести как можно больший ущерб России», — сказал министр [цит. по «Интерфаксу»].\nTelegram\nПри этом Лондон и Париж отвергли сам факт такого разговора. Они назвали публикацию попыткой распространения дезинформации и призвали Россию прекратить ядерные угрозы и затягивание мирных переговоров.\n🔵 Об Украине и НАТО. Лавров поблагодарил администрацию Дональда Трампа за понимание того, что Москва называет «первопричинами» войны. Одновременно он утверждал, что американцы присутствовали в Украине с момента обретения ею независимости — «непосредственно у российских границ», в отличие от Кубы, находящейся в 90 милях от Флориды.\nГлава МИД также вспомнил вступление Латвии и Эстонии в НАТО и ЕС. По его словам, Москве тогда объясняли, что после присоединения эти страны «успокоятся», однако они стали «главными проводниками русофобской политики».\n➡️ Другие заявления Лаврова:\n🔵 О Трампе. «Мы не наивные, мы видим ситуацию на земле». По словам министра, Трамп продлил все санкции Джо Байдена, а против российских нефтяных компаний через месяц после встречи на Аляске ввели санкции и вытеснили с рынков.\n🔵 О Шэньчжэне. Украина и Иран, по его словам, не обсуждались на трехсторонней встрече, но были темами двусторонних переговоров Путина и Трампа. Реакцию на саммит он объяснил удивлением от «возвращения к нормальной дипломатии».\n🔵 О войне в Иране. Лавров заявил, что Тегеран поверил американским переговорщикам в июне 2025 года, после чего по стране нанесли удары.\n🔵 О целях России. «Наша глобальная стратегия: мы хотим , чтобы нас оставили в покое». Министр также заявил , что Россия не стремится восстановить империю, а ее «действия» в Украине якобы связаны не с территориями, а с «людьми и демократией».\n«Это не про восстановление империи. И это не про адаптацию какой-то концепции, направленной на мировое доминирование Это не про землю, не про территории. Это про людей и демократию»\n🔵 О продолжительности переговоров. Обсуждая с ведущим советского министра иностранных дел Андрея Громыко, Лавров сформулировал свое кредо: «Чем больше требуется времени, чтобы договориться, тем надежнее будет мир». Сам Громыко стал известен благодаря выражению «Лучше 10 лет переговоров, чем один день войны».\nНовая газета. Европа — Читайте также",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-05T13:14:40.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "l5e5x3",
+      "title": "Американцы назвали самые надежные автомобили: свежий рейтинг Consumer Reports",
+      "url": "https://5koleso.ru/articles/novosti/amerikanczy-nazvali-samye-nadezhnye-avtomobili-svezhij-rejting-consumer-reports/",
+      "excerpt": "Новый рейтинг производителей был составлен на основе данных опроса автовладельцев машин 2000–2026 модельных годов, а также ранних моделей 2027 года. Оценка проводилась по 20 проблемным зонам: от мелких сбоев мультимедиа и отделки салона до серьезных…",
+      "content": "Новый рейтинг производителей был составлен на основе данных опроса автовладельцев машин 2000–2026 модельных годов, а также ранних моделей 2027 года. Оценка проводилась по 20 проблемным зонам: от мелких сбоев мультимедиа и отделки салона до серьезных неисправностей двигателя, трансмиссии, тяговых батарей и электромоторов. Чтобы компания попала в данный рейтинг, у нее должны были быть как минимум две модели, удовлетворяющие условиям. Поэтому, например, Mitsubishi нет в списке.\n\nКомпания Honda стала лидером данного рейтинга, впервые в истории заняв первое место и обойдя Toyota. В сумме она набрала 64 балла из 100 возможных. Этому способствовали отказ от выпуска проблемного электрокара Prologue и временная пауза в производстве пикапа Ridgeline перед его обновлением в 2028 году. Toyota опустилась на вторую строчку с 63 баллами. На третьем месте по-прежнему располагается Lexus, набравший 61 балл. Далее в списке находятся Acura, Subaru (компания потеряла три позиции из-за низких оценок электромобилей Solterra и Trailseeker), Nissan, BMW (единственный представитель европейского автопрома), Buick, Ford и Tesla.\n\nНаиболее заметный рост продемонстрировал бренд Genesis: корейская марка смогла подняться на 12-е место, перешагнув за раз 9 строчек. Добиться такого результата удалось благодаря улучшению показателей моделей G70 и GV70. В то же время выпуск обновленных моделей негативно сказался на позициях сразу трех автопроизводителей. Mazda опустилась на четыре строчки пз-за проблем с электроникой у CX-5 и технических неисправностей у CX-50. Hyundai опустилась на 21-е место из-за неудачного аккумулятора у Palisade. Наиболее сильное падение показала Audi: она опустилась на 12 позиций до 25-й строчки. Ни одна модель немецкой марки не показала даже средний уровень надежности.\n\nИсследование подтвердило, что классические гибриды остаются одними из самых надежных машин: из примерно 30 изученных электрифицированных моделей оценки ниже среднего получили только пять. Лучшими были названы Toyota RAV4 , Subaru Forester, Honda Civic и Lexus RX. Исследование также показало, что электрокары и автомобили с подзаряжаемыми гибридными установками демонстрируют на 112% больше проблем, чем машины с ДВС. Лучшими электрокарами были названы Chevrolet Bolt и Ford Mustang Mach-E, худшими — Audi Q6 E-Tron, Kia EV6 и Toyota bZ.",
+      "image": "https://5koleso.ru/wp-content/uploads/2026/12/2027-honda-cr-v-meteorite-gray-metallic-profile-rainy-city-street-1024x512.jpg",
+      "images": [
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/2027-honda-cr-v-meteorite-gray-metallic-profile-rainy-city-street-1024x512.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/rav4_woodland_hero_2026-3-1500x1000-1-1024x683.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/2027-honda-civic-sedan-sport-hybrid-solar-silver-metallic-front-03-1-1024x512.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T13:11:11.000Z",
+      "sourceId": "5koleso",
+      "source": "5 колесо",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "14xa1d7",
+      "title": "France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires",
+      "url": "https://variety.com/2026/film/global/lumiere-festival-thierry-fremaux-2027-edition-buenos-aires-1236966525/",
+      "excerpt": "France’s Lumière Festival, the classic cinema fest led by Cannes head Thiérry Frémaux which rates as one of the greatest heritage cinema events in the world, is set to stage a first Lumière Festival outside France in Buenos Aires over Feb. 17-21. Organized by…",
+      "content": "France’s Lumière Festival, the classic cinema fest led by Cannes head Thiérry Frémaux which rates as one of the greatest heritage cinema events in the world, is set to stage a first Lumière Festival outside France in Buenos Aires over Feb. 17-21. Organized by the Lumière Festival backer Institut Lumière in Lyon, France, and the […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/unnamed-3.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/unnamed-3.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T13:05:12.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "x4dwcq",
+      "title": "[Перевод] Как ИИ меняет нашу работу в 2026 году: что выяснила Anthropic, изучив опыт 58 компаний",
+      "url": "https://habr.com/ru/companies/otus/articles/1115682/",
+      "excerpt": "ИИ позволяет писать код быстрее, но что толку, если команда уже не успевает его проверять? Исследователи Anthropic изучили опыт 58 компаний и выяснили, что ускорение отдельных задач может создавать новые узкие места в бизнесе. Разбираемся, какие стратегии…",
+      "content": "ИИ позволяет писать код быстрее, но что толку, если команда уже не успевает его проверять? Исследователи Anthropic изучили опыт 58 компаний и выяснили, что ускорение отдельных задач может создавать новые узкие места в бизнесе. Разбираемся, какие стратегии внедрения ИИ дают ощутимый результат и как меняется работа специалистов, когда компания пересматривает привычное разделение труда.\n\nКак ИИ меняет работу",
+      "image": "https://habrastorage.org/extt/04/23/1b/04231b3059c3ee2d0b5298dcdd562126.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/04/23/1b/04231b3059c3ee2d0b5298dcdd562126.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T13:02:57.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "dq5xmo",
+      "title": "Qwen4 — в кодеры, GigaChat4 — в авторы: как 43 задания распределили 12 GGUF-моделей по ролям в llama-runner",
+      "url": "https://habr.com/ru/articles/1116306/",
+      "excerpt": "В прошлой статье — « Как я подружил llama-server с Claude Code: доработка Go-лаунчера для локальных LLM » — я описывал свой лаунчер llama-runner . За месяц работы с Claude Code я понял, что хочу не просто «чат с локальной моделью», а автоматизацию: чтобы…",
+      "content": "В прошлой статье — « Как я подружил llama-server с Claude Code: доработка Go-лаунчера для локальных LLM » — я описывал свой лаунчер llama-runner . За месяц работы с Claude Code я понял, что хочу не просто «чат с локальной моделью», а автоматизацию: чтобы задача сама разбивалась на шаги и раздавалась разным моделям. Так появился режим в котором работает планировщи: получает каталог профилей (алиас, описание, контекст, число слотов) и раскладывает задачу в JSON-план — до 32 шагов с зависимостями depends_on и исполняемой verify-командой у каждого. План валидируется (схема, DAG, алиасы), проходит preflight (sh -n, наличие команд в PATH, опасные паттерны), после чего оркестратор исполняет его волнами: шаги одной модели идут параллельно в пределах её слотов, между моделями llama-server \"горячо\" переключается. Каждый шаг — отдельный claude -p с контекстом предыдущих шагов и содержимым их артефактов; шаг засчитывается, только если verify вышла в 0. Провалившиеся шаги повторяются с текстом ошибки (-max-retries), прогон журналируется и продолжается через -resume.\n\nМодели под роли я подбирал методом \"научного тыка\". Но на HuggingFace посыпались новинки — GigaChat4-37B-A4B-Q4_K_M, Inkling-2-Mini-UD-Q4_K_M, Qwen4-35B-A3B-Q4_K_M. Тыкать вслепую надоело: захотелось измерять, насколько модель соответствует требованиям конкретной роли.\n\nЧитать далее",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-05T13:02:02.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "jcp672",
+      "title": "Famitsu review scores – December 5, 2026 – Dragon Quest Monsters and more",
+      "url": "https://nintendoeverything.com/famitsu-review-scores-december-5-2026/",
+      "excerpt": "The latest Famitsu review scores for the week of December 5, 2026 are as follows: Dragon Quest Monsters: The Withered World – 8/9/9/9 Professor Layton and the New World of Steam – 8/8/8/8 Hakuōki Ibun: The Witch of Berezinsky – 8/8/8/8 Spirit Crossing…",
+      "content": "The latest Famitsu review scores for the week of December 5, 2026 are as follows: Dragon Quest Monsters: The Withered World – 8/9/9/9 Professor Layton and the New World of Steam – 8/8/8/8 Hakuōki Ibun: The Witch of Berezinsky – 8/8/8/8 Spirit Crossing – 7/7/7/7 Edge of Memories – 7/7/7/6 Sai-Kyo-Oh Clash Battle Kings – 6/6/6/6 Note that for each...\n\nNintendo Everything .",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Dragon-Quest-Monsters-The-Withered-World-150x84.jpg",
+      "images": [
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Dragon-Quest-Monsters-The-Withered-World-150x84.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Dragon-Quest-Monsters-The-Withered-World.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T13:00:45.000Z",
+      "sourceId": "nintendoeverything",
+      "source": "Nintendo Everything",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "jfji44",
+      "title": "How to save the Congo Basin's tropical forests from the wildfire fate of the Amazon",
+      "url": "https://phys.org/news/2026-12-congo-basin-tropical-forests-wildfire.html",
+      "excerpt": "The moment you step off the plane in Yaoundé, Cameroon, you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons.",
+      "content": "The moment you step off the plane in Yaoundé, Cameroon, you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-to-save-the-congo.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-to-save-the-congo.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T13:00:06.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "1krd5sq",
+      "title": "Microbial community successfully engineered to convert biomass into platform chemicals",
+      "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
+      "excerpt": "Converting tough plant matter can require harsh chemical treatments and expensive added enzymes in order to access the energy stored within its cell walls. However, anaerobic fungi—like the kind in the guts of some herbivores—thrive without oxygen and excel…",
+      "content": "Converting tough plant matter can require harsh chemical treatments and expensive added enzymes in order to access the energy stored within its cell walls. However, anaerobic fungi—like the kind in the guts of some herbivores—thrive without oxygen and excel at breaking down hardy grasses and other plant fibers.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/microbial-community-su.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/microbial-community-su.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T13:00:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "oea96o",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "excerpt": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "content": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+      "images": [
+        {
+          "url": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "sourceId": "wired-ai",
+      "source": "WIRED AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "ldrds6",
+      "title": "Solitaire is having a moment",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "excerpt": "At the same time that I've been immersed in the most realistic virtual world ever created , I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime…",
+      "content": "At the same time that I've been immersed in the most realistic virtual world ever created , I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there has been a handful of new iterations of the game that have sucked me right back into obsessively stacking cards.\n\nFirst up is Solitaire(ish) , an Apple Arcade exclusive from the internal development team at Playstack, the indie publisher behind a little game called Balatro . The two games have a lot in common. Solitaire(ish) shares some core fun …",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&strip=all&crop=0,0,100,100",
+      "images": [
+        {
+          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&strip=all&crop=0,0,100,100",
+          "alt": "Promotional art for the video game Solitaire(ish)."
+        }
+      ],
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "sourceId": "verge-ent",
+      "source": "The Verge Entertainment",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "1phyvcg",
+      "title": "Brad Bird's Ray Gunn Feels Like A Throwback To A Classic Bruce Willis Sci-Fi Movie",
+      "url": "https://www.slashfilm.com/2334741/brad-bird-ray-gunn-throwback-bruce-willis-sci-fi-movie-the-fifth-element/",
+      "excerpt": "With its flying car chases and futuristic metropolis setting, Brad Bird's Ray Gunn harkens back to a beloved Bruce Willis-fronted sci-fi film.",
+      "content": "With its flying car chases and futuristic metropolis setting, Brad Bird's Ray Gunn harkens back to a beloved Bruce Willis-fronted sci-fi film.",
+      "image": "https://www.slashfilm.com/img/gallery/brad-birds-ray-gunn-feels-like-a-throwback-to-a-classic-bruce-willis-sci-fi-movie/l-intro-1796308963.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/brad-birds-ray-gunn-feels-like-a-throwback-to-a-classic-bruce-willis-sci-fi-movie/l-intro-1796308963.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/brad-birds-ray-gunn-feels-like-a-throwback-to-a-classic-bruce-willis-sci-fi-movie/intro-1796308963.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "nq0ykl",
+      "title": "These 30+ Games Are Coming To Xbox Next Week (December 7-11)",
+      "url": "https://www.purexbox.com/news/2026/12/these-30plus-games-are-coming-to-xbox-next-week-december-7-11",
+      "excerpt": "Including seven more Game Pass titles! Welcome to your Xbox games roundup for December 7-11 ! We're nearing the end of the year, and the well of new games is beginning to dry up. Still, next week has a decent assortment of titles to look forward to, alongside…",
+      "content": "Including seven more Game Pass titles!\n\nWelcome to your Xbox games roundup for December 7-11 ! We're nearing the end of the year, and the well of new games is beginning to dry up. Still, next week has a decent assortment of titles to look forward to, alongside a hefty batch of Game Pass additions over the next few days.\n\nHere's what's coming to Xbox next week:\n\nRead the full article on purexbox.com",
+      "image": "https://images.purexbox.com/dc5dcdf6b6d62/small.jpg",
+      "images": [
+        {
+          "url": "https://images.purexbox.com/dc5dcdf6b6d62/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.purexbox.com/dc5dcdf6b6d62/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "sourceId": "purexbox",
+      "source": "Pure Xbox",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "7m1ufq",
+      "title": "Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts",
+      "url": "https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale",
+      "excerpt": "If you thought the deals on 3D printers had ended now that we're through Black Friday and Cyber Monday, you were wrong. The big manufacturers, including Bambu Lab, Creality, and Elegoo, are keeping their prices low this December, all the way up to Christmas…",
+      "content": "If you thought the deals on 3D printers had ended now that we're through Black Friday and Cyber Monday, you were wrong. The big manufacturers, including Bambu Lab, Creality, and Elegoo, are keeping their prices low this December, all the way up to Christmas, with a series of big-deal discounts on filament and 3D printers.\n\nThis could be the best time to start thinking about a new 3D printer, especially if you want to pick one up before the holidays. We're just weeks away from the Christmas and New Year shutdown periods, so if you're looking for a gift to give, or you just want a new kit yourself, you'll need to start thinking about buying one now.\n\n● Check out Creality's 3D printer deals\n\n● Check out Elegoo's 3D printer deals\n\n● Check out Bambu Lab's 3D printer deals\n\n● Check out Prusa's 3D printer deals\n\nThere are options out there that'll suit anyone: beginners, pros, and everyone in between. For someone on a budget, the Bambu Lab A1 Mini for $199 could be a great place to start. At the other end of the scale is the massive Elegoo OrangeStorm Giga for $2,299 .\n\nTo help you decide, we've put together a big list of some of the best discounts right now, with discounts on some of the best 3D printer models out there today. These sales may change without notice, and the most popular options may end up out of stock. Make sure to check stock levels and delivery times if you want to secure any orders for delivery ahead of Christmas, too.\n\nWinter 3D Printer Deals\n\nP1S with AMS 2 Pro: was $579 now $509\nA mega saving on the Bambu Lab P1S with the new AMS 2 Pro included. The AMS 2 Pro is a big upgrade, supporting adding a 65°C heated filament dryer, faster motors, new ceramic feed inlets, and more. View Deal\n\nP1S with AMS: was $549 now $479\nThe Bambu Lab P1S 3D printer as above, but this one has the original AMS included. View Deal\n\nThe same as above, but without the attachments. Check out our Elegoo Centauri Carbon 2 review . View Deal\n\nMars 5 Ultra 9K: was $338 now $259\nWe loved the excellent 9K resolution as it brought crisp details to prints, making it ideal for gaming miniatures. As with many resin 3D printers, the small build volume is a downside, but these printers are made for detail, not large functional parts.\n\nSee our review of the Mars 5 Ultra 3D Resin printer. View Deal\n\nA1 3D Printer: was $399 now $259\nThe latest version of the Bambu Lab A1 uses an upgraded heatbed cable with Kevlar reinforcement and thicker insulation for an improved product. Features include full AMS compatibility, full-auto calibration, and a 256x256x256 mm³ build volume. See our review of the Bambu Lab A1 for more details on this 3D printer.\n\nAlso available: Bambu Lab A1 with LED Lamp Kit for $419 at Amazon View Deal\n\nP2S 3D Printer: was $549 now $449\nA great refresh of the P1S, with a better nozzle, screen, camera, and improved cooling system. This is the new standard to which other 3D printers will be measured. View Deal\n\nK1C 2025 3D Printer: was $559.00 now $499\nAn upgrade over the K1, the Creality K1C is a fully enclosed, Core XY 3D printer with a steel-tipped 4mm nozzle, running the easy-to-use Klipper firmware with a touchscreen. It has a build volume of 220 x 220 x 250 mm and features an AI-supported camera to help with build issues and to record time-lapse videos. View Deal\n\nKobra X Multicolor 3D Printer: was $359.99 now $329.99\nThe Kobra X delivers fast, affordable multicolor printing without a complicated external AMS or premium price tag. It features a 260 x 260 x 260mm (10.23 x 10.23 x 10.23-inch) build volume, automatic + Z bed leveling, and a color touch screen. View Deal\n\nA1 Mini 3D Printer: was $299.00 now $199\nThis popular compact printer is solidly built with a full-metal linear rail system and bearings, features full auto calibration, vibration and flow-rate compensation, and compatibility with multi-color AMS accessories.\n\nWork next to the printer without distraction, thanks to the low noise \"silent mode\" that lets the A1 print at under 48 decibels of noise.\n\nCheck out our review of the Bambu Lab A1 mini . View Deal\n\nThe Neptune 4 max has a 420mm x 420mm x 480mm build volume and can print with speeds up to 500 mm/s. Other features include a 300 °C high-temperature nozzle and automatic print bed leveling.\n\nSee our review of the Elegoo Neptune 4 Max 3D printer. View Deal\n\nThe Creality Ender 3 V3 is a great 3D printer for budget creators. It delivers great auto bed leveling, a fast Klipper-based 3D printer, and it uses fully open source software, allowing the community to add and improve its toolset. It offers a 220 x 220 x 250mm build volume and allows for printing PLA / PETG and TPU via a strong direct drive extruder.\n\nCheck out our Creality Ender 3 V3 review for all of the technical details. View Deal\n\nTop-of-the-line performance with Bambu Lab's flagship printer solution. The H2D is bigger than the X1 Carbon and, with optional extras, can be converted into a laser printer/cutter. The H2D is compatible with the AMS2 multi-color and multi-material printing attachments. Features include touchscreen controls, dual-nozzle printing, a 350mm x 320mm x 325mm build volume, and auto bed leveling.\n\nSee our review of the Bambu Lab H2D 3D printer for more details. View Deal\n\nH2S with AMS: was $1399 now $1299\nThe H2S is a variant to the H2D, and it's a good, reliable option for large volume printing. This combo also ships with the AMS at a discount.\n\nCheck out our Bambu Lab H2S review next. View Deal\n\nThe OrangeStorm Giga is an absolutely massive machine for extra large prints that needs a room of its own and a dedicated power circuit. If you're planning to do industrial-style or large print jobs, this is the model you'll want to buy, as our OrangeStorm Giga review explains. View Deal\n\nH2D with AMS Combo: was $1749 now $1649\nThis H2D combo ships with the 3D printer mentioned above, along with the AMS addon. See our review of the Bambu Lab H2D 3D printer for more details. View Deal\n\nCentauri Carbon 2 Combo: was $449.00 now $375\nElegoo bundles four different colored (Black, White, Red, Blue) 1KG spools of PLA filament with their excellent Centauri Carbon 2 3D printer. Get printing straight away, and make 4-color prints with the 256 x 256 x 256 mm build volume. View Deal\n\nThe Neptune 4 Pro has auto-bed leveling with a 225mm x 225mm x 265mm build area, an intelligent segmented heat bed, a 300 °C high-temp nozzle, and up to 500 mm/s print speed.\n\nSee our review of the Elegoo Neptune 4 Pro 3D printer. View Deal\n\nSaturn 4 Ultra 16K: was $649.99 now $468.99\nElegoo's top-tier resin 3D printer with a staggeringly detailed 16K print resolution for amazing, detailed prints. Comes complete with auto-bed leveling and tilt-release for easy print removal. There's even a camera for watching your prints take shape, with time-lapse stills. View Deal\n\nThis dual color, dual material Anycubic Photon P1 printer is one of the most feature-packed consumer resin 3D printers on the market. Our Photon P1 review confirms that this is a beast of a printer, with a user-friendly setup and interface, along with some clever AI-inspired features to help you get by. View Deal\n\nA 320 x 320 x 385 mm build volume with up to 500 mm/s print speeds, a 300 °C high-temperature nozzle, and automatic print bed leveling. Includes Wi-Fi/WLAN/USB transfer for importing prints.\n\nSee our review of the Elegoo Neptune 4 Plus 3D printer. View Deal\n\nThe Creality K2 Plus is a core XY 3D printer with a large print volume, fast speed, and a heated chamber. It offers a generous 350 x 350 x 350 mm build volume and compatibility with PLA/PETG/TPU/ABS (up to 350 degrees) filaments, making it a printer for makers who want to get projects out the door.\n\nIt's also a winner of a Tom's Hardware Editor's Choice award, which you can read more about in our Creality K2 Plus review . View Deal\n\n3D Printer Filament and Resin Deals\n\nPLA CMYK Lithophane Bundle: was $71.96 now $46.76\nIf the more basic colors of the classic pack don't appeal, and you're curious to try making your own piece of 3D-printed art, you can choose this CYMK Lithophane bundle. You get four 1KG PLA spools in cyan, yellow, magenta, and jade white to experiment with here. View Deal\n\nABS - Black (40101) / Refill / 1 Kg: was $18.99 now $12.34\nABS is a strong, inexpensive, impact-resistant plastic that needs a high-temperature nozzle; it's the same material that Lego bricks are made from. You can pick this up at this lowest price with 10 or more items. Multiple colors are available. View Deal\n\nPETG Basic - Black(30105) / Refill / 1kg: was $16.99 now $11.04\nPETG is a good option for strong 3D printed models that need to be sturdy and weather resistant. Pick up this best sale price with at least 10 rolls. Multiple colors are available. View Deal\n\nFilament that has absorbed moisture just makes for a horrible printing experience. TPU and PETG become a mess on the print bed. Using this filament dryer will keep your filament dry, and it is ready to use via the feeder tube on the lid. Pop the spools in the dryer, set the timer and temperature, and your filament will be dehydrated and ready to print your next project. View Deal\n\nHyper Rainbow PLA 3d Printing Filament - 1kg: was $35.04 now $17.99\nGrab this rainbow-themed PLA printer filament for nearly half price. Three different styles, all with smooth color transitions throughout, are on offer. View Deal\n\nWater Washable 3D Printer Resin: was $28.99 now $20.99\nThis resin from Elegoo is water-washable, making the finishing process much easier to complete. This discount applies to multiple colors but not all of them. View Deal\n\n3D Printer Resin LCD UV-Curing Resin: was $21.99 now $15.99\nThis photopolymer resin is designed to reduce printing time and to reduce volume shrinkage during the curing process to ensure a smooth finish. Suitable for most DLP/LCD 3D printers. Less odor than other resins. View Deal\n\nHyper Series PLA 3d Printing Filament - 1kg: was $32.99 now $19.99\nThis Hyper Series PLA filament is perfect for beginners. It's strong, rigid, and easy to print, with this 1KG spool available in a range of colors and combinations. View Deal\n\nPLA Basic Starter Classic Pack: was $71.96 now $46.76\nThis starter pack gives you four 1KG PLA (Polylactic Acid) filament spools, in bambu green, jade white, gray, and black colorways. This is one of the more forgiving materials for beginners. View Deal\n\nMore Tech Deals\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android .\n\nFor more Cyber Monday savings, check out our Best PC Hardware deals overall, or dive deeper into specialized SSD and Storage Deals, Hard Drive deals , Gaming Monitor deals , CPU deals, Gaming PC deals , RAM combo deals , 3D printer deals , RAM deals , Gaming laptop deals , Wi-Fi Router deals , GPU deals , and Gaming chair deals pages.\n\n* The listed previous prices can vary based on retailer, as many use different metrics, like 90-day rolling averages or ‘estimated value’ due to ongoing shortages and price hikes.",
+      "image": "https://cdn.mos.cms.futurecdn.net/Nqw3BgmuezCFYdF7YhbasE-1920-80.png",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/Nqw3BgmuezCFYdF7YhbasE-1920-80.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/GwJpBsud3xSuBdU7v38JRN-1920-80.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/35hvG7ckxeGvyt533oLj5b-1920-80.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/Y9QmkGaPaBzJv2BEH92ciZ-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/PXHKFQsx5VR5bxZN9zRxWH-1920-80.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/HDkj8HEZe4QTRXYskr3QPB-1920-80.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/Sj3H8pdkPehXkY2eQ6fWkE-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/DKr7AxWrspieYsDg7oQeQC-1920-80.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/7X9faxffEZaYBYPTsTUxAM-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/q9AQSJ4EDeqmhzsoZ5ps3n-1920-80.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/5zPi4iGfbLQFJUZPeHQD8T-1920-80.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/LTaqutED8Rdw9tLVAgXhwT-1920-80.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "hxety8",
+      "title": "Какие машины с пробегом россияне выбирали чаще всего осенью 2026 года",
+      "url": "https://www.zr.ru/content/news/989284-pokupateli-vernulis-na-vtorich/",
+      "excerpt": "«Дром» перечислил 5 самых продаваемых подержанных автомобилей этой осенью в РФ",
+      "content": "«Дром» перечислил 5 самых продаваемых подержанных автомобилей этой осенью в РФ",
+      "image": "https://www.zr.ru/_ah/img/FHoL7O6gGNZheWRudIij3w",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/FHoL7O6gGNZheWRudIij3w",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "lj9yjp",
+      "title": "The Top 50 Steam Deck Games Played This Week (November 29 – December 4, 2026)",
+      "url": "https://steamdeckhq.com/news/top-50-steam-deck-games-november-29-december-4/",
+      "excerpt": "Here are the top 50 most played games on the Steam Deck over the past week!",
+      "content": "Here are the top 50 most played games on the Steam Deck over the past week!",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-05T12:53:15.000Z",
+      "sourceId": "steamdeckhq",
+      "source": "SteamDeckHQ",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "1vi8qyg",
+      "title": "Chi McBride Played A Legendary Marvel Character More Than Any Other Actor",
+      "url": "https://www.slashfilm.com/2335564/chi-mcbride-played-marvel-nick-fury-more-than-other-actors/",
+      "excerpt": "Samuel L. Jackson has played Nick Fury many times across Marvel projects, but in sheer numbers alone, the late Chi McBride has him beat.",
+      "content": "Samuel L. Jackson has played Nick Fury many times across Marvel projects, but in sheer numbers alone, the late Chi McBride has him beat.",
+      "image": "https://www.slashfilm.com/img/gallery/chi-mcbride-played-a-legendary-marvel-character-more-than-any-other-actor/l-intro-1796334491.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/chi-mcbride-played-a-legendary-marvel-character-more-than-any-other-actor/l-intro-1796334491.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/chi-mcbride-played-a-legendary-marvel-character-more-than-any-other-actor/intro-1796334491.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T12:45:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "ntzyq5",
+      "title": "«Иви» показала тизер-сцену аниме-адаптации «Зайчика»",
+      "url": "https://dtf.ru/anime/5455404-anime-adaptatsiya-zaychika-ot-ivi",
+      "excerpt": "Авторы также представили концепт-арты персонажей экранизации.",
+      "content": "Авторы также представили концепт-арты персонажей экранизации.",
+      "image": "https://leonardo.osnova.io/ad5c2c51-4bec-5961-bf22-5687abb58273/",
+      "images": [
+        {
+          "url": "https://leonardo.osnova.io/ad5c2c51-4bec-5961-bf22-5687abb58273/",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T12:42:45.000Z",
+      "sourceId": "dtf",
+      "source": "DTF",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "1fslqj6",
+      "title": "Car owner uses Claude to diagnose car problem from 2-minute audio recording",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+      "excerpt": "An enterprising car owner noticed a weird sound coming from their vehicle, so they used Claude to figure out what was wrong. But instead of just asking the AI LLM what was wrong, u/poetry_in_shm said on the r/ClaudeAI subreddit that they recorded a two-minute…",
+      "content": "An enterprising car owner noticed a weird sound coming from their vehicle, so they used Claude to figure out what was wrong. But instead of just asking the AI LLM what was wrong, u/poetry_in_shm said on the r/ClaudeAI subreddit that they recorded a two-minute audio while driving at 20 mph. They then uploaded the recording to Claude to identify the source of the “low throbbing sound,” and the AI tool completed a full spectrogram analysis of the audio. It took Claude about 18 minutes to analyze it using Opus 5.5 Max, after which it said that the problem was with a rear wheel bearing. The Reddit user then brought their car to a mechanic the next day, who confirmed through an independent diagnosis that the issue was indeed a rear wheel bearing.\n\nExperienced mechanics have used the sounds they hear in a car to diagnose problems for years, so many Redditors agreed that using a sound recording and AI to diagnose the issue was an interesting use case. So, instead of having to scroll through hundreds of videos on YouTube to find another car enthusiast dealing with a similar issue, a person who’s not into cars could just record what’s wrong and feed it into an AI LLM. Others pointed out that you’d still need an expert to confirm what Claude said (which is exactly what the Redditor did), because AI’s prone to being confidently wrong on many subjects.\n\nThis is one of the more unique use cases we’ve seen with Claude, especially as it is most often used for programming, engineering, or scientific research. But even though working on cars, especially older ones, might not feel like that, diagnosing issues using sound is an engineering process called NVH analysis, where audio signals are processed with various tools to help engineers and technicians trace the source of a problem.\n\nOther car owners and enthusiasts have also been using AI tools for other purposes. For example, one driver used Claude and an Arduino Nano board to comb through and hack an ancient 1994 Jeep Cherokee’s ECU to fix the problem after several failed California smog tests, costing them only $15 in total hardware. After fixing the issue, the driver and AI enthusiast went a step further, adding multiple AI tools and agents and essentially turning their 32-year-old car into a “modern” AI-powered SUV .",
+      "image": "https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6-1920-80.png",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6-1920-80.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T12:42:33.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "10r1xou",
+      "title": "Обновленная Toyota RAV4 за 2,1 млн рублей вышла в Китае: кроссовер 2027 года появится в России",
+      "url": "https://5koleso.ru/articles/novosti/obnovlennaya-toyota-rav4-za-21-mln-rublej-vyshla-v-kitae-krossover-2027-goda-poyavitsya-v-rossii/",
+      "excerpt": "Обновленный Toyota RAV4 2027 года вышел на китайский рынок по цене от 169 800 юаней, что в пересчете по курсу составляет 2,1 млн рублей. Кроссовер представлен в трех модификациях с разными силовыми агрегатами. При подготовке к 2027 модельному году компания…",
+      "content": "Обновленный Toyota RAV4 2027 года вышел на китайский рынок по цене от 169 800 юаней, что в пересчете по курсу составляет 2,1 млн рублей. Кроссовер представлен в трех модификациях с разными силовыми агрегатами.\n\nПри подготовке к 2027 модельному году компания Toyota не стала серьезно дорабатывать RAV4 , а скорее сосредоточилась на пересмотре комплектаций. Например, базовая версия кроссовера теперь оснащается рейлингами на крыше. Внутри японской модели появились новые отделочные материалы, более мягкие на ощупь. Toyota подчеркнула, что разместила их в местах, с которыми водитель и пассажиры чаще контактируют. На дверных панелях и сиденьях появились рельефные фактурные элементы, визуально и тактильно снижающие ощущение жесткого пластика. Кроме того, Toyota расширила варианты отделки топовых версий.\n\nКитайская модификация RAV4 отличается от тех, что представлены в других странах, более крупным сенсорным дисплеем: на мировом рынке доступен 12,9-дюймовый тачскрин, тогда как в Поднебесной — 15,6-дюймовый. В дополнение к этому Toyota обновила процессор, управляющий мультимедиа и другой электроникой. В салоне японской модели протянулась 256-цветная светодиодная подсветка.\n\nКомплекс безопасности RAV4 включает в себя адаптивный круиз-контроль и системы удержания в полосе, обнаружения пешеходов при повороте на перекрестках, удержания в полосе, предупреждения столкновений и другие. Toyota заявила, что часть этого оборудования была усовершенствована, но пока не уточнила, каким образом.\n\nRAV4 стандартно комплектуется 2,0-литровым атмосферным двигателем, который развивает до 171 л.с. За доплату покупателям предлагается гибридная установка на базе безнаддувного мотора объемом 2,0 литра. В ее состав также вошли два небольших электроагрегата, а совокупная отдача достигает 152 л.с. Заявленный расход топлива 4,59 литра. В топовой модификации появляется еще одна гибридная установка на основе 2,5-литрового «атмосферника».Этот вариант дополняется полным приводом с электронным управлением и выдает до 185 л.с. В базовых версиях кроссовера устанавливается вариатор.\n\nКомпания Toyota не выпустила на китайский рынок RAV4 в исполнении Woodland , доступном в США. Эта модификация существенно улучшает внедорожные способности кроссовера благодаря 231-миллиметровому клиренсу и вседорожным шинам.",
+      "image": "https://5koleso.ru/wp-content/uploads/2026/12/fa86f1c7d4db22e7bf23f5f9ab2a1b8c-e1796460245488-1280x720-1-1024x576.jpg",
+      "images": [
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/fa86f1c7d4db22e7bf23f5f9ab2a1b8c-e1796460245488-1280x720-1-1024x576.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/5975372926c3e2041d1bc7da73e06f6b-scaled-e1795510296323-1280x720.jpg-1024x576.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/b8edbb15-0f8e-4438-96c7-088dcbbc10a7-cropped-1-1-1024x455.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T12:42:19.000Z",
+      "sourceId": "5koleso",
+      "source": "5 колесо",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "1qv4153",
+      "title": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
+      "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+      "excerpt": "Crusader Kings 3 's Silk & Silver DLC set sail on Steam last month, letting players assume control of a medieval mercantile operation. But purchasers of the DLC soon began reporting something off about the writing for the expansion, suspecting that…",
+      "content": "Crusader Kings 3 's Silk & Silver DLC set sail on Steam last month, letting players assume control of a medieval mercantile operation. But purchasers of the DLC soon began reporting something off about the writing for the expansion, suspecting that significant portions of it had been generated with AI. Players noticed that many of the DLC's events have bizarre intonation or use phrase structures routinely deployed by LLM chatbots.\n\nYesterday, these suspicions were confirmed by CK3's game director Alexander Oltner, who confessed to personally using AI tools to write events for the addon. On the Paradox forum (via Kotaku ) Oltner started a thread to \"address\" AI usage in Silk & Silver. But not before first discussing what he viewed as \"the bigger problem\", namely that \"a portion of the events have writing that is significantly below our quality standards, which is an issue we're going to take action on regardless of why the writing is bad.\"\n\nOltner writes that, typically, Paradox will internally review any bit of art or writing that goes into one of its products, and that most of the writing in CK3 is done by other people. For Silk & Silver, however, Oltner wrote some scenes himself, and for some reason decided to both use AI to help him do this while also skipping Paradox's verification process.\n\n\"I used AI along the way to help with ideation and to suggest phrasings. As game director, my sign-off is final, so once I'd approved the events, they were treated as reviewed.\" Oltner adds that his \"personal taste in writing is very close to how AI text sounds: snappy, 'witty', with light scene setting and following a predictable formula\".\n\nPersonally, I would be mortified to discover that my writing reads like it was generated by AI and would probably never write again. In any case, Oltner openly admits to his error in judgement. \"This is my fault. Being able to approve content directly means carrying the responsibility when that approval is wrong, and it was wrong in this case.\" He adds that Paradox is \"closing\" the gap in the verification process.\n\nOn using AI itself, Oltner is more defensive, while also revealing the extent of AI's presence in Paradox's workflow. \"AI has started supporting our developers in a wide range of work, from engine code and automated tests to tracking down bugs, resolving OOS issues, and cutting down time spent on basic organizational tasks,\" adding that AI \"can also be a useful tool for early concepting and ideation\". That said, he states \"AI is a tool to be used by developers, not a developer in its own right. It aids our team's own thinking, and isn't a pipe spewing new content directly into the game.\" Except for when he does it, apparently.\n\nThere's a lot to unpack here. While editing and verification are important parts of the creative process, the fact that players have identified the AI text as being nakedly awful strongly suggests that it isn't a great base to start from. I also find Oltner's view of AI as an aid to thinking cause for concern, given multiple studies have shown that using AI tools has a negative impact on a person's ability to think and persist at difficult tasks .\n\nThe reaction to Oltner's admission of AI use has also been largely negative. Steam reviews for Silk & Silver currently sit at Mostly Negative , as players decry the use of AI in the DLC. As for the direct responses to Oltner's post, there are a few AI advocates and more forgiving individuals who have Oltner's back. But most replies are either disappointed that Paradox did not disclose the use of AI (at the time of writing, the Steam page for Silk & Silver, still does not have an AI disclosure) or outright appalled by the use of AI, either for the writing specifically, or universally.\n\nOltner closes out his post by assuring players that Paradox will \"rewrite\" Silk & Silver's AI generated events, and that these rewrites will go through the \"full review process with no shortcuts\". But the incident doesn't seem to have changed either Oltner's or Paradox's view on implementing AI into the studio's games. \"We plan to continue exploring how AI can assist us, but the perspective and intent that makes a game feel authentic will always have to come from the people shaping it.\"\n\n2026 games : All the upcoming games\nBest PC games : Our all-time favorites\nFree PC games : Freebie fest\nBest FPS games : Finest gunplay\nBest RPGs : Grand adventures\nBest co-op games : Better together",
+      "image": "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T12:39:45.000Z",
+      "sourceId": "pcgamer",
+      "source": "PC Gamer",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "m3zv6k",
+      "title": "4 Killed by Russian Attacks on Ukraine, Key Dam Targeted",
+      "url": "https://www.themoscowtimes.com/2026/12/05/4-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459",
+      "excerpt": "Officials said Russia fired 25 cruise missiles, 123 long-range drones and an unspecified number of ballistic missiles.",
+      "content": "Officials said Russia fired 25 cruise missiles, 123 long-range drones and an unspecified number of ballistic missiles.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-05T12:37:51.000Z",
+      "sourceId": "moscowtimes",
+      "source": "The Moscow Times",
+      "category": "war",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "q02ns5",
+      "title": "29 Years Later, Robin Williams' Good Will Hunting Line Remains The Most Powerful Movie Quote",
+      "url": "https://www.slashfilm.com/2328354/robin-williams-good-will-hunting-line-most-powerful-movie-quote/",
+      "excerpt": "Robin Williams brings a whole lot of soul to Good Will Hunting, especially when he delivers the most powerful line in the Oscar-winning drama.",
+      "content": "Robin Williams brings a whole lot of soul to Good Will Hunting, especially when he delivers the most powerful line in the Oscar-winning drama.",
+      "image": "https://www.slashfilm.com/img/gallery/29-years-later-robin-williams-good-will-hunting-line-remains-the-most-powerful-movie-quote/l-intro-1795629063.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/29-years-later-robin-williams-good-will-hunting-line-remains-the-most-powerful-movie-quote/l-intro-1795629063.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/29-years-later-robin-williams-good-will-hunting-line-remains-the-most-powerful-movie-quote/intro-1795629063.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T09:10:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "1poo2hz",
+      "title": "Framework’s $99 Wireless Touchpad Keyboard is up for pre-order",
+      "url": "https://www.omgubuntu.co.uk/2026/11/frameworks-wireless-touchpad-keyboard-preorder",
+      "excerpt": "Framework is better known for its repair-friendly laptops, but it’s branching out into peripherals too – the Wireless Touchpad Keyboard is now up for pre-order. The company announced a compact keyboard earlier this year. Like its laptops, this is made with…",
+      "content": "Framework is better known for its repair-friendly laptops, but it’s branching out into peripherals too – the Wireless Touchpad Keyboard is now up for pre-order. The company announced a compact keyboard earlier this year. Like its laptops, this is made with repairability in mind, CAD designs available and open-source ZMK firmware, so owners customise and remap using the browser-based ZMK Studio tool. It also includes some touches that make it versatile. Wireless Touchpad Keyboard Framework pitches its Wireless Touchpad Keyboard as a “compact, sturdy keyboard for your media PC, Raspberry Pi, or any computer across the room”. It can pair […]\n\nYou're reading Framework’s $99 Wireless Touchpad Keyboard is up for pre-order , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.",
+      "image": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/11/framework-wireless-touchpad-keyboard.webp?resize=406%2C232&ssl=1",
+      "images": [
+        {
+          "url": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/11/framework-wireless-touchpad-keyboard.webp?resize=406%2C232&ssl=1",
+          "alt": "Framework keyboard on a round wooden table with a hand using its touchpad."
+        }
+      ],
+      "publishedAt": "2026-11-28T04:10:59.000Z",
+      "sourceId": "omgubuntu",
+      "source": "OMG! Ubuntu",
+      "category": "software",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "ts1uf8",
+      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
+      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+      "excerpt": "Researchers planted 2 million digital tripwires in requests sent through a sprawling network of AI services to find out what happened to sensitive information entrusted to them. What they discovered was an ecosystem that leaked highly sensitive data like a…",
+      "content": "Researchers planted 2 million digital tripwires in requests sent through a sprawling network of AI services to find out what happened to sensitive information entrusted to them. What they discovered was an ecosystem that leaked highly sensitive data like a sieve.\n\nThe exposure was found through an ingenious experiment designed to test if sensitive information can leak through the vast chain of widely used AI services and how that information is exploited when it does. Many of today’s AI apps use services such as OpenRouter or Vercel that act as brokers. These “AI routers,” sometimes also known as “AI gateways,” receive large numbers of prompts sent from AI app end users and route them to an available inference engine based on criteria such as the one charging the lowest price or being best suited for the given task. Instead of using Anthropic, OpenAI, or another big provider, the developer hires an AI router to find the most suitable model.\n\nUpdate, Nov 21: Posts on both Hacker News and X report that OpenRouter has sent customers an email notifying them that some of their prompts may have been read. OpenRouter cited the research and said that it received a report that the potential exposure involved prompts sent to MiniMax, a China-based model provider. OpenRouter said the researchers' planted URLs were accessed whether the prompts were sent to MiniMax directly or through three other resellers: AtlasCloud, Novita, and StreamLake. OpenRouter has removed a \"Zero Data Retention\" label from MiniMax-model endpoints. Hat tip: Sulat.com .\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/ai-privacy-leakage-1152x648.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/ai-privacy-leakage-1152x648.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/ai-privacy-leakage-500x500.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-20T20:59:08.000Z",
+      "sourceId": "ars-techlab",
+      "source": "Ars Technica Tech",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-05T13:15:13.772Z"
+    },
+    {
+      "id": "gh-1435097719",
+      "title": "TheBozos/JC2_Recomp: Jade Cocoon 2 (NTSC-U, SLUS-20309): a native PC port by static recompilation on BozoEngine, no PS2 emulation. Code, tools and notes only (no game data)",
+      "url": "https://github.com/TheBozos/JC2_Recomp",
+      "excerpt": "Jade Cocoon 2 (NTSC-U, SLUS-20309): a native PC port by static recompilation on BozoEngine, no PS2 emulation. Code, tools and notes only (no game data)",
+      "image": "",
+      "publishedAt": "2026-12-05T12:50:02Z",
+      "addedAt": "2026-12-05T12:35:37.547Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1424393568",
+      "title": "PC-PORTERS/SplatPC-Splatoon-Native-PC-Port: SplatPC SPLATOON 1 PORT",
+      "url": "https://github.com/PC-PORTERS/SplatPC-Splatoon-Native-PC-Port",
+      "excerpt": "SplatPC SPLATOON 1 PORT",
+      "image": "",
+      "publishedAt": "2026-12-05T12:47:12Z",
+      "addedAt": "2026-12-05T12:35:37.547Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
     {
       "id": "gh-1476440722",
       "title": "Seamaster44/TekkenTagHD-ps3-Recomp: Tekken Tag Tournament HD (Tekken Tag HD) native PC port for Windows x64 using PS3 static recompilation, Vulkan, 60 FPS target, keyboard and gamepad support.",
       "url": "https://github.com/Seamaster44/TekkenTagHD-ps3-Recomp",
       "excerpt": "Tekken Tag Tournament HD (Tekken Tag HD) native PC port for Windows x64 using PS3 static recompilation, Vulkan, 60 FPS target, keyboard and gamepad support.",
       "image": "",
-      "publishedAt": "2026-12-05T12:30:33Z",
+      "publishedAt": "2026-12-05T12:42:34Z",
       "addedAt": "2026-12-05T12:35:37.547Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -762,38 +1413,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1435097719",
-      "title": "TheBozos/JC2_Recomp: Jade Cocoon 2 (NTSC-U, SLUS-20309): a native PC port by static recompilation on BozoEngine, no PS2 emulation. Code, tools and notes only (no game data)",
-      "url": "https://github.com/TheBozos/JC2_Recomp",
-      "excerpt": "Jade Cocoon 2 (NTSC-U, SLUS-20309): a native PC port by static recompilation on BozoEngine, no PS2 emulation. Code, tools and notes only (no game data)",
-      "image": "",
-      "publishedAt": "2026-12-05T12:09:42Z",
-      "addedAt": "2026-12-05T12:35:37.547Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1424393568",
-      "title": "PC-PORTERS/SplatPC-Splatoon-Native-PC-Port: SplatPC SPLATOON 1 PORT",
-      "url": "https://github.com/PC-PORTERS/SplatPC-Splatoon-Native-PC-Port",
-      "excerpt": "SplatPC SPLATOON 1 PORT",
-      "image": "",
-      "publishedAt": "2026-12-05T12:07:28Z",
-      "addedAt": "2026-12-05T12:35:37.547Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
       "id": "gh-1442475571",
       "title": "xXNukem/Extremis-RE: In Extremis (1993) PC game source port in development.",
       "url": "https://github.com/xXNukem/Extremis-RE",
       "excerpt": "In Extremis (1993) PC game source port in development.",
       "image": "",
-      "publishedAt": "2026-12-05T12:29:07Z",
+      "publishedAt": "2026-12-05T13:14:53Z",
       "addedAt": "2026-12-05T12:35:37.112Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -864,6 +1489,26 @@
       "source": "GitHub: порты",
       "category": "ports",
       "lang": "en"
+    },
+    {
+      "id": "dv154p",
+      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+      "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+      "excerpt": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
+      "content": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
+      "images": [
+        {
+          "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-05T13:03:12.000Z",
+      "sourceId": "nyt-world",
+      "source": "The New York Times",
+      "category": "war",
+      "lang": "en",
+      "addedAt": "2026-12-05T12:35:33.601Z"
     },
     {
       "id": "1k3j4wf",
@@ -1002,26 +1647,6 @@
       "source": "Playground",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-05T12:35:33.601Z"
-    },
-    {
-      "id": "dv154p",
-      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-      "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-      "excerpt": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-      "content": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
-      "images": [
-        {
-          "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-05T12:11:47.000Z",
-      "sourceId": "nyt-world",
-      "source": "The New York Times",
-      "category": "war",
-      "lang": "en",
       "addedAt": "2026-12-05T12:35:33.601Z"
     },
     {
@@ -1427,7 +2052,7 @@
     },
     {
       "id": "12nvrh4",
-      "title": "Micron exits mobile NAND after dropping its Crucial retail business",
+      "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
       "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
       "excerpt": "In an attempt to maximize its earnings and profitability, Micron has been gradually pivoting production of 3D NAND from consumer- and mobile-oriented flash memory devices to high-capacity 3D NAND devices aimed at data center applications, and now the company…",
       "content": "In an attempt to maximize its earnings and profitability, Micron has been gradually pivoting production of 3D NAND from consumer- and mobile-oriented flash memory devices to high-capacity 3D NAND devices aimed at data center applications, and now the company has almost entirely shifted its output to data center SSDs.\n\n\"Last year we de-emphasized mobile NAND, and we are pretty much out of mobile NAND at this time,\" said Sanjay Mehrotra, chief executive of Micron Technology, at the 30 th Annual UBS Global Technology and AI Conference. \"[…] Our execution [is] on data center SSD […], which is the area of focus for us, has been really strong. We have continued to gain share in data center SSD. This is the high-growth, high-profit-margin part of the NAND industry. This is where our focus is.\"\n\nThe claim follows Micron's December 2025 decision to abandon its branded Crucial retail client DRAM and SSD business and reallocate limited wafer capacity to large strategic AI and data center customers.\n\nYet, truth be told, the disclosure is not exactly surprising. Micron began winding down smartphone NAND in mid-2025, wound down dedicated mobile/embedded flash engineering teams (there were reports about layoffs at application and engineering teams in China back then), and has halted future mobile flash development to a degree that it shelved the launch of UFS 5.0 storage devices. Existing smartphone storage trends have largely proceeded their course, which means that Micron has largely lost its relevance in mobile storage, yet it continues to supply LPDDR5X and LPDDR6.\n\nThe shift to enterprise-grade 3D NAND-based high-capacity and high-margin storage solutions is a once-in-a-generation change of strategy for Micron. Historically, Micron's NAND memory strategy was focused on consumer and mobile devices, and at some point in the mid-2010s the company even provided memory multichip packages (MCPs) containing LPDDR and 3D NAND in the same package to better address the exploding smartphone and tablet markets.\n\nTo a large degree, different requirements of 3D NAND for client and data center applications are what killed IM Flash, a joint venture between Intel and Micron, in 2018 – 2019. Back in the second half of the 2010s, Micron intended to focus on high-volume low-capacity consumer and mobile storage devices, while Intel wanted to focus on low-volume high-capacity and high-margin enterprise storage devices. Times have changed drastically since then. Intel has got rid of its 3D NAND and SSD business and its descendant of that unit — Solidigm — is focused entirely on floating gate 3D QLC NAND as well as high-capacity data center and enterprise-grade SSDs. Micron uses charge trap architecture, yet it is also focused almost entirely on data center drives.",
@@ -4333,7 +4958,7 @@
     },
     {
       "id": "hxztvm",
-      "title": "Sanfic Standout ‘Hot Springs’ Boarded by Amore Cine, Behind Berlin Winner ‘The Message’ (EXCLUSIVE)",
+      "title": "Sanfic Standout ‘Hot Springs’ Boarded by Amore Cine, Behind Berlin Winner ‘The Message’",
       "url": "https://variety.com/2026/film/global/sanfic-standout-hot-springs-gema-films-amore-cine-1236966371/",
       "excerpt": "Spain-based Amore Cine has boarded Armín Marchesini Weihmuller’s “Hot Springs,” a big hit at Chile’s Sanfic Industria last month, one of South America’s key industry meets. Sweeping nearly half the awards on offer at Sanfic Industria’s Work in Progress…",
       "content": "Spain-based Amore Cine has boarded Armín Marchesini Weihmuller’s “Hot Springs,” a big hit at Chile’s Sanfic Industria last month, one of South America’s key industry meets. Sweeping nearly half the awards on offer at Sanfic Industria’s Work in Progress Iberoamericana, its industry centerpiece, “Hot Springs” (“Las Termas”), produced by Gema Juárez Allen’s Buenos Aires-based Gema […]",
@@ -5290,12 +5915,12 @@
       "addedAt": "2026-12-05T03:35:22.143Z"
     },
     {
-      "id": "gh-1443519371",
-      "title": "Dittobyte/Recompia: A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
-      "url": "https://github.com/Dittobyte/Recompia",
-      "excerpt": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
+      "id": "gh-1433677408",
+      "title": "plaught-armor/ps-recomp: Play PS1 and PS2 discs as native programs or in a browser tab, by static recompilation. No BIOS needed.",
+      "url": "https://github.com/plaught-armor/ps-recomp",
+      "excerpt": "Play PS1 and PS2 discs as native programs or in a browser tab, by static recompilation. No BIOS needed.",
       "image": "",
-      "publishedAt": "2026-12-05T03:22:26Z",
+      "publishedAt": "2026-12-05T13:01:27Z",
       "addedAt": "2026-12-04T22:28:05.710Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -5303,12 +5928,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1433677408",
-      "title": "plaught-armor/ps-recomp: Play PS1 and PS2 discs as native programs or in a browser tab, by static recompilation. No BIOS needed.",
-      "url": "https://github.com/plaught-armor/ps-recomp",
-      "excerpt": "Play PS1 and PS2 discs as native programs or in a browser tab, by static recompilation. No BIOS needed.",
+      "id": "gh-1443519371",
+      "title": "Dittobyte/Recompia: A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
+      "url": "https://github.com/Dittobyte/Recompia",
+      "excerpt": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
       "image": "",
-      "publishedAt": "2026-12-04T22:00:17Z",
+      "publishedAt": "2026-12-05T03:22:26Z",
       "addedAt": "2026-12-04T22:28:05.710Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -5630,8 +6255,8 @@
       "id": "1tm7r4h",
       "title": "The spectrum between coding and vibe coding",
       "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "excerpt": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 214 # Comments: 120",
-      "content": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\n\nComments URL: https://news.ycombinator.com/item?id=50763084\n\nPoints: 214\n\n# Comments: 120",
+      "excerpt": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 217 # Comments: 122",
+      "content": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\n\nComments URL: https://news.ycombinator.com/item?id=50763084\n\nPoints: 217\n\n# Comments: 122",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-04T16:33:53.000Z",
@@ -10248,8 +10873,8 @@
       "id": "jedqng",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
-      "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 922 # Comments: 630",
-      "content": "Article URL: https://an.dywa.ng/ecc.html\n\nComments URL: https://news.ycombinator.com/item?id=50762585\n\nPoints: 922\n\n# Comments: 630",
+      "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 925 # Comments: 631",
+      "content": "Article URL: https://an.dywa.ng/ecc.html\n\nComments URL: https://news.ycombinator.com/item?id=50762585\n\nPoints: 925\n\n# Comments: 631",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-04T16:00:11.000Z",
@@ -11781,7 +12406,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-05T12:35:33Z",
+      "publishedAt": "2026-12-05T13:06:51Z",
       "addedAt": "2026-12-04T14:42:23.686Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -12875,6 +13500,19 @@
       "lang": "en"
     },
     {
+      "id": "gh-1461422004",
+      "title": "wagenheimer/kings-valley-2: Open-source King's Valley 2 (King's Valley II) remake for Windows, Linux and macOS. Native MSX1/MSX2 graphics, 60 stages, Edit Contest and a level editor. C# + MonoGame + Nez + Gum. No ROM included.",
+      "url": "https://github.com/wagenheimer/kings-valley-2",
+      "excerpt": "Open-source King's Valley 2 (King's Valley II) remake for Windows, Linux and macOS. Native MSX1/MSX2 graphics, 60 stages, Edit Contest and a level editor. C# + MonoGame + Nez + Gum. No ROM included.",
+      "image": "",
+      "publishedAt": "2026-12-05T13:00:49Z",
+      "addedAt": "2026-12-04T14:05:20.466Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1482320061",
       "title": "zwaetschge/assassins-creed-2-android: Build-it-yourself Android (arm64) port of the PC game Assassin's Creed II via static recompilation - bring your own copy, no game files included",
       "url": "https://github.com/zwaetschge/assassins-creed-2-android",
@@ -12933,19 +13571,6 @@
       "excerpt": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
       "image": "",
       "publishedAt": "2026-12-04T14:21:35Z",
-      "addedAt": "2026-12-04T14:05:20.466Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1461422004",
-      "title": "wagenheimer/kings-valley-2: Open-source King's Valley 2 (King's Valley II) remake for Windows, Linux and macOS. Native MSX1/MSX2 graphics, 60 stages, Edit Contest and a level editor. C# + MonoGame + Nez + Gum. No ROM included.",
-      "url": "https://github.com/wagenheimer/kings-valley-2",
-      "excerpt": "Open-source King's Valley 2 (King's Valley II) remake for Windows, Linux and macOS. Native MSX1/MSX2 graphics, 60 stages, Edit Contest and a level editor. C# + MonoGame + Nez + Gum. No ROM included.",
-      "image": "",
-      "publishedAt": "2026-12-04T12:29:42Z",
       "addedAt": "2026-12-04T14:05:20.466Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -40830,12 +41455,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1474836372",
-      "title": "yassinsolim/bo3-recomp: Call of Duty: Black Ops III (2015) natively on Android, recompiled from your own Xbox 360 disc. Multiplayer and Zombies in one auto-updating app. No game files included.",
-      "url": "https://github.com/yassinsolim/bo3-recomp",
-      "excerpt": "Call of Duty: Black Ops III (2015) natively on Android, recompiled from your own Xbox 360 disc. Multiplayer and Zombies in one auto-updating app. No game files included.",
+      "id": "gh-1477481486",
+      "title": "Thaolia/FZeroGX-nx: Native Nintendo Switch port of F-Zero GX (libnx + deko3d), built from the fzero-gx-decomp sources compiled for AArch64. No emulation and no game data: assets load at run time from your own disc. Includes a launcher, a GX→deko3d renderer, Dolphin-compatible memory cards and porting tools.",
+      "url": "https://github.com/Thaolia/FZeroGX-nx",
+      "excerpt": "Native Nintendo Switch port of F-Zero GX (libnx + deko3d), built from the fzero-gx-decomp sources compiled for AArch64. No emulation and no game data: assets load at run time from your own disc. Includes a launcher, a GX→deko3d renderer, Dolphin-compatible memory cards and porting tools.",
       "image": "",
-      "publishedAt": "2026-12-04T21:58:55Z",
+      "publishedAt": "2026-12-05T12:14:41Z",
       "addedAt": "2026-12-02T04:19:09.268Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -40843,12 +41468,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1477481486",
-      "title": "Thaolia/FZeroGX-nx: Native Nintendo Switch port of F-Zero GX (libnx + deko3d), built from the fzero-gx-decomp sources compiled for AArch64. No emulation and no game data: assets load at run time from your own disc. Includes a launcher, a GX→deko3d renderer, Dolphin-compatible memory cards and porting tools.",
-      "url": "https://github.com/Thaolia/FZeroGX-nx",
-      "excerpt": "Native Nintendo Switch port of F-Zero GX (libnx + deko3d), built from the fzero-gx-decomp sources compiled for AArch64. No emulation and no game data: assets load at run time from your own disc. Includes a launcher, a GX→deko3d renderer, Dolphin-compatible memory cards and porting tools.",
+      "id": "gh-1474836372",
+      "title": "yassinsolim/bo3-recomp: Call of Duty: Black Ops III (2015) natively on Android, recompiled from your own Xbox 360 disc. Multiplayer and Zombies in one auto-updating app. No game files included.",
+      "url": "https://github.com/yassinsolim/bo3-recomp",
+      "excerpt": "Call of Duty: Black Ops III (2015) natively on Android, recompiled from your own Xbox 360 disc. Multiplayer and Zombies in one auto-updating app. No game files included.",
       "image": "",
-      "publishedAt": "2026-12-04T14:29:57Z",
+      "publishedAt": "2026-12-04T21:58:55Z",
       "addedAt": "2026-12-02T04:19:09.268Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -70089,7 +70714,7 @@
       "url": "https://github.com/xmoezzz/CrySirror",
       "excerpt": "A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware.",
       "image": "",
-      "publishedAt": "2026-12-05T12:14:29Z",
+      "publishedAt": "2026-12-05T12:36:18Z",
       "addedAt": "2026-11-29T16:31:11.405Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -73753,7 +74378,7 @@
       "url": "https://github.com/Yharnam-Hunters/Paleblood",
       "excerpt": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
       "image": "",
-      "publishedAt": "2026-12-05T11:28:37Z",
+      "publishedAt": "2026-12-05T13:02:48Z",
       "addedAt": "2026-11-29T07:14:15.895Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -75502,7 +76127,7 @@
       "url": "https://github.com/kirklandsig/halo2-decompiled",
       "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-05T11:55:58Z",
+      "publishedAt": "2026-12-05T13:06:21Z",
       "addedAt": "2026-11-29T00:01:07.042Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -79408,30 +80033,6 @@
       "addedAt": "2026-11-28T18:27:45.252Z"
     },
     {
-      "id": "uomknp",
-      "title": "An Iconic Hollywood Actor Inspired The Look Of Marvel's Tony Stark",
-      "url": "https://www.slashfilm.com/2329913/marvel-tony-stark-look-hollywood-actor-inspiration-errol-flynn/",
-      "excerpt": "Robert Downey Jr. has become synonymous with Tony Stark on screen, but the Marvel Comics character's look was inspired by another Hollywood actor.",
-      "content": "Robert Downey Jr. has become synonymous with Tony Stark on screen, but the Marvel Comics character's look was inspired by another Hollywood actor.",
-      "image": "https://www.slashfilm.com/img/gallery/an-iconic-hollywood-actor-inspired-the-look-of-marvels-tony-stark/l-intro-1795822720.jpg",
-      "images": [
-        {
-          "url": "https://www.slashfilm.com/img/gallery/an-iconic-hollywood-actor-inspired-the-look-of-marvels-tony-stark/l-intro-1795822720.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://www.slashfilm.com/img/gallery/an-iconic-hollywood-actor-inspired-the-look-of-marvels-tony-stark/intro-1795822720.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-28T14:00:00.000Z",
-      "sourceId": "slashfilm",
-      "source": "SlashFilm",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-11-28T18:27:45.252Z"
-    },
-    {
       "id": "tmuoxy",
       "title": "PS1 Anime Puzzler Mezase!! Senkyu-Oh Drops Its Battle Balls into the Console Archives",
       "url": "https://www.timeextension.com/news/2026/11/ps1-anime-puzzler-mezase-senkyu-oh-drops-its-battle-balls-into-the-console-archives",
@@ -79553,26 +80154,6 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-11-28T18:27:45.252Z"
-    },
-    {
-      "id": "3qcb84",
-      "title": "Macy’s Thanksgiving Day Parade Kicks Off, Making History On A Dry And Breezy Saturday",
-      "url": "https://deadline.com/2026/11/macys-thanksgiving-day-parade-2026-saturday-1237234526/",
-      "excerpt": "With New York City temperatures in the mid-40s with some light breezes and no rain, the postponed Macy’s Thanksgiving Day Parade got underway this morning at 8:30 a.m. ET, making history as the first such parade to make its way through Manhattan in the…",
-      "content": "With New York City temperatures in the mid-40s with some light breezes and no rain, the postponed Macy’s Thanksgiving Day Parade got underway this morning at 8:30 a.m. ET, making history as the first such parade to make its way through Manhattan in the event’s 100 year history. Two of this year’s hosts, NBC’s Savannah […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2306704996.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2306704996.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-28T13:51:21.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-11-28T18:27:45.252Z"
     },
     {
@@ -80000,30 +80581,6 @@
       "addedAt": "2026-11-28T18:27:45.252Z"
     },
     {
-      "id": "1m9hd82",
-      "title": "Dune 3 Will Set A Box Office Record For The Franchise (But It Can't Compete With Doomsday)",
-      "url": "https://www.slashfilm.com/2327399/dune-part-three-box-office-preview/",
-      "excerpt": "Dune: Part Three is not going to come close to beating Avengers: Doomsday at the box office, but it's still going to set a record for the franchise.",
-      "content": "Dune: Part Three is not going to come close to beating Avengers: Doomsday at the box office, but it's still going to set a record for the franchise.",
-      "image": "https://www.slashfilm.com/img/gallery/dune-3-will-set-a-box-office-record-for-the-franchise-but-it-cant-compete-with-doomsday/l-intro-1795557570.jpg",
-      "images": [
-        {
-          "url": "https://www.slashfilm.com/img/gallery/dune-3-will-set-a-box-office-record-for-the-franchise-but-it-cant-compete-with-doomsday/l-intro-1795557570.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://www.slashfilm.com/img/gallery/dune-3-will-set-a-box-office-record-for-the-franchise-but-it-cant-compete-with-doomsday/intro-1795557570.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-28T12:45:00.000Z",
-      "sourceId": "slashfilm",
-      "source": "SlashFilm",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-11-28T18:27:45.252Z"
-    },
-    {
       "id": "mlupnf",
       "title": "Why squeezing a rock can pull it apart",
       "url": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
@@ -80166,26 +80723,6 @@
       "addedAt": "2026-11-28T18:27:45.252Z"
     },
     {
-      "id": "1t56g06",
-      "title": "A Demon Baby and a Contract-Killing Company Anchor Indonesian Dark Comedy ‘Gokill’ at JAFF Market",
-      "url": "https://variety.com/2026/film/markets-festivals/demon-baby-contract-killers-indonesian-dark-comedy-gokill-1236959976/",
-      "excerpt": "Selected for the 2026 JAFF Future Project, supernatural dark comedy “Gokill” follows Sugeng and Ratna, a married couple who finally conceive a child after years of trying. Their joy turns to desperation when doctors discover that their unborn child is…",
-      "content": "Selected for the 2026 JAFF Future Project, supernatural dark comedy “Gokill” follows Sugeng and Ratna, a married couple who finally conceive a child after years of trying. Their joy turns to desperation when doctors discover that their unborn child is unlikely to survive. The couple turns to black magic, binding Sugeng to Silly, a demon […]",
-      "image": "https://variety.com/wp-content/uploads/2026/11/Gokill-Key-Art.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/11/Gokill-Key-Art.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-28T12:19:48.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-11-28T18:27:45.252Z"
-    },
-    {
       "id": "vdiy5g",
       "title": "Amazon Has a Bunch of Monopoly Board Games on Sale, Including KPop Demon Hunters and Animal Crossing",
       "url": "https://www.ign.com/articles/monopoly-board-games-on-sale-for-black-friday-2026",
@@ -80203,21 +80740,6 @@
       "source": "IGN",
       "category": "games",
       "lang": "en",
-      "addedAt": "2026-11-28T18:27:45.252Z"
-    },
-    {
-      "id": "e3nfko",
-      "title": "Натали Имбрулья выпустила бонус-трек своего альбома «Algorithm»",
-      "url": "https://www.intermedia.ru/news/408418",
-      "excerpt": "Премьера сингла Натали Имбрулья «Bird of Paradise» состоялась 27 ноября 2026 года. Композиция является бонус-треком с ее последнего альбома...",
-      "content": "Премьера сингла Натали Имбрулья «Bird of Paradise» состоялась 27 ноября 2026 года. Композиция является бонус-треком с ее последнего альбома...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-11-28T12:15:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
       "addedAt": "2026-11-28T18:27:45.252Z"
     },
     {
