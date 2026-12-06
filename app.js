@@ -172,6 +172,9 @@ const els = {
   siteSizeTotal: document.getElementById('siteSizeTotal'),
   siteSizeList: document.getElementById('siteSizeList'),
   sizeRefreshBtn: document.getElementById('sizeRefreshBtn'),
+  favoritesExportBtn: document.getElementById('favoritesExportBtn'),
+  favoritesImportInput: document.getElementById('favoritesImportInput'),
+  favoritesStatus: document.getElementById('favoritesStatus'),
   logoutBtn: document.getElementById('logoutBtn'),
 };
 
@@ -189,6 +192,7 @@ async function init() {
     return;
   }
 
+  navigator.storage?.persist?.().catch(() => {});
   startApp();
 }
 
@@ -423,6 +427,8 @@ function bindAuthEvents() {
   els.createInviteBtn?.addEventListener('click', createInvite);
   els.revokeInvitesBtn?.addEventListener('click', revokeAllInvites);
   els.sizeRefreshBtn?.addEventListener('click', loadSiteSize);
+  els.favoritesExportBtn?.addEventListener('click', exportFavorites);
+  els.favoritesImportInput?.addEventListener('change', importFavorites);
   els.logoutBtn?.addEventListener('click', () => {
     clearSession();
     location.reload();
@@ -509,6 +515,60 @@ function formatSize(bytes) {
   const mb = bytes / 1024 / 1024;
   if (mb >= 1) return `${mb.toFixed(2)} МБ`;
   return `${Math.max(1, Math.round(bytes / 1024))} КБ`;
+}
+
+async function showFavoritesStatus(message) {
+  if (!els.favoritesStatus) return;
+  els.favoritesStatus.textContent = message || '';
+  els.favoritesStatus.hidden = !message;
+}
+
+function exportFavorites() {
+  const items = [...state.bookmarks.values()];
+  const payload = {
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    items,
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = `mbnp-favorites-${new Date().toISOString().slice(0, 10)}.json`;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  showFavoritesStatus(`Скачано: ${items.length} новостей.`);
+}
+
+async function importFavorites(event) {
+  const file = event.target.files?.[0];
+  if (!file) return;
+
+  try {
+    const data = JSON.parse(await file.text());
+    const items = Array.isArray(data) ? data : data?.items;
+    if (!Array.isArray(items)) throw new Error('в файле нет массива items');
+
+    let added = 0;
+    for (const item of items) {
+      if (!item?.id || !item?.title) continue;
+      if (!state.bookmarks.has(item.id)) {
+        state.bookmarks.set(item.id, snapshot(item));
+        added += 1;
+      }
+    }
+
+    persistBookmarks();
+    updateCounts();
+    render();
+    showFavoritesStatus(`Добавлено: ${added}. Всего в избранном: ${state.bookmarks.size}.`);
+  } catch (error) {
+    showFavoritesStatus(`Не удалось прочитать файл: ${error.message}`);
+  } finally {
+    event.target.value = '';
+  }
 }
 
 async function loadSiteSize() {
@@ -832,7 +892,7 @@ function getCategoryItems({ ignoreHidden = false } = {}) {
     items = items.filter((item) => item.category === state.category);
   }
 
-  if (!ignoreHidden) {
+  if (!ignoreHidden && state.category !== 'saved') {
     items = items.filter((item) => !state.hiddenSources.has(item.sourceId));
   }
 
@@ -1053,7 +1113,7 @@ function updateCounts() {
     if (counts[item.category] !== undefined) counts[item.category] += 1;
   }
 
-  counts.saved = [...state.bookmarks.values()].filter((item) => !state.hiddenSources.has(item.sourceId)).length;
+  counts.saved = state.bookmarks.size;
 
   for (const [key, value] of Object.entries(counts)) {
     const target = document.querySelector(`[data-count="${key}"]`);
