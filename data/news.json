@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T10:50:24.607Z",
-  "tookMs": 12559,
+  "generatedAt": "2026-12-06T11:44:47.512Z",
+  "tookMs": 8556,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,7 +24,7 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 298,
+    "ai": 299,
     "games": 600,
     "announces": 43,
     "mobile": 0,
@@ -33,17 +33,17 @@
     "software": 79,
     "science": 214,
     "entertainment": 600,
-    "ports": 188,
+    "ports": 196,
     "pc": 128,
     "consoles": 454,
-    "hardware": 139,
+    "hardware": 141,
     "industry": 89,
     "updates": 40,
     "aimods": 22,
     "aisoft": 114,
-    "cars": 409,
-    "war": 475,
-    "total": 3942
+    "cars": 411,
+    "war": 476,
+    "total": 3956
   },
   "sourceCount": 89,
   "sources": [
@@ -704,12 +704,369 @@
       "error": "HTTP 404"
     },
     {
+      "source": "Ukrinform",
+      "url": "https://www.ukrinform.ua/rss/block-lastnews",
+      "error": "лента пуста",
+      "reused": 10
+    },
+    {
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/ukraine/rss",
       "error": "HTTP 403"
     }
   ],
   "items": [
+    {
+      "id": "gh-1458306187",
+      "title": "0xdeafcafe/h2r: halo 2 recompiled from disk, fkn sick",
+      "url": "https://github.com/0xdeafcafe/h2r",
+      "excerpt": "halo 2 recompiled from disk, fkn sick",
+      "image": "",
+      "publishedAt": "2026-12-06T11:37:59Z",
+      "addedAt": "2026-12-06T11:44:42.842Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1478318474",
+      "title": "leoncon99/Spyro-Recomp-Trilogy-Deps: Mirror of the build dependencies for Spyro Recomp Trilogy – used automatically if an original download source is unavailable.",
+      "url": "https://github.com/leoncon99/Spyro-Recomp-Trilogy-Deps",
+      "excerpt": "Mirror of the build dependencies for Spyro Recomp Trilogy – used automatically if an original download source is unavailable.",
+      "image": "",
+      "publishedAt": "2026-12-06T11:33:42Z",
+      "addedAt": "2026-12-06T11:44:42.842Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1421388779",
+      "title": "koaque/Metropolismania-PC: Metropolismania PC: a native PC port of Metropolismania (PS2) by static recompilation with PS2Recomp. Bring your own disc.",
+      "url": "https://github.com/koaque/Metropolismania-PC",
+      "excerpt": "Metropolismania PC: a native PC port of Metropolismania (PS2) by static recompilation with PS2Recomp. Bring your own disc.",
+      "image": "",
+      "publishedAt": "2026-12-06T11:18:04Z",
+      "addedAt": "2026-12-06T11:44:42.842Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1408255336",
+      "title": "Yharnam-Hunters/Paleblood: A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
+      "url": "https://github.com/Yharnam-Hunters/Paleblood",
+      "excerpt": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
+      "image": "",
+      "publishedAt": "2026-12-06T11:31:11Z",
+      "addedAt": "2026-12-06T11:44:42.381Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1149948783",
+      "title": "themuffinator/openQ4: openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, Steam Deck and macOS.",
+      "url": "https://github.com/themuffinator/openQ4",
+      "excerpt": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, Steam Deck and macOS.",
+      "image": "",
+      "publishedAt": "2026-12-06T09:50:01Z",
+      "addedAt": "2026-12-06T11:44:42.381Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1485449552",
+      "title": "Jareltis/zero-hour-ubuntu-touch: Unofficial port of Zero Hour, the expansion of the real-time strategy game Generals (2003), to Ubuntu Touch phones: touch controls, on-screen keyboard, LAN play. Built from the GPL source code via GeneralsGameCode. No game data included.",
+      "url": "https://github.com/Jareltis/zero-hour-ubuntu-touch",
+      "excerpt": "Unofficial port of Zero Hour, the expansion of the real-time strategy game Generals (2003), to Ubuntu Touch phones: touch controls, on-screen keyboard, LAN play. Built from the GPL source code via GeneralsGameCode. No game data included.",
+      "image": "",
+      "publishedAt": "2026-12-06T11:39:40Z",
+      "addedAt": "2026-12-06T11:44:41.897Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1463960327",
+      "title": "NBTFoundry/nf-doom: PrBoom+ on BMW NBT Evo head units, built on the NBTFoundry SDK",
+      "url": "https://github.com/NBTFoundry/nf-doom",
+      "excerpt": "PrBoom+ on BMW NBT Evo head units, built on the NBTFoundry SDK",
+      "image": "",
+      "publishedAt": "2026-12-06T11:37:16Z",
+      "addedAt": "2026-12-06T11:44:41.897Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1477433608",
+      "title": "kuzituri/kaido3-recomp: Native PC port of KAIDO -Touge no Densetsu- (Tokyo Xtreme Racer: Drift 2, SLPM_660.22): C++/SDL3 SDL_GPU reimplementation, checked against a PS2Recomp-based oracle. Bring your own game.",
+      "url": "https://github.com/kuzituri/kaido3-recomp",
+      "excerpt": "Native PC port of KAIDO -Touge no Densetsu- (Tokyo Xtreme Racer: Drift 2, SLPM_660.22): C++/SDL3 SDL_GPU reimplementation, checked against a PS2Recomp-based oracle. Bring your own game.",
+      "image": "",
+      "publishedAt": "2026-12-06T10:25:38Z",
+      "addedAt": "2026-12-06T11:44:41.897Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "wecnu",
+      "title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV",
+      "url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
+      "excerpt": "Gabriel Werneck has deconstructed how Hisense smart TVs identify what’s on screen and send that data to an ad company. The research indicates the TV records a short audio clip from its speakers and converts it into a 72-bit code. It then forwards the data…",
+      "content": "Gabriel Werneck has deconstructed how Hisense smart TVs identify what’s on screen and send that data to an ad company. The research indicates the TV records a short audio clip from its speakers and converts it into a 72-bit code. It then forwards the data, including a permanent device ID tied to your TV, to an ad company called Nexxen, transmitting the information every 2.7 seconds. More concerning, turning off the “Personalized Ads” option did not stop the tracking—the owner said they had to turn off “Agree to Enhanced Viewing Service” to stop it.\n\nNote that this affects everything that's routed through the TV's audio and video inputs, not just content that's shown directly through its apps. This means that even the shows you watch on your Google TV or the games that you play on your PlayStation 5 will be sent to the ad agency. It also only needs a few seconds of audio to figure out what’s being displayed on your screen.\n\nUnfortunately, this setting is reportedly on by default for every new Hisense TV, so privacy-conscious customers would have to disable it manually. To do so, they have to go to Settings > Support > Disclaimer and Privacy > Data Sharing, Privacy, and EULA. From there, they have to find and untick the “Agree to Enhanced Viewing Service” setting and then hit save. They also suggested turning off the Automatic Content Recognition by going to Settings > System > Advanced Settings > Enhanced Viewing Settings and then turning off the option. Lastly, it's recommended to turn off ad personalization and not give any voice permission at all.\n\nHisense TVs are among the more affordable options on the market, and it seems the company is making up for that by selling its customers' usage data. While this might raise the ire of privacy-focused owners, at least it’s not as blatant as the alleged “Spot test,” which apparently forced owners to watch intrusive ads when switching screens. The non-skippable ads seemingly affected users with Hisense operating systems, even if they had turned off all ad-related options, although the company has vehemently denied the accusation.\n\nAlthough there are reports that emailing Hisense support would stop the ads, most users would likely begrudgingly accept the situation. On the other hand, some enterprising users have tried to take matters into their own hands by changing the DNS on the affected TV or even disconnecting it completely from the internet. One developer even used Claude Code to debloat their Android smart TV and launched a website showing people how to do it at home.",
+      "image": "https://cdn.mos.cms.futurecdn.net/MfcKVimCD9VZGjFeH5mwYN-1920-80.png",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/MfcKVimCD9VZGjFeH5mwYN-1920-80.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-06T11:30:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-06T11:44:38.956Z"
+    },
+    {
+      "id": "10o4vuu",
+      "title": "Марка Mazda не смогла зарегистрировать бренд запчастей в РФ",
+      "url": "https://www.zr.ru/content/news/989533-marka-mazda-ne-smogla-zaregist/",
+      "excerpt": "Роспатент отказал бренду Mazda в продлении регистрации знака MZD",
+      "content": "Роспатент отказал бренду Mazda в продлении регистрации знака MZD",
+      "image": "https://www.zr.ru/_ah/img/_pvag141PVPuzoD4AXYNFw",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/_pvag141PVPuzoD4AXYNFw",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-06T11:30:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-06T11:44:38.956Z"
+    },
+    {
+      "id": "10x17ly",
+      "title": "OpenAI и Anthropic нашли слабые места в криптографии мировой сети",
+      "url": "https://habr.com/ru/articles/1116520/",
+      "excerpt": "Компании OpenAI и Anthropic опубликовали совместное заявление, касающееся недавних исследований в области криптографии. В нём говорится, что исследователи обеих компаний «независимо друг от друга обнаружили уязвимости в некоторых криптографических методах…",
+      "content": "Компании OpenAI и Anthropic опубликовали совместное заявление, касающееся недавних исследований в области криптографии. В нём говорится, что исследователи обеих компаний «независимо друг от друга обнаружили уязвимости в некоторых криптографических методах, обеспечивающих защиту интернета».\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/1f/83/98/1f839847308fc0ae1078e25dc0eb953e.jfif",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/1f/83/98/1f839847308fc0ae1078e25dc0eb953e.jfif",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-06T11:27:24.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-06T11:44:38.956Z"
+    },
+    {
+      "id": "1j6l7gl",
+      "title": "Энтузиаст превращает культовую GTA 2 в полноценную трёхмерную игру с видом от третьего лица",
+      "url": "https://www.playground.ru/gta_2/news/entuziast_prevraschaet_kultovuyu_gta_2_v_polnotsennuyu_tryohmernuyu_igru_s_vidom_ot_tretego_litsa-1896933",
+      "excerpt": "Энтузиаст под ником droogie1xp опубликовал видеоролик, демонстрирующий, как могла бы выглядеть Grand Theft Auto 2, если бы игра изначально создавалась в полном 3D.",
+      "content": "Энтузиаст под ником droogie1xp опубликовал видеоролик, демонстрирующий, как могла бы выглядеть Grand Theft Auto 2, если бы игра изначально создавалась в полном 3D.",
+      "image": "https://i.playground.ru/e/eRswGOzz5l99ZT3pVepe8w.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/eRswGOzz5l99ZT3pVepe8w.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-06T11:21:03.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-06T11:44:38.956Z"
+    },
+    {
+      "id": "19js07",
+      "title": "Сериал «Рассвет Vought» во вселенной «Пацанов» получил первый трейлер и дату релиза — 3 марта",
+      "url": "https://www.igromania.ru/news/170472/serial-rassvet-vought-vo-vselennoj-patsanov-poluchil-trejler-i-datu-reliza-3-marta/",
+      "excerpt": "Создатели сериала «Рассвет Vought» объявили дату релиза приквела «Пацанов» — 3 марта 2027 года.",
+      "content": "Создатели сериала «Рассвет Vought» объявили дату релиза приквела «Пацанов» — 3 марта 2027 года.",
+      "image": "https://newcdn.igromania.ru//r/621237de750e75354bb85fb8ce36a85b/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/6/1128e16f-dea5-4dc6-80de-e2e9159691e2.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/621237de750e75354bb85fb8ce36a85b/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/6/1128e16f-dea5-4dc6-80de-e2e9159691e2.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-06T11:07:00.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-06T11:44:38.956Z"
+    },
+    {
+      "id": "59gkgu",
+      "title": "Corsair признала дефект СЖО Nautilus II, приостановила поставки и объявила о бесплатной замене креплений",
+      "url": "https://www.playground.ru/misc/news/corsair_priznala_defekt_szho_nautilus_ii_priostanovila_postavki_i_obyavila_o_besplatnoj_zamene_kreplenij-1896929",
+      "excerpt": "После многочисленных жалоб пользователей на протечки систем жидкостного охлаждения Nautilus II компания Corsair опубликовала официальное заявление, в котором признала наличие проблемы и объяснила причину её возникновения.",
+      "content": "После многочисленных жалоб пользователей на протечки систем жидкостного охлаждения Nautilus II компания Corsair опубликовала официальное заявление, в котором признала наличие проблемы и объяснила причину её возникновения.",
+      "image": "https://i.playground.ru/e/ElR6XBAEBFiZYuwCLrX5Nw.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/ElR6XBAEBFiZYuwCLrX5Nw.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-06T11:04:49.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-06T11:44:38.956Z"
+    },
+    {
+      "id": "1e2v3f1",
+      "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers",
+      "url": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+      "excerpt": "GTA VI has been thrust into tensions over international geopolitics after gamers discovered an auto shop in Vice City that featured a Taiwanese flag alongside the flags of other countries, leading the country's state mouthpiece Global Times to run a story…",
+      "content": "GTA VI has been thrust into tensions over international geopolitics after gamers discovered an auto shop in Vice City that featured a Taiwanese flag alongside the flags of other countries, leading the country's state mouthpiece Global Times to run a story about the complaints. The GTA franchise is known for the various controversies it has been through, including the egregious amounts of violence in the game, as well as hidden sexual content that modders were able to unlock. GTA VI, its latest and biggest release, is no stranger to this, with some people complaining about GTA VI’s relationship mechanics, among other things. But the flag of Taiwan has raised another type of issue in China, where the game can't even be legally purchased or played.\n\nPlayers can see Taiwan’s flag in Emilio’s Auto Center in Rockridge, northwest of Downtown Vice City, alongside the flags of other nations including Cuba, Italy, Costa Rica, Argentina, Colombia, Austria, France, Venezuela, Brazil, Canada, and a couple more that don’t seem to be national flags. This raised the ire of some Chinese gamers, saying that a “regional” flag should not be placed among other national flags. On the other hand, some Taiwanese gamers celebrated being represented in the game. The shop itself is not a major plot point in the title — aside from letting Jason or Lucia gas up their vehicle, the only other special thing about it is that Emilio’s Lectro, a Standout Race Bike, could be found in a locked garage behind it.\n\nThe only reason the issue has become contentious is that some gamers noticed it and posted about it on social media, which was subsequently picked up by some Chinese gamers who aired their grievances. It reportedly took about a few more days before mainstream Chinese media saw the story, which led to state mouthpiece Global Times running a story about the complaints.\n\nWhat’s ironic, though, is that the GTA franchise never received a license to be distributed in China because of violence, drugs, sexual content, and swearing, meaning it’s not even officially available there. Rockstar has not said anything about the issue yet, but it would make sense for a shop placed in a region with a significant number of immigrants to have flags based on its customer base. It remains to be seen if the company will address the issue and change or remove the Taiwan flag, but doing so will likely elicit a passionate response from its player base.\n\nThe backlash from Chinese gamers is just another controversy that GTA will add to its belt, much like how its disc-less launch led to KFC Spain making disc-shaped fried chicken to assuage the feelings of broken-hearted fans. However, this also shows the cultural impact of the game across the globe, with the company recognizing this and submitting its unseen archive to the National Library of France for preservation.",
+      "image": "https://cdn.mos.cms.futurecdn.net/HhSDJvHi67B94YDpvtNjcN-1920-80.png",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/HhSDJvHi67B94YDpvtNjcN-1920-80.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-06T11:00:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-06T11:44:38.956Z"
+    },
+    {
+      "id": "1hyk306",
+      "title": "«Золотой граммофон» подвел музыкальные итоги года",
+      "url": "https://www.intermedia.ru/news/408580",
+      "excerpt": "XXXI церемония вручения Национальной музыкальной премии «Золотой граммофон Русского радио» состоялась 5 декабря 2026 года на «ВТБ Арене». В...",
+      "content": "XXXI церемония вручения Национальной музыкальной премии «Золотой граммофон Русского радио» состоялась 5 декабря 2026 года на «ВТБ Арене». В...",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-06T10:53:00.000Z",
+      "sourceId": "intermedia",
+      "source": "InterMedia",
+      "category": "entertainment",
+      "lang": "ru",
+      "addedAt": "2026-12-06T11:44:38.956Z"
+    },
+    {
+      "id": "1j4sj2r",
+      "title": "«В какой-то момент выбираешь сторону тьмы или сторону света». Бизнесмен Михаил Кокорич в 2024-м сдал российский паспорт. В 2026-м его дроны помогли разрушить арку Крымского моста. Вот отрывки из его интервью The Guardian",
+      "url": "https://meduza.io/feature/2026/12/06/v-kakoy-to-moment-vybiraesh-storonu-tmy-ili-storonu-sveta",
+      "excerpt": "Михаил Кокорич в цеху завода Destinus Нидерландский стартап Михаила Кокорича Destinus стал известен после того, как его дроны «Рута» 17 ноября поразили один из пролетов Крымского моста. Через два дня посольство России в Нидерландах процитировало Женевскую…",
+      "content": "Нидерландский стартап Михаила Кокорича Destinus стал известен после того, как его дроны «Рута» 17 ноября поразили один из пролетов Крымского моста. Через два дня посольство России в Нидерландах процитировало Женевскую конвенцию, согласно которой гражданские, участвующие в боевых действиях, становятся законной военной целью , а 19 ноября российский дрон упал неподалеку от посольства Нидерландов в Киеве.\n\nКак говорит Кокорич в интервью The Guardian, теперь бизнесмен ходит с двумя телохранителями. Во время интервью (его корреспондент британской газеты взял в Париже) телохранители сидели неподалеку — через несколько столиков от бизнесмена. «Я пошел на личный риск, сделав это », — признает Кокорич. В 2024 году он вышел из российского гражданства.\n\nВ статье The Guardian говорится, что бывший россиянин решился на эмиграцию в июле 2014 года — после того, как рейс MH17 авиакомпании Malaysia Airlines был сбит ракетой «Бук» над Донбассом. Кокорич вспоминает, что сразу после авиакатастрофы был в Амстердаме — и видел скорбящих людей в аэропорту «Схипхол».\n\nЧитайте также\n\n• «Часто говорят, что мужчина не должен плакать. Я выл» В суде в Нидерландах дали показания родные погибших пассажиров рейса MH17. Вот несколько фрагментов. Предупреждаем — их больно читать\n\nДо этого Кокорич поддерживал мирные протесты в России. Как говорится в статье The Guardian, он пожертвовал 20 тысяч долларов на организацию митинга на Болотной площади в декабре 2011 года.\n\nВ интервью Кокорич признается, что превращение изначально мирного аэрокосмического стартапа в военный не было простым. Помогло знакомство с Михаилом Федоровым — на тот момент министра цифровой трансформации Украины и будущего министра обороны. По воспоминаниям Кокорича, украинцы спросили, может ли он сделать для них «украинские шахеды». После этого он попросил сотрудников Destinus заняться проектом.\n\nЧтобы убедить их, Кокорич пригласил на производство украинского журналиста, чтобы он подробнее рассказал о войне. «В конце все плакали», — рассказывает предприниматель.\n\nИнвесторы тоже неохотно вкладывались в наступательное вооружение, а европейские министерства обороны относились к компании с подозрением. Все изменил Дональд Трамп: после его возвращения в Белый дом власти в ЕС поняли, что нужно вкладывать больше средств в европейскую оборону.\n\nПо словам Кокорича, он много думал над тем, что разработанное им вооружение может убивать людей в стране, где он вырос, в том числе гражданское население. Он добавил, что за недопущение жертв среди мирного населения ответственны ВСУ, а роль его компании — в том чтобы вооружение было максимально надежным и точным.\n\nНа вопрос, считает ли Кокорич себя российским патриотом, он ответил так: «В какой-то момент ты выбираешь — либо сторону тьмы, либо света».\n\nПодробнее о биографии Кокорича\n\n• ВСУ нанесли удар по Крымскому мосту ракетами «Рута». Их делает компания, созданная выходцем из России Михаилом Кокоричем В США его сочли угрозой национальной безопасности и вынудили покинуть собственный стартап. Он уехал в Европу и основал новый",
+      "image": "https://meduza.io/image/attachments/images/013/060/987/small/ThixFbIIB5237b-tlCTreA",
+      "images": [
+        {
+          "url": "https://meduza.io/image/attachments/images/013/060/987/small/ThixFbIIB5237b-tlCTreA",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/061/123/small/_h2dKcIPHyvYg7sD7RSnmA",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/061/133/small/sWIN9xb3vMZeWiZEIlZYtA",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/061/149/small/s7BAnYADJO9Q18V7vMMaBw",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/061/141/small/03-iV-N9w5NqRZzympqH2Q",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/061/218/small/3tMmqlW-BaL1b3ef-ys8Ug",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/061/165/small/T5LwEiDm0FVfNBwfbbERkw",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/061/115/small/1yh5DWg3r-fmRBSMju_EUA",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-06T10:49:23.000Z",
+      "sourceId": "meduza",
+      "source": "Meduza",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-06T11:44:38.956Z"
+    },
+    {
+      "id": "1p035n1",
+      "title": "3 мифа про первый кроссовер Лады: за что критикуют Азимут?",
+      "url": "https://www.zr.ru/content/articles/989532-3-mifa-pro-pervyj-krossover-lada/",
+      "excerpt": "Lada Azimut: качество сборки, платформа и степень локализации",
+      "content": "Lada Azimut: качество сборки, платформа и степень локализации",
+      "image": "https://www.zr.ru/_ah/img/rmZIbYc4hJEEWBXqp5EW7g",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/rmZIbYc4hJEEWBXqp5EW7g",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-06T09:44:18.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-06T11:44:38.956Z"
+    },
+    {
+      "id": "1vqjla",
+      "title": "Big Walk used AI to fix a bug. Now the indie gaming world is having a reckoning.",
+      "url": "https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/",
+      "excerpt": "The last few years have seen significant debate over the widespread use of AI-powered tools in game development and the responsible disclosure of that usage to players. That debate has exploded into a full-blown controversy in the indie game development space…",
+      "content": "The last few years have seen significant debate over the widespread use of AI-powered tools in game development and the responsible disclosure of that usage to players. That debate has exploded into a full-blown controversy in the indie game development space this week, as Big Walk developer House House has publicly and belatedly disclosed minimal AI use in its popular co-operative puzzle exploration game.\n\nThis particular controversy has been brewing behind the scenes for months, as judges and jury members for the prestigious Independent Games Festival Awards discussed the issue in private discussion groups. But the debate started to break into public view on Monday when 19 members of the 50-plus-member jury released a signed statement outlining a stance \"declining to vote for any game that uses generative AI in any capacity.\"\n\nNoting \"a significant increase in the number of submitted games developer with generative AI tools,\" the group of jurors called out AI's ecological, economic, psychological, and labor harms in rejecting tools whose use, they said, is still \"not a foregone conclusion in our industry.\"\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/bigwalkdebate-1152x648.png",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/bigwalkdebate-1152x648.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/bigwalkdebate-500x500.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-11T17:37:32.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-06T11:44:38.956Z"
+    },
     {
       "id": "gh-1449873218",
       "title": "TGP482/SaintsRow-XEXRecomp: An unofficial PC port of Saints Row (2006) via static recompilation.",
@@ -3005,8 +3362,8 @@
       "id": "smt3eo",
       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "excerpt": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 235 # Comments: 68",
-      "content": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/\n\nComments URL: https://news.ycombinator.com/item?id=50780836\n\nPoints: 235\n\n# Comments: 68",
+      "excerpt": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 253 # Comments: 72",
+      "content": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/\n\nComments URL: https://news.ycombinator.com/item?id=50780836\n\nPoints: 253\n\n# Comments: 72",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-06T04:03:56.000Z",
@@ -3178,8 +3535,8 @@
       "id": "1q1osdb",
       "title": "I gave Claude a $100 drone and some instructions",
       "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "excerpt": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 204 # Comments: 69",
-      "content": "Article URL: https://oleksgorpynich.com/blog/claude-drone\n\nComments URL: https://news.ycombinator.com/item?id=50778976\n\nPoints: 204\n\n# Comments: 69",
+      "excerpt": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 214 # Comments: 75",
+      "content": "Article URL: https://oleksgorpynich.com/blog/claude-drone\n\nComments URL: https://news.ycombinator.com/item?id=50778976\n\nPoints: 214\n\n# Comments: 75",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-05T23:13:03.000Z",
@@ -3236,7 +3593,7 @@
       "url": "https://github.com/kirklandsig/halo2-decompiled",
       "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-06T09:53:04Z",
+      "publishedAt": "2026-12-06T11:44:31Z",
       "addedAt": "2026-12-06T02:44:20.868Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -3696,12 +4053,12 @@
       "addedAt": "2026-12-06T02:44:17.209Z"
     },
     {
-      "id": "gh-1461712074",
-      "title": "dexedrne/nmc-recomp: KH2 iOS Port (mod friendly): Kingdom Hearts II Final Mix, statically recompiled from the PC executable; native on iPhone, macOS and Linux. Uses your own game files.",
-      "url": "https://github.com/dexedrne/nmc-recomp",
-      "excerpt": "KH2 iOS Port (mod friendly): Kingdom Hearts II Final Mix, statically recompiled from the PC executable; native on iPhone, macOS and Linux. Uses your own game files.",
+      "id": "gh-1485127805",
+      "title": "GameRecomp/AsterixObelixRecomp: Static recompilation of Asterix & Obelix (2001)",
+      "url": "https://github.com/GameRecomp/AsterixObelixRecomp",
+      "excerpt": "Static recompilation of Asterix & Obelix (2001)",
       "image": "",
-      "publishedAt": "2026-12-06T02:11:24Z",
+      "publishedAt": "2026-12-06T11:34:52Z",
       "addedAt": "2026-12-06T02:16:05.468Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -3709,12 +4066,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1485127805",
-      "title": "GameRecomp/AsterixObelixRecomp: Static recompilation of Asterix & Obelix (2001)",
-      "url": "https://github.com/GameRecomp/AsterixObelixRecomp",
-      "excerpt": "Static recompilation of Asterix & Obelix (2001)",
+      "id": "gh-1461712074",
+      "title": "dexedrne/nmc-recomp: KH2 iOS Port (mod friendly): Kingdom Hearts II Final Mix, statically recompiled from the PC executable; native on iPhone, macOS and Linux. Uses your own game files.",
+      "url": "https://github.com/dexedrne/nmc-recomp",
+      "excerpt": "KH2 iOS Port (mod friendly): Kingdom Hearts II Final Mix, statically recompiled from the PC executable; native on iPhone, macOS and Linux. Uses your own game files.",
       "image": "",
-      "publishedAt": "2026-12-06T01:45:07Z",
+      "publishedAt": "2026-12-06T02:11:24Z",
       "addedAt": "2026-12-06T02:16:05.468Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -4231,8 +4588,8 @@
       "id": "1ggktcx",
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "excerpt": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 341 # Comments: 113",
-      "content": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\n\nComments URL: https://news.ycombinator.com/item?id=50779419\n\nPoints: 341\n\n# Comments: 113",
+      "excerpt": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 360 # Comments: 116",
+      "content": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\n\nComments URL: https://news.ycombinator.com/item?id=50779419\n\nPoints: 360\n\n# Comments: 116",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-06T00:06:28.000Z",
@@ -8226,8 +8583,8 @@
       "id": "dhsbz5",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "url": "https://mistral.ai/products/vibe/",
-      "excerpt": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 422 # Comments: 145",
-      "content": "Article URL: https://mistral.ai/products/vibe/\n\nComments URL: https://news.ycombinator.com/item?id=50774578\n\nPoints: 422\n\n# Comments: 145",
+      "excerpt": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 429 # Comments: 146",
+      "content": "Article URL: https://mistral.ai/products/vibe/\n\nComments URL: https://news.ycombinator.com/item?id=50774578\n\nPoints: 429\n\n# Comments: 146",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-05T15:38:36.000Z",
@@ -9279,7 +9636,7 @@
       "url": "https://github.com/wagenheimer/kings-valley-1",
       "excerpt": "Open-source King's Valley (MSX, 1985) reconstruction in C#: native cartridge extraction, room viewer and an experimental gameplay lab. Research preview, no ROM included.",
       "image": "",
-      "publishedAt": "2026-12-06T01:50:32Z",
+      "publishedAt": "2026-12-06T11:23:39Z",
       "addedAt": "2026-12-05T13:15:16.561Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -20919,7 +21276,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-06T10:40:53Z",
+      "publishedAt": "2026-12-06T11:21:08Z",
       "addedAt": "2026-12-04T14:42:23.686Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -76522,7 +76879,7 @@
       "url": "https://github.com/Cirno-Labs/opentouhou",
       "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
       "image": "",
-      "publishedAt": "2026-12-06T10:47:31Z",
+      "publishedAt": "2026-12-06T11:15:24Z",
       "addedAt": "2026-11-29T22:54:07.873Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -77813,26 +78170,6 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-11-29T22:54:04.144Z"
-    },
-    {
-      "id": "kg6pkx",
-      "title": "‘Rocky Horror Show’ Star Kevin McHale Slams ‘Outrage Spiral’ From MAGA ‘Losers’ After Thanksgiving Parade Performance",
-      "url": "https://variety.com/2026/legit/news/rocky-horror-kevin-mchale-slams-maga-thanksgiving-parade-1236960425/",
-      "excerpt": "“The Rocky Horror Show” star Kevin McHale is responding to critics of the Broadway show’s performance during Macy’s Thanksgiving Day Parade on Saturday. McHale, who currently stars as Brad, and Margaret Cho, who stars as the Narrator, were among the cast…",
-      "content": "“The Rocky Horror Show” star Kevin McHale is responding to critics of the Broadway show’s performance during Macy’s Thanksgiving Day Parade on Saturday. McHale, who currently stars as Brad, and Margaret Cho, who stars as the Narrator, were among the cast performing during the parade’s 10-minute Broadway medley, which brought together performers from productions including […]",
-      "image": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2306784258.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2306784258.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-29T19:06:07.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-11-29T22:54:04.144Z"
     },
     {
@@ -81699,26 +82036,6 @@
       "addedAt": "2026-11-29T16:31:07.840Z"
     },
     {
-      "id": "1o8c35x",
-      "title": "Фанаты GTA 6 создали сайт для модников с подборками нарядов и способами их получения",
-      "url": "https://www.igromania.ru/news/170297/fanatyi-gta-6-sozdali-sajt-dlya-modnikov-s-podborkami-naryadov-i-sposobami-ih-polucheniya/",
-      "excerpt": "Фанатское сообщество Grand Theft Auto VI занимается не только PC-портами игры, но и дополнительными инструментами для решения разных задач. Модникам, например, облегчили поиск стильных нарядов.",
-      "content": "Фанатское сообщество Grand Theft Auto VI занимается не только PC-портами игры, но и дополнительными инструментами для решения разных задач. Модникам, например, облегчили поиск стильных нарядов.",
-      "image": "https://newcdn.igromania.ru//r/5dee57f174cf940842fac2c7bdb8bd33/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/0f20e290-a4e9-45cc-8a70-dd4cc9782de2.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/5dee57f174cf940842fac2c7bdb8bd33/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/0f20e290-a4e9-45cc-8a70-dd4cc9782de2.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-29T08:20:46.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-11-29T16:31:07.840Z"
-    },
-    {
       "id": "aqumts",
       "title": "Канаду лишили соревнований по плаванию и прыжкам в воду из-за того, что страна отказалась пускать российских спортсменов",
       "url": "https://meduza.io/news/2026/11/29/kanadu-lishili-sorevnovaniy-po-plavaniyu-i-pryzhkam-v-vodu-iz-za-togo-chto-strana-otkazalas-puskat-rossiyskih-sportsmenov",
@@ -81804,26 +82121,6 @@
       "addedAt": "2026-11-29T16:31:07.840Z"
     },
     {
-      "id": "1b2tabq",
-      "title": "Критик MindsEye может потерять дом из-за судебных разбирательств с разработчиками",
-      "url": "https://www.igromania.ru/news/170296/kritik-mindseye-mozhet-poteryat-dom-iz-za-sudebnyih-razbiratelstv-s-razrabotchikami/",
-      "excerpt": "Британский ютубер CYBERBOI получил иск от разработчиков MindsEye, которые обвиняют его в «саботаже».",
-      "content": "Британский ютубер CYBERBOI получил иск от разработчиков MindsEye, которые обвиняют его в «саботаже».",
-      "image": "https://newcdn.igromania.ru//r/abbaacdd73c5eefb4008c1ecf91beb97/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/46d71334-fc9a-4c82-8026-8db3a9ee354c.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/abbaacdd73c5eefb4008c1ecf91beb97/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/46d71334-fc9a-4c82-8026-8db3a9ee354c.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-29T07:55:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-11-29T16:31:07.840Z"
-    },
-    {
       "id": "ef13ry",
       "title": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027",
       "url": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
@@ -81845,26 +82142,6 @@
       "source": "Nintendo Life",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-11-29T16:31:07.840Z"
-    },
-    {
-      "id": "1h69cci",
-      "title": "Режиссёр сериала по Assassinʼs Creed заявил, что он следует духу игры",
-      "url": "https://www.igromania.ru/news/170295/rezhissyor-seriala-po-assassins-creed-zayavil-chto-on-sleduet-duhu-igryi/",
-      "excerpt": "Режиссёр Стефан Шварц рассказал о работе над сериалом по Assassinʼs Creed для Netflix. По его словам, съёмки завершились в ноябре, они проходили в Риме и Болгарии. Сейчас Шварц занимается монтажом.",
-      "content": "Режиссёр Стефан Шварц рассказал о работе над сериалом по Assassinʼs Creed для Netflix. По его словам, съёмки завершились в ноябре, они проходили в Риме и Болгарии. Сейчас Шварц занимается монтажом.",
-      "image": "https://newcdn.igromania.ru//r/cfab1ce13986ecc56800cd95576037d2/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/59e41b97-08f6-4056-943c-c45f0fa24cdb.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/cfab1ce13986ecc56800cd95576037d2/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/29/59e41b97-08f6-4056-943c-c45f0fa24cdb.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-29T07:20:45.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-11-29T16:31:07.840Z"
     },
     {
@@ -81904,26 +82181,6 @@
       "source": "Nintendo Everything",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-11-29T16:31:07.840Z"
-    },
-    {
-      "id": "91j8pr",
-      "title": "Conan: The Black Pyramid — подходит ли миру Роберта Говарда формула Hades? Предварительный обзор",
-      "url": "https://3dnews.ru/1151757/conan-the-black-pyramid-obzor",
-      "excerpt": "Конан успел побывать вором, пиратом и королём. Теперь он отправляется в Чёрную пирамиду, где рядом с ним окажутся Соломон Кейн и Тёмная Агнес — герои Роберта Говарда из других эпох. Games Farm обещает жестокие схватки, меняющиеся маршруты и кооператив на…",
-      "content": "Конан успел побывать вором, пиратом и королём. Теперь он отправляется в Чёрную пирамиду, где рядом с ним окажутся Соломон Кейн и Тёмная Агнес — герои Роберта Говарда из других эпох. Games Farm обещает жестокие схватки, меняющиеся маршруты и кооператив на двоих. Но выдержит ли дух первоисточника соседство с механиками Hades, или киммериец превратится в очередного сборщика усилений? Разбираемся в нашем превью",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/11/24/1151757/Conan_The_Black_Pyramid_screenshot_onpage_1.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/11/24/1151757/Conan_The_Black_Pyramid_screenshot_onpage_1.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-28T21:00:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-11-29T16:31:07.840Z"
     },
     {
