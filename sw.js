@@ -1,5 +1,5 @@
 /* Service worker: офлайн-оболочка и кэш последнего news.json. */
-const CACHE_NAME = 'my-best-newspaper-v40';
+const CACHE_NAME = 'my-best-newspaper-v41';
 
 const APP_SHELL = [
   './',
