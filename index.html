@@ -410,6 +410,22 @@
           <ul id="siteSizeList" class="size-list"></ul>
         </div>
 
+        <div class="site-size">
+          <div class="site-size-head">
+            <strong>Избранное</strong>
+          </div>
+          <p class="cabinet-hint">
+            Избранное хранится в браузере и не удаляется при обновлении новостей. Здесь можно скачать резервную копию
+            или восстановить её.
+          </p>
+          <div class="cabinet-actions">
+            <button id="favoritesExportBtn" class="invite-copy" type="button">Скачать JSON</button>
+            <label class="invite-copy" for="favoritesImportInput">Загрузить JSON</label>
+            <input id="favoritesImportInput" type="file" accept="application/json,.json" hidden />
+          </div>
+          <p id="favoritesStatus" class="cabinet-status" role="status" hidden></p>
+        </div>
+
         <ul id="inviteList" class="invite-list"></ul>
       </div>
 
@@ -461,7 +477,7 @@
       (async () => {
         for (let attempt = 0; attempt < 4; attempt += 1) {
           try {
-            await import(`./app.js?v=36&retry=${attempt}`);
+            await import(`./app.js?v=37&retry=${attempt}`);
             return;
           } catch (error) {
             console.warn('Не удалось загрузить app.js, повтор…', error);
