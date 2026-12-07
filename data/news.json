@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T01:28:25.969Z",
-  "tookMs": 17789,
+  "generatedAt": "2026-12-07T02:04:51.119Z",
+  "tookMs": 62003,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -30,20 +30,20 @@
     "mobile": 0,
     "releases": 45,
     "rumors": 8,
-    "software": 77,
-    "science": 213,
+    "software": 78,
+    "science": 214,
     "entertainment": 600,
-    "ports": 200,
-    "pc": 136,
-    "consoles": 453,
+    "ports": 204,
+    "pc": 137,
+    "consoles": 454,
     "hardware": 129,
-    "industry": 96,
+    "industry": 97,
     "updates": 40,
     "aimods": 22,
-    "aisoft": 119,
+    "aisoft": 121,
     "cars": 406,
-    "war": 467,
-    "total": 3934
+    "war": 468,
+    "total": 3946
   },
   "sourceCount": 89,
   "sources": [
@@ -673,6 +673,12 @@
   ],
   "errors": [
     {
+      "source": "Playground",
+      "url": "https://www.playground.ru/rss/news.xml",
+      "error": "таймаут",
+      "reused": 10
+    },
+    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -694,15 +700,15 @@
       "reused": 8
     },
     {
-      "source": "Nature",
-      "url": "https://www.nature.com/nature.rss",
-      "error": "ответ не похож на RSS/Atom",
-      "reused": 10
-    },
-    {
       "source": "r/emulation",
       "url": "https://www.reddit.com/r/emulation/new/.rss",
       "error": "HTTP 429"
+    },
+    {
+      "source": "PlayStation Universe",
+      "url": "https://www.psu.com/feed/",
+      "error": "HTTP 403",
+      "reused": 10
     },
     {
       "source": "80.lv",
@@ -728,6 +734,314 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1377405647",
+      "title": "arelkair/wiiparty-recomp: Static recompilation of Wii Party for native PC. Requires your own legally obtained copy of the game; no copyrighted assets included.",
+      "url": "https://github.com/arelkair/wiiparty-recomp",
+      "excerpt": "Static recompilation of Wii Party for native PC. Requires your own legally obtained copy of the game; no copyrighted assets included.",
+      "image": "",
+      "publishedAt": "2026-12-07T01:55:05Z",
+      "addedAt": "2026-12-07T02:03:52.387Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-956105401",
+      "title": "sonicnext-dev/MarathonRecomp: An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
+      "url": "https://github.com/sonicnext-dev/MarathonRecomp",
+      "excerpt": "An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
+      "image": "",
+      "publishedAt": "2026-12-07T01:34:44Z",
+      "addedAt": "2026-12-07T02:03:52.387Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1435747397",
+      "title": "otavix010/castlevania-curse-of-darkness-pc: Castlevania: Curse of Darkness (PS2, PAL SLES-53755): port nativo para PC por recompilação estática (PS2Recomp). Em desenvolvimento (o port ainda vai começar).",
+      "url": "https://github.com/otavix010/castlevania-curse-of-darkness-pc",
+      "excerpt": "Castlevania: Curse of Darkness (PS2, PAL SLES-53755): port nativo para PC por recompilação estática (PS2Recomp). Em desenvolvimento (o port ainda vai começar).",
+      "image": "",
+      "publishedAt": "2026-12-07T00:54:39Z",
+      "addedAt": "2026-12-07T02:03:51.325Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1435747585",
+      "title": "otavix010/castlevania-lament-of-innocence-pc: Castlevania: Lament of Innocence (PS2, NTSC-U SLUS-20733): port nativo para PC por recompilação estática (PS2Recomp). Em desenvolvimento (o port ainda vai começar).",
+      "url": "https://github.com/otavix010/castlevania-lament-of-innocence-pc",
+      "excerpt": "Castlevania: Lament of Innocence (PS2, NTSC-U SLUS-20733): port nativo para PC por recompilação estática (PS2Recomp). Em desenvolvimento (o port ainda vai começar).",
+      "image": "",
+      "publishedAt": "2026-12-07T00:54:36Z",
+      "addedAt": "2026-12-07T02:03:51.325Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "oi5gbk",
+      "title": "‘Marshals’ Boss on Kayce Dutton’s Demons and Midseason Romance: “People Are Rooting for Him”",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/marshals-midseason-finale-kayce-dutton-romance-interview-1236770461/",
+      "excerpt": "The 'Yellowstone' spinoff ended with a major move in the relationship department for the widow played by Luke Grimes. Showrunner Spencer Hudnut weighs in on what comes next when the series returns in 2017.",
+      "content": "The 'Yellowstone' spinoff ended with a major move in the relationship department for the widow played by Luke Grimes. Showrunner Spencer Hudnut weighs in on what comes next when the series returns in 2017.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T02:00:00.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-07T02:03:49.116Z"
+    },
+    {
+      "id": "1fdi9ay",
+      "title": "Зеленський заявив про готовність зустрітися з Путіним на саміті G20 – ЗМІ",
+      "url": "https://www.pravda.com.ua/news/2026/12/07/8066362/",
+      "excerpt": "Президент України Володимир Зеленський заявив, що готовий полетіти на саміт G20 та зустрітися з очільником Кремля Володимиром Путіним, якщо отримає запрошення. Джерело : Зеленський в інтерв'ю The Telegraph Деталі : Як пише The Telegraph, Зеленський заявив, що…",
+      "content": "Президент України Володимир Зеленський заявив, що готовий полетіти на саміт G20 та зустрітися з очільником Кремля Володимиром Путіним, якщо отримає запрошення.\n\nДжерело : Зеленський в інтерв'ю The Telegraph\n\nДеталі : Як пише The Telegraph, Зеленський заявив, що готовий прилетіти до Маямі на саміт G20 наступного тижня, щоб зустрітися з Путіним, якщо отримає запрошення.\n\nПряма мова Зеленського : \"По-перше, ми погодимося на будь-який формат зустрічі. По-друге, у будь-якому разі нам потрібен двосторонній формат, оскільки існують питання, що стосуються виключно відносин між Україною та Росією\".\n\nДеталі : Як пишуть журналісти, Трамп не запросив Зеленського на саміт. Путін своє запрошення отримав, проте замість нього подію відвідає глава російського МЗС Сергій Лавров.\n\nЩо передувало:\n\n•\nПрезидент Володимир Зеленський заявив, що не отримував від Сполучених Штатів запрошення на саміт лідерів G20 , який відбудеться 14-15 грудня у Маямі, штат Флорида.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/9/971984/190679908c197fb3e3818eb47b76b0ea.jpeg",
+      "images": [
+        {
+          "url": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/9/971984/190679908c197fb3e3818eb47b76b0ea.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T01:59:00.000Z",
+      "sourceId": "pravda",
+      "source": "Ukrainska Pravda",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-07T02:03:49.116Z"
+    },
+    {
+      "id": "bs8r61",
+      "title": "Elijah Wood Teases New ‘Lord of the Rings’ Movie’s Story: “A Deeper Dive Into Gollum’s Psyche”",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/hunt-for-gollum-elijah-wood-new-lord-of-the-rings-plot-1236770457/",
+      "excerpt": "The actor reprises his role as Frodo Baggins in filmmaker Andy Serkis' 'The Hunt for Gollum,' which Warner Bros. is set to release next year.",
+      "content": "The actor reprises his role as Frodo Baggins in filmmaker Andy Serkis' 'The Hunt for Gollum,' which Warner Bros. is set to release next year.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T01:48:08.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-07T02:03:49.116Z"
+    },
+    {
+      "id": "knsdld",
+      "title": "Leslie Nielsen Played A Beloved Cartoon Character In One Of His Biggest Box Office Flops",
+      "url": "https://www.slashfilm.com/2333758/leslie-nielsen-cartoon-character-box-office-flop-mr-magoo-movie/",
+      "excerpt": "Disney hoped to score a box office hit by casting Leslie Nielsen in this live-action film based on a popular cartoon character. It ... didn't go well.",
+      "content": "Disney hoped to score a box office hit by casting Leslie Nielsen in this live-action film based on a popular cartoon character. It ... didn't go well.",
+      "image": "https://www.slashfilm.com/img/gallery/leslie-nielsen-played-a-beloved-cartoon-character-in-one-of-his-biggest-box-office-flops/l-intro-1796233210.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/leslie-nielsen-played-a-beloved-cartoon-character-in-one-of-his-biggest-box-office-flops/l-intro-1796233210.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/leslie-nielsen-played-a-beloved-cartoon-character-in-one-of-his-biggest-box-office-flops/intro-1796233210.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T01:45:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-07T02:03:49.116Z"
+    },
+    {
+      "id": "lvln0s",
+      "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
+      "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
+      "excerpt": "Arkham Horror: The Card Game is a well-loved and highly recommended beast—it even made our list of the best co-op board games —but it can be a hard game to get to the table. There's a lot of setup, and even though it's not the kind of collectible board game…",
+      "content": "Arkham Horror: The Card Game is a well-loved and highly recommended beast—it even made our list of the best co-op board games —but it can be a hard game to get to the table. There's a lot of setup, and even though it's not the kind of collectible board game with booster packs, each player does have to construct a deck representing their doomed Lovecraftian investigator from the available cards in the base set and whatever expansions you own.\n\nWhich is why I've only played it once or twice, and why the board game internet is full of posts where players commiserate with each other about having trouble getting their friends into it. Here to potentially save the day is the newly announced digital edition, which promises to be a faithful adaptation that, according to its press release, \"fully implements the award-winning tabletop game, card for card and ruling for ruling, while optimizing interactions and rules for online play.\"\n\nSounds nice. Each of the one-to-four players will choose from 15 investigators to build a deck around, then pit them against a sequence of scenarios representing whatever eldritch and arcane and quite possibly squamous monstrosity they're unearthing, at risk to their health and sanity points.\n\nAt launch the digital edition will include all of the tabletop version's Revised Core Set and Dunwich Legacy expansion, with years worth of future expansions to potentially come as DLC. (I hear the Carcosa one is particularly good thanks to its twisty story.) Hopefully players will be able to join a game even if they don't all own the same DLC, though.\n\n\"I've been a dedicated Arkham Horror player for almost as long as I've been building video games,\" said Chris Fortier, founder of developer Tree Fort Games. \"Partnering with Fantasy Flight Games to create an enhanced, digital edition for fellow fans is a literal dream come true. We're building the game to be an authentic experience that brings core set–nostalgia to long-time Arkham Horror fans like me, while also welcoming a whole new group of gamers into this beloved experience.\"\n\nArkham Horror: The Card Game – Digital Edition is scheduled for a release in 2027, and there's a Steam page where you can wishlist it in the meantime. There's also a playtest coming up, which you can join the waitlist for at the official website .\n\nBest laptop games : Low-spec life\nBest Steam Deck games : Handheld must-haves\nBest browser games : No install needed\nBest indie games : Independent excellence\nBest co-op games : Better together",
+      "image": "https://cdn.mos.cms.futurecdn.net/4KwAaLtU2NfV6UySFU8eLf-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/4KwAaLtU2NfV6UySFU8eLf-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/o2twU6ehEfeJDWWUZMiEsB-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T01:41:42.000Z",
+      "sourceId": "pcgamer",
+      "source": "PC Gamer",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-07T02:03:49.116Z"
+    },
+    {
+      "id": "1c7wexk",
+      "title": "Denis Villeneuve Responds To Florence Pugh’s Pitch To Play A Bond Villain",
+      "url": "https://deadline.com/2026/12/denis-villeneuve-florence-pugh-bond-villain-1237242153/",
+      "excerpt": "While there have been many femmes fatale in the James Bond films over the years, there has never been a solo lead female villain. Florence Pugh has been campaigning to be the first. At an Elle magazine event shortly after Robert Pattinson was named the new…",
+      "content": "While there have been many femmes fatale in the James Bond films over the years, there has never been a solo lead female villain. Florence Pugh has been campaigning to be the first. At an Elle magazine event shortly after Robert Pattinson was named the new 007, she said from the stage, “I sent Denis […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/05/GettyImages-2212198211.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/05/GettyImages-2212198211.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T01:35:09.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-07T02:03:49.116Z"
+    },
+    {
+      "id": "tt0ybw",
+      "title": "Nintendo Switch eShop latest sales: lowest prices ever for Fatal Frame, Picross S, more",
+      "url": "https://nintendoeverything.com/nintendo-switch-eshop-latest-sales-lowest-prices-ever-for-fatal-frame-picross-s-more/",
+      "excerpt": "A bunch of new sales are up and running on the North American Nintendo Switch eShop. These include the lowest prices ever for Fatal Frame: Mask of the Lunar Eclipse and Maiden of Black Water, Picross S, and more. Here’s the full roundup: – 2064: Read Only…",
+      "content": "A bunch of new sales are up and running on the North American Nintendo Switch eShop. These include the lowest prices ever for Fatal Frame: Mask of the Lunar Eclipse and Maiden of Black Water, Picross S, and more. Here’s the full roundup: – 2064: Read Only Memories Integral – $1.99 (was $9.99) – A Space for the Unbound –...\n\nNintendo Everything .",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Fatal-Frame-Lunar-Eclipse-size-150x84.jpg",
+      "images": [
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Fatal-Frame-Lunar-Eclipse-size-150x84.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Fatal-Frame-Lunar-Eclipse-size.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T01:30:09.000Z",
+      "sourceId": "nintendoeverything",
+      "source": "Nintendo Everything",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-07T02:03:49.116Z"
+    },
+    {
+      "id": "sts3yi",
+      "title": "AI is writing police reports, but studies find it doesn't save time and can introduce errors even when reviewed",
+      "url": "https://phys.org/news/2026-12-ai-police-doesnt-errors.html",
+      "excerpt": "In October 2026, Australia's ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had \"previously made threats against (a woman's) life.\" On body-camera footage, however, the woman said the opposite: There were…",
+      "content": "In October 2026, Australia's ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had \"previously made threats against (a woman's) life.\" On body-camera footage, however, the woman said the opposite: There were \"no threats or anything like that,\" according to the officer who reviewed it. They caught the error while testing the tool on a past case.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/police-report-1.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/police-report-1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T01:30:02.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-07T02:03:49.116Z"
+    },
+    {
+      "id": "1nufmlj",
+      "title": "Oscar Predictions: First Wave of Critics and Precursors Point to an Unpredictable Season Ahead",
+      "url": "https://variety.com/lists/2027-oscars-predictions/",
+      "excerpt": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards…",
+      "content": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not reflect personal preferences for any individual […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-7-1.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-7-1.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/PattinsonOdyssey.jpg?w=1024&h=1000",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T01:30:00.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-07T02:03:49.116Z"
+    },
+    {
+      "id": "1i75bc1",
+      "title": "GTA 6 Close Surveillance walkthrough",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-close-surveillance-walkthrough/",
+      "excerpt": "Here's how to complete Close Surveillance in GTA 6… Source",
+      "content": "Here's how to complete Close Surveillance in GTA 6…\n\nSource",
+      "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-close-surveilliance-walkthrough-8.jpg",
+      "images": [
+        {
+          "url": "https://www.videogameschronicle.com/files/2026/12/gta-6-close-surveilliance-walkthrough-8.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T01:28:52.000Z",
+      "sourceId": "vgc",
+      "source": "VGC",
+      "category": "industry",
+      "lang": "en",
+      "addedAt": "2026-12-07T02:03:49.116Z"
+    },
+    {
+      "id": "bjj41r",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "excerpt": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 110 # Comments: 42",
+      "content": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536\n\nComments URL: https://news.ycombinator.com/item?id=50788570\n\nPoints: 110\n\n# Comments: 42",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-06T22:32:45.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-07T02:03:49.116Z"
+    },
+    {
+      "id": "fhthby",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "excerpt": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 108 # Comments: 87",
+      "content": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\n\nComments URL: https://news.ycombinator.com/item?id=50787397\n\nPoints: 108\n\n# Comments: 87",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-06T20:29:13.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-07T02:03:49.116Z"
+    },
+    {
+      "id": "m0dpl8",
+      "title": "First Ubuntu 27.04 monthly snapshot released for testing",
+      "url": "https://www.omgubuntu.co.uk/2026/11/ubuntu-2704-monthly-snapshot-1-released",
+      "excerpt": "The first monthly development snapshot of Ubuntu 27.04 ‘Tenacious T-Rex‘ is now available for download, testing and prodding about in. There’ll be at least 4 more of these ‘throwaway artefacts’ until the stable version of Ubuntu 27.04 is released on 22 April…",
+      "content": "The first monthly development snapshot of Ubuntu 27.04 ‘Tenacious T-Rex‘ is now available for download, testing and prodding about in. There’ll be at least 4 more of these ‘throwaway artefacts’ until the stable version of Ubuntu 27.04 is released on 22 April 2027. Monthly snapshots are not alpha releases, and not any more stable, reliable or tested than a regular 27.04 daily build. Their purpose is to allow Canonical’s engineers to grease the pipes on a new(er) build process. “Until then, have fun testing – no internet required, just keep jumping”, Canonical’s Utkarsh Gupta said of the release (a reference […]\n\nYou're reading First Ubuntu 27.04 monthly snapshot released for testing , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.",
+      "image": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2022/05/kinetic-kudu-ubuntu-download.jpg?resize=406%2C232&ssl=1",
+      "images": [
+        {
+          "url": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2022/05/kinetic-kudu-ubuntu-download.jpg?resize=406%2C232&ssl=1",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-29T19:51:38.000Z",
+      "sourceId": "omgubuntu",
+      "source": "OMG! Ubuntu",
+      "category": "software",
+      "lang": "en",
+      "addedAt": "2026-12-07T02:03:49.116Z"
+    },
     {
       "id": "gh-1472423003",
       "title": "Qilin1066/MarioKartDD--QilinRecomp: Native PC, Mac, Linux and iPad/iPhone port of Mario Kart: Double Dash!! (GameCube) by static recompilation: any aspect ratio, high frame rates, FSR, texture packs.",
@@ -1256,8 +1570,8 @@
       "id": "rzpqg5",
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "excerpt": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 108 # Comments: 30",
-      "content": "Article URL: https://twitter.com/game00dev/status/2129709935953076495\n\nComments URL: https://news.ycombinator.com/item?id=50788769\n\nPoints: 108\n\n# Comments: 30",
+      "excerpt": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 127 # Comments: 30",
+      "content": "Article URL: https://twitter.com/game00dev/status/2129709935953076495\n\nComments URL: https://news.ycombinator.com/item?id=50788769\n\nPoints: 127\n\n# Comments: 30",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-06T22:53:09.000Z",
@@ -4787,8 +5101,8 @@
       "id": "19lx22r",
       "title": "Making open-source models reliable research assistants for mathematicians",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "excerpt": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 766 # Comments: 287",
-      "content": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en\n\nComments URL: https://news.ycombinator.com/item?id=50784883\n\nPoints: 766\n\n# Comments: 287",
+      "excerpt": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 779 # Comments: 290",
+      "content": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en\n\nComments URL: https://news.ycombinator.com/item?id=50784883\n\nPoints: 779\n\n# Comments: 290",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-06T16:04:41.000Z",
@@ -5947,8 +6261,8 @@
       "id": "1eykmim",
       "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "excerpt": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 713 # Comments: 280",
-      "content": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\n\nComments URL: https://news.ycombinator.com/item?id=50783703\n\nPoints: 713\n\n# Comments: 280",
+      "excerpt": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 733 # Comments: 283",
+      "content": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\n\nComments URL: https://news.ycombinator.com/item?id=50783703\n\nPoints: 733\n\n# Comments: 283",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-06T13:36:11.000Z",
@@ -6601,7 +6915,7 @@
       "url": "https://github.com/Yharnam-Hunters/Paleblood",
       "excerpt": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
       "image": "",
-      "publishedAt": "2026-12-07T01:01:24Z",
+      "publishedAt": "2026-12-07T01:35:54Z",
       "addedAt": "2026-12-06T11:44:42.381Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -6956,6 +7270,32 @@
       "lang": "en"
     },
     {
+      "id": "gh-1434698627",
+      "title": "otavix010/moh-european-assault-pc: Medal of Honor: European Assault (PS2, PAL): port nativo para PC por recompilação estática (PS2Recomp). Gera a partir da sua ISO. Em desenvolvimento.",
+      "url": "https://github.com/otavix010/moh-european-assault-pc",
+      "excerpt": "Medal of Honor: European Assault (PS2, PAL): port nativo para PC por recompilação estática (PS2Recomp). Gera a partir da sua ISO. Em desenvolvimento.",
+      "image": "",
+      "publishedAt": "2026-12-07T00:54:45Z",
+      "addedAt": "2026-12-06T10:50:15.999Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1434698998",
+      "title": "otavix010/spawn-armageddon-pc: Spawn: Armageddon (PS2, PAL SLES-52326): port nativo para PC por recompilação estática (PS2Recomp). Gera a partir da sua ISO. Em desenvolvimento.",
+      "url": "https://github.com/otavix010/spawn-armageddon-pc",
+      "excerpt": "Spawn: Armageddon (PS2, PAL SLES-52326): port nativo para PC por recompilação estática (PS2Recomp). Gera a partir da sua ISO. Em desenvolvimento.",
+      "image": "",
+      "publishedAt": "2026-12-07T00:54:42Z",
+      "addedAt": "2026-12-06T10:50:15.999Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1484023536",
       "title": "eendor/battle-realms-recomp: Static x86-to-C recompilation of Battle Realms: Zen Edition for ARM64 Android (Win32/D3D9-to-GLES3/OpenSL ES runtime)",
       "url": "https://github.com/eendor/battle-realms-recomp",
@@ -6982,19 +7322,6 @@
       "lang": "en"
     },
     {
-      "id": "gh-1434698998",
-      "title": "otavix010/spawn-armageddon-pc: Spawn: Armageddon (PS2, PAL SLES-52326): port nativo para PC por recompilação estática (PS2Recomp). Gera a partir da sua ISO. Em desenvolvimento.",
-      "url": "https://github.com/otavix010/spawn-armageddon-pc",
-      "excerpt": "Spawn: Armageddon (PS2, PAL SLES-52326): port nativo para PC por recompilação estática (PS2Recomp). Gera a partir da sua ISO. Em desenvolvimento.",
-      "image": "",
-      "publishedAt": "2026-12-06T09:18:08Z",
-      "addedAt": "2026-12-06T10:50:15.999Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
       "id": "gh-1435894891",
       "title": "otavix010/shadow-of-the-colossus-pc: Shadow of the Colossus (PS2, PAL SCES-53326): port nativo para PC por recompilação estática (PS2Recomp). Em desenvolvimento (o port ainda vai começar).",
       "url": "https://github.com/otavix010/shadow-of-the-colossus-pc",
@@ -7014,19 +7341,6 @@
       "excerpt": "Onimusha 3: Demon Siege (PS2, PAL): port nativo para PC por recompilação estática (PS2Recomp). Em desenvolvimento (o port ainda vai começar).",
       "image": "",
       "publishedAt": "2026-12-06T09:18:01Z",
-      "addedAt": "2026-12-06T10:50:15.999Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1434698627",
-      "title": "otavix010/moh-european-assault-pc: Medal of Honor: European Assault (PS2, PAL): port nativo para PC por recompilação estática (PS2Recomp). Gera a partir da sua ISO. Em desenvolvimento.",
-      "url": "https://github.com/otavix010/moh-european-assault-pc",
-      "excerpt": "Medal of Honor: European Assault (PS2, PAL): port nativo para PC por recompilação estática (PS2Recomp). Gera a partir da sua ISO. Em desenvolvimento.",
-      "image": "",
-      "publishedAt": "2026-12-06T09:17:58Z",
       "addedAt": "2026-12-06T10:50:15.999Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -9429,7 +9743,7 @@
       "url": "https://github.com/kirklandsig/halo2-decompiled",
       "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-07T01:13:55Z",
+      "publishedAt": "2026-12-07T01:36:41Z",
       "addedAt": "2026-12-06T02:44:20.868Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -10424,8 +10738,8 @@
       "id": "1ggktcx",
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "excerpt": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 563 # Comments: 177",
-      "content": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\n\nComments URL: https://news.ycombinator.com/item?id=50779419\n\nPoints: 563\n\n# Comments: 177",
+      "excerpt": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 567 # Comments: 177",
+      "content": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\n\nComments URL: https://news.ycombinator.com/item?id=50779419\n\nPoints: 567\n\n# Comments: 177",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-06T00:06:28.000Z",
@@ -11894,7 +12208,7 @@
       "url": "https://github.com/Mokomis/open-rune",
       "excerpt": "Open Rune: native 64-bit Vulkan source port and remaster of Rune Classic for macOS, Windows, Linux, Steam Deck, and Android, with Jolt physics, Crest water, and cross-platform multiplayer. Original game data required.",
       "image": "",
-      "publishedAt": "2026-12-06T19:00:46Z",
+      "publishedAt": "2026-12-07T00:35:23Z",
       "addedAt": "2026-12-05T20:53:03.982Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -34048,7 +34362,7 @@
       "url": "https://github.com/EtherAura/xenogears-pc",
       "excerpt": "Native Xenogears port from matching C. Android, FreeBSD, Linux, and Windows releases.",
       "image": "",
-      "publishedAt": "2026-12-07T01:27:30Z",
+      "publishedAt": "2026-12-07T01:45:10Z",
       "addedAt": "2026-12-04T05:52:30.733Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -44671,7 +44985,7 @@
       "url": "https://github.com/Jstar269/Nakagawa-Recomp",
       "excerpt": "Static Recomp for Hot Shots Tennis Get a Grip, LittleBigPlanet, Star Wars Battlefront Elite Squadron and countless other PSP games. Works on Windows with plans for more platforms. ",
       "image": "",
-      "publishedAt": "2026-12-05T03:17:36Z",
+      "publishedAt": "2026-12-07T02:01:16Z",
       "addedAt": "2026-12-03T04:52:40.985Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -55375,11 +55689,11 @@
     },
     {
       "id": "gh-1471124262",
-      "title": "MacosPorters/betterxen: Hybrid-first Apple Silicon compatibility research built around CrossOver (externally installed), with BetterXen integration, diagnostics and benchmarking, and preserved independent native ARM64 and Metal research (paused).",
+      "title": "MacosPorters/betterxen: Experimental tooling for Xbox Series X|S compatibility research on Apple Silicon, using CrossOver, Rosetta 2, and Mullion; includes Windows shims, shader translation, and diagnostics.",
       "url": "https://github.com/MacosPorters/betterxen",
-      "excerpt": "Hybrid-first Apple Silicon compatibility research built around CrossOver (externally installed), with BetterXen integration, diagnostics and benchmarking, and preserved independent native ARM64 and Metal research (paused).",
+      "excerpt": "Experimental tooling for Xbox Series X|S compatibility research on Apple Silicon, using CrossOver, Rosetta 2, and Mullion; includes Windows shims, shader translation, and diagnostics.",
       "image": "",
-      "publishedAt": "2026-12-02T04:34:20Z",
+      "publishedAt": "2026-12-07T02:02:05Z",
       "addedAt": "2026-12-02T04:58:27.096Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -56178,7 +56492,7 @@
       "url": "https://github.com/Thaolia/FZeroGX-nx",
       "excerpt": "Native Nintendo Switch port of F-Zero GX (libnx + deko3d), built from the fzero-gx-decomp sources compiled for AArch64. No emulation and no game data: assets load at run time from your own disc. Includes a launcher, a GX→deko3d renderer, Dolphin-compatible memory cards and porting tools.",
       "image": "",
-      "publishedAt": "2026-12-07T01:14:20Z",
+      "publishedAt": "2026-12-07T01:47:57Z",
       "addedAt": "2026-12-02T04:19:09.268Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -74727,26 +75041,6 @@
       "addedAt": "2026-11-30T16:10:06.568Z"
     },
     {
-      "id": "1g2fk82",
-      "title": "Jamie Foxx To Host ‘NFL Honors’ On Netflix Ahead Of Super Bowl LXI",
-      "url": "https://deadline.com/2026/11/jamie-foxx-nfl-honors-host-netflix-super-bowl-lxi-eve-1237235299/",
-      "excerpt": "Oscar winner Jamie Foxx is set to host the 16th annual NFL Honors, which will stream live globally on Netflix on Saturday, February 13, the night before Super Bowl LXI. The awards show will take place live from the Kia Forum in Inglewood, CA, with tickets…",
-      "content": "Oscar winner Jamie Foxx is set to host the 16th annual NFL Honors, which will stream live globally on Netflix on Saturday, February 13, the night before Super Bowl LXI. The awards show will take place live from the Kia Forum in Inglewood, CA, with tickets available to fans for the first time. Red carpet […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/nfl-honors-netflix.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/nfl-honors-netflix.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-30T15:57:05.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-11-30T16:10:06.568Z"
-    },
-    {
       "id": "ihztjr",
       "title": "Расправь его, если сможешь: нормализация изображений документов",
       "url": "https://habr.com/ru/companies/smartengines/articles/1114162/",
@@ -74851,26 +75145,6 @@
       "addedAt": "2026-11-30T16:10:06.568Z"
     },
     {
-      "id": "7ckkjt",
-      "title": "David Fincher Made Digital Double of Brad Pitt to Add to ‘Cliff Booth’ Scene, Used AI to Adjust Wigs and Eye Lines: ‘I’m Fixing Things You May Never Be Aware Of’",
-      "url": "https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/",
-      "excerpt": "Director David Fincher has opened up more about using AI in his latest Netflix movie, “The Further Mis-Adventures of Cliff Booth” starring Brad Pitt. In an interview with The Telegraph, Fincher said that he used AI to fix actors’ wigs and eye lines and that…",
-      "content": "Director David Fincher has opened up more about using AI in his latest Netflix movie, “The Further Mis-Adventures of Cliff Booth” starring Brad Pitt. In an interview with The Telegraph, Fincher said that he used AI to fix actors’ wigs and eye lines and that “all of his actors underwent full-body scans to create digital […]",
-      "image": "https://variety.com/wp-content/uploads/2026/11/MCDFUMI_ZX009_38d3c4.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/11/MCDFUMI_ZX009_38d3c4.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-30T15:53:04.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-11-30T16:10:06.568Z"
-    },
-    {
       "id": "p5chjp",
       "title": "Volkswagen Is Bringing Back the Manual Golf GTI, but There’s a Catch",
       "url": "https://www.caranddriver.com/news/a74564361/volkswagen-golf-gti-1976-manual-limited-edition/",
@@ -74888,41 +75162,6 @@
       "source": "Car and Driver",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-11-30T16:10:06.568Z"
-    },
-    {
-      "id": "1nmuh55",
-      "title": "Apple Announces Agreements With CNN, BBC, AP And Other News Publishers For Use Of Content In Siri AI",
-      "url": "https://deadline.com/2026/11/apple-cnn-ai-partnership-1237235295/",
-      "excerpt": "Apple announced agreements on Monday with CNN, the BBC, the Associated Press and other news outlets for the use of their content in Siri AI. Other news publishers in the announcement included The Atlantic, Australian Broadcasting Corporation, Axios, The…",
-      "content": "Apple announced agreements on Monday with CNN, the BBC, the Associated Press and other news outlets for the use of their content in Siri AI. Other news publishers in the announcement included The Atlantic, Australian Broadcasting Corporation, Axios, The Chosun Daily, Condé Nast, The Globe and Mail, The Guardian, Hearst, Los Angeles Times, Newsmax, People […]",
-      "image": "https://deadline.com/wp-content/uploads/2021/04/Apple-logo-featured.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2021/04/Apple-logo-featured.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-30T15:48:09.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-11-30T16:10:06.568Z"
-    },
-    {
-      "id": "1d2fnz4",
-      "title": "Три спектакля с участием Юрия Гальцева покажут в Театре эстрады",
-      "url": "https://www.intermedia.ru/news/408436",
-      "excerpt": "Санкт-Петербургский театр эстрады имени Аркадия Райкина представит в Москве три спектакля с участием Юрия Гальцева. Показы пройдут 5 и 6...",
-      "content": "Санкт-Петербургский театр эстрады имени Аркадия Райкина представит в Москве три спектакля с участием Юрия Гальцева. Показы пройдут 5 и 6...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-11-30T15:48:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
       "addedAt": "2026-11-30T16:10:06.568Z"
     },
     {
@@ -75036,21 +75275,6 @@
       "sourceId": "gamingbolt",
       "source": "GamingBolt",
       "category": "announces",
-      "lang": "en",
-      "addedAt": "2026-11-30T16:10:06.568Z"
-    },
-    {
-      "id": "9x8kaa",
-      "title": "‘Outlander’ Star Sam Heughan Confirmed for New ‘Lord of the Rings’ Movie Cast",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/sam-heughan-cast-lord-of-the-rings-gollum-movie-1236764816/",
-      "excerpt": "Heughan joins the star-studded cast of Andy Serkis' 'The Hunt for Gollum.'",
-      "content": "Heughan joins the star-studded cast of Andy Serkis' 'The Hunt for Gollum.'",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-11-30T15:33:41.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-11-30T16:10:06.568Z"
     },
