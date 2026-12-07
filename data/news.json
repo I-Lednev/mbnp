@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T10:29:17.935Z",
-  "tookMs": 9080,
+  "generatedAt": "2026-12-07T11:29:07.034Z",
+  "tookMs": 62567,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 304,
+    "ai": 309,
     "games": 600,
     "announces": 43,
     "mobile": 0,
     "releases": 45,
     "rumors": 8,
     "software": 77,
-    "science": 222,
+    "science": 229,
     "entertainment": 600,
-    "ports": 203,
+    "ports": 209,
     "pc": 135,
-    "consoles": 459,
-    "hardware": 128,
-    "industry": 103,
+    "consoles": 463,
+    "hardware": 129,
+    "industry": 104,
     "updates": 40,
     "aimods": 22,
-    "aisoft": 119,
-    "cars": 425,
-    "war": 486,
-    "total": 4019
+    "aisoft": 120,
+    "cars": 431,
+    "war": 502,
+    "total": 4066
   },
   "sourceCount": 89,
   "sources": [
@@ -673,6 +673,12 @@
   ],
   "errors": [
     {
+      "source": "Playground",
+      "url": "https://www.playground.ru/rss/news.xml",
+      "error": "таймаут",
+      "reused": 10
+    },
+    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -710,12 +716,6 @@
       "error": "HTTP 404"
     },
     {
-      "source": "Ukrinform",
-      "url": "https://www.ukrinform.ua/rss/block-lastnews",
-      "error": "лента пуста",
-      "reused": 10
-    },
-    {
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/ukraine/rss",
       "error": "HTTP 403"
@@ -728,6 +728,1139 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1486670711",
+      "title": "mr-finster/akmw40: Alex Kidd in Miracle World (Sega Master System, 1986) for Mac, Windows, Linux and Steam Deck: recompiled to native code, with redrawn 16-bit art, widescreen, FM music, rewind and Miracle Run. Bring your own ROM.",
+      "url": "https://github.com/mr-finster/akmw40",
+      "excerpt": "Alex Kidd in Miracle World (Sega Master System, 1986) for Mac, Windows, Linux and Steam Deck: recompiled to native code, with redrawn 16-bit art, widescreen, FM music, rewind and Miracle Run. Bring your own ROM.",
+      "image": "",
+      "publishedAt": "2026-12-07T11:17:31Z",
+      "addedAt": "2026-12-07T11:28:08.868Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1437443646",
+      "title": "exoteric33/ps2-native-recomp: Turns a PS2 disc image into a native PC program by static recompilation; builds on ps2-web-recomp (MIT). Work in progress. Bring your own disc.",
+      "url": "https://github.com/exoteric33/ps2-native-recomp",
+      "excerpt": "Turns a PS2 disc image into a native PC program by static recompilation; builds on ps2-web-recomp (MIT). Work in progress. Bring your own disc.",
+      "image": "",
+      "publishedAt": "2026-12-07T11:12:25Z",
+      "addedAt": "2026-12-07T11:28:08.868Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1458365478",
+      "title": "fabegalo/ps3-native: An open-source PlayStation 3 recompilation project bringing original games and the authentic XMB to modern PCs. Experimental and actively developed.",
+      "url": "https://github.com/fabegalo/ps3-native",
+      "excerpt": "An open-source PlayStation 3 recompilation project bringing original games and the authentic XMB to modern PCs. Experimental and actively developed.",
+      "image": "",
+      "publishedAt": "2026-12-07T10:30:32Z",
+      "addedAt": "2026-12-07T11:28:08.868Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1486086691",
+      "title": "muhammadalp519191-arch/infamous-2-port: Infamous 2 Port: Static Recompilation and Vulkan Renderer for Local Game Files",
+      "url": "https://github.com/muhammadalp519191-arch/infamous-2-port",
+      "excerpt": "Infamous 2 Port: Static Recompilation and Vulkan Renderer for Local Game Files",
+      "image": "",
+      "publishedAt": "2026-12-07T10:17:29Z",
+      "addedAt": "2026-12-07T11:28:08.868Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1417252543",
+      "title": "tmcleroy/cps2recomp: CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+      "url": "https://github.com/tmcleroy/cps2recomp",
+      "excerpt": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+      "image": "",
+      "publishedAt": "2026-12-07T08:38:31Z",
+      "addedAt": "2026-12-07T11:28:07.825Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1486029459",
+      "title": "andusro5-sketch/flimbos-quest-recomp: Native PC port of Flimbo's Quest (C64, 1990): cycle-exact C64 core running your own original cassette, SDL2/reSID, widescreen, controller support. No game data included.",
+      "url": "https://github.com/andusro5-sketch/flimbos-quest-recomp",
+      "excerpt": "Native PC port of Flimbo's Quest (C64, 1990): cycle-exact C64 core running your own original cassette, SDL2/reSID, widescreen, controller support. No game data included.",
+      "image": "",
+      "publishedAt": "2026-12-07T11:26:39Z",
+      "addedAt": "2026-12-07T11:28:07.824Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "etkaql",
+      "title": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
+      "url": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
+      "excerpt": "Bethesda appears to have flown a terminally ill fan of The Elder Scrolls series to its studio to play an in-development version of TES 6 Sentinel, making them possibly the first person outside of the company to have done so. This is following a heavily…",
+      "content": "Bethesda appears to have flown a terminally ill fan of The Elder Scrolls series to its studio to play an in-development version of TES 6 Sentinel, making them possibly the first person outside of the company to have done so. This is following a heavily upvoted Reddit post which revealed the fan may not see the game's full release.\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/es-6-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/es-6-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:24:50.000Z",
+      "sourceId": "eurogamer",
+      "source": "Eurogamer",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "1bvwco6",
+      "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
+      "url": "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
+      "excerpt": "It's been a few years since we've had a new Mortal Kombat game from developer NetherRealm, leading fans of the fighting series to speculate about what's next - another reboot? Apparently not. Read more",
+      "content": "It's been a few years since we've had a new Mortal Kombat game from developer NetherRealm, leading fans of the fighting series to speculate about what's next - another reboot? Apparently not.\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/mortal-kombat-1-trailer-crop.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/mortal-kombat-1-trailer-crop.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:23:30.000Z",
+      "sourceId": "eurogamer",
+      "source": "Eurogamer",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "98wjtz",
+      "title": "Rocksteady’s New Batman Arkham Title Is Reportedly Targeting A 2028 Release Window",
+      "url": "https://www.psu.com/news/rocksteadys-new-batman-arkham-title-is-reportedly-targeting-a-2028-release-window/",
+      "excerpt": "Rocksteady ‘s as-yet unannounced new Batman Arkham game is targeting a release in 2028, according to leaker Lego Game News, who previously correctly leaked details regarding Lego Batman: Legacy of the Dark Knight . According to a post on X, development of the…",
+      "content": "Rocksteady ‘s as-yet unannounced new Batman Arkham game is targeting a release in 2028, according to leaker Lego Game News, who previously correctly leaked details regarding Lego Batman: Legacy of the Dark Knight .\n\nAccording to a post on X, development of the new title — which at this point isn’t known if it’ll be a sequel, prequel or a reboot of the existing games — started in early 2025, and will feature gameplay similar to Batman: Arkham Knight. Again, nothing official has been announced yet by Rocksteady, so take this with a pinch of salt until we hear more.\n\nBack in February 2025, it was reported by Bloomberg that Rocksteady Studios was “ looking to return to Batman for a single-player game ,” which came off the back of the major critical and commercial disappointment with Suicide Squad: Kill the Justice League. This ties in with the above claims that the project started development in early 2025.\n\nA few months later, Rocksteady posted a job opening for a Senior Core Engine Programmer to work on the company’s ‘unannounced AAA title,’ which mentions Unreal Engine as well as its target hardware of “high-end PC, PS5, Xbox Series X/S and the next generation of console.”\n\nRocksteady Studios has yet to announce its next project.\n\n[Source – Lego Game News on X via Reddit ]\n\nPlayStation Universe .",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T11:22:43.000Z",
+      "sourceId": "psu",
+      "source": "PlayStation Universe",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "nj94wm",
+      "title": "Fire Emblem: Fortune's Weave gets its second bit of Expansion Pass content - and a free update which lets you play as a classic series character - next week",
+      "url": "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna",
+      "excerpt": "In a new post over on its dedicated website, Nintendo has announced the release date for Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass. The downloadable content, complete with a free version 1.2.0 update, will come to Nintendo Switch 2 on 16th…",
+      "content": "In a new post over on its dedicated website, Nintendo has announced the release date for Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass. The downloadable content, complete with a free version 1.2.0 update, will come to Nintendo Switch 2 on 16th December.\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/FE-FW-Anna.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/FE-FW-Anna.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:22:20.000Z",
+      "sourceId": "eurogamer",
+      "source": "Eurogamer",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "v3sh5w",
+      "title": "Power Rangers: Battle for the Grid is being delisted at short notice, will go offline later this month",
+      "url": "https://www.videogameschronicle.com/news/power-rangers-battle-for-the-grid-is-being-delisted-at-short-notice-will-go-offline-later-this-month/",
+      "excerpt": "The game was supposed to be delisted at the weekend, but is still up for now… Source",
+      "content": "The game was supposed to be delisted at the weekend, but is still up for now…\n\nSource",
+      "image": "https://www.videogameschronicle.com/files/2026/12/power-ranges-battle-for-the-grid.jpg",
+      "images": [
+        {
+          "url": "https://www.videogameschronicle.com/files/2026/12/power-ranges-battle-for-the-grid.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:21:44.000Z",
+      "sourceId": "vgc",
+      "source": "VGC",
+      "category": "industry",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "d8wttb",
+      "title": "ISW після з’їзду «Єдиної Росії»: Кремль продовжує мілітаризацію російської влади",
+      "url": "https://www.radiosvoboda.org/a/news-isw-rf-edyna-rosia-militaryzatsia/33914856.html",
+      "excerpt": "«Під час з’їзду 6 грудня і Путін, і Медведєв акцентували увагу на заходах партії, спрямованих на збільшення кількості ветеранів війни в її лавах, імовірно, з метою подальшого призначення їх на політичні посади в органах федеральної, регіональної і місцевої…",
+      "content": "«Під час з’їзду 6 грудня і Путін, і Медведєв акцентували увагу на заходах партії, спрямованих на збільшення кількості ветеранів війни в її лавах, імовірно, з метою подальшого призначення їх на політичні посади в органах федеральної, регіональної і місцевої влади Росії»",
+      "image": "https://gdb.rferl.org/464B9B5A-8F20-48B5-A3B6-E3F2DDD16940_cx0_cy8_cw0_w800_h450.jpg",
+      "images": [
+        {
+          "url": "https://gdb.rferl.org/464B9B5A-8F20-48B5-A3B6-E3F2DDD16940_cx0_cy8_cw0_w800_h450.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:21:04.000Z",
+      "sourceId": "radiosvoboda",
+      "source": "Radio Svoboda",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "bzd0of",
+      "title": "Americans are increasingly eating alone, even on holidays and at family tables",
+      "url": "https://phys.org/news/2026-12-americans-holidays-family-tables.html",
+      "excerpt": "Americans are increasingly eating their meals alone, and the trend extends well beyond people who live by themselves. New research from sociologists at Baylor University finds that the share of meals Americans eat alone increased from 29% in 2003 to 38% in…",
+      "content": "Americans are increasingly eating their meals alone, and the trend extends well beyond people who live by themselves. New research from sociologists at Baylor University finds that the share of meals Americans eat alone increased from 29% in 2003 to 38% in 2024, with solo dining rising among partnered adults and parents, and even during holidays traditionally associated with gathering around the table.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/eat-alone.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/eat-alone.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:20:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "140c9mo",
+      "title": "У Путіна кажуть, що домовленостей про переговорну зустріч США-Україна-РФ до Нового року – немає",
+      "url": "https://www.pravda.com.ua/news/2026/12/07/8066449/",
+      "excerpt": "У Кремлі заявили, що вважають передчасним стверджувати, що процес переговорів між США, Україною та РФ зупинився, але зазначили, що домовленостей щодо чергового раунду переговорів немає. Джерело: прессекретар лідера РФ Дмитро Пєсков, якого цитують російські…",
+      "content": "У Кремлі заявили, що вважають передчасним стверджувати, що процес переговорів між США, Україною та РФ зупинився, але зазначили, що домовленостей щодо чергового раунду переговорів немає.\n\nДжерело: прессекретар лідера РФ Дмитро Пєсков, якого цитують російські ЗМІ\n\nПряма мова: \"Поки що, мабуть, передчасно говорити, що він (тристоронній переговорний процес) зупинився, але (щодо чергового раунду) до Нового року конкретних домовленостей поки що немає\".\n\nЩо передувало: \"Суспільне\" повідомило, що керівник Офісу президента Кирило Буданов у коментарі журналістам сказав, що цього тижня Україна розраховує провести наступну зустріч у межах переговорів про завершення війни. Дату поки не визначили.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/d/972437/ed9770dbbc1c82927e87a37c21233562.jpeg",
+      "images": [
+        {
+          "url": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/d/972437/ed9770dbbc1c82927e87a37c21233562.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:18:00.000Z",
+      "sourceId": "pravda",
+      "source": "Ukrainska Pravda",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "zmjbcb",
+      "title": "GTA 6 охватила почти половину всей аудитории PS5 и Xbox Series, заявили аналитики",
+      "url": "https://www.igromania.ru/news/170486/gta-6-ohvatila-pochti-polovinu-vsej-auditorii-ps5-i-xbox-series-zayavili-analitiki/",
+      "excerpt": "За прошедшие выходные геймеры купили ещё миллион копий GTA 6, заявили эксперты Alinea Analytics.",
+      "content": "За прошедшие выходные геймеры купили ещё миллион копий GTA 6, заявили эксперты Alinea Analytics.",
+      "image": "https://newcdn.igromania.ru//r/a5c51820dda0c9da9fe43e53beb8a6d7/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/7/79f0d20c-3a36-4d96-ad9e-83ebea2c3a99.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/a5c51820dda0c9da9fe43e53beb8a6d7/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/7/79f0d20c-3a36-4d96-ad9e-83ebea2c3a99.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:17:39.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "1dngl2s",
+      "title": "Кремль отказался объяснить, зачем самолет Минюста США прилетал в Москву",
+      "url": "https://novayagazeta.eu/articles/2026/12/07/kreml-otkazalsia-obiasnit-zachem-samolet-miniusta-ssha-priletal-v-moskvu-news",
+      "excerpt": "Представитель Кремля Дмитрий Песков не стал комментировать прилет в Москву самолета Министерства юстиции США, который 6 декабря провел в российской столице чуть больше часа. Его слова с брифинга приводит ТАСС. «По линии администрации президента мне…",
+      "content": "Представитель Кремля Дмитрий Песков не стал комментировать прилет в Москву самолета Министерства юстиции США, который 6 декабря провел в российской столице чуть больше часа. Его слова с брифинга приводит ТАСС.\n«По линии администрации президента мне комментировать в этой ситуации нечего», — сказал Песков.\nBoeing 757-200 с номером N874TW прилетел в Москву из Риги, а после короткой остановки вернулся в латвийскую столицу. Кто находился на борту и какова была цель рейса, неизвестно. Официальных визитов заранее не анонсировали.\nСогласно истории полетов, самолет отправился из Ричмонда в американском штате Вирджиния 5 декабря и по пути в Москву сделал остановки в британском Лутоне и Риге. На обратном пути борт вновь посетил Ригу, а затем приземлился в Лутоне.\nЭтот самолет ранее использовали для перевозки захваченного президента Венесуэлы Николаса Мадуро и его жены в США, а также для экстрадиции обвиняемых в наркоторговле.\n➡️ Другие заявления Пескова:\n🔵 Переговоры. Конкретных договоренностей о новом раунде трехсторонних переговоров по Украине до Нового года пока нет . При этом Песков считает преждевременным говорить, что переговорный процесс застопорился.\n🔵 Немецкая разведка. Российские службы проверят сообщения СМИ о планах Германии передавать Украине координаты целей на территории РФ. По словам Пескова, если немецкие власти непосредственно участвуют в наведении ударов, «эта тема приобретает особую окраску», однако пока он не стал бы реагировать на публикации.\n🔵 Оценки ЦРУ. Комментируя заявления Джона Рэтклиффа о положении на фронте, Песков заявил , что глава американской разведки может располагать информацией, которая «не совсем соответствует действительности».\n🔵 Прямая линия. Среди поступающих обращений много вопросов о проблемах с энергоснабжением от жителей оккупированных украинских территорий, включая Крым, рассказал Песков. Однако россиян больше волнуют международная обстановка и недружественное окружение страны, чем внутренние вопросы, считает он. «Много личных вопросов и много слов поддержки президента от наших граждан», — сказал Песков.\nНовая газета. Европа — Читайте также",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T11:17:04.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "p66wp7",
+      "title": "Ольга Бузова отказалась от колбасы ради фигуры",
+      "url": "https://www.intermedia.ru/news/408608",
+      "excerpt": "Ольга Бузова начала строго ограничивать себя в питании. Звезда призналась, что уже около двух месяцев назад отказалась от колбасы,...",
+      "content": "Ольга Бузова начала строго ограничивать себя в питании. Звезда призналась, что уже около двух месяцев назад отказалась от колбасы,...",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T11:16:00.000Z",
+      "sourceId": "intermedia",
+      "source": "InterMedia",
+      "category": "entertainment",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "4mp603",
+      "title": "Feature: 40+ PS5 Games to Buy in PS Store's End of Year Discounts Sale (North America/Europe)",
+      "url": "https://www.pushsquare.com/features/40plus-ps5-games-to-buy-in-ps-stores-end-of-year-discounts-sale-north-americaeurope",
+      "excerpt": "PS5 and PS4 games going cheap we recommend. The PS Store's latest sale is End of Year Discounts, and it's live now through to 21st December. As per usual on Sony's digital store, there are literally thousands of PS5 and PS4 games going cheap. Obviously…",
+      "content": "PS5 and PS4 games going cheap we recommend.\n\nThe PS Store's latest sale is End of Year Discounts, and it's live now through to 21st December.\n\nAs per usual on Sony's digital store, there are literally thousands of PS5 and PS4 games going cheap. Obviously, nobody has the time to scroll through all those deals, which is where this guide hopefully comes in handy.\n\nRead the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/b5402647b252c/small.jpg",
+      "images": [
+        {
+          "url": "https://images.pushsquare.com/b5402647b252c/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.pushsquare.com/b5402647b252c/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:15:00.000Z",
+      "sourceId": "pushsquare",
+      "source": "Push Square",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "balp0y",
+      "title": "Reporter Shares What To Expect From Xbox At The Game Awards 2026",
+      "url": "https://www.purexbox.com/news/2026/12/reporter-shares-what-to-expect-from-xbox-at-the-game-awards-2026",
+      "excerpt": "\"There should be some fun stuff\". Welcome to the week of The Game Awards ! Geoff Keighley's massive end-of-year show takes place this Thursday night, and Xbox fans have inevitibly been wondering what kind of first-party surprises might be in store for the…",
+      "content": "\"There should be some fun stuff\".\n\nWelcome to the week of The Game Awards ! Geoff Keighley's massive end-of-year show takes place this Thursday night, and Xbox fans have inevitibly been wondering what kind of first-party surprises might be in store for the event.\n\nWindows Central editor Jez Corden addressed this on an episode of The Xbox Two over the weekend, revealing what he's been told from his sources about Xbox's presence at The Game Awards this year. He believes there won't be anything massive like a Project Helix reveal, but it'll still be an event worth tuning into for Xbox fans.\n\nRead the full article on purexbox.com",
+      "image": "https://images.purexbox.com/7a5058d9f74e3/small.jpg",
+      "images": [
+        {
+          "url": "https://images.purexbox.com/7a5058d9f74e3/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.purexbox.com/7a5058d9f74e3/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:15:00.000Z",
+      "sourceId": "purexbox",
+      "source": "Pure Xbox",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "ghkt7s",
+      "title": "«Заморозка войны сейчас — слабая позиция». Главком ВСУ Михаил Драпатый спустя полгода после назначения впервые дал пресс-конференцию. Краткий пересказ",
+      "url": "https://meduza.io/feature/2026/12/07/zamorozka-voyny-seychas-slabaya-pozitsiya-glavkom-vsu-mihail-drapatyy-spustya-polgoda-posle-naznacheniya-vpervye-dal-press-konferentsiyu",
+      "excerpt": "Это пересказ заявлений, сделанных главкомом Михаилом Драпатым на пресс-конференции 6 декабря, в день ВСУ. Многие высказывания переработаны, сокращены и поменяны местами для придания целостности тексту. Смысл и контекст заявлений Драпатого полностью сохранен…",
+      "content": "Это пересказ заявлений, сделанных главкомом Михаилом Драпатым на пресс-конференции 6 декабря, в день ВСУ.\n\nМногие высказывания переработаны, сокращены и поменяны местами для придания целостности тексту. Смысл и контекст заявлений Драпатого полностью сохранен.\n\nПобеда — это полное прекращение войны и возвращение территорий. Кто-то скажет, что это нереально, но к этому надо стремиться. Заморозка по линии фронта сейчас — мое субъективное мнение — это слабая позиция.\n\nУ нас четыре основных приоритета — остановка продвижения врага, ПВО, дипстрайки и развитие Вооруженных сил. Ситуация на фронте сейчас позитивная, она не является критической — такой, где мы бы должны были сесть с россиянами за стол и о чем-то говорить.\n\nВ этом году россияне оккупировали 1700 квадратных километров, а мы освободили 1200 — больше, чем за все годы войны. Мы уменьшили количество потерь на 25% по сравнению с июлем. Самая тяжелая ситуация — в Константиновке: мы с противником контролируем ее поровну. До нового года существенных изменений там не будет.\n\nРеактивные шахеды — большая проблема, но мы сбиваем уже 80%, половину из этого с помощью F-16. Сбивать баллистику пока нет возможности, но мы бьем по заводам, где их производят, и пусковым установкам. Мы составили список из 123 критических и около 500 других объектов, удары по которым снизят военно-экономический потенциал России.\n\nУ нас точно будет своя баллистика, фактически она уже есть, россияне боятся, что в 2027-м мы ее масштабируем. Ограничения скорости Starlink все еще есть. Но это приводит лишь к увеличению затрат — приходится использовать в два-три раза больше дронов на один объект.\n\nУ россиян нет успехов на фронте, поэтому они будут увеличивать количество ударов по тылу. Они рассматривают период до апреля как окно возможностей, чтобы подорвать нашу волю к сопротивлению в тылу, блокировать оказание нам помощи, оказать гибридное влияние на союзников. Вероятность нападения России на Европу сейчас низка. Несмотря на угрозы в информационном пространстве, реальных признаков такой подготовки нет.\n\n«Что случилось» о Михаиле Драпатом\n\n«Медуза»",
+      "image": "https://meduza.io/image/attachments/images/013/064/084/small/tgjvOk33u-4zal9hRmTSCw",
+      "images": [
+        {
+          "url": "https://meduza.io/image/attachments/images/013/064/084/small/tgjvOk33u-4zal9hRmTSCw",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:12:36.000Z",
+      "sourceId": "meduza",
+      "source": "Meduza",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "dexhfg",
+      "title": "Сирський заявив, що прорахунки на фронті не були підставою для його звільнення",
+      "url": "https://www.ukrinform.ua/rubric-ato/4192545-sirskij-zaaviv-so-prorahunki-na-fronti-ne-buli-pidstavou-dla-jogo-zvilnenna.html",
+      "excerpt": "Колишній головнокомандувач Збройних сил України Олександр Сирський заявив, що причиною його звільнення з посади не були прорахунки на фронті; за його словами, на момент передачі повноважень українські війська мали створені резерви, а корпусну реформу було…",
+      "content": "Колишній головнокомандувач Збройних сил України Олександр Сирський заявив, що причиною його звільнення з посади не були прорахунки на фронті; за його словами, на момент передачі повноважень українські війська мали створені резерви, а корпусну реформу було завершено.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796639546-328.png",
+      "images": [
+        {
+          "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796639546-328.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:12:00.000Z",
+      "sourceId": "ukrinform",
+      "source": "Ukrinform",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "1rqog8d",
+      "title": "Главком ВСУ заявил, что не видит смысла в переговорах с Россией",
+      "url": "https://novayagazeta.eu/articles/2026/12/07/glavkom-vsu-zaiavil-chto-ne-vidit-smysla-v-peregovorakh-s-rossiei-news",
+      "excerpt": "Киеву нет смысла вести переговоры с Москвой о прекращении войны, поскольку украинской армии удалось остановить наступление России. Об этом заявил главнокомандующий ВСУ Михаил Драпатый на первом после своего назначения брифинге, пишет The New York Times…",
+      "content": "Киеву нет смысла вести переговоры с Москвой о прекращении войны, поскольку украинской армии удалось остановить наступление России. Об этом заявил главнокомандующий ВСУ Михаил Драпатый на первом после своего назначения брифинге, пишет The New York Times.\nУспехи ВСУ. По его словам, за пять месяцев его нахождения на посту главкома ВСУ Украине удалось стабилизировать линию фронта в Донбассе. Также Драпатый заявил, что Украина вернула почти столько же территории, сколько Россия захватила с начала года.\n«Ситуация на линии фронта сегодня позитивная, не критическая. У нас абсолютно нет причин садиться с россиянами и о чем-то говорить. В этом вообще нет смысла», — сказал главком ВСУ.\nНедостатки ВСУ. При этом Драпатый признал, что украинская армия до сих пор испытывает серьезные проблемы с нехваткой личного состава и комплектованием подразделений. Он заявил, что работает над решением этих проблем.\nКроме того, серьезной проблемой для Украины остаются российские удары баллистическими ракетами по городам и энергоинфраструктуре. Он призвал союзников ускорить поставки ракет-перехватчиков.\nОперации против России. По словам главкома ВСУ, украинские удары по объектам в аннексированном Крыму, в частности удары по Керченскому мосту, осложнили деятельность российских войск на полуострове. Он подчеркнул, что «процесс только начался, он еще не завершен».\nОтвечая на критику ударов ВСУ по российским кораблям в Средиземном и Балтийском морях Драпатый заявил, что Украина находится в позиции обороняющейся стороны, а не нападающей. При этом он подчеркнул, что эти вопросы будут решаться как на уровне военного командования, так и по дипломатическим каналам.\nУтверждения Путина. На прошлой неделе Владимир Путин также заявил , что ситуация в Запорожской области для российской армии «развивается позитивно», а Луганская область полностью находится под контролем ВС РФ.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T11:09:44.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "w5g6xp",
+      "title": "Германия будет передавать Украине координаты военных целей в России — WDR",
+      "url": "https://novayagazeta.eu/articles/2026/12/07/germaniia-budet-peredavat-ukraine-koordinaty-voennykh-tselei-v-rossii-wdr-news",
+      "excerpt": "Федеральная разведслужба Германии (BND) с 1 января будет передавать Украине координаты потенциальных военных целей на территории России. Об этом сообщает телерадиокомпания WDR. Подробности. По данным телеканала, в BND уже сформирована новая структура, которая…",
+      "content": "Федеральная разведслужба Германии (BND) с 1 января будет передавать Украине координаты потенциальных военных целей на территории России. Об этом сообщает телерадиокомпания WDR.\nПодробности. По данным телеканала, в BND уже сформирована новая структура, которая будет выявлять возможные военные цели в России и передавать эти данные Киеву.\nКроме того, в BND собираются создать подразделение, сотрудники которого будут работать на территории Украины и взаимодействовать с украинскими военными в подразделениях беспилотных систем и киберопераций.\nВ немецкой разведке отказались комментировать информацию WDR.\nКонтекст. В ноябре бундестаг одобрил закон, который расширяет полномочия BND. Теперь его должен одобрить бундесрат, представляющий федеральные земли Германии. Закон должен вступить в силу 1 января 2027 года.\nЗакон позволит немецкой разведке самой проводить операции, в том числе силовые.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T11:08:12.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "1l5fs00",
+      "title": "В России завели минимум 21 уголовное дело против вербовщиков, принуждавших к подписанию контрактов с Минобороны",
+      "url": "https://novayagazeta.eu/articles/2026/12/07/v-rossii-zaveli-minimum-21-ugolovnoe-delo-protiv-verbovshchikov-prinuzhdavshikh-k-podpisaniiu-kontraktov-s-minoborony-news",
+      "excerpt": "В России возбудили минимум 21 уголовное дело против людей, принуждавших граждан подписать контракты с Минобороны. Об этом говорится в совместном обзоре правозащитников из «Школы призывника», «Призыва к совести», «Первой линии» и «Движения сознательных…",
+      "content": "В России возбудили минимум 21 уголовное дело против людей, принуждавших граждан подписать контракты с Минобороны. Об этом говорится в совместном обзоре правозащитников из «Школы призывника», «Призыва к совести», «Первой линии» и «Движения сознательных отказчиков».\nКакие дела заводили на вербовщиков. Как отмечают правозащитники, дела заводят в первую очередь из-за хищения выплат контрактников. Так, в Ивановской области возбудили дело против начальника отдела полиции о хищениях и мошенничестве.\nВ Калининградской области судят полицейских, которые завербовали двух мужчин и за деньги пообещали оставить их в тылу. В Башкортостане на скамье подсудимых оказался гражданский вербовщик, который похищал людей, принуждал их к подписанию контрактов и забирал выплаты себе.\nПри этом в воронежских Богучарах судят командира части за то, что он отправил на войну срочника Александра Королькова с психиатрическим диагнозом. Впоследствии он погиб на фронте. О его истории писало издание «Ветер».\n«Даже в нынешних условиях вербовщики не всегда остаются безнаказанными, поэтому о похищении, мошенничестве и давлении важно заявлять», — подчеркивают правозащитники.\nКого и где принуждали к отправке на войну в ноябре. Всего за прошлый месяц четыре правозащитные организации получили 131 обращение об обмане, давлении или принуждении к контракту. В 46 случаях давление оказывалось на срочников, еще 20 человек задержали на улице или дома и увезли насильно.\n12 граждан, которых пытались завербовать, смогли отбиться от принуждений или быстро отозвать контракт. Так, на распределительном центре в Казани призывнику предложили служить и работать в Белгороде за 180 тысяч рублей. После отказа у него забрали паспорт и стали требовать подписать контракт угрожая насилием. Человеку удалось успешно выбраться, писало ДСО.\nНовая газета. Европа — Читайте также",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T11:05:45.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "oc83ma",
+      "title": "Майлз Моралес встречает двойника в трейлере «Человек-паук: За пределами Вселенной»",
+      "url": "https://www.intermedia.ru/news/408607",
+      "excerpt": "Первый трейлер анимационного фильма «Человек-паук: За пределами Вселенной» (Spider-Man: Beyond the Spider-Verse) представила 7 декабря 2026 года...",
+      "content": "Первый трейлер анимационного фильма «Человек-паук: За пределами Вселенной» (Spider-Man: Beyond the Spider-Verse) представила 7 декабря 2026 года...",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T11:05:00.000Z",
+      "sourceId": "intermedia",
+      "source": "InterMedia",
+      "category": "entertainment",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "c11kgb",
+      "title": "Автомобили Sollers получат более качественную окраску",
+      "url": "https://www.zr.ru/content/news/989578-avtomobili-sollers-poluchat-bol/",
+      "excerpt": "Группа «Соллерс» построит в Ульяновске новый окрасочный комплекс",
+      "content": "Группа «Соллерс» построит в Ульяновске новый окрасочный комплекс",
+      "image": "https://www.zr.ru/_ah/img/4ZAIM7GdqDBNqMuwKXGrmg",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/4ZAIM7GdqDBNqMuwKXGrmg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:05:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "sc1ns5",
+      "title": "Немецкая компания Hades Resources планирует добывать уран в Украине",
+      "url": "https://www.dw.com/ru/%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F-hades-resources-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D1%83%D0%B5%D1%82-%D0%B4%D0%BE%D0%B1%D1%8B%D0%B2%D0%B0%D1%82%D1%8C-%D1%83%D1%80%D0%B0%D0%BD-%D0%B2-%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B5/a-80157443?maca=rus-rss-ru-all-1126-rdf",
+      "excerpt": "Немецкая фирма Hades Resources и украинский ВостГОК договорились о планах совместной добычи урана по технологии подземного выщелачивания. Проект может стать первым участием компании из ФРГ в добыче урана в Украине.",
+      "content": "Немецкая фирма Hades Resources и украинский ВостГОК договорились о планах совместной добычи урана по технологии подземного выщелачивания. Проект может стать первым участием компании из ФРГ в добыче урана в Украине.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T11:04:00.000Z",
+      "sourceId": "dw-ru",
+      "source": "DW Russian",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "14bf81h",
+      "title": "Latest Season Of ‘Totally Spies!’ Launches On YouTube In The U.S.",
+      "url": "https://deadline.com/2026/12/totally-spies-season-8-youtube-us-launch-1237242416/",
+      "excerpt": "The latest season of Totally Spies! has launched exclusively on YouTube in the U.S. The show follows the adventures of globe-trotting secret agents Sam, Clover and Alex and is produced by Banijay’s Zodiak Kids & Family France. Totally Spies! ran for six…",
+      "content": "The latest season of Totally Spies! has launched exclusively on YouTube in the U.S. The show follows the adventures of globe-trotting secret agents Sam, Clover and Alex and is produced by Banijay’s Zodiak Kids & Family France. Totally Spies! ran for six seasons before being rebooted after more than a decade with Seasons 7 and […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/TSC_S8_Selfie_KA_Landscape_FASHION_CMYK-crop.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/TSC_S8_Selfie_KA_Landscape_FASHION_CMYK-crop.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:02:38.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "smjriq",
+      "title": "Полицейскому из Петербурга дали условный срок по обвинению в передаче персональных данных по просьбе гражданина Украины",
+      "url": "https://novayagazeta.eu/articles/2026/12/07/politseiskomu-iz-peterburga-dali-uslovnyi-srok-po-obvineniiu-v-peredache-personalnykh-dannykh-po-prosbe-grazhdanina-ukrainy-news",
+      "excerpt": "Выборгский райсуд Петербурга приговорил к трем годам лишения свободы условно бывшего сотрудника отдела полиции №36 Чингиза Ахмедова. Его признали виновным по статьям о злоупотреблении должностными полномочиями и неприкосновенности частной жизни. Ахмедов…",
+      "content": "Выборгский райсуд Петербурга приговорил к трем годам лишения свободы условно бывшего сотрудника отдела полиции №36 Чингиза Ахмедова. Его признали виновным по статьям о злоупотреблении должностными полномочиями и неприкосновенности частной жизни.\nАхмедов работал дежурным в дежурной части отдела полиции №36 по Выборгскому району Петербурга. По версии следствия, в марте 2023 года он запросил из ведомственной электронной картотеки персональные данные некоего гражданина М. по просьбе гражданина Украины П., внесенного в список «экстремистов и террористов» Росфинмониторинга.\nСделал он это при помощи учетной записи коллеги, которая не знала о его умысле. Ахмедов сфотографировал данные на экране компьютера и якобы отправил их через мессенджер гражданину Украины. Позднее его задержали.\nАхмедов полностью признал свою вину и раскаялся. Помимо основного наказания, ему назначили четыре года испытательного срока и запрет на работу в правоохранительных органах на 4,5 года.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T11:02:19.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "c6ln20",
+      "title": "Лимиты Claude Code сгорают не на код. 186 прогонов: минус 37% расхода при том же качестве",
+      "url": "https://habr.com/ru/articles/1116544/",
+      "excerpt": "Один и тот же баг. Те же инструкции, та же модель, тот же стартовый код. Первый прогон агента стоил $0,91 и занял две минуты. Второй стоил $2,36 и занял девятнадцать. Исправление в обоих случаях вышло одинаковым, около 120 строк. Разница была в другом. Во…",
+      "content": "Один и тот же баг. Те же инструкции, та же модель, тот же стартовый код. Первый прогон агента стоил $0,91 и занял две минуты. Второй стоил $2,36 и занял девятнадцать.\n\nИсправление в обоих случаях вышло одинаковым, около 120 строк. Разница была в другом. Во втором прогоне агент сделал правку уже на девятом шаге, а потом ещё почти шестьдесят шагов доказывал, что упавший тест в соседнем модуле сломал не он. Шестнадцать раз запускал сборку, пробовал спрятать свои изменения через git stash , чтобы прогнать тесты на чистом коде, гонял тесты по одному пакету. Тест действительно был сломан до него.\n\nЗа неделю я посмотрел 186 таких прогонов и почти в каждом видел одно и то же. Деньги и лимиты подписки уходят не туда, куда принято смотреть: лимиты считаются в тех же токенах, что и счёт за API. Ниже цифры, графики и в конце готовый промпт: отдайте его своему агенту, и он сам настроит ваш репозиторий по итогам этого эксперимента.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/3a/13/52/3a1352f1ca728b89a3d1ed34b9718d40.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/3a/13/52/3a1352f1ca728b89a3d1ed34b9718d40.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:01:04.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "6am5ke",
+      "title": "ФСБ сообщила о задержании иностранца, подозреваемого в подготовке подрыва газораспределительной станции в Иванове",
+      "url": "https://novayagazeta.eu/articles/2026/12/07/fsb-soobshchila-o-zaderzhanii-inostrantsa-podozrevaemogo-v-podgotovke-podryva-gazoraspredelitelnoi-stantsii-v-ivanove-news",
+      "excerpt": "Сотрудники ФСБ задержали в Ивановской области 45-летнего иностранного гражданина по подозрению в подготовке подрыва газораспределительной станции по заданию украинских спецслужб. Об этом сообщили в пресс-службе ведомства. Подробности. В ФСБ рассказали, что…",
+      "content": "Сотрудники ФСБ задержали в Ивановской области 45-летнего иностранного гражданина по подозрению в подготовке подрыва газораспределительной станции по заданию украинских спецслужб. Об этом сообщили в пресс-службе ведомства.\nПодробности. В ФСБ рассказали, что получили данные об «устремлениях противника к критической инфраструктуре региона». После этого они выявили иностранца, который якобы неоднократно появлялся в районе газораспределительной станции в Иванове. По версии спецслужбы, он проводил разведку.\nПозднее ФСБ «в ходе контроля» за иностранцем обнаружила, что он забирает из тайника два взрывных устройства. Силовики задержали его якобы при попытке установить взрывные устройства на объекте энергетики.\nTelegram\nСам иностранец заявил силовикам, что действовал по заданию украинских спецслужб. По его словам, он приехал в Иваново, забрал самодельное взрывное устройство и собирался установить его на газораспределительную трубу.\nЛичность и гражданство задержанного не раскрывается. Против него возбудили уголовное дело о покушении на диверсию, также ему могут вменить статьи о шпионаже, незаконном обороте и изготовлении взрывных устройств. Мужчину отправили в СИЗО.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T11:00:32.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "hw9k58",
+      "title": "В сети обратили внимание, что стоимость RTX 5090 на 32 ГБ в российской рознице превысила миллион рублей",
+      "url": "https://dtf.ru/hard/5458540-stoimost-rtx-5090-na-32-gb-v-rossii-prevysila-million-rubley",
+      "excerpt": "Ещё полтора года назад подобные предложения считались аномалией из-за старта продаж.",
+      "content": "Ещё полтора года назад подобные предложения считались аномалией из-за старта продаж.",
+      "image": "https://leonardo.osnova.io/bb956c32-9d7e-5a4f-b8d6-aff45ff67c20/",
+      "images": [
+        {
+          "url": "https://leonardo.osnova.io/bb956c32-9d7e-5a4f-b8d6-aff45ff67c20/",
+          "alt": ""
+        },
+        {
+          "url": "https://leonardo.osnova.io/4bdebad6-980a-5676-869c-2aa5a1f35232/",
+          "alt": ""
+        },
+        {
+          "url": "https://leonardo.osnova.io/852bc974-02a8-5268-8a40-63e1ac30464c/",
+          "alt": ""
+        },
+        {
+          "url": "https://leonardo.osnova.io/618b925e-b4c7-5d61-b7dd-0603f9883f08/",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:00:29.000Z",
+      "sourceId": "dtf",
+      "source": "DTF",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "zvemb3",
+      "title": "Влияние ИИ на когнитивные способности инженеров",
+      "url": "https://habr.com/ru/companies/reksoft/articles/1116850/",
+      "excerpt": "IT-специалисты все чаще доверяют искусственному интеллекту написание кода, поиск ошибок, анализ требований и выбор решений. Работа ускоряется, но возникает важный вопрос: как постоянное делегирование таких задач влияет в долгосрочной перспективе на…",
+      "content": "IT-специалисты все чаще доверяют искусственному интеллекту написание кода, поиск ошибок, анализ требований и выбор решений. Работа ускоряется, но возникает важный вопрос: как постоянное делегирование таких задач влияет в долгосрочной перспективе на когнитивные способности человека?\n\nЭто вторая статья об изменениях в работе инженеров с приходом ИИ. В первой части мы с моей коллегой QA_Shark_Ann рассматривали когнитивную нагрузку. Теперь разберем, как ИИ влияет на память, внимание, обучаемость, критическое мышление и умение решать проблемы, а также попытаемся выяснить, помогает ли он их развивать или, наоборот, ослабляет. В конце мы расскажем, какие практики помогают сохранить эти способности и не довести себя до истощения.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/76/1b/cf/761bcfd094fd0e6111b4082fc56484e3.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/76/1b/cf/761bcfd094fd0e6111b4082fc56484e3.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:00:04.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "14agvjm",
+      "title": "Trapped-ion detector mimics the time-like Unruh effect",
+      "url": "https://phys.org/news/2026-12-ion-detector-mimics-unruh-effect.html",
+      "excerpt": "First described by Canadian physicist William Unruh in 1976, the Unruh effect is a fascinating prediction that comes from applying the theory of relativity to quantum mechanics. In its standard form, it predicts that a detector accelerating through empty…",
+      "content": "First described by Canadian physicist William Unruh in 1976, the Unruh effect is a fascinating prediction that comes from applying the theory of relativity to quantum mechanics. In its standard form, it predicts that a detector accelerating through empty space should sense its surroundings as a warm bath of particles.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/trapped-ion-detector-m.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/trapped-ion-detector-m.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:00:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "12i8qd0",
+      "title": "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes",
+      "url": "https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/",
+      "excerpt": "In this podcast episode, Ariadne Conill and Kavitha Daula from Edera detail how object capability-based bounded authority (OCAP) simplifies isolation by attaching authority directly to transferable capability objects rather than granting broad ambient…",
+      "content": "In this podcast episode, Ariadne Conill and Kavitha Daula from Edera detail how object capability-based bounded authority (OCAP) simplifies isolation by attaching authority directly to transferable capability objects rather than granting broad ambient permissions. For AI agentic workloads, this mechanism prevents credential leaking (such as OAuth 2 tokens) caused by prompt injection.\n\nBy Ariadne Conill, Kavitha Daula",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T11:00:00.000Z",
+      "sourceId": "infoq-ai",
+      "source": "InfoQ AI/ML",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "s2skqn",
+      "title": "Ferrari SF90 Gets An F40-Inspired Tribute Without The Prancing Horse",
+      "url": "https://www.motor1.com/news/817952/venuum-v4x-ferrari-sf90-reinterpretation/",
+      "excerpt": "Dubai-based Venuum reshapes the Ferrari SF90 into its V4X prototype, keeping the hybrid powertrain while targeting unverified 1,100-horsepower performance.",
+      "content": "Dubai-based Venuum reshapes the Ferrari SF90 into its V4X prototype, keeping the hybrid powertrain while targeting unverified 1,100-horsepower performance.",
+      "image": "https://cdn.motor1.com/images/mgl/8A0BnP/s3/venuum-concepts-v4x.jpg",
+      "images": [
+        {
+          "url": "https://cdn.motor1.com/images/mgl/8A0BnP/s3/venuum-concepts-v4x.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:00:00.000Z",
+      "sourceId": "motor1",
+      "source": "Motor1",
+      "category": "cars",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "19db5r",
+      "title": "Хайп-трейлер церемонии The Game Awards 2026",
+      "url": "https://stopgame.ru/newsdata/73775/hayp_trailer_ceremonii_the_game_awards_2026",
+      "excerpt": "Организатор и ведущий Джефф Кили (Geoff Keighley) подготовил хайп-трейлер предстоящей церемонии The Game Awards. На фоне звучит трек Badlands группы Mumford &amp; Sons с участием певицы Грэйси Абрамс (Gracie Abrams). Как поделился сам шоумен, в этом году при…",
+      "content": "Организатор и ведущий Джефф Кили (Geoff Keighley) подготовил хайп-трейлер предстоящей церемонии The Game Awards. На фоне звучит трек Badlands группы Mumford &amp; Sons с участием певицы Грэйси Абрамс (Gracie Abrams). Как поделился сам шоумен, в этом году при монтаже его особенно тянуло к… […]",
+      "image": "https://images.stopgame.ru/news/2026/12/07/E6UbJdO.jpg",
+      "images": [
+        {
+          "url": "https://images.stopgame.ru/news/2026/12/07/E6UbJdO.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:58:12.000Z",
+      "sourceId": "stopgame",
+      "source": "StopGame",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "9j3qkd",
+      "title": "Президент Польщі скликає термінову нараду через злив у ЗМІ листа начальника Генштабу до НАТО",
+      "url": "https://www.pravda.com.ua/news/2026/12/07/8066439/",
+      "excerpt": "Президент Польщі Кароль Навроцький у понеділок, 7 грудня, зустрінеться з міністром оборони Владиславом Косіняком-Камишем та начальником Генерального штабу Збройних сил генералом Веславом Кукулою через витік у медіа листа польського генерала до союзників по…",
+      "content": "Президент Польщі Кароль Навроцький у понеділок, 7 грудня, зустрінеться з міністром оборони Владиславом Косіняком-Камишем та начальником Генерального штабу Збройних сил генералом Веславом Кукулою через витік у медіа листа польського генерала до союзників по НАТО.\n\nДжерело: Polsat News , передає \" Європейська правда \"\n\nДеталі: Зустріч запланована на 14:00 за місцевим часом. Окрім президента, глави Міноборони та очільника Генштабу, у ній також візьме участь голова Бюро національної безпеки Бартош Гродецький.\n\nЗа словами Гродецького, витік документа свідчить про те, що \"у нас є проблеми із збереженням цілісності та конфіденційності інформації\".\n\n\"Сам факт, що такий лист потрапив у відкритий доступ, викликає занепокоєння. Це внутрішня, конфіденційна кореспонденція, і в такій ситуації я б вдруге наклав гриф високої секретності, якби надсилав щось подібне\", – зазначив він.\n\nГолова Бюро національної безпеки додав, що не знав про відправку цього листа союзникам по НАТО. Водночас він наголосив, що й не мусив про це знати, адже \"генерал Кукула є начальником штабу, займає автономну та самостійну посаду\".\n\nЩо передувало:\n\n•\nВранці 20 листопада 2026 року під час масованої російської атаки на Україну повітряний простір Польщі порушили три російські крилаті ракети. Їхні уламки виявили у трьох населених пунктах Люблінського та Підкарпатського воєводств.\n\n•\n23 листопада у штаб-квартирі НАТО відбулося позачергове засідання Північноатлантичної ради, на якому обговорили інцидент. Варшава закликала союзників посилити протиповітряну оборону Польщі та східного флангу НАТО.\n\n•\n3 грудня ЗМІ повідомляли, що Кукула звернувся до НАТО із попередженням про значні прогалини у системі протиповітряної оборони Альянсу для протидії російським атакам.\n\n•\nЗгодом у Польщі підтвердили повідомлення про звернення начальника Генерального штабу Збройних сил до НАТО з проханням про посилення східного флангу .",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/7/972416/a7e938921a60447c261615e5664f7063.jpeg",
+      "images": [
+        {
+          "url": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/7/972416/a7e938921a60447c261615e5664f7063.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:58:00.000Z",
+      "sourceId": "pravda",
+      "source": "Ukrainska Pravda",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "55n8ne",
+      "title": "Tatneft Becomes Latest Gas Station Chain in Russia to Reimpose Fuel Rationing",
+      "url": "https://www.themoscowtimes.com/2026/12/07/tatneft-becomes-latest-gas-station-chain-in-russia-to-reimpose-fuel-rationing-a812464",
+      "excerpt": "The company is now capping gasoline purchases at 50 liters per customer, while filling jerricans was banned entirely.",
+      "content": "The company is now capping gasoline purchases at 50 liters per customer, while filling jerricans was banned entirely.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T10:56:34.000Z",
+      "sourceId": "moscowtimes",
+      "source": "The Moscow Times",
+      "category": "war",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "yevf10",
+      "title": "Бухарест відкинув вимоги Москви щодо виведення військ НАТО зі Східної Європи",
+      "url": "https://www.ukrinform.ua/rubric-world/4192558-buharest-vidkinuv-vimogi-moskvi-sodo-vivedenna-vijsk-nato-zi-shidnoi-evropi.html",
+      "excerpt": "Румунія рішуче відкинула повторну вимогу Росії про те, щоб Сполучені Штати та їхні союзники по НАТО вивели свої військові сили з країн Центральної та Східної Європи, застерігши від будь-яких спроб відновити сфери впливу в Європі.",
+      "content": "Румунія рішуче відкинула повторну вимогу Росії про те, щоб Сполучені Штати та їхні союзники по НАТО вивели свої військові сили з країн Центральної та Східної Європи, застерігши від будь-яких спроб відновити сфери впливу в Європі.",
+      "image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796640784-744.jpeg",
+      "images": [
+        {
+          "url": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796640784-744.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:55:50.000Z",
+      "sourceId": "ukrinform",
+      "source": "Ukrinform",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "1jjasuw",
+      "title": "Глава OpenAI посоветовал попросить ChatGPT найти способ сэкономить деньги на подписки — ИИ порекомендовал Claude",
+      "url": "https://habr.com/ru/articles/1116878/",
+      "excerpt": "Гендиректор OpenAI Сэм Альтман посоветовал пользователям попросить ChatGPT найти способ сэкономить деньги на подписки. Вот только в этом случае что‑то пошло не так — ИИ порекомендовал пользователям перейти на Claude. Читать далее",
+      "content": "Гендиректор OpenAI Сэм Альтман посоветовал пользователям попросить ChatGPT найти способ сэкономить деньги на подписки. Вот только в этом случае что‑то пошло не так — ИИ порекомендовал пользователям перейти на Claude.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/fe/bd/41/febd411f77e3f33fbdc2febb5a1f258e.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/fe/bd/41/febd411f77e3f33fbdc2febb5a1f258e.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:53:07.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "bq6lo8",
+      "title": "‘Saturday Night Live UK’ Represents “New Era” For Political Satire, Says Prime Minister Andy Burnham",
+      "url": "https://deadline.com/2026/12/andy-burnham-on-snl-uk-gogglebox-cold-open-new-era-1237242415/",
+      "excerpt": "“Quite funny” was UK Prime Minister Andy Burnham’s verdict on Saturday Night Live UK’s parody of his Celebrity Gogglebox appearance. Speaking to the Radio Times, Burnham said Sky’s hit UK version of the American cultural touchstone represents a “new era” for…",
+      "content": "“Quite funny” was UK Prime Minister Andy Burnham’s verdict on Saturday Night Live UK’s parody of his Celebrity Gogglebox appearance. Speaking to the Radio Times, Burnham said Sky’s hit UK version of the American cultural touchstone represents a “new era” for political satire. Responding to a question on whether he is happy to have “dodged […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/10/Screenshot-2026-10-24-at-4.33.30-PM.png",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/10/Screenshot-2026-10-24-at-4.33.30-PM.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:53:02.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "mdkppr",
+      "title": "The Hollywood Reporter Lands 22 First-Place Wins at National Arts & Entertainment Journalism Awards, More Than Any Other Outlet",
+      "url": "https://www.hollywoodreporter.com/news/general-news/hollywood-reporter-wins-naej-awards-2026-1236770430/",
+      "excerpt": "Steve Zeitchik won print journalist of the year, while THR also won best website and best entertainment blog for THR Esq.",
+      "content": "Steve Zeitchik won print journalist of the year, while THR also won best website and best entertainment blog for THR Esq.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T10:47:58.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "173wfbw",
+      "title": "Сирський заявив, що наприкінці 2023 року фронт був на межі обвалу",
+      "url": "https://www.ukrinform.ua/rubric-ato/4192539-sirskij-zaaviv-so-naprikinci-2023-roku-front-buv-na-mezi-obvalu.html",
+      "excerpt": "Колишній головнокомандувач Збройних сил України Олександр Сирський заявив, що наприкінці 2023-го – на початку 2024 року ситуація на фронті була критичною: після контрнаступу українські війська фактично залишилися без резервів, а рівень мобілізації був дуже…",
+      "content": "Колишній головнокомандувач Збройних сил України Олександр Сирський заявив, що наприкінці 2023-го – на початку 2024 року ситуація на фронті була критичною: після контрнаступу українські війська фактично залишилися без резервів, а рівень мобілізації був дуже низьким.",
+      "image": "https://static.ukrinform.com/photos/2025_08/thumb_files/630_360_1754416307-899.jpg",
+      "images": [
+        {
+          "url": "https://static.ukrinform.com/photos/2025_08/thumb_files/630_360_1754416307-899.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:43:00.000Z",
+      "sourceId": "ukrinform",
+      "source": "Ukrinform",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "ajfsma",
+      "title": "Ветеран Halo готов помочь Methodical Games в создании новой игры",
+      "url": "https://www.igromania.ru/news/170485/veteran-halo-gotov-pomoch-methodical-games-v-sozdanii-novoj-igryi/",
+      "excerpt": "Один из создателей Halo Маркус Лето заявил, что готов помочь в создании новой игры серии.",
+      "content": "Один из создателей Halo Маркус Лето заявил, что готов помочь в создании новой игры серии.",
+      "image": "https://newcdn.igromania.ru//r/c6f712d74664baaaeb84b0ac201cbb82/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/7/69e16ca2-6be9-466c-8cd8-ee7ea71b7fac.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/c6f712d74664baaaeb84b0ac201cbb82/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/7/69e16ca2-6be9-466c-8cd8-ee7ea71b7fac.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:41:00.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "1qba1yh",
+      "title": "Power Rangers: Battle For The Grid Online Services Ending Dec. 31",
+      "url": "https://www.psu.com/news/power-rangers-battle-for-the-grid-online-services-ending-dec-31/",
+      "excerpt": "nWay has announced that Power Rangers: Battle for the Grid is ending online services on December 31, 2026, with the game and its DLC already delisted from the storefronts including the PlayStation Store and Microsoft Store Those of you who already own the…",
+      "content": "nWay has announced that Power Rangers: Battle for the Grid is ending online services on December 31, 2026, with the game and its DLC already delisted from the storefronts including the PlayStation Store and Microsoft Store\n\nThose of you who already own the game will be able to keep playing the offline modes, such as Arcade, Story, Training, and local versus modes after online shuts down. Furthermore, any DLC fighters you have purchased will remain accessible offline, and Power Rangers: Battle for the Grid can be re-downloaded from your platform library even though it has now been delisted.\n\nFrom the first reveal to the last tournament set, this game existed because of you. To everyone who grinded combos in training mode, ran local brackets, and kept the community alive: thank you. It was an honor to build this game with you, Rangers.\n\nThe Battle for the Grid Team\n\nPower Rangers: Battle for the Grid was released in March 2019 for Nintendo Switch and Xbox One, with a PS4 version arriving the following month. The game features multiple playable characters spanning various Power Rangers series, such as Mighty Morphin Power Rangers, Power Rangers Zeo, Power Rangers Lost Galaxy, Power Rangers Time Force, and Power Rangers Jungle Fury.\n\n[Source – Power Rangers Battle for the Grid Official Site ]\n\nPlayStation Universe .",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T10:40:55.000Z",
+      "sourceId": "psu",
+      "source": "PlayStation Universe",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "16pyzys",
+      "title": "У седана Honda Accord появилась новая бюджетная гибридная версия",
+      "url": "https://www.kolesa.ru/news/u-sedana-honda-accord-poiavilas-novaia-biudzetnaia-gibridnaia-versiia",
+      "excerpt": "В списке обновок японской четырёхдверки, предназначенной для американского рынка, также числится новая топовая версия с бензиновым турбомотором. Honda выпускает модель под названием Accord с 1976 года, за прошедшее время она успела десять раз сменить…",
+      "content": "В списке обновок японской четырёхдверки, предназначенной для американского рынка, также числится новая топовая версия с бензиновым турбомотором.\n\nHonda выпускает модель под названием Accord с 1976 года, за прошедшее время она успела десять раз сменить генерацию. Автомобиль актуального 11-го поколения дебютировал в ноябре 2022 года в США – на одном из ключевых для модели рынков. Отметим, в Китае Accord скоро получит иную внешность, однако для Штатов такой вариант не анонсирован (по крайней мере, пока).\n\nСтоит отметить, что и у нынешней модели дела на американском рынке идут неплохо. Так, за первые 11 месяцев 2026-го местные дилеры реализовали 175 084 экземпляра, что на 30% больше по сравнению с результатом января-ноября прошлого года. Теперь «штатный» офис японской марки рассказал о том, какие обновки достались Honda Accord 2027 модельного года.\n\nОдним из главных изменений является появление новой бюджетной бензоэлектрической версии Honda Accord LX Hybrid. Стоимость этого варианта равна 32 290 долларов, что эквивалентно примерно 2,68 млн рублей по текущему курсу. Для сравнения, столько же в новом модельном году стоит четырёхдверка в средней бензиновой комплектации SE. А самый доступный гибрид 2026 модельного года был на 2800 долларов дороже.\n\nТехника у нового базового гибрида такая же, как у более дорогих вариантов. В состав установки входит работающий по циклу Аткинсона 2,0-литровый бензиновый атмосферник, идущий в комплекте с двумя электродвигателями, интегрированными в электромеханический вариатор. Максимальная совокупная отдача системы равна 207 л.с., крутящий момент составляет 335 Нм. Привод – только передний.\n\nВ списке стандартного оснащения Honda Accord LX Hybrid числятся: 17-дюймовые колёсные диски, климат-контроль, несколько портов USB-C для обоих рядов сидений, виртуальный щиток приборов диагональю 10,2 дюйма, информационно-развлекательная система с 9-дюймовым тачскрином, беспроводной поддержкой Android Auto и Apple CarPlay, а также устройство для беспроводной зарядки смартфонов.\n\nЕщё одним изменением для Honda Accord 2027 модельного года стала новая бензиновая топовая версия – Accord SE-L. За этот вариант в США просят от 33 290 долларов (около 2,76 млн рублей), что на 1000 долларов больше, чем у SE. Такой седан получил кожаную обивку сидений, соответствующую отделку рулевого колеса, а также кресло водителя с электрорегулировками в четырёх направлениях.\n\nПод капотом у новой версии тот же двигатель, что и у других чисто бензиновых вариантов Honda Accord. Речь идёт о 1,5-литровом турбомоторе, мощность которого равна 195 л.с., а максимальный крутящий момент – 260 Нм. В пару ему положен безальтернативный вариатор, который умеет имитировать переключение передач.\n\nРекомендованная розничная стоимость ранее имевшихся комплектаций Honda Accord, которые остались без изменений, к 2027 модельному году выросла на 300 долларов. Так, стартовый ценник бензинового седана равен 29 990 долларов (около 2,49 млн рублей), а за топовый гибрид просят не менее 41 090 долларов (около 3,41 млн рублей).",
+      "image": "https://kolesa-uploads.ru/-/a6971d48-eaef-4e96-8a5f-beb0634fb449/06-2027-honda-accord-lx-hybrid.jpg",
+      "images": [
+        {
+          "url": "https://kolesa-uploads.ru/-/a6971d48-eaef-4e96-8a5f-beb0634fb449/06-2027-honda-accord-lx-hybrid.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://kolesa-uploads.ru/r/880x/6604fe91-9511-46a7-a33f-e1f97bc58a15/04-2027-honda-accord-se-l.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://kolesa-uploads.ru/r/880x/c2f2b7ab-aef4-4e9d-9e44-6084af5a54a3/05-2027-honda-accord-se-l.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://kolesa-uploads.ru/r/880x/6331d041-6cd8-4dac-bb6a-3460ee1dc8eb/07-2027-honda-accord-lx-hybrid.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:40:37.000Z",
+      "sourceId": "kolesa",
+      "source": "Kolesa.ru",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "qlwuog",
+      "title": "Lada Azimut в кредит: сколько придется платить в месяц",
+      "url": "https://www.zr.ru/content/news/989537-platezh-menshe-pereplata-bol/",
+      "excerpt": "Аналитики «Сравни» назвали размер ежемесячного платежа за Lada Azimut в кредит",
+      "content": "Аналитики «Сравни» назвали размер ежемесячного платежа за Lada Azimut в кредит",
+      "image": "https://www.zr.ru/_ah/img/j3l1V0pidmk3eyQCVOGjxA",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/j3l1V0pidmk3eyQCVOGjxA",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:40:04.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "xszysw",
+      "title": "'It's unbearable': Choking on smoke as the Brazilian Amazon burns",
+      "url": "https://phys.org/news/2026-12-unbearable-brazilian-amazon.html",
+      "excerpt": "For more than 20 days, the forest around the Amazonian city of Santarem, in northern Brazil, has been burning, and the fire shows no sign of stopping. Breathing smoke has become routine for residents.",
+      "content": "For more than 20 days, the forest around the Amazonian city of Santarem, in northern Brazil, has been burning, and the fire shows no sign of stopping. Breathing smoke has become routine for residents.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/maria-cleonice-ferreir.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/maria-cleonice-ferreir.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:40:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "1xsfqkn",
+      "title": "[Перевод] Объяснение WebMCP на примере приложения списка задач",
+      "url": "https://habr.com/ru/articles/1116864/",
+      "excerpt": "Попросите агента ИИ в вашем браузере добавить 3 элемента в список задач и смотрите, что он делает. Он читает страницу, ищет что-то похожее на поле ввода, вводит текст, нажимаем Enter и проверяет, произошло ли что-нибудь. Так сегодня использует веб большинство…",
+      "content": "Попросите агента ИИ в вашем браузере добавить 3 элемента в список задач и смотрите, что он делает. Он читает страницу, ищет что-то похожее на поле ввода, вводит текст, нажимаем Enter и проверяет, произошло ли что-нибудь.\n\nТак сегодня использует веб большинство агентов. Нет инструкции для следования. WebMCP - это новое браузерное предложение, призванное это изменить. Ваша страница “говорит” агенту, что он может делать, в форме, которую агент понимает, а агент вызывает эти операции напрямую.\n\nДля его тестирования я взял TodoMVC - приложение списка задач, которое работает в любом фреймворке, и добавил в него 7 инструментов, которые может использовать агент. Вы можете открыть живое демо или прочитать код на GitHub . В этой статье рассказывается, что я разработал, чему научился и при чем тут WebMCP.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/d3/23/fc/d323fc57866c21503acfe090dd44ba50.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/d3/23/fc/d323fc57866c21503acfe090dd44ba50.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:33:04.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "1k6gwjy",
+      "title": "Мистическую мелодраму «Рада» покажет «Россия»",
+      "url": "https://www.intermedia.ru/news/408588",
+      "excerpt": "Телевизионная премьера мини-сериала «Рада» состоится 12 декабря 2026 года на телеканале «Россия». «ИнтерМедиа» напоминает, что Главные...",
+      "content": "Телевизионная премьера мини-сериала «Рада» состоится 12 декабря 2026 года на телеканале «Россия». «ИнтерМедиа» напоминает, что Главные...",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T10:32:00.000Z",
+      "sourceId": "intermedia",
+      "source": "InterMedia",
+      "category": "entertainment",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "6274vh",
+      "title": "YouTube-Only Viewers Outnumber Broadcast-Only Viewers Across Europe’s Top 5 Markets",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/youtube-only-viewing-tops-broadcast-big-5-europe-markets-1236770559/",
+      "excerpt": "Ampere Analysis also explains why it is “seeing a more pronounced shift away from broadcast in Germany and Spain” than the U.K. and France.",
+      "content": "Ampere Analysis also explains why it is “seeing a more pronounced shift away from broadcast in Germany and Spain” than the U.K. and France.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T10:31:01.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "5rs8no",
+      "title": "Japanese researchers use AI to discover new materials for 60TB+ hard drives in just 14 experiments",
+      "url": "https://www.tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media",
+      "excerpt": "With the help of AI and data from 60 previous experiments and 14 additional experiments, researchers from Japan’s National Institute for Materials Science (NIMS) managed to identify optimal fabrication materials for 60TB+ hard drives out of 480 possible…",
+      "content": "With the help of AI and data from 60 previous experiments and 14 additional experiments, researchers from Japan’s National Institute for Materials Science (NIMS) managed to identify optimal fabrication materials for 60TB+ hard drives out of 480 possible combinations, according to a paper published in Nature.\n\nThe most advanced hard disk drives today use non-granular iron platinum (FePt) magnetic film media and heat-assisted magnetic recording to reach about 2.2 Tb/inch2 areal density and HDD capacities of up to 44TB when shingled recording is used. The industry has long identified FePt-based media as suitable for many generations of HDDs to come, but optimization of their composition, microstructure, and fabrication conditions is a lengthy and expensive process.\n\nThe researchers from NIMS used AI to optimize granular magnetic film for next generation hard disk drives with an areal density of over 3 Tbit/in², which could enable HDDs with capacities of around 60 TB. The scientists managed to identify optimal fabrication conditions for FePt granular magnetic media in what they call two optimization cycles (rounds of experiments). With data from 60 initial experiments at their disposal, the researchers used machine learning to identify promising fabrication conditions from 480 possible combinations of six deposition parameters. The scientists had to produce and analyze only 14 additional experiments to obtain magnetic media with properties suitable for areal densities beyond 3 Tbit/in².\n\nThe result\n\nTo increase the areal density of HDD platters beyond 3 Tbit/in², the average diameter of magnetic grains must be reduced to below 5.2 nm, whereas their coercivity has to remain above 2 T, which we have today with HAMR media with FePt film. However, the properties of iron-platinum (FePt) media — for those of us who did not miss chemistry and physics classes at school, the generally formula of today's magnetic film is L1₀-FePt with certain know-how additions and therefore it depends on a number of interrelated parameters, such as the composition of nonmagnetic materials that isolate individual grains, substrate temperature, and deposition rates. That said, the new HDD magnetic film must use a different alloy.\n\nThat is — L1₀-FePt–(BN)ₓ–Cᵧ — an iron-platinum alloy with boron nitride and carbon. Carbon restricts the lateral growth of individual FePt crystals, whereas boron nitride promotes their vertical growth. The right combination of the two materials enables smaller, magnetically isolated FePt grains without a substantial loss of coercivity and therefore easiness to read and write using already available HDD head technology.\n\nThere is a catch with these results. Seagate and Western Digital, which have been generally open about their technology roadmaps going forward to the mid-2030s, both opted for granular media starting at 4 – 6 Tb/in2. Non-granular spans from 2.2 Tb/in2 today to over 3 Tb/in2 all the way for 60TB generation of HDDs. Truth to be told, at that point HDD makers are going to need more compute to counter adjacent track interference (ATI) rather than new materials alone, but that was out of the scope of the research.\n\nThe importance\n\nFrom the perspective of current reseach and development at leading HDD makers, the significance of the NIMS research is not the areal density that the new material could enable, but rather the ability to considerably reduce the number of experiments necessary to develop new magnetic media film. As HDD makers approach the practical limits of conventional HAMR media with the following generations of drives, the number of material and fabrication parameters that must be optimized simultaneously increases drastically, which makes further advances increasingly difficult.\n\nOf course, the Japanese scientists have yet to demonstrate actual data recording at 3 Tbit/in², as their HAMR media have to meet a number of other requirements, including those related to media noise and switching-field distribution. Good news, since the NIMS methodology relies on openly available software and can accommodate additional optimization criteria, HDD makers could potentially use it to accelerate the development of both conventional HAMR media and their eventual granular and bit patterned successors that will require lithography tools.",
+      "image": "https://cdn.mos.cms.futurecdn.net/qKMoYjF2xb8PkjboYSaQ8j-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/qKMoYjF2xb8PkjboYSaQ8j-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/tQfXVLoWXU59adg7amaaPX-1920-80.png",
+          "alt": "Seagate"
+        }
+      ],
+      "publishedAt": "2026-12-07T10:30:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "5d92b7",
+      "title": "Rolls-Royce's Latest Interior Trim Has A 1,000-Year-Old Secret",
+      "url": "https://www.motor1.com/news/817948/rolls-royce-chinese-paper-interior/",
+      "excerpt": "Five Rolls-Royce Private Commissions debut Chengxintang paper trim in 2027, blending Chinese handmade craft with the brand's Bespoke cabin art.",
+      "content": "Five Rolls-Royce Private Commissions debut Chengxintang paper trim in 2027, blending Chinese handmade craft with the brand's Bespoke cabin art.",
+      "image": "https://cdn.motor1.com/images/mgl/xqOyNq/s3/rolls-royce-chengxintang-paper-reconstruction-as-interior-material.jpg",
+      "images": [
+        {
+          "url": "https://cdn.motor1.com/images/mgl/xqOyNq/s3/rolls-royce-chengxintang-paper-reconstruction-as-interior-material.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:30:00.000Z",
+      "sourceId": "motor1",
+      "source": "Motor1",
+      "category": "cars",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "xt555c",
+      "title": "Из чего складывается цифровой стек компании и за что она готова платить",
+      "url": "https://habr.com/ru/companies/infostart/articles/1116842/",
+      "excerpt": "Даже в небольшой компании трудно сходу перечислить все сервисы, которыми пользуются сотрудники. За таск-трекер платит компания, ИИ-помощника разработчик выбирает сам, а требования к доработкам аналитики хранят в собственной базе знаний. По списку…",
+      "content": "Даже в небольшой компании трудно сходу перечислить все сервисы, которыми пользуются сотрудники. За таск-трекер платит компания, ИИ-помощника разработчик выбирает сам, а требования к доработкам аналитики хранят в собственной базе знаний. По списку корпоративных подписок видна лишь часть цифрового стека.\n\nМы открыли тематический опрос «Цифровые инструменты бизнеса: итоги 2026 года и планы на 2027 год» . Расскажите, какими сервисами вы пользуетесь в работе, за какие готовы платить и что планируете внедрить в 2027 году.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/e0/e0/c5/e0e0c56559dbecd97805d9f1a7d80258.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/e0/e0/c5/e0e0c56559dbecd97805d9f1a7d80258.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:26:04.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "175mfix",
+      "title": "Теплое кресло зимой: есть ли повод бояться за мужское здоровье",
+      "url": "https://www.zr.ru/content/news/989563-teploe-kreslo-zimoj-est-li-p/",
+      "excerpt": "Врач Неменов объяснил, может ли подогрев сидений в машине привести к бесплодию",
+      "content": "Врач Неменов объяснил, может ли подогрев сидений в машине привести к бесплодию",
+      "image": "https://www.zr.ru/_ah/img/JeJ-cYUTr4b0Wdo8SEiSRw",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/JeJ-cYUTr4b0Wdo8SEiSRw",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T10:25:02.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "ir3wzt",
+      "title": "Каллас раскритиковала Трампа и Кушнера из-за их высказываний о Путине",
+      "url": "https://www.dw.com/ru/%D0%BA%D0%B0%D0%BB%D0%BB%D0%B0%D1%81-%D1%80%D0%B0%D1%81%D0%BA%D1%80%D0%B8%D1%82%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D0%BB%D0%B0-%D1%82%D1%80%D0%B0%D0%BC%D0%BF%D0%B0-%D0%B8-%D0%BA%D1%83%D1%88%D0%BD%D0%B5%D1%80%D0%B0-%D0%B8%D0%B7-%D0%B7%D0%B0-%D0%B8%D1%85-%D0%B2%D1%8B%D1%81%D0%BA%D0%B0%D0%B7%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9-%D0%BE-%D0%BF%D1%83%D1%82%D0%B8%D0%BD%D0%B5/a-80156685?maca=rus-rss-ru-all-1126-rdf",
+      "excerpt": "В интервью британскому подкасту глава европейской дипломатии Кая Каллас подвергла резкой критике слова президента США Дональда Трампа и его зятя Джареда Кушнера за их высказывания в адрес президента РФ Владимира Путина.",
+      "content": "В интервью британскому подкасту глава европейской дипломатии Кая Каллас подвергла резкой критике слова президента США Дональда Трампа и его зятя Джареда Кушнера за их высказывания в адрес президента РФ Владимира Путина.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T10:24:00.000Z",
+      "sourceId": "dw-ru",
+      "source": "DW Russian",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "pnzo0p",
+      "title": "Versatile antibody defangs two types of snake-venom toxins",
+      "url": "https://www.nature.com/articles/d41586-026-03901-7",
+      "excerpt": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03901-7 Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
+      "content": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03901-7\n\nImmune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "kwpk1e",
+      "title": "Will vibe-coded software help your research?",
+      "url": "https://www.nature.com/articles/d41586-026-03814-5",
+      "excerpt": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03814-5 Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
+      "content": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03814-5\n\nScientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "1ggdryh",
+      "title": "How secret work by female programmers laid the foundations for computing",
+      "url": "https://www.nature.com/articles/d41586-026-03963-7",
+      "excerpt": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03963-7 Stories of women at the US National Security Agency raise questions about who controls technology today.",
+      "content": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03963-7\n\nStories of women at the US National Security Agency raise questions about who controls technology today.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "102icb7",
+      "title": "Cancer vaccines: how to achieve access for all",
+      "url": "https://www.nature.com/articles/d41586-026-03966-4",
+      "excerpt": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03966-4 Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But cancer vaccines must be developed, made and tested in a different way if they…",
+      "content": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03966-4\n\nAstonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But cancer vaccines must be developed, made and tested in a different way if they are to reach all those who stand to benefit.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
+    {
+      "id": "13fijaw",
+      "title": "Civilization studio Firaxis Games lays off a third of staff",
+      "url": "https://arstechnica.com/gaming/2026/11/civilization-studio-firaxis-games-lays-off-a-third-of-staff/",
+      "excerpt": "Firaxis Games, the studio behind the Civilization and XCOM franchises of computer strategy games, last week laid off about a third of its staff, totaling around 60 people. That's according to a recent report in Bloomberg. The report cites people \"familiar…",
+      "content": "Firaxis Games, the studio behind the Civilization and XCOM franchises of computer strategy games, last week laid off about a third of its staff, totaling around 60 people. That's according to a recent report in Bloomberg.\n\nThe report cites people \"familiar with the cuts,\" saying that the flagship game the studio is currently working on, a new entry in the XCOM series, \"has faced development struggles and missed a significant milestone.\" The departures also include the studio head, Heather Hazen.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/civ7-graphics-1-1152x648-1738360684.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/civ7-graphics-1-1152x648-1738360684.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/civ7-graphics-1-500x500.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-17T19:45:25.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-07T11:28:04.467Z"
+    },
     {
       "id": "gh-1476126935",
       "title": "MicheleYin/apricot-native: Nintendo 3DS games recompiled for the Ayn Thor and other Android handhelds. A fork of Pocket Native.",
@@ -799,7 +1932,7 @@
       "url": "https://github.com/Cirno-Labs/opentouhou",
       "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
       "image": "",
-      "publishedAt": "2026-12-07T10:16:46Z",
+      "publishedAt": "2026-12-07T11:25:56Z",
       "addedAt": "2026-12-07T10:29:12.225Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -812,7 +1945,7 @@
       "url": "https://github.com/Pessegos/prince-of-persia-2-macintosh-native",
       "excerpt": "Native reimplementation of the Macintosh version of Prince of Persia 2.",
       "image": "",
-      "publishedAt": "2026-12-07T09:58:41Z",
+      "publishedAt": "2026-12-07T11:08:24Z",
       "addedAt": "2026-12-07T10:29:12.225Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -1046,7 +2179,7 @@
     },
     {
       "id": "182zg8",
-      "title": "В первом сезоне «Гарри Поттера» будет сюжетная линия о Дамблдоре, расследующем ограбление «Гринготса» — её написали для сериала",
+      "title": "В первом сезоне «Гарри Поттера» будет сюжетная линия о Дамблдоре, расследующем ограбление «Гринготтса» — её написали для сериала",
       "url": "https://dtf.ru/cinema/5458410-perviy-sezon-garri-pottera-dambldor-rassleduet-ograblenie-gringotsa",
       "excerpt": "Также покажут дом Гермионы в мире маглов и несколько других мест, не фигурировавших в оригинальной книге.",
       "content": "Также покажут дом Гермионы в мире маглов и несколько других мест, не фигурировавших в оригинальной книге.",
@@ -1140,7 +2273,7 @@
     },
     {
       "id": "1nbfvkd",
-      "title": "У поліції пояснили, за яких умов застрелили чоловіка з гранатою у Хмельницькому",
+      "title": "У поліції пояснили, за яких обставин застрелили чоловіка з гранатою у Хмельницькому",
       "url": "https://www.pravda.com.ua/news/2026/12/07/8066426/",
       "excerpt": "Поліцейські наголошують, що застосували вогнепальну зброю проти чоловіка з гранатою у Хмельницькому через безпосередню загрозу життю та здоров'ю правоохоронців і громадян. Джерело: начальник ГУНП в Хмельницькій області Іван Іщенко у Facebook Деталі: За…",
       "content": "Поліцейські наголошують, що застосували вогнепальну зброю проти чоловіка з гранатою у Хмельницькому через безпосередню загрозу життю та здоров'ю правоохоронців і громадян.\n\nДжерело: начальник ГУНП в Хмельницькій області Іван Іщенко у Facebook\n\nДеталі: За словами керівника місцевої поліції, увечері 6 грудня група оповіщення зупинила для перевірки документів 31-річного місцевого жителя. Під час спілкування чоловік поводився агресивно, погрожував правоохоронцям гранатою, після чого втік.\n\nОперативники встановили його місцезнаходження. З огляду на те, що чоловік мав при собі вибухонебезпечні предмети та становив реальну загрозу для оточуючих, у Хмельницькому було введено спеціальну поліцейську операцію. До її проведення залучили бійців спецпідрозділу КОРД.\n\n\"Нашим головним завданням було встановити контроль над ситуацією, не допустити загибелі чи травмування людей і затримати озброєного чоловіка\", – пояснює Іщенко.\n\nДеталі: Однак під час спецоперації чоловік кинув гранату в бік спецпризначенців. Вибухом було поранено двох бійців КОРД та цивільного чоловіка.\n\nТаким чином у цей момент виникла безпосередня загроза життю та здоров'ю поліцейських і громадян. За таких обставин бійці КОРД застосували вогнепальну зброю. 31-річний чоловік загинув.\n\nПряма мова: \"Наголошую: поліцейські діяли в умовах реальної небезпеки, коли зволікання могло призвести до ще тяжчих наслідків. Захист життя людей – наш безумовний пріоритет.\n\nУсіх поранених госпіталізовано, їм надається необхідна медична допомога.\n\nПід час обшуку за місцем проживання загиблого правоохоронці виявили та вилучили значний арсенал зброї й боєприпасів. Зараз встановлюємо їхнє походження та перевіряємо всі обставини, які могли передувати цій події.\n\nЗа фактами погрози щодо працівників правоохоронного органу та посягання на їхнє життя слідчі поліції розпочали два кримінальні провадження.\n\nЗастосування поліцейськими вогнепальної зброї отримає належну правову оцінку в межах розслідування, яке здійснює Державне бюро розслідувань.\n\nПро подальший перебіг розслідування та встановлені обставини інформуватимемо громадськість\".",
@@ -4333,8 +5466,8 @@
       "id": "fhthby",
       "title": "NSA weighing restrictions on AI-powered cryptography work",
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "excerpt": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 328 # Comments: 320",
-      "content": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\n\nComments URL: https://news.ycombinator.com/item?id=50787397\n\nPoints: 328\n\n# Comments: 320",
+      "excerpt": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 347 # Comments: 347",
+      "content": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\n\nComments URL: https://news.ycombinator.com/item?id=50787397\n\nPoints: 347\n\n# Comments: 347",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-06T20:29:13.000Z",
@@ -4912,8 +6045,8 @@
       "id": "rzpqg5",
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "excerpt": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 420 # Comments: 115",
-      "content": "Article URL: https://twitter.com/game00dev/status/2129709935953076495\n\nComments URL: https://news.ycombinator.com/item?id=50788769\n\nPoints: 420\n\n# Comments: 115",
+      "excerpt": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 454 # Comments: 122",
+      "content": "Article URL: https://twitter.com/game00dev/status/2129709935953076495\n\nComments URL: https://news.ycombinator.com/item?id=50788769\n\nPoints: 454\n\n# Comments: 122",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-06T22:53:09.000Z",
@@ -8423,8 +9556,8 @@
       "id": "19lx22r",
       "title": "Making open-source models reliable research assistants for mathematicians",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "excerpt": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 916 # Comments: 319",
-      "content": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en\n\nComments URL: https://news.ycombinator.com/item?id=50784883\n\nPoints: 916\n\n# Comments: 319",
+      "excerpt": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 930 # Comments: 323",
+      "content": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en\n\nComments URL: https://news.ycombinator.com/item?id=50784883\n\nPoints: 930\n\n# Comments: 323",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-06T16:04:41.000Z",
@@ -9583,8 +10716,8 @@
       "id": "1eykmim",
       "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "excerpt": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 961 # Comments: 315",
-      "content": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\n\nComments URL: https://news.ycombinator.com/item?id=50783703\n\nPoints: 961\n\n# Comments: 315",
+      "excerpt": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 986 # Comments: 317",
+      "content": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\n\nComments URL: https://news.ycombinator.com/item?id=50783703\n\nPoints: 986\n\n# Comments: 317",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-06T13:36:11.000Z",
@@ -10198,7 +11331,7 @@
       "url": "https://github.com/0xdeafcafe/h2r",
       "excerpt": "halo 2 recompiled from disk, fkn sick",
       "image": "",
-      "publishedAt": "2026-12-07T10:17:46Z",
+      "publishedAt": "2026-12-07T11:09:06Z",
       "addedAt": "2026-12-06T11:44:42.842Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -10237,7 +11370,7 @@
       "url": "https://github.com/Yharnam-Hunters/Paleblood",
       "excerpt": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
       "image": "",
-      "publishedAt": "2026-12-07T01:35:54Z",
+      "publishedAt": "2026-12-07T11:23:44Z",
       "addedAt": "2026-12-06T11:44:42.381Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -13065,7 +14198,7 @@
       "url": "https://github.com/kirklandsig/halo2-decompiled",
       "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-07T10:12:15Z",
+      "publishedAt": "2026-12-07T11:01:15Z",
       "addedAt": "2026-12-06T02:44:20.868Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -14060,8 +15193,8 @@
       "id": "1ggktcx",
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "excerpt": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 630 # Comments: 187",
-      "content": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\n\nComments URL: https://news.ycombinator.com/item?id=50779419\n\nPoints: 630\n\n# Comments: 187",
+      "excerpt": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 635 # Comments: 187",
+      "content": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\n\nComments URL: https://news.ycombinator.com/item?id=50779419\n\nPoints: 635\n\n# Comments: 187",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-06T00:06:28.000Z",
@@ -15543,7 +16676,7 @@
       "url": "https://github.com/paralhama/crash-nitro-kart-pc",
       "excerpt": "Native PC port of Crash Nitro Kart (PS2), built with ps2-native-recomp. No game files included.",
       "image": "",
-      "publishedAt": "2026-12-07T10:22:23Z",
+      "publishedAt": "2026-12-07T10:45:11Z",
       "addedAt": "2026-12-05T20:53:03.495Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -30760,7 +31893,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-07T10:18:53Z",
+      "publishedAt": "2026-12-07T11:17:31Z",
       "addedAt": "2026-12-04T14:42:23.686Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -31859,7 +32992,7 @@
       "url": "https://github.com/ly05010419/MacNativeGames",
       "excerpt": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
       "image": "",
-      "publishedAt": "2026-12-07T08:47:33Z",
+      "publishedAt": "2026-12-07T11:20:05Z",
       "addedAt": "2026-12-04T14:05:20.466Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -37684,7 +38817,7 @@
       "url": "https://github.com/EtherAura/xenogears-pc",
       "excerpt": "Native Xenogears port from matching C. Android, FreeBSD, Linux, and Windows releases.",
       "image": "",
-      "publishedAt": "2026-12-07T10:11:27Z",
+      "publishedAt": "2026-12-07T11:05:20Z",
       "addedAt": "2026-12-04T05:52:30.733Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -59861,6 +60994,30 @@
       "lang": "en"
     },
     {
+      "id": "dn80o8",
+      "title": "No Gravity Games Is Giving Away 11 Free Switch Games This Month (North America)",
+      "url": "https://www.nintendolife.com/news/2026/12/no-gravity-games-is-giving-away-11-free-switch-games-this-month-north-america",
+      "excerpt": "Update: Day one is live now! December is here, and just like clockwork, publisher No Gravity Games is preparing to kick off its yearly free game giveaway. This year's event runs from 7th - 17th December , with one game from the No Gravity back catalogue…",
+      "content": "Update: Day one is live now!\n\nDecember is here, and just like clockwork, publisher No Gravity Games is preparing to kick off its yearly free game giveaway.\n\nThis year's event runs from 7th - 17th December , with one game from the No Gravity back catalogue getting the ultimate discount to $0 each day. The last day will even offer up two games for free.\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/119d4fe1e15d5/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/119d4fe1e15d5/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/119d4fe1e15d5/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T11:00:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-02T04:19:05.942Z"
+    },
+    {
       "id": "1tyvsec",
       "title": "GTA 6 The Final Flush questline walkthrough: Get a permanent stamina upgrade",
       "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/",
@@ -65866,30 +67023,6 @@
       "publishedAt": "2026-12-01T16:15:14.000Z",
       "sourceId": "nintendoeverything",
       "source": "Nintendo Everything",
-      "category": "consoles",
-      "lang": "en",
-      "addedAt": "2026-12-02T04:19:05.942Z"
-    },
-    {
-      "id": "dn80o8",
-      "title": "No Gravity Games Is Giving Away 11 Free Switch Games This Month (North America)",
-      "url": "https://www.nintendolife.com/news/2026/12/no-gravity-games-is-giving-away-11-free-switch-games-this-month-north-america",
-      "excerpt": "Another year, another giveaway. December is here, and just like clockwork, publisher No Gravity Games is preparing to kick off its yearly free game giveaway. This year's event runs from 7th - 17th December , with one game from the No Gravity back catalogue…",
-      "content": "Another year, another giveaway.\n\nDecember is here, and just like clockwork, publisher No Gravity Games is preparing to kick off its yearly free game giveaway.\n\nThis year's event runs from 7th - 17th December , with one game from the No Gravity back catalogue getting the ultimate discount to $0 each day. The last day will even offer up two games for free.\n\nRead the full article on nintendolife.com",
-      "image": "https://images.nintendolife.com/119d4fe1e15d5/small.jpg",
-      "images": [
-        {
-          "url": "https://images.nintendolife.com/119d4fe1e15d5/small.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://images.nintendolife.com/119d4fe1e15d5/large.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-01T16:15:00.000Z",
-      "sourceId": "nintendolife",
-      "source": "Nintendo Life",
       "category": "consoles",
       "lang": "en",
       "addedAt": "2026-12-02T04:19:05.942Z"
@@ -72425,46 +73558,6 @@
       "addedAt": "2026-12-01T06:47:18.205Z"
     },
     {
-      "id": "1txnr3n",
-      "title": "‘The Violinist’: What Spain Brought to the Table on an Animated Film Steeped in Singapore’s History",
-      "url": "https://variety.com/2026/film/global/the-violinist-raul-garcia-ervin-han-paloma-mora-1236961548/",
-      "excerpt": "After the Oscar-nominated “Klaus” and “Robot Dreams,” Spain has another awards standout, “The Violinist,” winner of the 2026 Annecy Cristal, the top prize at the world’s top animation festival, plus two Golden Horse Awards, China’s Oscars. A sweeping love…",
-      "content": "After the Oscar-nominated “Klaus” and “Robot Dreams,” Spain has another awards standout, “The Violinist,” winner of the 2026 Annecy Cristal, the top prize at the world’s top animation festival, plus two Golden Horse Awards, China’s Oscars. A sweeping love story covering nearly 80 years and several continents, “The Violinist,” also selected for TIFF and Busan, […]",
-      "image": "https://variety.com/wp-content/uploads/2026/11/Mora-Han-Garcia.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/11/Mora-Han-Garcia.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-01T01:37:57.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-01T06:47:18.205Z"
-    },
-    {
-      "id": "1oxwan5",
-      "title": "‘Ghost in the Cell’ and ‘Jangan Buang Ibu’ Producers Tell JAFF Market Why Marketing Is Key to Indonesian Box-Office Success",
-      "url": "https://variety.com/2026/film/markets-festivals/ghost-in-the-cell-jangan-buang-ibu-producers-marketing-key-1236961555/",
-      "excerpt": "The producers of Indonesian box-office breakouts “Ghost in the Cell” and “Jangan Buang Ibu,” which each drew 3.3 million admissions locally in 2026, made the case for treating marketing as seriously as production at a JAFF Market panel in Yogyakarta. The…",
-      "content": "The producers of Indonesian box-office breakouts “Ghost in the Cell” and “Jangan Buang Ibu,” which each drew 3.3 million admissions locally in 2026, made the case for treating marketing as seriously as production at a JAFF Market panel in Yogyakarta. The panel, titled “Indonesia’s 2026 Box-Office Breakouts: What Can We Learn?,” was moderated by Wahana […]",
-      "image": "https://variety.com/wp-content/uploads/2026/11/Producers-box-office.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/11/Producers-box-office.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-01T01:37:57.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-01T06:47:18.205Z"
-    },
-    {
       "id": "1w8fali",
       "title": "Ancient skulls challenge decades of thinking about human evolution",
       "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
@@ -72476,26 +73569,6 @@
       "sourceId": "sciencedaily",
       "source": "ScienceDaily",
       "category": "science",
-      "lang": "en",
-      "addedAt": "2026-12-01T06:47:18.205Z"
-    },
-    {
-      "id": "9m1c55",
-      "title": "‘Avengers: Doomsday’ Directors Tease First Scene & Reveal “There’s A Reason” No MCU Movies Until ‘Secret Wars’",
-      "url": "https://deadline.com/2026/11/avengers-doomsday-tease-first-scene-secret-wars-1237236371/",
-      "excerpt": "Joe and Anthony Russo are teasing Avengers: Doomsday ahead of its premiere and hinting at what audiences can expect from the Marvel Studios film. The MCU is uniting once again to take down Robert Downey Jr.’s Doctor Doom, as the new film brings together the…",
-      "content": "Joe and Anthony Russo are teasing Avengers: Doomsday ahead of its premiere and hinting at what audiences can expect from the Marvel Studios film. The MCU is uniting once again to take down Robert Downey Jr.’s Doctor Doom, as the new film brings together the X-Men, the Fantastic Four, the Thunderbolts, the Wakandans, and more. In a […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/avengers-doomsday-cliffhanger.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/avengers-doomsday-cliffhanger.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-01T01:30:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-01T06:47:18.205Z"
     },
@@ -72540,74 +73613,6 @@
       "addedAt": "2026-12-01T06:47:18.205Z"
     },
     {
-      "id": "55204s",
-      "title": "Dangerous Storm Set To Pound Vulnerable Areas Of L.A.; Locally Catastrophic Flooding Likely",
-      "url": "https://deadline.com/2026/11/los-angeles-rain-flooding-mud-1237235606/",
-      "excerpt": "UPDATED at 5 p.m.: The National Weather Service this evening increased the projected intensity and rainfall totals for the storm expected to arrive early tomorrow. Per the NWS, Tuesday’s front is “positioning itself in the most favorable spot to bring all…",
-      "content": "UPDATED at 5 p.m.: The National Weather Service this evening increased the projected intensity and rainfall totals for the storm expected to arrive early tomorrow. Per the NWS, Tuesday’s front is “positioning itself in the most favorable spot to bring all sorts of trouble to Southern California.” The latest ensemble projections have trended even higher […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2204781169-1.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2204781169-1.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/nws-12-2-rain2.png?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/excessive-rainfall.png?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/water-prediction.png?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/palisades-order.png?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/sunset-order.png?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/hurst-order.png?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/eaton-evacuations.png?w=1024&h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-01T01:13:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-01T06:47:18.205Z"
-    },
-    {
-      "id": "12icv5q",
-      "title": "Quentin Tarantino Admits His Last Film Probably Won’t Be Be His Last Film: “I’m Officially Gonna Be Making Old Man Movies”",
-      "url": "https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331/",
-      "excerpt": "It’s pretty obvious that Quentin Tarantino loves making movies. That’s one reason why, when it was revealed his next film would be his last, many were puzzled. Now, even Tarantino isn’t so sure. Admitting that he publicly backed himself into a corner with the…",
-      "content": "It’s pretty obvious that Quentin Tarantino loves making movies. That’s one reason why, when it was revealed his next film would be his last, many were puzzled. Now, even Tarantino isn’t so sure. Admitting that he publicly backed himself into a corner with the pledge, the Oscar winner admitted, “I did it to myself.” He […]",
-      "image": "https://deadline.com/wp-content/uploads/2025/08/P10LF08.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2025/08/P10LF08.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-01T01:10:44.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-01T06:47:18.205Z"
-    },
-    {
       "id": "11wwtmp",
       "title": "Nintendo Switch Online adds Super Mario All-Stars, Mario Party 2 icons",
       "url": "https://nintendoeverything.com/nintendo-switch-online-adds-super-mario-all-stars-mario-party-2-icons/",
@@ -72628,38 +73633,6 @@
       "sourceId": "nintendoeverything",
       "source": "Nintendo Everything",
       "category": "consoles",
-      "lang": "en",
-      "addedAt": "2026-12-01T06:47:18.205Z"
-    },
-    {
-      "id": "1y2ipa9",
-      "title": "Oscar Nominee Yance Ford Joins ‘Buckskin’ Team; Award-Winning Film Explores Pioneering Forester & Entomologist Carroll B. Williams Jr.",
-      "url": "https://deadline.com/2026/11/buckskin-documentary-yance-ford-ep-1237236352/",
-      "excerpt": "EXCLUSIVE: Renowned filmmaker Yance Ford (Strong Island, Power) is joining the Oscar-contending documentary Buckskin as an executive producer. The film directed by Mars Verrone won the Silver Hugo for Best Documentary Short at the Chicago International Film…",
-      "content": "EXCLUSIVE: Renowned filmmaker Yance Ford (Strong Island, Power) is joining the Oscar-contending documentary Buckskin as an executive producer. The film directed by Mars Verrone won the Silver Hugo for Best Documentary Short at the Chicago International Film Festival, the Freedom 250 Award at the Nashville Film Festival, and the Documentary Shorts Competition award at the […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/Buckskin_Image_05.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/Buckskin_Image_05.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/Buckskin_Image_08.jpg?h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/YanceFord_Web.jpg?h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/Mars-Verrone-Headshot-courtesy-Xander-Opiyo.jpg?h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-01T01:02:05.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-01T06:47:18.205Z"
     },
@@ -72700,26 +73673,6 @@
       "sourceId": "ign",
       "source": "IGN",
       "category": "games",
-      "lang": "en",
-      "addedAt": "2026-12-01T06:47:18.205Z"
-    },
-    {
-      "id": "1am2bhn",
-      "title": "I.E. Entertainment Strikes Multi-Territory Deals For BEC World Thai Dramas Including BL/GL Hits ‘To Be Continued’ & ‘Only You’",
-      "url": "https://deadline.com/2026/11/to-be-continued-only-you-bec-world-latin-i-e-entertainment-1237234203/",
-      "excerpt": "Singapore-based I.E. Entertainment has sealed multi-territory deals for 12 Thai drama series, produced by BEC World, including BL/GL hits such as To Be Continued and Only You, across markets in Asia, Europe and the Americas. Signed at Singapore’s Asia TV…",
-      "content": "Singapore-based I.E. Entertainment has sealed multi-territory deals for 12 Thai drama series, produced by BEC World, including BL/GL hits such as To Be Continued and Only You, across markets in Asia, Europe and the Americas. Signed at Singapore’s Asia TV Forum & Market (ATF), the licensing agreements, totalling 222 hours of content, also include period […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/To-Be-Continued.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/To-Be-Continued.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-01T01:00:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-01T06:47:18.205Z"
     },
@@ -81639,26 +82592,6 @@
       "addedAt": "2026-11-30T16:10:06.568Z"
     },
     {
-      "id": "eghidf",
-      "title": "GTA 6 receives its biggest update yet, and here's what it fixes",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
-      "excerpt": "Grand Theft Auto 6 has just received a big new patch on PlayStation 5 and Xbox Series X/S. Read more",
-      "content": "Grand Theft Auto 6 has just received a big new patch on PlayStation 5 and Xbox Series X/S.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/GTA6_5nov-(9).jpg?width=690&quality=85&format=jpg&auto=webp",
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/GTA6_5nov-(9).jpg?width=690&quality=85&format=jpg&auto=webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-30T11:17:20.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
-      "lang": "en",
-      "addedAt": "2026-11-30T16:10:06.568Z"
-    },
-    {
       "id": "1633mng",
       "title": "Edge AI in wonderland",
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
@@ -81796,26 +82729,6 @@
       "addedAt": "2026-11-30T16:10:06.568Z"
     },
     {
-      "id": "14n6jk8",
-      "title": "Престижный рейтинг Billboard 200 впервые в истории возглавил игровой саундтрек — это альбом с музыкой из GTA VI",
-      "url": "https://3dnews.ru/1151963/prestigniy-reyting-billboard-200-vpervie-v-istorii-vozglavil-igrovoy-saundtrek-eto-albom-s-muzikoy-iz-gta-vi",
-      "excerpt": "Долгожданный криминальный боевик с открытым миром GTA VI от разработчиков из студии Rockstar Games (принадлежит Take-Two Interactive) после релиза ставит рекорды не только игровой, но и музыкальной индустрии.",
-      "content": "Долгожданный криминальный боевик с открытым миром GTA VI от разработчиков из студии Rockstar Games (принадлежит Take-Two Interactive) после релиза ставит рекорды не только игровой, но и музыкальной индустрии.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/11/30/1151963/00.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/11/30/1151963/00.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-30T11:06:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-11-30T16:10:06.568Z"
-    },
-    {
       "id": "14nkmf7",
       "title": "Genesis Recalls 188 GV80 SUVs Over A Serious Suspension Risk",
       "url": "https://www.motor1.com/news/817196/genesis-gv80-recall-suspension/",
@@ -81947,26 +82860,6 @@
       "addedAt": "2026-11-30T16:10:06.568Z"
     },
     {
-      "id": "1tw9wud",
-      "title": "В Bethesda «никто никого не заставляет делать то, чего он не хочет», заявила глава компании",
-      "url": "https://stopgame.ru/newsdata/73670/v_bethesda_nikto_nikogo_ne_zastavlyaet_delat_to_chego_on_ne_hochet_zayavila_glava_kompanii",
-      "excerpt": "В 2026-м Microsoft серьёзно встряхнула игровое подразделение. Помимо сокращений, в XBOX объявили о решении сосредоточиться на основных своих франшизах. Сиквел Avowed в данную категорию не попал, поэтому Obsidian Entertainment пришлось отменить его и взяться…",
-      "content": "В 2026-м Microsoft серьёзно встряхнула игровое подразделение. Помимо сокращений, в XBOX объявили о решении сосредоточиться на основных своих франшизах. Сиквел Avowed в данную категорию не попал, поэтому Obsidian Entertainment пришлось отменить его и взяться за новую часть Fallout. Действительно ли в студии довольны таким решением?… […]",
-      "image": "https://images.stopgame.ru/news/2026/11/30/Zd8rj70.jpg",
-      "images": [
-        {
-          "url": "https://images.stopgame.ru/news/2026/11/30/Zd8rj70.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-30T10:59:34.000Z",
-      "sourceId": "stopgame",
-      "source": "StopGame",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-11-30T16:10:06.568Z"
-    },
-    {
       "id": "byx91i",
       "title": "How to Open the Evergreen Cabin and Get the Tallaloko Knife in GTA 6",
       "url": "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/",
@@ -82042,26 +82935,6 @@
       "addedAt": "2026-11-30T16:10:06.568Z"
     },
     {
-      "id": "1yumvd1",
-      "title": "GTA 6 получила обновление с исправлением сломанных квестов и погодных багов",
-      "url": "https://www.igromania.ru/news/170314/gta-6-poluchila-obnovlenie-s-ispravleniem-slomannyih-kvestov-i-pogodnyih-bagov/",
-      "excerpt": "Разработчики Grand Theft Auto VI выпустили второе пострелизное обновление, которое исправило множество ошибок. Основное: починили сбои, которые блокировали прогресс; исправили погодные баги;",
-      "content": "Разработчики Grand Theft Auto VI выпустили второе пострелизное обновление, которое исправило множество ошибок. Основное: починили сбои, которые блокировали прогресс; исправили погодные баги;",
-      "image": "https://newcdn.igromania.ru//r/f68d60cab398e966d01f7621f21fbc50/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/30/e593dbf1-91ca-408d-aba5-579603432715.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/f68d60cab398e966d01f7621f21fbc50/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/30/e593dbf1-91ca-408d-aba5-579603432715.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-30T10:40:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-11-30T16:10:06.568Z"
-    },
-    {
       "id": "olo1ma",
       "title": "Disney wanted one line cut from VisionQuest, but the showrunner decided to film it anyway",
       "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/disney-wanted-one-line-cut-from-visionquest-but-the-showrunner-decided-to-film-it-anyway-we-got-away-with-that-one/",
@@ -82122,26 +82995,6 @@
       "sourceId": "vgc",
       "source": "VGC",
       "category": "industry",
-      "lang": "en",
-      "addedAt": "2026-11-30T16:10:06.568Z"
-    },
-    {
-      "id": "10pomig",
-      "title": "GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes",
-      "url": "https://www.ign.com/articles/gta-6-update-01003000-out-now-patch-notes",
-      "excerpt": "UPDATE: Rockstar has released the official patch notes for GTA 6's second post-launch update. The patch notes , below, reveal a long list of fixes that kill various exploits players had made use of in GTA 6's first week. Other highlights include a further fix…",
-      "content": "UPDATE: Rockstar has released the official patch notes for GTA 6's second post-launch update.\n\nThe patch notes , below, reveal a long list of fixes that kill various exploits players had made use of in GTA 6's first week. Other highlights include a further fix for the weather (I haven't seen the weather change at all, so hopefully now I'll get some rain and maybe even a thunderstorm!), the removal of the Quick Resume unlocked frame rate glitch on Xbox, and the end of the first-person glitch ( players certainly have thoughts about that last one! ).\n\nGTA 6 Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)\n\nHeadline Fixes:\n\n• Fixed a significant number of issues across all chapters that were blocking progress\n\n• Fixed issues that could result in optional mission progress becoming stuck or blocked\n\n• Fixed multiple issues that resulted in story missions not being available\n\n• Made an improvement where rebooting the game resolves an issue with the mission ‘Catering Truck’ that can cause the mission to appear twice and prevent mission completion\n\n• Fixed an issue in Chapter 3 that resulted in the player being unable to switch characters after completing the mission ‘Missing Tourists’\n\n• Fixed an issue that resulted in the blip for ‘It’s a Date’ disappearing from the map\n\n• Fixed issues that resulted in Jason sometimes losing the bag containing Lucia’s clothes\n\n• Fixed multiple weather-related issues which resulted in weather progression being stuck or transitioning very rapidly\n\n• Fixed an issue in Chapter 2 that resulted in the time of day not progressing\n\n• Fixed multiple issues that resulted in the player being stuck on a black screen\n\n• Fixed a significant number of issues that were causing the game to crash\n\n• Fixed multiple issues that would result in missing or out of sync game audio\n\n• Fixed multiple issues that caused the ‘unable to autosave’ warning to display incorrectly\n\n• Fixed an issue that resulted in incorrect framerate on XBOX Series X and S consoles after resuming the game\n\n• Fixed an issue that resulted in the player being stuck in a first-person view after using the in-game phone\n\n• Fixed multiple issues with the in-game GPS including the audio announcing upcoming turns too early, incorrect destinations being shown, and directional line not displaying on the mini map\n\n• Fixed an issue with some Ultimate Edition content at in-game stores and businesses not appearing\n\n• Fixed multiple issues with certain tiles on the in-game Store Menu not displaying correctly\n\n• Fixed an issue that resulted in unrealistic vehicle damage while using the ‘reduced vehicle damage’ setting\n\n• Fixed an issue that resulted in interest payments being blocked for BuckMe account balances\n\n• Fixed various collision and map boundary issues\n\nPlayer Behavior Fixes\n\n• Fixed multiple issues that resulted in the player being warped across the map\n\n• Fixed an issue that resulted in the player getting stuck permanently sweaty\n\n• Fixed an issue that resulted in the temporary loss of player control\n\n• Fixed an issue that resulted in the player appearing sunk into the ground or floating in the air\n\n• Fixed an issue that resulted in the player becoming stuck inside various stores, garages, and elevators\n\n• Fixed an issue that resulted in the player being forced out of a car when inside a Pay ‘n’ Spray\n\n• Fixed an issue that resulted in player attacks not causing damage if shooting from a long distance\n\n• Fixed an issue that resulted in the player being unable to pick up Stash Bags after holding an exploded dye pack\n\n• Fixed various animation issues, including limbs moving erratically and arms clipping through the player body, along with issues when using weapons, engaging in combat, or engaging in activities with both hands while holding items\n\n• Fixed an issue that resulted in contorted player animations or jittering when performing certain actions\n\n• Fixed multiple issues that resulted in weapons becoming invisible or floating\n\n• Fixed multiple issues that resulted in held items becoming stuck to the player’s hand, clipping through the player and other items, or becoming invisible\n\n• Fixed multiple issues that resulted in the player being unable to equip or use certain weapons or in certain situations\n\n• Fixed an issue that resulted in not being able to take custom weapons into missions\n\n• Fixed multiple issues with throwing arcs while in cover\n\n• Fixed multiple issues with throwing knives behaving incorrectly\n\n• Fixed multiple issues that could result in the player or partner becoming invisible\n\n• Fixed an issue that resulted in the player being unable to take out their phone\n\n• Fixed multiple issues with the in-game phone camera animations, including the phone clipping into the player’s body, some animation pops when looking at the phone after shifting from walking to crouching, and being unable to put the phone away\n\n• Fixed multiple issues with the game camera, including the camera turning incorrectly, clipping through walls, clipping through the player, and disconnecting from the player\n\n• Fixed an issue that resulted in paired takedowns not triggering correctly during unarmed melee combat\n\nPartner Behavior Fixes\n\n• Fixed multiple issues with handing weapons between partners\n\n• Fixed multiple issues that resulted in weapon swap animations not playing or playing too quickly\n\n• Fixed issues that occasionally resulted in the partner warping during gameplay or following character swaps\n\n• Fixed an issue that resulted in the character swap being forced incorrectly\n\n• Fixed an issue that resulted in the player dying on character swap\n\n• Fixed an issue that resulted in character swaps being blocked\n\n• Fixed multiple issues that resulted in unintended partner behavior, including: • Getting stuck when walking\n\n• Crashing when driving\n\n• Incorrect dialogue\n\n• Repetitive animations\n\n• Erratic behavior in stores\n\n• Not entering combat\n\n• Not seeking cover when being attacked\n\nAmbient Population and NPC Behavior Fixes\n\n• Fixed an issue that resulted in NPCs standing still and never moving\n\n• Fixed an issue that resulted in ambient NPCs spawning in front of the player\n\n• Fixed multiple issues that resulted in NPCs not reacting correctly in response to player behavior\n\n• Fixed an issue with NPCs that resulted in them not reacting during robberies\n\n• Fixed an issue that resulted in NPCs in kayaks fleeing at very high speeds\n\n• Fixed an issue that resulted in ambient NPCs entering animations for drawing weapons when unarmed\n\n• Fixed multiple issues that resulted in various NPCs appearing dead when they should be alive; and alive when they should be dead\n\n• Fixed multiple issues that resulted in incorrect pathing for ambient NPCs, enemies, friendly mission NPCs, and buddies\n\n• Fixed an issue that resulted in an enemy helicopter not attacking\n\n• Fixed an issue that resulted in whistling not attracting enemies\n\n• Fixed multiple issues with friendly mission NPCs, including attacking the player, warping to the player when stuck, dropping through the ground, and running away when spooked or because player gained a Wanted level\n\n• Fixed multiple issues that resulted in ambient NPCs clipping through the player or environment\n\n• Fixed an issue that resulted in bars or clubs being not being enterable or appearing empty\n\n• Fixed an issue that resulted in cranes not behaving correctly\n\n• Fixed multiple issues with enemy animations that resulted in erratic movements or sudden shifts into different stances\n\n• Fixed multiple issues that resulted in threatened or attacked NPCs shifting into standing positions\n\n• Fixed an issue that resulted in unconscious NPCs clipping and falling through boats\n\n• Fixed issues that resulted in animals standing still and not moving\n\n• Fixed issues that resulted in fish floating above the water, or disappearing in front of the player\n\nPolice Behavior and Wanted System Fixes\n\n• Fixed an issue that resulted in incorrect police behavior and dialogue\n\n• Fixed multiple issues causing Wanted Levels to not work correctly, including players being marked as Wanted incorrectly, levels increasing/decreasing incorrectly or not at all, and levels being applied despite no witnesses being present\n\n• Fixed an issue that resulted in alarms not sounding after opening an impound lot\n\n• Fixed an issue that resulted in alarm and CCTV destruction not working correctly\n\nStores and Clothing Fixes\n\n• Fixed multiple issues that resulted in store clerks not appearing\n\n• Fixed an issue with stores where after being robbed they were either closing for too long or not closing at all\n\n• Fixed an issue that resulted in Pay ‘n’ Sprays not being available\n\n• Fixed multiple issues that resulted in the player not being able to purchase specific weapons\n\n• Fixed an issue that resulted in some store prices appearing incorrectly\n\n• Fixed multiple issues that resulted in owned clothing items disappearing from the wardrobe\n\n• Fixed an issue that resulted in some temporary clothing items persisting on the player longer than intended\n\nGameplay Fixes:\n\n• Fixed an issue that resulted in Stunt Jumps registering incorrectly, preventing the reward from unlocking after completing them all\n\n• Fixed multiple issues that resulted in Progress Menu entries being incorrect or not updating correctly\n\n• Fixed multiple issues with in-game Activities, including shooting range targets reappearing, aiming behavior not working correctly while playing Pool and Mini Golf, and the player falling off the boat while Fishing\n\n• Fixed multiple issues with the games available on the JoySystem in-game console\n\n• Fixed an issue that resulted in the player running out of oxygen despite wearing scuba gear\n\n• Fixed an issue that resulted in the player having unlimited Zombix during a mission\n\nGraphical and Visual Fixes:\n\n• Fixed multiple texture issues\n\n• Fixed issue that resulted in graphical corruption when previewing weapons\n\n• Fixed multiple issues that resulted in incorrect or unexpected reflections\n\n• Fixed multiple issues that resulted in incorrect occlusions\n\n• Fixed multiple issues that resulted in incorrect anti-aliasing\n\n• Fixed a series of issues that resulted in incorrect shadow behavior, including graphical corruption, pixilation, flickering, or popping\n\n• Fixed multiple graphical corruption issues including ghosting and blocky or jagged corruption artifacts appearing around the player and NPCs\n\n• Fixed multiple issues that resulted in incorrect deflation behavior for inflated props\n\n• Fixed multiple graphical issues with Focus Mode\n\n• Fixed multiple graphical issues with the binoculars and aiming down weapon sights\n\n• Fixed multiple streaming issues with lighting popping in incorrectly\n\n• Fixed multiple issues with grass and water that resulted in them popping in incorrectly\n\n• Fixed an issue with HDR behavior that could result in directional audio indicators appearing static\n\n• Fixed an issue with the threat indicator that resulted in graphical corruption\n\n• Fixed an issue with road textures that caused them to appear blurry\n\n• Fixed an issue with the WAiNK app that resulted in a brief flash while being used\n\n• Fixed multiple issues with vehicles that resulted in them appearing with a low level of detail and exhibiting LOD pop-ins\n\nVehicle Physics and Behavior Fixes\n\n• Fixed multiple issues with vehicles that would result in them appearing suddenly or clipping into each other\n\n• Fixed an issue with vehicles that resulted in them having incorrect weight\n\n• Fixed multiple issues with vehicles that resulted in them disappearing in front of the player\n\n• Fixed multiple issues with vehicles that resulted in them falling through the ground\n\n• Fixed an issue with ambient vehicles that resulted in the bumpers detaching too easily\n\n• Fixed an issue with vehicle trailers in ambient traffic that resulted in the trailers displaying erratic behavior\n\n• Fixed multiple issues with ambient traffic behavior that resulted in incorrect driving speeds\n\n• Fixed mu",
-      "image": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-41-1796034610933.jpg",
-      "images": [
-        {
-          "url": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-41-1796034610933.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-30T10:30:19.000Z",
-      "sourceId": "ign",
-      "source": "IGN",
-      "category": "games",
       "lang": "en",
       "addedAt": "2026-11-30T16:10:06.568Z"
     },
@@ -82234,26 +83087,6 @@
       "source": "PlayStation Universe",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-11-30T16:10:06.568Z"
-    },
-    {
-      "id": "1y0achd",
-      "title": "Энтузиаст запустил GTA 6 на Android",
-      "url": "https://www.igromania.ru/news/170313/entuziast-zapustil-gta-6-na-android/",
-      "excerpt": "Блогер смог запустить Grand Theft Auto VI на Andriod, правда, остановился на экране загрузки. Он уверен, что с выходом PC-порта игра быстро появится на мобильных устройствах.",
-      "content": "Блогер смог запустить Grand Theft Auto VI на Andriod, правда, остановился на экране загрузки. Он уверен, что с выходом PC-порта игра быстро появится на мобильных устройствах.",
-      "image": "https://newcdn.igromania.ru//r/c55dfa7aee0562e861dbf478474fadd1/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/30/62874b39-9a06-4f36-b05c-9ed7294f18b1.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/c55dfa7aee0562e861dbf478474fadd1/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/11/30/62874b39-9a06-4f36-b05c-9ed7294f18b1.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-30T10:14:54.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-11-30T16:10:06.568Z"
     },
     {
@@ -82383,26 +83216,6 @@
       "addedAt": "2026-11-30T16:10:06.568Z"
     },
     {
-      "id": "1e08awk",
-      "title": "Китаянка организовала охоту на персонажа своего мужа в World of Warcraft, чтобы отучить его от игры по ночам",
-      "url": "https://3dnews.ru/1151959/kitayanka-organizovala-ohotu-na-personaga-svoego-muga-v-world-of-warcraft-chtobi-otuchit-ego-ot-igri-po-nocham",
-      "excerpt": "Выход многопользовательской ролевой игры World of Warcraft: Forever обернулся для американского издателя и разработчика Blizzard Entertainment новыми рекордами, а для одной китайской пары — семейными проблемами.",
-      "content": "Выход многопользовательской ролевой игры World of Warcraft: Forever обернулся для американского издателя и разработчика Blizzard Entertainment новыми рекордами, а для одной китайской пары — семейными проблемами.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/11/30/1151959/00.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/11/30/1151959/00.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-11-30T09:50:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-11-30T16:10:06.568Z"
-    },
-    {
       "id": "osdewb",
       "title": "Volkswagen Has Big Plans For America, But The Jetta Could Be Axed",
       "url": "https://www.motor1.com/news/817171/volkswagen-us-lineup-reset-jetta/",
@@ -82420,21 +83233,6 @@
       "source": "Motor1",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-11-30T16:10:06.568Z"
-    },
-    {
-      "id": "15ywabu",
-      "title": "Расширенная версия модификации «Хроники Миртаны: Архолос» для Gothic II выйдет 21 декабря — трейлер",
-      "url": "https://dtf.ru/games/5444805-modifikatsiya-khroniki-mirtany-arholos-dlya-gothic-ii",
-      "excerpt": "Нововведений будет много, в том числе дополнительные квесты.",
-      "content": "Нововведений будет много, в том числе дополнительные квесты.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-11-30T09:42:56.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-11-30T16:10:06.568Z"
     },
     {
