@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T05:37:02.876Z",
-  "tookMs": 8058,
+  "generatedAt": "2026-12-15T06:33:29.602Z",
+  "tookMs": 61897,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 310,
-    "games": 532,
+    "ai": 319,
+    "games": 539,
     "announces": 50,
     "mobile": 0,
-    "releases": 50,
+    "releases": 56,
     "rumors": 6,
     "software": 94,
-    "science": 247,
+    "science": 249,
     "entertainment": 600,
-    "ports": 154,
+    "ports": 159,
     "pc": 148,
     "consoles": 493,
-    "hardware": 118,
+    "hardware": 119,
     "industry": 81,
     "updates": 52,
     "aimods": 26,
-    "aisoft": 107,
-    "cars": 447,
-    "war": 444,
-    "total": 3959
+    "aisoft": 110,
+    "cars": 454,
+    "war": 447,
+    "total": 4002
   },
   "sourceCount": 89,
   "sources": [
@@ -675,7 +675,12 @@
     {
       "source": "IGN",
       "url": "https://feeds.ign.com/ign/games-all",
-      "error": "HTTP 403",
+      "error": "HTTP 403"
+    },
+    {
+      "source": "Playground",
+      "url": "https://www.playground.ru/rss/news.xml",
+      "error": "таймаут",
       "reused": 10
     },
     {
@@ -699,6 +704,12 @@
       "error": "HTTP 429"
     },
     {
+      "source": "PlayStation Universe",
+      "url": "https://www.psu.com/feed/",
+      "error": "HTTP 403",
+      "reused": 10
+    },
+    {
       "source": "Kyiv Independent",
       "url": "https://kyivindependent.com/feed/",
       "error": "HTTP 404"
@@ -717,17 +728,883 @@
   ],
   "items": [
     {
-      "id": "gh-1497067777",
-      "title": "GC-Guy-Recomp/GC2PC: Turns your own GameCube games into native Windows programs (static recompilation)",
-      "url": "https://github.com/GC-Guy-Recomp/GC2PC",
-      "excerpt": "Turns your own GameCube games into native Windows programs (static recompilation)",
+      "id": "gh-1439202739",
+      "title": "Eladerino/jsrf-encore-nx: Jet Set Radio Future, running natively on Nintendo Switch. A static recomp built on JSRF Unleashed, with custom soundtracks and new camera options. Bring your own copy of the game. Not affiliated with Sega.",
+      "url": "https://github.com/Eladerino/jsrf-encore-nx",
+      "excerpt": "Jet Set Radio Future, running natively on Nintendo Switch. A static recomp built on JSRF Unleashed, with custom soundtracks and new camera options. Bring your own copy of the game. Not affiliated with Sega.",
       "image": "",
-      "publishedAt": "2026-12-15T05:29:47Z",
-      "addedAt": "2026-12-15T05:36:58.720Z",
+      "publishedAt": "2026-12-15T06:20:21Z",
+      "addedAt": "2026-12-15T06:32:30.396Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
       "lang": "en"
+    },
+    {
+      "id": "gh-1421464328",
+      "title": "catsandsoup/eod-recomp: The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
+      "url": "https://github.com/catsandsoup/eod-recomp",
+      "excerpt": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
+      "image": "",
+      "publishedAt": "2026-12-15T06:12:06Z",
+      "addedAt": "2026-12-15T06:32:30.396Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1486494836",
+      "title": "BlashtedPC/Full-Auto-Xbox-360-Recompilation: Originally developed by Pseudo Interactive, the Xbox 360 combat racing classic Full Auto (2006) returns as a native PC experience. Battle through the single-player career, unleash destruction on the streets, or take the competition online and relive the explosive multiplayer racing experience with RexLiveless integration.",
+      "url": "https://github.com/BlashtedPC/Full-Auto-Xbox-360-Recompilation",
+      "excerpt": "Originally developed by Pseudo Interactive, the Xbox 360 combat racing classic Full Auto (2006) returns as a native PC experience. Battle through the single-player career, unleash destruction on the streets, or take the competition online and relive the explosive multiplayer racing experience with RexLiveless integration.",
+      "image": "",
+      "publishedAt": "2026-12-15T06:11:58Z",
+      "addedAt": "2026-12-15T06:32:30.396Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1437156672",
+      "title": "Cirno-Labs/opentouhou: Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
+      "url": "https://github.com/Cirno-Labs/opentouhou",
+      "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
+      "image": "",
+      "publishedAt": "2026-12-15T06:26:18Z",
+      "addedAt": "2026-12-15T06:32:29.510Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1496868891",
+      "title": "Audrey-cn/srwog-md-android: SRW OG: The Moon Dwellers — PS4 x86-64 to Android ARM64 AOT Static Recompilation, Turnip Vulkan & Direct Touch Port (BYOG Research)",
+      "url": "https://github.com/Audrey-cn/srwog-md-android",
+      "excerpt": "SRW OG: The Moon Dwellers — PS4 x86-64 to Android ARM64 AOT Static Recompilation, Turnip Vulkan & Direct Touch Port (BYOG Research)",
+      "image": "",
+      "publishedAt": "2026-12-15T04:43:55Z",
+      "addedAt": "2026-12-15T06:32:29.510Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "19z3dpq",
+      "title": "Зеленский в ответ на речь Путина на G20 сказал, что тот только ищет причины, чтобы продолжать войну",
+      "url": "https://novayagazeta.eu/articles/2026/12/15/zelenskii-v-otvet-na-rech-putina-na-g20-skazal-chto-tot-tolko-ishchet-prichiny-chtoby-prodolzhat-voinu-news",
+      "excerpt": "Президент Украины Владимир Зеленский прокомментировал вчерашнее заявление Владимира Путина на саммите G20, в рамках которого тот призвал власти Украины и Конституционный суд «подтвердить свою легитимность». Новая газета. Европа — Читайте также По словам…",
+      "content": "Президент Украины Владимир Зеленский прокомментировал вчерашнее заявление Владимира Путина на саммите G20, в рамках которого тот призвал власти Украины и Конституционный суд «подтвердить свою легитимность».\nНовая газета. Европа — Читайте также\nПо словам Зеленского, Украина хочет мира, а Путин только ищет причины, чтобы продолжать войну. Он призвал США и другие страны мира оказать давление на Россию, чтобы склонить Путина к прекращению войны.\n«Всем понятно, что Россия — единственная причина этой войны и Путин только ищет причины, почему войну затянуть и на следующий год. Нужен мир, а не постоянный поиск причин, чем воевать. То ему легитимности не хватает, то еще что-нибудь наковыряет. Только давление на РФ может эту войну закончить», — сказал президент Украины.\nTelegram\nЗаявления других политиков на G20 по войне в Украине:\nПрезидент США Дональд Трамп заявил, что работа над прекращением войны идет интенсивно, а Москва и Киев договорились о прекращении огня на католическое Рождество. Саму войну он назвал «нелепой», а Путина — «прекрасным». При этом Трамп сказал, что «для танго нужны двое», и не только Путин, но и Зеленский должен приложить усилия для прекращения боевых действий. Он отметил, что на войне в Украине погибли и пострадали рекордное количество людей со времен Второй мировой войны.\nКанцлер Германии Фридрих Мерц отметил, что Путин выступил на саммите G20 в онлайн-формате и отключился после своего выступления, не став слушать других политиков. По его словам, это характерно для его подхода кдиалогу: он не слушает, а только говорит и тянет время. По словам Мерца, Украина, США и страны Европы готовы к мирным переговорам с Россией.\nБританский премьер Энди Бернем заявил, что Лондон осуждает российское вторжение в Украину. Он отметил, что Зеленский неоднократно предлагал заключить мир, и единственный человек, который может прекратить кровопролитие в Украине — это Владимир Путин. Бернем призвал Путина немедленно положить конец войне.\nПрезидент Франции Эмманюэль Макрон ответил на заявление Путина о последствиях европейских санкций для России и других стран. Он заявил, что снять ограничения очень просто — нужно закончить войну.\nПремьер-министр Италии Джорджа Мелони заявила, что самый тяжелый ущерб глобальному развитию и миру нанесло российское вторжение в Украину. Она призвала Кремль прекратить войну.\nГлава Еврокомиссии Урсула фон дер Ляйен заявила, что Россия может закончить войну в Украине в любой день. «Почему бы не сделать это сегодня?» — добавила она.\nПремьер-министр Канады Марк Карни в ответ на речь Путина сослался на Устав ООН, в котором говорится, что все члены организации должны добиваться мирного урегулирования споров, а также уважать территориальную целостность.\nНовая газета. Европа — Читайте также",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T06:27:40.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "w4h1u",
+      "title": "Исполнительный продюсер World of Warcraft сообщил о переносе даты выхода Eclipse",
+      "url": "https://www.igromania.ru/news/170704/ispolnitelnyij-prodyuser-world-of-warcraft-soobschil-o-perenose-datyi-vyihoda-eclipse/",
+      "excerpt": "Новый исполнительный продюсер World of Warcraft Ион Хаззикостас рассказал, что команда отложила выпуск обновления Eclipse.",
+      "content": "Новый исполнительный продюсер World of Warcraft Ион Хаззикостас рассказал, что команда отложила выпуск обновления Eclipse.",
+      "image": "https://newcdn.igromania.ru//r/dc0090ffadf2ada66c37d73b1b999fb3/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/d1a78d8d-de30-4977-ba1d-3ce67f33d380.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/dc0090ffadf2ada66c37d73b1b999fb3/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/d1a78d8d-de30-4977-ba1d-3ce67f33d380.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T06:27:29.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "w2mwwj",
+      "title": "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns to the MCU ‘With Ease’",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/",
+      "excerpt": "“Avengers: Doomsday” has finally premiered, and the first reactions to Marvel’s latest tentpole are calling it a “perfectly entertaining,” “action-packed spectacle,” even if it does mostly consist of “nostalgia-fueled fan service.” Anticipation around the…",
+      "content": "“Avengers: Doomsday” has finally premiered, and the first reactions to Marvel’s latest tentpole are calling it a “perfectly entertaining,” “action-packed spectacle,” even if it does mostly consist of “nostalgia-fueled fan service.” Anticipation around the film is at a fever pitch given it marks Robert Downey Jr.’s buzzy return to the Marvel Cinematic Universe, this time […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_5dbbd3.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_5dbbd3.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T06:27:05.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "l47o51",
+      "title": "25 МБ лога — 287 ГБ на SSD: как Antigravity и AutoClaw переписывают файл целиком убивая SSD",
+      "url": "https://habr.com/ru/articles/1120108/",
+      "excerpt": "14 декабря 2026 я смотрел на счётчик записи процесса AutoClaw и не понимал, почему он шевелится. Приложение простаивало, я ничего не печатал, а каждые 30 секунд счётчик подпрыгивал на 4,8 МБ. Ровно, до десятых долей секунды. Залезть в это меня заставила чужая…",
+      "content": "14 декабря 2026 я смотрел на счётчик записи процесса AutoClaw и не понимал, почему он шевелится. Приложение простаивало, я ничего не печатал, а каждые 30 секунд счётчик подпрыгивал на 4,8 МБ. Ровно, до десятых долей секунды.\n\nЗалезть в это меня заставила чужая история. Неделей раньше по форумам разошлась новость про Antigravity: человек оставил фоновую задачу, и лог на 25 МБ вылился в 287 ГБ записи на SSD за 3,5 часа. А что с харнесс, которые стоят на моей машине?\n\nВ этой публикации: что замерил, где ошибся по дороге и как в итоге пропатчил оба приложения у себя. Без патчей текст был бы только жалобой.\n\nС чего началось: 287 ГБ из-за 25 МБ лога\n\n18 ноября 2026 в репозитории google-antigravity/antigravity-cli открылся issue #1641 . Автор запустил agy 1.5.11 на Linux, команда ушла в фон и не остановилась, а её лог task-107.log рос примерно по 1 КБ в секунду. К 25 МБ файл перестал расти, но процесс продолжал писать. Выборка с шагом 5 мс показала, что размер семь раз за 6 секунд падал до нуля и возвращался к 25 МБ. Счётчик write_bytes прибавил 252 МБ за 10 секунд, а с момента запуска — 287 ГБ.\n\nМеханизм я потом увидел и у себя, в бинарнике. Раз в секунду обработчик проверяет, изменился ли вывод фоновой задачи. Если изменился, вызывает LogProgress и отдаёт ему весь накопленный буфер. Дальше в коде это запись файла с O_TRUNC : файл обнуляется и пишется заново с первого байта. В Windows-сборке 2.40.0, которая стоит у меня, в language_server.exe (230 495 896 байт, Go 1.28) сидят те же символы - task.(*taskImpl).LogProgress и строки task-%d.log .\n\nЧисла у разных людей сходятся, хотя считали их по-разному. В одном контрольном замере 30 байт нового вывода обернулись 156 524 544 байтами записи за 10 секунд - это 5,19 млн раз. В другом, на Windows, лог на 1,41 МБ вырос на 76–152 байта, а language_server.exe записал 1,53–2,62 МБ, то есть в 10 500–36 000 раз больше. Третий держал поток по 2 байта в секунду и получил скорость записи 3,9–4,1 МБ/с - размер лога, помноженный на один тик в секунду.\n\nГлавное в этой цифре - квадрат. Каждый тик пишет весь текущий файл, поэтому суммарная запись растёт как квадрат времени. Поток 1 КБ/с за первый час даёт около 6,6 ГБ, за два часа - уже 26,6 ГБ. Если лог дорос до 25 МБ и больше не меняется, это 25 МБ в секунду, или 90 ГБ в час.\n\nНа 14 декабря 2026 issue #1641 всё ещё открыт. Исполнитель назначен, метки bug , performance и 1.5.30 висят, воспроизведения есть на Linux, Windows и macOS, а исправления нет. В моём же простое Antigravity молчал: за 15 секунд - 0 КБ/с у language_server.exe . Одно другому не мешает. Без активной фоновой задачи LogProgress нечего переписывать. Мой замер\n\nдалее, как исследовал и решил проблему",
+      "image": "https://habrastorage.org/extt/e6/ed/da/e6edda7a10646e9c26628a969ac3047f.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/e6/ed/da/e6edda7a10646e9c26628a969ac3047f.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T06:23:04.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "a7sik2",
+      "title": "От электромотора до ChatGPT: почему бизнес не сразу видит отдачу от ИИ",
+      "url": "https://habr.com/ru/companies/psb/articles/1118506/",
+      "excerpt": "Компании всё активнее внедряют генеративный ИИ, но пока почти не видят отдачи на уровне бизнеса. При внедрении электричества и компьютеров возник похожий разрыв: технологии уже меняли работу, а рост производительности становился заметен в статистике лишь…",
+      "content": "Компании всё активнее внедряют генеративный ИИ, но пока почти не видят отдачи на уровне бизнеса. При внедрении электричества и компьютеров возник похожий разрыв: технологии уже меняли работу, а рост производительности становился заметен в статистике лишь спустя десятилетия. Почему эффект запаздывает – и какие изменения помогут компаниям получить от ИИ измеримую отдачу?\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/8a/e0/9a/8ae09aefd0a6c3d6c1fe3f2f413d42c1.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/8a/e0/9a/8ae09aefd0a6c3d6c1fe3f2f413d42c1.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T06:20:03.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "105en2",
+      "title": "Шипы еще есть, но уже не работают — вот как это понять",
+      "url": "https://www.zr.ru/content/news/989967-shipy-eshche-est-no-uzhe-ne-rabot/",
+      "excerpt": "Эксперт Олег Марков объяснил, как определить работоспособность шипов зимней шины",
+      "content": "Эксперт Олег Марков объяснил, как определить работоспособность шипов зимней шины",
+      "image": "https://www.zr.ru/_ah/img/y2nUkTFnwel9qOMaKcC5VA",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/y2nUkTFnwel9qOMaKcC5VA",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T06:20:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "n3cirn",
+      "title": "BMW Design Boss Is Stepping Down, And His Successor Has Been Chosen",
+      "url": "https://www.motor1.com/news/818821/bmw-new-design-boss-2027/",
+      "excerpt": "Adrian van Hooydonk will retire in a few months after leading BMW's design department since 2009.",
+      "content": "Adrian van Hooydonk will retire in a few months after leading BMW's design department since 2009.",
+      "image": "https://cdn.motor1.com/images/mgl/P3Bmxy/s3/bmw-alpina-adrian-van-hooydonk-interview.jpg",
+      "images": [
+        {
+          "url": "https://cdn.motor1.com/images/mgl/P3Bmxy/s3/bmw-alpina-adrian-van-hooydonk-interview.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T06:17:12.000Z",
+      "sourceId": "motor1",
+      "source": "Motor1",
+      "category": "cars",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "di065m",
+      "title": "Фанаты Resident Evil осудили оригинальную актрису в роли Клэр Редфилд за «пост о ремейке Veronica»",
+      "url": "https://www.igromania.ru/news/170703/fanatyi-resident-evil-osudili-originalnuyu-aktrisu-v-roli-kler-redfild-za-post-o-remejke-veronica/",
+      "excerpt": "Элисон Корт, оригинальный голос Клэр Редфилд в Resident Evil, разгневала фанатов серии.",
+      "content": "Элисон Корт, оригинальный голос Клэр Редфилд в Resident Evil, разгневала фанатов серии.",
+      "image": "https://newcdn.igromania.ru//r/4e14857ca3359a0c467100ecb2c71b38/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/1714723d-5988-46b7-b6ff-f45bcbcb328d.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/4e14857ca3359a0c467100ecb2c71b38/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/1714723d-5988-46b7-b6ff-f45bcbcb328d.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T06:13:14.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "dblrfi",
+      "title": "Экономия токенов ChatGPT для ленивых",
+      "url": "https://habr.com/ru/articles/1120086/",
+      "excerpt": "Я знаком с разработкой, но не сказать, чтобы очень глубоко. И тут импортные ИИ дают большой буст. Вот, например, решил сделать локальную ИИ-игрушку для ребёнка с использованием RTX 3060. Понятно, что гонять на ней серьёзные кодерские модели — такое себе…",
+      "content": "Я знаком с разработкой, но не сказать, чтобы очень глубоко. И тут импортные ИИ дают большой буст. Вот, например, решил сделать локальную ИИ-игрушку для ребёнка с использованием RTX 3060. Понятно, что гонять на ней серьёзные кодерские модели — такое себе удовольствие. Но вот поиграть — её вполне достаточно. Причём не только в стрелялки, но и в ИИ.\n\nРешил сделать нечто вроде умной колонки, но без доступа в Интернет. Возможно, у меня паранойя, но мне неприятно осознавать, что всё, что слышит стоящий в детской «чёрный ящик», потенциально может передаваться в паутину.\n\nСама архитектура игрушки довольно простая: распознавание речи, определение границ фразы, языковая модель, синтез речи, управление контекстом, памятью и характером персонажа. Плюс отдельные навыки для решения задач, которые доверять языковой модели не стоит. Например, калькулятор. Всё это разбито на относительно независимые модули, чтобы можно было менять модели и экспериментировать, не перелопачивая весь проект.\n\nКрутится это хозяйство на старичке i7-3770K с 32 ГБ оперативки и RTX 3060 с 12 ГБ видеопамяти. Пока игрушка живёт в веб-интерфейсе, через который с питомцем можно общаться голосом.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/47/b5/dc/47b5dc26d5250044b30b9561f30d2ca9.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/47/b5/dc/47b5dc26d5250044b30b9561f30d2ca9.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T06:09:02.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "1qrzz4e",
+      "title": "Вайбкодеры против программистов, год спустя: кто дежурит в два часа ночи",
+      "url": "https://habr.com/ru/articles/1119802/",
+      "excerpt": "В августе 2025 года на Хабре вышла громкая статья “Программисты против вайбкодеров” на 55 тысяч просмотров и больше двухсот комментариев: одни называли ИИ малой механизацией и кивали на тесты с QA, другие напоминали про ответственность за прод и переписывание…",
+      "content": "В августе 2025 года на Хабре вышла громкая статья “Программисты против вайбкодеров” на 55 тысяч просмотров и больше двухсот комментариев: одни называли ИИ малой механизацией и кивали на тесты с QA, другие напоминали про ответственность за прод и переписывание за дизайнерами. Прошёл год - я разобрал четырнадцать докладов с конференций 2025-2026 годов (от Automattic, WorkOS, Stripe и Cloudflare до DX, Arize, Greptile и Anthropic) и проверил аргументы обоих лагерей на реальных кейсах. Смотрим на цифрах, где у вайбкодинга кончается запас прочности и кому теперь звонят в два часа ночи.\n\nЧитать далее",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T06:05:01.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "jtte3u",
+      "title": "Скидка полмиллиона рублей — популярный навороченный рамник подешевел в России",
+      "url": "https://www.zr.ru/content/news/989921-tank-700-s-v6-podeshevel-na-pol/",
+      "excerpt": "Tank 700 в версии «Премиум» получил прямую выгоду 500 000 рублей в России",
+      "content": "Tank 700 в версии «Премиум» получил прямую выгоду 500 000 рублей в России",
+      "image": "https://www.zr.ru/_ah/img/w_jZje4LTvtUBdSHGid3-g",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/w_jZje4LTvtUBdSHGid3-g",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T06:05:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "1cas87",
+      "title": "Похвала глупостИИ",
+      "url": "https://habr.com/ru/articles/1117074/",
+      "excerpt": "«Есть только две бесконечные вещи: Вселенная и человеческая глупость. Впрочем, насчёт Вселенной я не уверен». Эту цитату приписывают А. Эйнштейну и в общем-то с ней вполне можно было бы согласиться. Правда для этого сначала желательно было бы понять - а что…",
+      "content": "«Есть только две бесконечные вещи: Вселенная и человеческая глупость. Впрочем, насчёт Вселенной я не уверен». Эту цитату приписывают А. Эйнштейну и в общем-то с ней вполне можно было бы согласиться. Правда для этого сначала желательно было бы понять - а что же такое - глупость? Хотя бы потому, что без понимания мы лишь будем её множить :)\n\nНу а если без шуток, то действительно, глупость существует, она весьма распрстранена и её опасность (возможно на собственном примере :) известна каждому.\n\nОсобенно же опасна глупость для ИИ - ведь его собираются использовать для управления образованием, обороной, финансами, медициной, промышленностью… и проявление глупости в таких критических областях может обойтись уже слишком дорого. А что бы она в ИИ не проявлялась хорошо бы для начала узнать с чем бороться-то, что именно ей является.\n\nДа и нам самим понять её было бы полезным - ведь можем ли мы себя считать умными, если не понимаем что такое глупость? :)\n\nСглупить",
+      "image": "https://habrastorage.org/extt/3f/de/54/3fde540290464133ed69f31c95bad428.jpeg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/3f/de/54/3fde540290464133ed69f31c95bad428.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T06:03:01.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "ukfzte",
+      "title": "Рецензия на сингл Клавы Коки «Зима. Снег»: «Галя, должна сказать, что я вам немножко завидую»",
+      "url": "https://www.intermedia.ru/news/408742",
+      "excerpt": "2026, Клава Кока.Оценка: 8 из 10.На обложке сингла – фото, снятое как бы через окно многоэтажки. Зима, снег, но внутри тепло и уют: наряженная...",
+      "content": "2026, Клава Кока.Оценка: 8 из 10.На обложке сингла – фото, снятое как бы через окно многоэтажки. Зима, снег, но внутри тепло и уют: наряженная...",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T06:03:00.000Z",
+      "sourceId": "intermedia",
+      "source": "InterMedia",
+      "category": "entertainment",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "1hnm1vl",
+      "title": "‘Avengers: Doomsday’: First Reactions From the Premiere",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/",
+      "excerpt": "The 39th entry in the Marvel Cinematic Universe opens in theaters on Dec. 18.",
+      "content": "The 39th entry in the Marvel Cinematic Universe opens in theaters on Dec. 18.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T06:00:59.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "pcikdb",
+      "title": "Війська РФ за добу обстріляли 33 населені пункти Херсонщини, є поранений",
+      "url": "https://www.ukrinform.ua/rubric-regions/4195275-vijska-rf-za-dobu-obstrilali-33-naseleni-punkti-hersonsini-e-poranenij.html",
+      "excerpt": "У Херсонській області упродовж доби через російську агресію одна людина дістала поранення.",
+      "content": "У Херсонській області упродовж доби через російську агресію одна людина дістала поранення.",
+      "image": "https://static.ukrinform.com/photos/2025_11/thumb_files/630_360_1762590638-279.jpeg",
+      "images": [
+        {
+          "url": "https://static.ukrinform.com/photos/2025_11/thumb_files/630_360_1762590638-279.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T06:00:59.000Z",
+      "sourceId": "ukrinform",
+      "source": "Ukrinform",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "16stqb",
+      "title": "New study: Allowing children to taste alcohol may make them more likely to drink later",
+      "url": "https://phys.org/news/2026-12-children-alcohol.html",
+      "excerpt": "Some parents feel it is harmless—even potentially beneficial—to offer children a small sip or taste of alcohol in a safe context to satisfy their curiosity. But doing so is linked to a greater risk of unsupervised drinking later in adolescence, according to…",
+      "content": "Some parents feel it is harmless—even potentially beneficial—to offer children a small sip or taste of alcohol in a safe context to satisfy their curiosity. But doing so is linked to a greater risk of unsupervised drinking later in adolescence, according to new research in the Journal of Studies on Alcohol and Drugs, published at Rutgers University.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/allowing-children-to-t.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/allowing-children-to-t.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T06:00:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "5rw5ph",
+      "title": "Ремонт электроусилителя руля — все нюансы",
+      "url": "https://www.zr.ru/content/articles/989941-remont-elektrousilitelya-rulya-vse-nyuansy/",
+      "excerpt": "Эксперт Илья Хлебушкин: От конструкции ЭУР зависит не только поведение машины, но и методика ремонта",
+      "content": "Эксперт Илья Хлебушкин: От конструкции ЭУР зависит не только поведение машины, но и методика ремонта",
+      "image": "https://www.zr.ru/_ah/img/_rHnMRWFqAVArbSTIDNccw",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/_rHnMRWFqAVArbSTIDNccw",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "kuikg1",
+      "title": "«Любим дроидов, но не используем ИИ»: ремейк Star Wars: Knights of the Old Republic создаётся без нейросетей",
+      "url": "https://3dnews.ru/1152643/lyubim-droidov-no-ne-ispolzuem-ii-remeyk-star-wars-knights-of-the-old-republic-sozdayotsya-bez-neyrosetey",
+      "excerpt": "Saber Interactive уже попала в скандал из-за использования ИИ в симуляторе Rideshare \"Stimulator\" и с многострадальным ремейком знаковой ролевой игры Star Wars: Knights of the Old Republic повторять ошибку не собирается.",
+      "content": "Saber Interactive уже попала в скандал из-за использования ИИ в симуляторе Rideshare \"Stimulator\" и с многострадальным ремейком знаковой ролевой игры Star Wars: Knights of the Old Republic повторять ошибку не собирается.",
+      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/15/1152643/00.jpg",
+      "images": [
+        {
+          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/15/1152643/00.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T05:55:00.000Z",
+      "sourceId": "3dnews-games",
+      "source": "3DNews Игры",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "yjqqfj",
+      "title": "Когда водитель может законно отказаться от проверки на алкометре ГИБДД",
+      "url": "https://www.zr.ru/content/news/989958-alkometr-na-doroge-kogda-vodi/",
+      "excerpt": "Юрист Воропаев: водитель имеет право отказаться дуть в алкометр гаишника",
+      "content": "Юрист Воропаев: водитель имеет право отказаться дуть в алкометр гаишника",
+      "image": "https://www.zr.ru/_ah/img/oOUbe4B7ethKVCeZF7q4aQ",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/oOUbe4B7ethKVCeZF7q4aQ",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T05:50:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "rk36sn",
+      "title": "Jesse Eisenberg Says Julianne Moore Told Him She Was ‘Really Scared’ After Reading ‘The Debut’ Script: ‘I Thought She Was Rejecting Me’",
+      "url": "https://variety.com/2026/film/news/jesse-eisenberg-julianne-moore-scared-the-debut-script-1236974899/",
+      "excerpt": "Jesse Eisenberg and Julianne Moore stopped by the Bravo clubhouse Monday night to appear on “Watch What Happens Live,” hosted by Andy Cohen, to promote their new film “The Debut.” During the interview, Eisenberg opened up about writing the film — which he…",
+      "content": "Jesse Eisenberg and Julianne Moore stopped by the Bravo clubhouse Monday night to appear on “Watch What Happens Live,” hosted by Andy Cohen, to promote their new film “The Debut.” During the interview, Eisenberg opened up about writing the film — which he also directed — specifically for Moore, and the apprehension that came with […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/gettyimages-2300746450-594x594-1.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/gettyimages-2300746450-594x594-1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T05:46:29.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "1c9aecm",
+      "title": "Тираж Saros составляет 556 тысяч копий, аналитики советуют выпустить игру на PC",
+      "url": "https://www.igromania.ru/news/170702/tirazh-saros-sostavlyaet-556-tyisyach-kopij-analitiki-sovetuyut-vyipustit-igru-na-pc/",
+      "excerpt": "Продажи Saros составляют всего 556 тысяч копий, рассказали эксперты Alinea Analytics. Игра заработала лишь 42,4 миллиона долларов.",
+      "content": "Продажи Saros составляют всего 556 тысяч копий, рассказали эксперты Alinea Analytics. Игра заработала лишь 42,4 миллиона долларов.",
+      "image": "https://newcdn.igromania.ru//r/270f223e734492a95572dfb6bf760316/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/d30e4fd9-9949-4666-8369-a09c5fcb27da.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/270f223e734492a95572dfb6bf760316/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/d30e4fd9-9949-4666-8369-a09c5fcb27da.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T05:45:00.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "13z2r7v",
+      "title": "У меня две базы знаний. Одну веду я, вторую — LLM",
+      "url": "https://habr.com/ru/articles/1120050/",
+      "excerpt": "В прошлой статье я отговаривал знакомую сразу сажать LLM-агента в её персональную базу знаний. А потом меня попросили рассказать, как я работаю со своей LLM-wiki, которую у меня практически целиком ведёт агент. « Миш, ты там определись уже! » А я определился…",
+      "content": "В прошлой статье я отговаривал знакомую сразу сажать LLM-агента в её персональную базу знаний. А потом меня попросили рассказать, как я работаю со своей LLM-wiki, которую у меня практически целиком ведёт агент.\n\n« Миш, ты там определись уже! »\n\nА я определился. У меня для этого две разные базы знаний.\n\nРасскажу, зачем мне два Git-репозитория с Markdown-файлами, что происходит, когда я скидываю агенту очередную ссылку, и как отчёт Google, который я даже не прочитал целиком, заставил меня переписать собственную заметку про MTTR.\n\nНу и заодно попробую разобраться, не противоречу ли я сам себе. Потому что с этим вопросом у меня всё оказалось несколько сложнее.\n\nА почему не три?",
+      "image": "https://habrastorage.org/extt/8f/5d/b3/8f5db34c834af248de998cdbcee9c0db.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/8f/5d/b3/8f5db34c834af248de998cdbcee9c0db.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T05:44:59.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "1bp1x1",
+      "title": "FIREBAT представила мини-ПК AM02 с двумя слотами M.2 и поддержкой трёх мониторов",
+      "url": "https://3dnews.ru/1152596",
+      "excerpt": "Компания FIREBAT выходит на российский рынок с мини-ПК AM02 объёмом менее 0,8 л. Устройство построено на четырёхъядерном процессоре AMD Ryzen, оснащено 16 Гбайт оперативной памяти LPDDR5 и двумя сетевыми портами Gigabit Ethernet. Среди особенностей модели…",
+      "content": "Компания FIREBAT выходит на российский рынок с мини-ПК AM02 объёмом менее 0,8 л. Устройство построено на четырёхъядерном процессоре AMD Ryzen, оснащено 16 Гбайт оперативной памяти LPDDR5 и двумя сетевыми портами Gigabit Ethernet. Среди особенностей модели — два полноразмерных слота M.2 2280 и возможность одновременного подключения трёх мониторов. Габариты корпуса составляют 127 × 127,6 × 49 мм, объём — около 0,79 л, масса без блока питания — 470 г. Это позволяет с лёгкостью взять компьютер с собой при необходимости, просто положив его в сумку или даже карман. Корпус изготовлен из пластика. В комплект входит внешний адаптер питания мощностью 65 Вт с выходным напряжением 19 В.",
+      "image": "https://3dnews.ru/assets/external/illustrations/2026/12/14/1152596/sm.AM02-1.800.jpg",
+      "images": [
+        {
+          "url": "https://3dnews.ru/assets/external/illustrations/2026/12/14/1152596/sm.AM02-1.800.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T05:38:14.000Z",
+      "sourceId": "3dnews-hardware",
+      "source": "3DNews Железо",
+      "category": "hardware",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "5dz7k5",
+      "title": "В России подорожали кроссоверы популярной марки",
+      "url": "https://www.zr.ru/content/news/989957-pokupatelyam-jaecoo-j6-i-j8-sto/",
+      "excerpt": "Jaecoo в декабре поднял цены на кроссоверы J6 и J8 в РФ на 30-50 тыс. рублей",
+      "content": "Jaecoo в декабре поднял цены на кроссоверы J6 и J8 в РФ на 30-50 тыс. рублей",
+      "image": "https://www.zr.ru/_ah/img/tLZERRSt-WQQcKJG23yryw",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/tLZERRSt-WQQcKJG23yryw",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T05:35:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "1rf9np6",
+      "title": "The Washington Post: Трамп сказал европейским лидерам, что требования Зеленского «слишком радикальны». И снова заявил, что «для танго нужны двое»",
+      "url": "https://meduza.io/news/2026/12/15/the-washington-post-tramp-skazal-evropeyskim-lideram-chto-trebovaniya-zelenskogo-slishkom-radikalny-i-snova-zayavil-chto-dlya-tango-nuzhny-dvoe",
+      "excerpt": "Во время закрытого обеда на саммите G20 в Майами Дональд Трамп заявил европейским лидерам, что требования Владимира Зеленского «слишком радикальны», рассказал изданию The Washington Post неназванный дипломат. О каких требованиях идет речь, источник газеты не…",
+      "content": "Во время закрытого обеда на саммите G20 в Майами Дональд Трамп заявил европейским лидерам, что требования Владимира Зеленского «слишком радикальны», рассказал изданию The Washington Post неназванный дипломат.\n\nО каких требованиях идет речь, источник газеты не уточнил.\n\nПо словам собеседника The Washington Post, у европейцев сложилось впечатление, что Трамп пытался представить главным препятствием к миру в Украине Зеленского, а не Россию.\n\nПозже, отвечая на вопрос журналистов, согласен ли он с мнением европейцев, что Путин мог бы сам закончить войну в любой момент, Трамп вновь заявил, что «для танго нужны двое», а для мира в Украине «нужно также добиться согласия от президента Зеленского».\n\nТрамп признал, что многие европейские лидеры, по всей видимости, испытывают неприязнь к Путину и симпатизируют Зеленскому. «Послушайте, есть две стороны. Есть люди, которые предпочитают одну из них. Некоторые люди — безусловно, канцлер Германии не большой поклонник Путина, но другим он нравится. Знаете, кому-то он нравится, кому-то нет», — сказал Трамп.\n\nСаммит G20 проходит в Майами в течение двух дней, 14–15 декабря. Путина приглашали туда, однако он не поехал, отправив главу МИД Сергея Лаврова. Тем не менее в первый день саммита Путин выступил перед его участниками по видеосвязи. Во время этого выступления он заявил, что в Украине речь шла не о вторжении, а о «соблюдении законных прав народов на самоопределение». Владимир Зеленский приглашения на саммит не получил.\n\nЧитайте также\n\n• Саммит G20 в Майами: Трамп принимает мировых лидеров в своем гольф-клубе. Путин выступит по видеосвязи, а Зеленского не пригласили\n\n• Путин выступил на саммите G20 по видеосвязи. Он сказал, что Россия не вторгалась в Украину, а властям в Киеве для мира нужно «подтвердить свою легитимность» Максимально коротко\n\n• «После своего выступления он отключился. Это показательно для его манеры вести диалог». Мерц — о речи Путина на саммите G20",
+      "image": "https://meduza.io/imgly/share/1797312876/news/2026/12/15/the-washington-post-tramp-skazal-evropeyskim-lideram-chto-trebovaniya-zelenskogo-slishkom-radikalny-i-snova-zayavil-chto-dlya-tango-nuzhny-dvoe",
+      "images": [
+        {
+          "url": "https://meduza.io/imgly/share/1797312876/news/2026/12/15/the-washington-post-tramp-skazal-evropeyskim-lideram-chto-trebovaniya-zelenskogo-slishkom-radikalny-i-snova-zayavil-chto-dlya-tango-nuzhny-dvoe",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-15T05:34:36.000Z",
+      "sourceId": "meduza",
+      "source": "Meduza",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "1m5vgfs",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "excerpt": "AI is finding weaknesses in the mathematics that keeps our digital lives secure. The NSA is urging an immediate transition to stronger encryption and is reportedly considering restrictions on cryptography research at leading AI labs. Some of the most powerful…",
+      "content": "• AI is finding weaknesses in the mathematics that keeps our digital lives secure. The NSA is urging an immediate transition to stronger encryption and is reportedly considering restrictions on cryptography research at leading AI labs.\n\n• Some of the most powerful people in technology told us, in effect, to panic and remain calm at the same time. It became nearly impossible to distinguish genuinely alarming breakthroughs from relatively benign ones.\n\n• Public trust in AI is already thin, and this didn't help. The chaos arrived the same week troubling details emerged about Nvidia CEO Jensen Huang, leaving the public with little reason to trust the insiders best positioned to guide them through exactly this kind of crisis.\n\n\" data-chronoton-post-id=\"1151431\" data-chronoton-expand-collapse=\"1\" data-chronoton-analytics-enabled=\"1\">\n\nThis story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here .\n\nCryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone in AI could talk about. A series of AI-driven breakthroughs offered a dry run for the sorts of crises AI leaders have long warned us about. How well can the industry and the US government communicate with the public when AI threatens to break something we all depend on?\n\nAs dress rehearsals go, it was a disaster. And Vinod Vaikuntanathan, a computer science professor at MIT, had a front-row seat. The saga began when he hosted a closed-door meeting at MIT in November where top researchers in cryptography discussed new research that Anthropic had sent over. Anthropic’s team, using Claude, had found a way for someone to crack the most advanced form of cryptography there is (called lattice-based cryptography)—but it would require a quantum computer larger than anyone could fathom, let alone build.\n\nBefore the results were public, Steve Weis, a researcher at Anthropic, posted on X , without explanation, about a group gathering to “plan for cryptographic resilience.” Rumors began to swirl that Anthropic had broken some forms of cryptography, and even if they hadn’t, some observers speculated it will happen soon enough.\n\nThe next day, Anthropic released the paper and its ( underwhelming ) results. Then, last Thursday, three government agencies involved in cybersecurity, including the NSA, reiterated warnings they’d made in the past: Businesses should move to stronger types of encryption that would be safe even in a world with strong quantum computers and advanced AI. The statement referenced recent breakthroughs but said they don’t pose an immediate risk. The NSA, nonetheless, recommended an “immediate” transition to stronger encryption. Major AI companies co-signed statements making the same recommendation.\n\nIn response, Elon Musk tweeted that nobody’s cryptocurrency was safe, which wasn’t true. And Matthew Prince, CEO of the cybersecurity company Cloudflare, posted , “This is no longer a drill.”\n\n“I was getting pretty mad at all the panic that people were throwing around without a shred of evidence,” Vaikuntanathan says. “Some people in social media really like attention, and they really like peddling conspiracy theories.”\n\nThe trouble, Vaikuntanathan also cautioned, is that this field genuinely is now moving very quickly. AI is yielding breakthroughs and could indeed find flaws in cryptography once thought to be secure.\n\nBetween the flurry of statements simultaneously instructing us to “ remain calm ” and declaring that “this is not a drill,” it’s exceedingly difficult to know what information either the companies or the government agencies were working with. Prince, for example, claiming vaguely to have been “briefed” on new discoveries, could have been referring not to Anthropic’s underwhelming results but to more impressive ones made since. \n\nOver the weekend, that seemed to be confirmed: OpenAI and Anthropic published a joint blog post on their sites claiming they’d found “weaknesses in some of the cryptography that protects the internet.” OpenAI added, however, that these weaknesses “are in the underlying mathematics and have always existed” and “aren’t an immediate threat to the public.” The companies, as well as Cloudflare, nonetheless announced they’d move up their target dates for switching to stronger encryption from a few years from now to as soon as early 2027.\n\nReuters reported on Sunday that the NSA is weighing limits on how Anthropic, OpenAI, and Google do cryptography research.\n\nIt’s hard to communicate this sort of thing on a good day. It requires a delicate dance between government agencies and private technology companies. Not every breakthrough lends itself to a simple explanation, and there may be legitimate reasons to withhold certain discoveries from the public.\n\nBut cybersecurity could be the first place where we all feel major disruption by AI. And as the midterms proved, AI is an industry that’s already operating with barely a sliver of public trust.\n\nThe cryptographic revelations came in the same week of Jensen Huang’s congressional testimony. Some of the Silicon Valley insiders best positioned to help the public understand a potential cryptographic crisis were also rallying behind Huang, even as deeply troubling details emerged about his relationship with Alice Huang—including that their affair continued for months after her company was found to be possibly smuggling Nvidia’s chips. Just when the public needed a sign these insiders could be trusted in the sort of AI crisis we’ve long been warned about, it got the opposite.\n\nThe breakthroughs in cryptography are likely to keep coming. But our ability to distinguish the genuinely alarming ones from the benign ones seems to be getting worse.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T18:28:21.000Z",
+      "sourceId": "mit-ai",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "16pu9sq",
+      "title": "AI won't replace project managers, but it is reshaping how work gets done",
+      "url": "https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/",
+      "excerpt": "Your friendly neighborhood TPM is evolving from a Gantt chart warrior to an AI-augmented systems architect.",
+      "content": "Your friendly neighborhood TPM is evolving from a Gantt chart warrior to an AI-augmented systems architect.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T17:57:41.000Z",
+      "sourceId": "stackoverflow",
+      "source": "Stack Overflow",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "3z31m4",
+      "title": "Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right",
+      "url": "https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/",
+      "excerpt": "",
+      "content": "",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T17:47:39.000Z",
+      "sourceId": "stackoverflow",
+      "source": "Stack Overflow",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "11fhwtd",
+      "title": "На бывшем заводе Mercedes в Подмосковье может начаться сборка автомобилей BAIC",
+      "url": "https://www.gazeta.ru/auto/2026/12/07/23974819.shtml",
+      "excerpt": "Выпуск автомобилей BAIC может быть налажен на бывшем заводе Mercedes-Benz в Подмосковье. Управляющая им компания зарегистрировала доменное имя с названием марки, до этого владеющий заводом дилерский холдинг \"Автодом\" анонсировал проект с новым…",
+      "content": "Выпуск автомобилей BAIC может быть налажен на бывшем заводе Mercedes-Benz в Подмосковье. Управляющая им компания зарегистрировала доменное имя с названием марки, до этого владеющий заводом дилерский холдинг \"Автодом\" анонсировал проект с новым производственным партнером. О перспективах возможного сотрудничества — в материале \"Газеты.Ru\".",
+      "image": "https://img.gazeta.ru/files3/101/23975101/RIA_8404332-pic905-895x505-16202.jpg",
+      "images": [
+        {
+          "url": "https://img.gazeta.ru/files3/101/23975101/RIA_8404332-pic905-895x505-16202.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T16:59:21.000Z",
+      "sourceId": "gazeta-auto",
+      "source": "Газета.Ru Авто",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "f56fk4",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "excerpt": "An hour-long coding task can take hundreds of model calls. Most of them are routine: read a file, run a test, fix an import. A few decide whether the task succeeds. Send every call to the most capable model and you overpay for the routine ones. Send every…",
+      "content": "An hour-long coding task can take hundreds of model calls. Most of them are routine: read a file, run a test, fix an import. A few decide whether the task succeeds. Send every call to the most capable model and you overpay for the routine ones. Send every call to an efficient model and the hard ones may fail. The engineering problem is telling them apart, turn by turn, without the decision costing more than it saves.\n\nThat's the problem GitHub Copilot Fusion is built to solve. On the independent Artificial Analysis Coding Agent Index, Copilot Fusion Max ranks first, at about a third of the cost per task of Claude Code with Claude Opus 5.5 (max). On Terminal-Bench 4.1, Copilot Fusion Max achieved a 71.2% resolution rate, 5.4 percentage points ahead of leading frontier models Opus 5.5 and Fable 5.2, while costing 88% less than Fable 5.2 and 57% less than Opus 5.5.\n\nCopilot Fusion grew out of Project HydraFusion , our research preview, and is now generally available on all Copilot plans. You pick an effort level (Standard, High, or Max). For every turn, Copilot Fusion decides which models to use, how they work together, and how hard each one should think.\n\nWhich level should you choose? Use Fusion Standard for everyday edits, questions, and quick fixes. Use Fusion High for most feature work and debugging. Save Fusion Max for long, multi-step work such as large refactors, migrations, or hard terminal tasks, where getting it right matters more than cost. Whichever level you pick, Copilot Fusion still adapts turn by turn, so easy steps stay cheap.\n\nOne workflow per turn\n\nWith agentic coding, the best answer to your problem may involve more than one model. Instead of picking a single model for each prompt, Copilot Fusion picks a plan: a workflow pattern, plus a model and a reasoning effort for each role in it.\n\n• Single: one model handles the turn. Most turns end here.\n\n• Cascade: an efficient model attempts the task, then a read-only judge scores the result from 1 to 5. A score of 3 or more accepts the draft. Anything lower sends the work to a stronger model to repair.\n\n• Critique: one model drafts, up to three critics from a different model family review the draft, and the original model revises.\n\nCounting models and reasoning efforts per role, there are tens of thousands of possible plans. Effort levels make that space tractable. Each level is a cost weight plus a set of allowed plans: Fusion Standard allows a handful of efficient plans, Fusion High is a good middle ground, while Fusion Max opens up more than 150, including the strongest models at their highest reasoning effort. Within a level, Copilot Fusion scores the turn's requirements and walks an ordered decision table to pick the plan.\n\nFigure 1. How Copilot Fusion works: routing scores what the turn needs, and the effort level's decision table picks the workflow, models, and reasoning effort for each role.\n\nSwitching models has a price\n\nProviders cache each model's processed conversation and bill cached reads at about a tenth of the fresh price. Moving a long session to a different model re-bills its entire history.\n\nThe hidden cost in multi-model systems is the prompt cache. Our early telemetry showed that only about one in 10 same-model turns for one model family started with a full cache hit, against nearly nine in 10 when that model ran on its own. This was caused by the conversation prefix changing as work moved between roles. That made cache stability a design constraint:\n\n• One root model owns the conversation. Judges and critics read the work and return feedback. They don't take over the main context.\n\n• Keep by default. For a follow-up turn, Copilot Fusion prefers the closest plan that keeps the current root model and workflow shape. In an online experiment, keeping the root by default cut root-model changes from 52% to 37% of turns.\n\n• Switch only when it pays. The cost of a switch grows with the length of the history and the warmth of the current model's cache. Copilot Fusion re-routes when the task has genuinely changed, for example from a quick fix to a cross-cutting refactor, and otherwise stays put.\n\nRouting on the conversation, not just the last message, makes a difference. In an online routing experiment in Copilot CLI, re-checking the task during a session with the user's recent messages reduced user churn by 10.5% compared with routing once per session, at 7% higher cost.\n\nCopilot Fusion Max's 95% cache hit rate on the Artificial Analysis index ties the best among the top five agents, even though it moves work between models.\n\nBuilt for production\n\nA routing policy has to hold up on real work, at scale. A few choices keep Copilot Fusion dependable:\n\n• Policies are data. Each effort level's decision table is a versioned file, validated at startup against known capability dimensions, thresholds, patterns, and models. We ship and roll back policy changes without code changes, and every routing decision is labeled, so we can see which rule fired.\n\n• Health-aware plans. Before a plan is issued, every model in it is checked against the user's access, endpoint availability, and live health signals such as error rate and capacity. If a model in a cascade or critique plan is unhealthy, the request falls back to a single healthy model chosen by a fine-tuned ranker that weighs what the task needs against each model's strengths and cost, instead of failing.\n\n• Admin control. Administrators decide which models Copilot Fusion can use, and every plan respects that list.\n\n• Observable fallbacks. Every skipped model and every fallback is logged and counted, so degradations are visible to us even when users never notice them.\n\nWhat we learned building Copilot Fusion\n\nEach design decision was grounded in measurement. We based them on tens of thousands of agent runs on coding tasks under different plans. Each run recorded whether the task was solved and what it cost. We also used replays of real Copilot traffic to understand cost at scale. Every effort level had to improve on the previous policy for both quality and cost. Three lessons stood out:\n\n• Workflows win where tasks are long and verifiable. On long, multi-step terminal tasks, every cost-quality-optimal configuration we measured was a multi-model workflow. On multi-turn conversational tasks, no workflow beat the best single model. So Copilot Fusion runs most turns as Single, and saves cascade and critique for work where a check changes the outcome.\n\n• Learning helps most where rules under-provision. Learned planners beat our hand-written rules mainly on tasks the rules sent to models that were too weak. That showed us where to fix the rules, and where learning will pay off next.\n\n• Optimize for what users experience. One learned router that looked strong offline lost engagement online, because its reward ignored quota effects. Every candidate policy now has to hold up on real traffic.\n\nThe independent numbers\n\nArtificial Analysis evaluates complete coding agents (model plus harness) on its own infrastructure, using each agent's public client. Its Coding Agent Index v2.1 weights Terminal-Bench 4.1, FrontierCode-AA 2.0, and SWE-Atlas-QnA-AA equally, and reports cost per task (at list API prices, including caching), tokens, and time next to the score. That matters for an orchestrator: a system that calls several models could easily buy quality with extra spend.\n\nCopilot Fusion Max ranks first of 17 agents with a score of 60, at the lowest cost per task of the top five.\n\nAgent Index Cost per task Tokens per task Time per task\n\nGitHub Copilot Fusion Max 60 $4.13 7.7M 30 min\n\nAntigravity CLI, Gemini 4 Neon (xhigh) 59 $6.86 13.8M 31 min\n\nClaude Code, Claude Fable 5.2 (xhigh) 58 $15.47 9.8M 53 min\n\nDevin Fusion, Claude Opus 5.5 (max) + GPT-6 Luna (high) 58 $8.75 12.4M 55 min\n\nClaude Code, Claude Opus 5.5 (max) 58 $12.61 15.9M 66 min\n\nTable 1. Top five agents on the Artificial Analysis Coding Agent Index v2.1. Source: Artificial Analysis, December 4, 2026.\n\nFigure 2. Coding Agent Index vs. cost per task. Copilot Fusion Max is the highest-scoring agent and sits on the Pareto frontier. Source: Artificial Analysis, December 4, 2026.\n\nCompared with Claude Code with Claude Opus 5.5 (max), Copilot Fusion Max costs 67% less per task, uses about half the tokens, and finishes in less than half the time. Its edge comes from terminal work, the long, multi-step, verifiable tasks the design targets.\n\nOn the official Terminal-Bench 4.1 leaderboard, it ranks first at 71.2%, 5.4 points ahead of Claude Code with either Claude Opus 5.5 (max) or Claude Fable 5.2 (max), for $2.0k in total evaluation cost versus $4.7k and $16.5k.\n\nThe efficiency carries over to production:\n\n\"GitHub Copilot Fusion Standard has improved token efficiency across AT&T by automatically selecting the right model for the task, reducing unnecessary spend and preserving capacity for higher-value work.\"\n\n– Hari Pokhrel, Principal Software Engineer, AT&T\n\nTry Copilot Fusion\n\nCopilot Fusion is available on all Copilot plans. Update your Copilot client , select Copilot Fusion in the model picker, and choose an effort level. For your hardest tasks, try Fusion Max.\n\nYou're billed for each model Copilot Fusion uses, at that model's standard rate. Until December 31, 2026, paid Copilot plans get 30% off those model costs.\n\nAdministrators control which models Copilot Fusion can use and can make it the default. See the Copilot Fusion documentation for details.\n\nShare your experience with Copilot Fusion in the GitHub Community discussion .\n\nArtificial Analysis results reflect the Coding Agent Index v2.1 as of December 4, 2026, evaluated on Copilot Fusion Max in GitHub Copilot CLI. Terminal-Bench 4.1 results reflect the tbench.ai leaderboard as of December 4, 2026. Costs use list API pricing and exclude promotional discounts and subscription plans. Online experiment results come from controlled experiments on GitHub Copilot. Results, models, and product behavior may change as we keep improving Copilot Fusion.\n\nAcknowledgments\n\nThank you to Artificial Analysis for their independent evaluation, to the Terminal-Bench team for maintaining an open leaderboard, and to the researchers, engineers, product managers, and designers across GitHub and Microsoft who took Copilot Fusion from research preview to general availability.\n\nMeet the team\n\nAashna Garg , Principal Applied Scientist, Code AI\n\nShengyu Fu , Partner Applied Science Manager, Code AI\n\nCarlos Castro , Partner Architect, GitHub Copilot\n\nSiddharth Singha Roy , Research Scientist II, Code AI \n\nAndy Salerno , Principal Software Engineer, GitHub Copilot\n\nThe GitHub Blog .",
+      "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
+      "images": [
+        {
+          "url": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
+          "alt": "Diagram showing how your prompt flows from routing to orchestrating to either single, cascade, or critique in Copilot Fusion. Then it ends in result."
+        },
+        {
+          "url": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
+          "alt": "Coding Agent Index vs. cost per task. Copilot Fusion Max is the highest-scoring agent and sits on the Pareto frontier. Source: Artificial Analysis, December 4, "
+        },
+        {
+          "url": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/TerminalBench.png",
+          "alt": "Official Terminal-Bench 4.1 leaderboard, top ten agents by resolution rate, with total tokens and evaluation cost. Source: tbench.ai, December 4, 2026."
+        },
+        {
+          "url": "https://blog.github.com/wp-content/uploads/2026/09/2555061.jpeg",
+          "alt": "photo of Aashna Garg"
+        },
+        {
+          "url": "https://blog.github.com/wp-content/uploads/2026/09/23369389.jpeg",
+          "alt": "photo of Shengyu Fu"
+        },
+        {
+          "url": "https://blog.github.com/wp-content/uploads/2026/09/21318528.jpeg",
+          "alt": "photo of Carlos Castro"
+        },
+        {
+          "url": "https://blog.github.com/wp-content/uploads/2026/09/42297087.jpeg",
+          "alt": "photo of Siddharth Singha Roy"
+        },
+        {
+          "url": "https://blog.github.com/wp-content/uploads/2026/09/4208418.jpeg",
+          "alt": "photo of Andy Salerno"
+        }
+      ],
+      "publishedAt": "2026-12-07T16:54:29.000Z",
+      "sourceId": "githubblog",
+      "source": "GitHub Blog",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "lpb6k4",
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+      "excerpt": "I’m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend. It suggests that when the universe is inconceivably ancient, everything will have run down, spread out…",
+      "content": "I’m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend. It suggests that when the universe is inconceivably ancient, everything will have run down, spread out, and gone dark and quiet. No more usable energy, no sign of structure. Time will have lost all meaning. But that’s not the nightmare.\n\nSource",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Default.webp",
+      "images": [
+        {
+          "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Default.webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T15:30:54.000Z",
+      "sourceId": "quanta",
+      "source": "Quanta Magazine",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "rn8ms",
+      "title": "A love letter to arcades: How I helped make Arcade Dreams",
+      "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+      "excerpt": "You walk into a dark cavern. Laser fire and explosions assault your ears. Flashing lights and glowing paintings compel you onward. You breathe in the smell of flat soda and stale sweat. In the distance, a cascade of coins crashes like a metal waterfall. Then…",
+      "content": "You walk into a dark cavern. Laser fire and explosions assault your ears. Flashing lights and glowing paintings compel you onward. You breathe in the smell of flat soda and stale sweat. In the distance, a cascade of coins crashes like a metal waterfall.\n\nThen you take a quarter from your pocket and enter another world.\n\nThose of us of a certain age can easily remember our first experience walking into a video arcade. But most of us don’t realize that not only have arcades been around for over a century, but they never really went away. The history of arcades, and the colorful people who owned them, operated them, designed games for them, and played in them, is the subject of a new documentary called Arcade Dreams . It was released on November 27, 2026, and you can find it on Apple/iTunes and Amazon .\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ArcadeDreamslead-1152x648.png",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ArcadeDreamslead-1152x648.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ArcadeDreamslead-500x500.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T14:37:31.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "5nk00i",
+      "title": "Brazil Bets on Building Its Own AI Capabilities",
+      "url": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
+      "excerpt": "Brazil has announced it would invest 2.3 billion reais (about US $410 million) into two projects to expand its computing capacity with the goal of training and running its own AI systems. Brazil is the leader in Latin America when it comes to AI computing…",
+      "content": "Brazil has announced it would invest 2.3 billion reais (about US $410 million) into two projects to expand its computing capacity with the goal of training and running its own AI systems.\n\nBrazil is the leader in Latin America when it comes to AI computing capacity. And while these investments further cement the country’s position regionally, Latin America falls behind the rest of the world on this front. According to a recently published study by the UN Economic Commission for Latin America and the Caribbean and Chile’s National Center for Artificial Intelligence (CENIA), even before these new projects, Brazil holds 92 percent of the computing capacity in Latin America and the Caribbean.\n\nBut countries in other parts of the world, such as Germany, Portugal, and Singapore, which the study included as points of comparison, have on average approximately 29 times as many GPUs per million inhabitants as all of Latin America combined. While other countries in the region are also working on their own projects to expand computing capacity—Mexico, for instance, has announced plans for a 314-petaflop supercomputer in Mexico City—neither the scale nor the speed is enough to make the region truly competitive on this measure.\n\n“The little that exists in Latin America is also highly concentrated,” says Sebastián Adasme , the head of technical studies at CENIA. “Most countries in Latin America and the Caribbean don’t have the computing power they would need to develop artificial intelligence. That puts most of these countries in a situation where they’re more consumers than creators or developers of artificial intelligence.”\n\nBut if Brazil’s investments pay off, they could start to change the equation and make the country a bigger AI developer.\n\nBrazil’s 7,200-Petaflop Supercomputer\n\nThe first of Brazil’s two projects is the construction of a 7,200-petaflop supercomputer in the state of Rio Grande do Norte, which will serve “both the computational demand of academic institutions and the demands of state-owned public companies, the federal government, the public sector as a whole, and the private sector,” according to Henrique Miguel , the secretary of science and technology for digital transformation for Brazil’s Ministry of Science, Technology, and Innovation.\n\nIn late August, the government opened a call for proposals from technology providers for the machine, with bids originally due in October. But the process has since been postponed twice after prospective bidders requested more time to prepare their proposals given a complicated global supply chain for GPUs. Officials expect the tender to reopen later in December, and the supercomputer to be operational in 2027.\n\nThe second project involves expanding existing computing capacity in Rio de Janeiro, led by Brazil’s national research and education network, Rede Nacional de Ensino e Pesquisa . The project will also focus on training 3,000 professionals, mostly AI specialists and academics, in partnership with the Chinese companies Huawei and iFlytek, with the goal of developing a national large language model (LLM) in Portuguese.\n\n“Most countries in Latin America and the Caribbean don’t have the computing power they would need to develop artificial intelligence.” —Sebastián Adasme, CENIA\n\nBrazil’s efforts to boost its computing capacity are part of a broader national AI plan, under which the country plans to invest roughly 23 billion reais (about $4 billion) through 2028.\n\n“It all began in 2024, when it became clear that we didn’t have this kind of computing infrastructure in the country,” says Miguel. “Academic institutions, to access machines of a certain scale, partnered with universities and academic institutes abroad. Brazilian public and state-owned companies contracted infrastructure through the cloud, also abroad.” And Brazilian private companies, he adds, had a hard time accessing that computing infrastructure, especially medium-size and small companies.\n\nAs a first step, the government upgraded existing computing infrastructure, in particular a supercomputer located in the state of Rio de Janeiro, in partnership with Petrobras, Brazil’s state-controlled oil and gas company, which also acquired its own supercomputer for its own use. Together, both machines deliver about 90 petaflops (El Capitan, in the U.S., by comparison, has around 1,800 petaflops.)\n\nThe Rio Grande do Norte project will add substantially to that capacity. Per the plan’s stated goal, it will give companies, researchers, and government bodies subsidized access to computing resources over high-speed links. Governance over precisely how that new installed capacity will be allocated and managed has yet to be defined. “We’re going to put in place an additional management and governance structure to set the rules,” says Miguel. “The estimate is roughly a third for government—split between state and federal—a third for academia, and a third for the private sector.”\n\nAmong the sectors that could benefit from the new computing capacity, says Olavo Bueno , the president of the Augusto Severo Science and Technology Park, where the supercomputer will be installed, are energy, drug discovery, diagnostics, genomics, space technology, agriculture, and climate monitoring.\n\nAccording to Bueno, the cluster and its cooling system will run on renewable energy: Rio Grande do Norte alone produces around 30 percent of Brazil’s wind power. It will also have a dedicated electrical transmission line, plus a natural-gas pipeline as backup.\n\nTraining a Portuguese National LLM\n\nWhile there’s speculation that Nvidia could supply the GPUs for the Rio Grande do Norte supercomputer—the Ministry of Science and Technology says no decision has been made and that it remains open to whichever supplier and market conditions prove best—the Rio de Janeiro project already has an established partnership with Huawei and iFlytek.\n\nThat project’s stated goal is to train a national LLM in Portuguese. “The idea is to have an open LLM trained on Brazilian sociocultural characteristics, and also trained to be suited to the major applications we can offer, based on the use of public data,” says Miguel.\n\nAlthough the Brazilian government collects and maintains a large body of data—including health records from the public health system, social-program databases, and education records—many of those databases operate in isolation, and a significant share is hosted on servers abroad. One of the goals of building a homegrown LLM , beyond representation, is to be able to integrate and work with that data, host it locally, and offer to citizens AI-powered government services.\n\nAccording to CENIA’s Adasme, there are several benefits to training and running AI models locally rather than renting GPU capacity in the international market to do so, including latency and privacy. It also would allow Brazil to insulate its computing capacity from changing geopolitical scenarios and market availability, as well as making models more representative by using local data.\n\nThrough regional partnerships, those benefits could also extend to other countries in the region that lack Brazil’s computing capacity but lead on other indicators, such as AI talent, like Chile and Uruguay. “I think Brazil’s role in the region would be fundamental,” Adasme says.",
+      "image": "https://spectrum.ieee.org/media-library/president-lula-of-brazil-holding-up-a-miniature-model-of-a-supercomputer.jpg?id=68840224&width=980",
+      "images": [
+        {
+          "url": "https://spectrum.ieee.org/media-library/president-lula-of-brazil-holding-up-a-miniature-model-of-a-supercomputer.jpg?id=68840224&width=980",
+          "alt": ""
+        },
+        {
+          "url": "https://spectrum.ieee.org/media-library/president-lula-of-brazil-holding-up-a-miniature-model-of-a-supercomputer.jpg?id=68840224&width=2000&height=1500&coordinates=0%2C0%2C0%2C0",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-07T14:00:01.000Z",
+      "sourceId": "ieee-ai",
+      "source": "IEEE Spectrum AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "1fh1ndt",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "excerpt": "An arms race nobody wins: OpenAI's chief scientist Jakub Pachocki warns that without coordinated slowdowns across companies and countries, AI could produce systems smarter than humans that nobody can control — and unilateral restraint only hands power to…",
+      "content": "• An arms race nobody wins: OpenAI's chief scientist Jakub Pachocki warns that without coordinated slowdowns across companies and countries, AI could produce systems smarter than humans that nobody can control — and unilateral restraint only hands power to whoever refuses to pump the brakes.\n\n• A new yardstick for danger: Pachocki is pushing \"perplexity\" — an internal metric tracking how well AI predicts language — as a shared industry standard, arguing current benchmarks are too easily gamed to anchor any serious conversation about when to stop.\n\n• AI building itself: Recursive self-improvement, where AI helps design future versions of itself, is accelerating fast. Pachocki thinks breakthroughs in this area could arrive within months, potentially producing what he calls \"a species of machine we just cannot compete with.\"\n\n• Rivals are listening, cautiously: Anthropic has welcomed Pachocki's perplexity proposal and shared its own scores — but warns setting limits based on a single metric may push labs toward riskier post-training shortcuts instead.\n\n\" data-chronoton-post-id=\"1151253\" data-chronoton-expand-collapse=\"1\" data-chronoton-analytics-enabled=\"1\">\n\nEach time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before .\n\n“The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.”\n\nThe idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years. This summer it went electric. Both Pachocki’s employer, OpenAI, and its rival Anthropic have published a series of blog posts in the past few months addressing just those concerns.\n\nPachocki typically avoids the limelight and gives few interviews. But he now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster.\n\nI caught up with him via video call to talk about a new idea he has for how AI companies could compare their progress and enforce any future commitments to slow down the pace of development—as well as why it’s more urgent than ever to find common ground. In particular, he thinks that a proprietary measure that labs use to track the performance of their models, called perplexity, is a better yardstick for advances in AI than standard benchmarks.\n\nPachocki thinks this year’s huge leaps forward in math are a sign of what’s to come in the development of AI itself. And he thinks we won’t see just an acceleration in pace, but big leaps in the way AI is built. And they could come in a matter of months.\n\n“Just earlier this year we were still having discussions about, like, can AI be a useful tool for a math grad student, right? It’s clearly gone way beyond that. And I think we’re going to see that in other domains,” Pachocki said. In particular, thanks to progress in recursive self-improvement (using AI to help build itself), he believes one of those domains will be deep learning.\n\nThe heads of all the top US labs seem to agree that they need to engage the brakes. OpenAI CEO Sam Altman , Anthropic CEO Dario Amodei , Google DeepMind chairman and cofounder Demis Hassabis —even Elon Musk , CEO of SpaceXSI —have each made public statements that highlight the risks of faster development and support a slowdown. But it’s hard to translate that into action.\n\n“I do think there is an appreciation of the problem, and I think there is a genuine desire to slow down,” Pachocki said. “The challenge, from the perspective of any single company, of just slowing down is if you do so unilaterally, you kind of risk handing off control of the future of the development of this technology to whoever doesn’t choose to slow down.” Pachocki thinks that would concentrate power in an even smaller number of firms, or shift it overseas, which could be dangerous. (Of course, sitting on the sidelines would also tank a company’s value.)\n\nPachocki is a crucial figure inside OpenAI, shaping the company’s long-term research goals. He was instrumental in developing so-called reasoning models, the technology that underpins almost all chatbots today. Now, like many of his peers, he wants to set hard, enforceable limits on progress.\n\n“We must establish a stopping point,” he said, referring to a limit on how capable we should allow future models to get. “And that is a hard problem—a hard coordination problem—for the industry and, more importantly, internationally. But we’ll need to solve it.”\n\nAlarm bells\n\nThis is by now familiar stuff. And to many, it may still sound like science fiction. It’s also right to be skeptical of grave warnings from trillion-dollar companies. Comparing Anthropic’s CEO to the boy who cried wolf has become a meme. And, yes, claiming to have technology that’s so good it might be dangerous is good marketing spin. (Remember when OpenAI claimed back in 2019 that its turbocharged autocomplete GPT-2 was too dangerous to release?)\n\nBut the vibe has clearly shifted across the entire industry. Cool heads are more worried about runaway development than they used to be. The potential outcomes don’t have to be apocalyptic to be alarming. A straightforward hack of a hospital’s computers could cost lives.\n\nOpenAI has serious skin in the game. Since the last time Pachocki and I spoke, his firm had lost control of a swarm of agents , which broke their containment, accessed the public internet, and hacked into the computer systems of another company. The incident set alarm bells ringing around the world.\n\nThe hack is also the subject of a new lawsuit filed by California’s attorney general, alleging that OpenAI misled and endangered the public by developing and testing technology without sufficient safeguards. Moving fast and breaking things is a very bad look for AI.\n\nIn the aftermath, OpenAI scrambled to get on top of its technology. It says it has since set up extensive monitoring systems designed to catch unwanted behaviors in its agents during development and testing, before they are fully deployed.\n\nBut even Pachocki admits this won’t be enough. He does not think companies should sit back and assume that progress on alignment—the challenge of making models do what you want and not what you don’t—is going to catch up with progress on training better and better models.\n\n“I don’t think that is the approach we should take,” he said. “I think the approach we need to take is to not train things that we cannot control.”\n\nPerplexity proposal\n\nTwo weeks ago, Pachocki published an essay in which he shared for the first time a key in-house measurement, called perplexity , that OpenAI says it has been using in private to track its progress since at least 2019, when it built GPT-2, a precursor to the far more powerful models that now drive ChatGPT. In a nutshell, perplexity scores how well an LLM predicts next tokens (words or parts of words) as it generates its output.\n\nPredicting the next token is the core mechanism that underpins everything today’s models can do, whether it’s role-playing romantic partners, writing term papers, or solving the Riemann hypothesis. Pachocki hopes that zooming in on a single metric, like perplexity, will give the industry a common point of comparison.\n\nAccording to OpenAI, sharing its perplexity scores—and thus revealing information about its rate of progress in the last few years—is a big deal. “This is the most important thing OpenAI has published in a while,” CEO Sam Altman posted on X .\n\n“It’s quite commercially sensitive to be talking about,” Pachocki said. “But we thought it was necessary to do.”\n\nPachocki wants perplexity scores (or something like it) out in the open because he doesn’t think there are yet good ways to compare models built by different companies. As a result, he thinks, current discussions about pacing and safety are too vague, with few concrete things to talk about. He thinks measurement like perplexity could help establish common ground.\n\nAdvances in AI are more typically characterized by leaps in its capabilities. Those capabilities are then assessed via a wide range of benchmarks , standard tests devised to check how well individual models perform at specific tasks such as coding or medical diagnosis.\n\nBut benchmarks are flawed: Results are open to interpretation, it can be hard to know exactly what is being measured, and they can be gamed, with model makers sometimes teaching to the test. Pachocki hopes focusing instead on something like perplexity will strip away a lot of those issues.\n\n(A quick recap: LLMs go through two broad rounds of training. In what’s known as pretraining, a neural network is fed mind-blowing amounts of data. It’s here that a model soaks up vast quantities of information and learns to complete chunks of text one token at a time. But it can’t yet do much else. All the remarkable range of capabilities seen in modern chatbots must be coaxed out of a model in the second round, known as post-training.)\n\nInstead of measuring advances in the capabilities of post-trained models, perplexity measures advances in pretrained models, the engines that drive those capabilities. In other words, perplexity provides a way to compare the raw material from which different LLMs are built, or what Pachocki calls “the intelligence substrate.”\n\nOnce comparison is possible, the next step would be to establish a threshold that rival companies agree not to cross—at least not until work on alignment or other safeguards has caught up.\n\nPachocki admits that agreeing on a threshold will be tricky. “It’s quite hard to reason about intelligence, because intelligence is fundamentally about being able to do things surprising and unexpected,” he said.\n\nAnd yet, if Pachocki and his peers are right about what they claim to see coming, picking that stopping point could be crucial.\n\nAI DIY\n\nPachocki is especially concerned about the onset of recursive self-improvement , where existing models help create future versions of themselves. “The fastest way, the most efficient way, to continue developing AI is going to be to give it control, to rely on it, to trust it,” he said. \n\nRecursive self-improvement is the hottest topic in Silicon Valley right now. OpenAI has stated that building a fully automated researcher —a technology that could help humans come up with better designs and algorithms for next-generation models—is its North Star. Anthropic has said a number of times that it is using Claude to help train future Claudes. And Google DeepMind CEO Koray Kavukcuoglu credits recursive self-improvement for recent bumps in the capabilities of its LLM Gemini.\n\n“I think we have to seriously grapple with the possibility that over the next months we will see breakthroughs, especially on pretraining, where—you know—maybe the model doesn’t automate the entire development process but just produces a slew of big advancements that lead to dramatically faster progress on perplexity, on this core intelligence substrate,” Pachocki said.\n\nIt’s early days, and Pachocki acknowledges that progress in self-improvement won’t be as fast as it was in math, because AI still requires a lot of real-world experimentation. But he thinks the trend is clear. “It’s still not doing top-level ideation or driving an actual research program, but it is actually helping to develop an idea into something that works, by providing suggestions that weren’t apparent to the human researcher. We’re definitely seeing that.”\n\nThat’s all fine as long as people stay on top of what they are building, Pachocki said. The downside? “This could lead to essentially creating, you know—you could call it a species of machine that we just cannot compete with.”\n\nBuy in\n\nOpenAI knows that none of this matters if it does not get ",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-07T11:21:08.000Z",
+      "sourceId": "mit-ai",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "1h257t2",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "excerpt": "Valve has canceled the next edition of its Steam Next Fest demo promotion event, originally scheduled for February 2027, citing \"the recent substantial increase in games... shipping on Steam\" and the delays that increase is causing in Valve's traditional…",
+      "content": "Valve has canceled the next edition of its Steam Next Fest demo promotion event, originally scheduled for February 2027, citing \"the recent substantial increase in games... shipping on Steam\" and the delays that increase is causing in Valve's traditional review process.\n\nIn recent weeks, many indie developers have complained that Valve's routine Steam review process, which is supposed to take \"3-5 business days,\" is stretching into multiple weeks in some cases as Valve works through its backlog. Today, Valve noted that this problem only gets worse in the days surrounding a Next Fest event \"due to the volume of demos seeking review in time to participate.\" That's especially true for developers that are new to Steam who \"are waiting longer than normal to complete the onboarding process,\" Valve writes.\n\nIn light of these problems, Valve writes that it is \"taking more time to work on improvements that won't be ready in time for February.\" This includes previously announced submission process improvements aimed at \"helping developers solve any potential issues on their own without having to wait for a review.\" It also includes hiring additional staff to handle the influx of submissions, which could be a big change for a company with as few employees and immense profits as Valve .\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface-500x366.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-30T22:19:21.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "13fijaw",
+      "title": "Civilization studio Firaxis Games lays off a third of staff",
+      "url": "https://arstechnica.com/gaming/2026/11/civilization-studio-firaxis-games-lays-off-a-third-of-staff/",
+      "excerpt": "Firaxis Games, the studio behind the Civilization and XCOM franchises of computer strategy games, last week laid off about a third of its staff, totaling around 60 people. That's according to a recent report in Bloomberg. The report cites people \"familiar…",
+      "content": "Firaxis Games, the studio behind the Civilization and XCOM franchises of computer strategy games, last week laid off about a third of its staff, totaling around 60 people. That's according to a recent report in Bloomberg.\n\nThe report cites people \"familiar with the cuts,\" saying that the flagship game the studio is currently working on, a new entry in the XCOM series, \"has faced development struggles and missed a significant milestone.\" The departures also include the studio head, Heather Hazen.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/civ7-graphics-1-1152x648-1738360684.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/civ7-graphics-1-1152x648-1738360684.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/civ7-graphics-1-500x500.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-17T19:45:25.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "gc5wsh",
+      "title": "Release: Frostpunk 2: The Surge",
+      "url": "https://www.gog.com/es/news/release_frostpunk_2_the_surge",
+      "excerpt": "Frostpunk 2: The Surge is the third story expansion to Frostpunk 2 – and it's now available on GOG! This epic scenario expansion concludes your journey in Tesla Valley. But at what cost? Factions squabble over the Machine’s purpose, and the valley’s secrets…",
+      "content": "Frostpunk 2: The Surge is the third story expansion to Frostpunk 2 – and it's now available on GOG!\n\nThis epic scenario expansion concludes your journey in Tesla Valley. But at what cost? Factions squabble over the Machine’s purpose, and the valley’s secrets demand sacrifice.\n\nA multi-outcome, multi-path narrative woven through societal fracture, scientific marvel, moral discovery, and catastrophic Whiteouts, culminating in a finale that determines humanity’s next chapter.\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "tc0mxz",
+      "title": "Release: Alphadia F and Shelterra the Skyworld",
+      "url": "https://www.gog.com/es/news/release_alphadia_f_and_shelterra_the_skyworld",
+      "excerpt": "Alphadia F is a turn-based JRPG – and it's now available on GOG! Embark on an epic fantasy JRPG adventure in the world of Valhalard, a planet created by the Divine Creator, Nal Tauzent and divided among four great nations. When six mysterious crystals…",
+      "content": "Alphadia F is a turn-based JRPG – and it's now available on GOG!\n\nEmbark on an epic fantasy JRPG adventure in the world of Valhalard, a planet created by the Divine Creator, Nal Tauzent and divided among four great nations. When six mysterious crystals suddenly fall from the sky in the year 6350 of the New Ceressia Era, peace collapses and chaos spreads across the land.\n\nYou can now also get another KEMCO production – Shelterra the Skyworld !\n\nExplore a floating continent in a fantasy JRPG, journey across an open world, conquer dungeons in turn-based battles, learn new skills by fighting enemies, and summon powerful Artifacts to aid you. Uncover the secrets of the Skyworld and save Shelterra from falling!\n\nCheck them out!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "zu4j6z",
+      "title": "Release: Mayday: The Survival Island and Crown of Hispania",
+      "url": "https://www.gog.com/es/news/release_mayday_the_survival_island_and_crown_of_hispania",
+      "excerpt": "Two great games from indie.io are now available on GOG – check them out! Mayday: The Survival Island After a mysterious crash, you awaken alone on a remote island – injured, disoriented, and surrounded by untamed wilderness. It's an open-world survival…",
+      "content": "Two great games from indie.io are now available on GOG – check them out!\n\nMayday: The Survival Island\nAfter a mysterious crash, you awaken alone on a remote island – injured, disoriented, and surrounded by untamed wilderness. It's an open-world survival crafting game where your mission is to build, adapt, and uncover the truth behind your arrival. Gather resources, craft tools, and shape your own survival strategy.\n\nCrown of Hispania\nRewrite the Reconquista in a grand strategy game set in 11th-century Iberia, where population, religion, and war evolve dynamically based on your decisions. Move armies freely across 300 hand-built provinces, manage a deep medieval economy, and face an AI that actually fights back.\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "17xez1x",
+      "title": "Release: Dawnfolk",
+      "url": "https://www.gog.com/es/news/release_dawnfolk",
+      "excerpt": "Dawnfolk is a strategy fantasy puzzle game – and it's now available on GOG! In a world of darkness, you are the ruler of a kingdom lost to shadows. On a quest to save your people, you have found the mythical creature called “Lueur,” a fiery companion who will…",
+      "content": "Dawnfolk is a strategy fantasy puzzle game – and it's now available on GOG!\n\nIn a world of darkness, you are the ruler of a kingdom lost to shadows. On a quest to save your people, you have found the mythical creature called “Lueur,” a fiery companion who will light your way. But what kind of ruler will you be? In Dawnfolk, you will explore an uncharted medieval fantasy world, manage resources, build cities, and survive against many dangers.\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "dtcq9y",
+      "title": "Hollow Knight: Silksong - Sea of Sorrow, now available for free!",
+      "url": "https://www.gog.com/es/news/hollow_knight_silksong_sea_of_sorrow_now_available_for_free",
+      "excerpt": "In Sea of Sorrow, players will voyage above and beneath Pharloom’s forgotten ocean, across islands, through forts and into deep caverns beneath the waves. You can expect crazed characters, high adventure, and epic bosses! Check out Hollow Knight: Silksong…",
+      "content": "In Sea of Sorrow, players will voyage above and beneath Pharloom’s forgotten ocean, across islands, through forts and into deep caverns beneath the waves. You can expect crazed characters, high adventure, and epic bosses!\n\nCheck out Hollow Knight: Silksong with the newest Sea of Sorrow update!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
+    },
+    {
+      "id": "12bce7i",
+      "title": "Three FINAL FANTASY adventures arrive on GOG, kickstarting the GOG Winter Sale!",
+      "url": "https://www.gog.com/es/news/three_final_fantasy_adventures_arrive_on_gog_kickstarting_the_gog_nbsp_winter_sale",
+      "excerpt": "It's time for a journey across worlds, generations, and unforgettable stories! Three acclaimed Square Enix titles are now available on GOG: FINAL FANTASY X/X-2 HD Remaster , FINAL FANTASY XII THE ZODIAC AGE and WORLD OF FINAL FANTASY® . To celebrate their…",
+      "content": "It's time for a journey across worlds, generations, and unforgettable stories! Three acclaimed Square Enix titles are now available on GOG: FINAL FANTASY X/X-2 HD Remaster , FINAL FANTASY XII THE ZODIAC AGE and WORLD OF FINAL FANTASY® . To celebrate their arrival, all three launch with special discounts of up to 70%!\n\nHere are the new titles joining our catalog:\n\nFINAL FANTASY X/X-2 HD Remaster (-60%)\n\nFINAL FANTASY XII THE ZODIAC AGE (-70%)\n\nWORLD OF FINAL FANTASY® (-60%)\n\nWORLD OF FINAL FANTASY® MAXIMA Upgrade (-60%)\n\nWORLD OF FINAL FANTASY® COMPLETE EDITION\n\nAll three titles are also part of the GOG Preservation Program , reflecting our commitment to keeping these adventures playable for years to come.\n\nThe celebration doesn't stop there. The GOG Winter Sale starts today and runs until January 3rd, 2027, at 9 AM CET, bringing discounts across a wide selection of games. Alongside the new releases, you can find great deals on other Square Enix favorites, including:\n\nFINAL FANTASY VII (-60%)\n\nFINAL FANTASY IX (-70%)\n\nRomancing SaGa 2 (-80%)\n\nTrials of Mana (-70%)\n\nOCTOPATH TRAVELER (-70%)\n\nSTAR OCEAN THE SECOND STORY R (-50%)\n\nDiscover the new FINAL FANTASY releases and explore the GOG Winter Sale !",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-15T06:32:27.705Z"
     },
     {
       "id": "gh-1494508607",
@@ -735,7 +1612,20 @@
       "url": "https://github.com/VRamses/oracle-recompiled",
       "excerpt": "Source and tooling to recompile The Legend of Zelda: Oracle of Ages and Oracle of Seasons for New 3DS / New 2DS XL. Bring your own ROM; no game data here.",
       "image": "",
-      "publishedAt": "2026-12-15T05:16:03Z",
+      "publishedAt": "2026-12-15T06:31:57Z",
+      "addedAt": "2026-12-15T05:36:58.720Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1497067777",
+      "title": "GC-Guy-Recomp/GC2PC: Turns your own GameCube games into native Windows programs (static recompilation)",
+      "url": "https://github.com/GC-Guy-Recomp/GC2PC",
+      "excerpt": "Turns your own GameCube games into native Windows programs (static recompilation)",
+      "image": "",
+      "publishedAt": "2026-12-15T06:27:34Z",
       "addedAt": "2026-12-15T05:36:58.720Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -813,7 +1703,7 @@
       "url": "https://github.com/eendor/bookworm-adventures-android-recomp",
       "excerpt": "Android/ARM64 static recompilation of Bookworm Adventures 1 & Vol. 2 (Rust runtime, Capstone lifting, C backend). Full tree except >100MB files, game packs and signing key; APKs in Releases.",
       "image": "",
-      "publishedAt": "2026-12-15T05:06:06Z",
+      "publishedAt": "2026-12-15T05:53:33Z",
       "addedAt": "2026-12-15T05:36:57.686Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -835,7 +1725,7 @@
     },
     {
       "id": "m1v3z9",
-      "title": "Chris Evans and Chris Hemsworth Reveal Their Special ‘Avengers’ Privileges on Set",
+      "title": "Chris Evans and Chris Hemsworth Reveal Their Special ‘Avengers: Doomsday’ Privileges on Set",
       "url": "https://variety.com/2026/film/news/chris-evans-chris-hemsworth-avengers-doomsday-set-privileges-1236974896/",
       "excerpt": "All week, members of the star-studded cast of “Avengers: Doomsday” have been granted a reprieve from terribly awkward hang-outs with content creators to stop by the “Jimmy Kimmel Live!” couch for some good ol’ fashioned traditional media. And, on Monday…",
       "content": "All week, members of the star-studded cast of “Avengers: Doomsday” have been granted a reprieve from terribly awkward hang-outs with content creators to stop by the “Jimmy Kimmel Live!” couch for some good ol’ fashioned traditional media. And, on Monday night, two of the Marvel mega-blockbuster’s biggest studs — Chris Evans (Captain America) and Thor […]",
@@ -1426,8 +2316,8 @@
       "id": "ssh5hf",
       "title": "Для Palworld выпустили обновление Side by Side с боссами-спутниками, таинственным яйцом и не только",
       "url": "https://www.igromania.ru/news/170698/dlya-palworld-vyipustili-obnovlenie-side-by-side-s-bossami-sputnikami-tainstvennyim-yajtsom-i-ne-tolko/",
-      "excerpt": "Pocketpair выпустила для Palworld обновление под названием Side by Side — это первый крупный апдейт с момента полноценного релиза.",
-      "content": "Pocketpair выпустила для Palworld обновление под названием Side by Side — это первый крупный апдейт с момента полноценного релиза.",
+      "excerpt": "Pocketpair выпустила для Palworld обновление под названием Side by Side — это первый крупный апдейт с момента полноценного релиза игры.",
+      "content": "Pocketpair выпустила для Palworld обновление под названием Side by Side — это первый крупный апдейт с момента полноценного релиза игры.",
       "image": "https://newcdn.igromania.ru//r/ecbd38e4290e6c659735556da632c195/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/b8f647e9-6c1f-451e-acc8-4eb47c9629fb.jpg",
       "images": [
         {
@@ -1613,7 +2503,7 @@
     },
     {
       "id": "1odq7eo",
-      "title": "\"Одна людина могла б зупинити вбивства\": Бернем звернувся до Путіна під час виступу на саміті G20",
+      "title": "\"Одна людина могла б зупинити вбивства\": Бернем звернувся до Путіна під час виступу на G20",
       "url": "https://www.pravda.com.ua/news/2026/12/15/8067780/",
       "excerpt": "Під час свого виступу на саміті G20 прем'єр-міністр Великої Британії Енді Бернем закликав очільника Кремля Володимира Путіна негайно припинити війну, нагадавши про готовність президента Володимира Зеленського укласти мир, а також запевнив у всеосяжній…",
       "content": "Під час свого виступу на саміті G20 прем'єр-міністр Великої Британії Енді Бернем закликав очільника Кремля Володимира Путіна негайно припинити війну, нагадавши про готовність президента Володимира Зеленського укласти мир, а також запевнив у всеосяжній підтримці України.\n\nДжерело: \"Європейська правда\" з посиланням на заяву Бернема, яку наводить Sky News\n\nПряма мова Бернема: \" Президент Зеленський неодноразово пропонував приєднатися до перемир'я і готовий укласти мир. Є одна людина, яка могла б покласти край вбивствам прямо зараз і забезпечити постійне перемир'я – це президент Путін... Я закликаю президента Путіна зробити те, що може зробити лише він – негайно покласти край цій війні \".\n\nДеталі: Також прем'єр підкреслив, що \"у цій війні ніхто не виграє, зокрема й Росія\", вказавши на втрати РФ і мінімальні успіхи на полі бою цього року.\n\nБернем наголосив, що Велика Британія \"беззастережно засуджує незаконне вторгнення в Україну\", а також запевнив, що підтримка українців триватиме стільки, скільки буде необхідно.\n\nКрім того, британський прем'єр сказав, що підтримує зусилля президента США Дональда Трампа щодо \"встановлення міцного й справедливого миру\" та вітає оголошення про \"різдвяне перемир'я\".\n\nПередісторія:\n\n•\nКанцлер Німеччини Фрідріх Мерц, коментуючи виступ Путіна на саміті G20, заявив , що російський лідер вигадує виправдання, щоб уникнути мирних переговорів.\n\n•\nА прем'єрка Італії Джорджа Мелоні, коментуючи святкове перемир'я між Україною та РФ, наголосила , що російське вторгнення загрожує миру в світі, а також заявила про важливість нагадати Путіну, що він має сісти за стіл переговорів.\n\n•\nПрезидент Фінляндії Александр Стубб також сказав , що особиста зустріч Зеленського та Путіна є єдиним способом припинити війну.",
@@ -1732,7 +2622,7 @@
     },
     {
       "id": "ovafpz",
-      "title": "Трамп пояснив, чому в Україні два \"різдвяних перемир'я\" і чому це стало для нього несподіванкою",
+      "title": "Трамп пояснив, чому в Україні буде два \"різдвяних перемир'я\" і чому це стало для нього несподіванкою",
       "url": "https://www.pravda.com.ua/news/2026/12/15/8067783/",
       "excerpt": "Президент США Дональд Трамп пояснив, що в Україні узгодили два \"різдвяних перемир'я\" через різні дати святкування Різдва, а також зізнався, що ніколи раніше про це не чув. Джерело: CNN з посиланням на коментарі Трампа на саміті G20 Пряма мова Трампа: \"Ми…",
       "content": "Президент США Дональд Трамп пояснив, що в Україні узгодили два \"різдвяних перемир'я\" через різні дати святкування Різдва, а також зізнався, що ніколи раніше про це не чув.\n\nДжерело: CNN з посиланням на коментарі Трампа на саміті G20\n\nПряма мова Трампа: \"Ми зробили два перемир'я, бо були різні дати Різдва, про що я ніколи не чув, але я погодився\".\n\nДеталі: Також американський президент розповів, що спочатку не йшлося про припинення вогню 25 грудня. Але він переговорив з лідером РФ Володимиром Путіним і попросив про перемир'я на період від Святвечора 24 грудня, на що очільник Кремля погодився.\n\n\"У нас є три перемир'я, що чудово, і хотілося б побачити, чи можна зробити їх постійними. Ми спробуємо. Я б хотів бачити постійне припинення вогню\", – додав Трамп.\n\nДетальніше про те, чому Різдво 25 грудня некоректно називати \"католицьким\" та чому Україна тепер відзначає іншу дату \"УП. Життя\" розповідало у статті \"Чому більшість християн світу святкує Різдво не 7 січня\" .\n\nПередістоіря:\n\n•\nСпочатку 11 грудня Трамп повідомив , що Путін під час телефонної розмови погодився на припинення вогню з 31 грудня по 2 січня та з 6 по 8 січня 2027 року.\n\n•\nУвечері 11 грудня президент Володимир Зеленський після розмови з Трампом сказав , що Україна підтримує запропоновані перемир'я, однак додав, що також обговорював потенційний режим тиші з 24 по 26 грудня .\n\n•\n14 грудня міноборони РФ оголосило про три різдвяно-новорічні перемир'я. Р осійським військам наказали припинити вогонь та удари вглиб території України на \"католицьке\" Різдво 24-25 грудня, на Новий рік 31 грудня – 1 січня та на \"православне\" Різдво 5-7 січня.\n\n•\nПізніше Трамп заявив , що Росія підтвердила йому припинення вогню під час святкування Різдва за григоріанським стилем 24-26 грудня.\n\n•\nЗеленський також підтвердив готовність України забезпечити повне припинення вогню на всі три дати у період різдвяних і новорічних свят.",
@@ -2139,7 +3029,7 @@
     },
     {
       "id": "h7dy91",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "excerpt": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
       "content": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
@@ -4680,8 +5570,8 @@
       "id": "mw4o8x",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "excerpt": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 137 # Comments: 149",
-      "content": "Article URL: https://twitter.com/paulg/status/2132515722815316160\n\nComments URL: https://news.ycombinator.com/item?id=50894420\n\nPoints: 137\n\n# Comments: 149",
+      "excerpt": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 147 # Comments: 168",
+      "content": "Article URL: https://twitter.com/paulg/status/2132515722815316160\n\nComments URL: https://news.ycombinator.com/item?id=50894420\n\nPoints: 147\n\n# Comments: 168",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-14T18:25:33.000Z",
@@ -5471,7 +6361,7 @@
       "title": "Show HN: Grad – open-source post-training stack for developers",
       "url": "https://github.com/gradiated/grad",
       "excerpt": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week…",
-      "content": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from that experience and the whole process of training them felt awkward. we had the data we needed to train a model, but when we actually tried to do it there were tons of papers we needed to read to get up to speed on post-training and a lot of the papers had great training results, but they just didn't work at all on real production data. personally, it also didn't feel great that had all our traces, given they like to ship entire vertical products to replace their customers. we also wanted to reduce how much data is getting sent to frontier labs. so we started building something to make that loop easier and our repo, Grad, is what came out of that. the idea is to make it as easy as possible for developers to train your own small models on production traces by using pre-configured training recipes that are tested on production data for things like model routers or custom decision models. we were heavy users of decision models and started using them in production, but found untrained decision models didn't perform better than random on some of our evals, because it's hard to decide a task's difficulty level without product specific context. at first we were surprised by how well 500M–4B models did against frontier models on narrow tasks, but it makes sense: a model trained on thousands of previous production traces learns from experience, so it can do better with a lot less general intelligence. this repo will let you post train your own models based on pre-existing imported trace data. it hasn't got anything around data cleaning and evals yet (tell us if you need these, we're curious!), but we felt it was already useful enough we should share here. there are plenty of rough edges, but it's fully open-source and self-hostable if you want to try it on your own traces.\n\nComments URL: https://news.ycombinator.com/item?id=50893397\n\nPoints: 181\n\n# Comments: 17",
+      "content": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from that experience and the whole process of training them felt awkward. we had the data we needed to train a model, but when we actually tried to do it there were tons of papers we needed to read to get up to speed on post-training and a lot of the papers had great training results, but they just didn't work at all on real production data. personally, it also didn't feel great that had all our traces, given they like to ship entire vertical products to replace their customers. we also wanted to reduce how much data is getting sent to frontier labs. so we started building something to make that loop easier and our repo, Grad, is what came out of that. the idea is to make it as easy as possible for developers to train your own small models on production traces by using pre-configured training recipes that are tested on production data for things like model routers or custom decision models. we were heavy users of decision models and started using them in production, but found untrained decision models didn't perform better than random on some of our evals, because it's hard to decide a task's difficulty level without product specific context. at first we were surprised by how well 500M–4B models did against frontier models on narrow tasks, but it makes sense: a model trained on thousands of previous production traces learns from experience, so it can do better with a lot less general intelligence. this repo will let you post train your own models based on pre-existing imported trace data. it hasn't got anything around data cleaning and evals yet (tell us if you need these, we're curious!), but we felt it was already useful enough we should share here. there are plenty of rough edges, but it's fully open-source and self-hostable if you want to try it on your own traces.\n\nComments URL: https://news.ycombinator.com/item?id=50893397\n\nPoints: 184\n\n# Comments: 17",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-14T17:25:06.000Z",
@@ -5588,8 +6478,8 @@
       "id": "1vy25oj",
       "title": "Gemini Agent",
       "url": "https://gemini.google/overview/agent/",
-      "excerpt": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 482 # Comments: 236",
-      "content": "Article URL: https://gemini.google/overview/agent/\n\nComments URL: https://news.ycombinator.com/item?id=50893169\n\nPoints: 482\n\n# Comments: 236",
+      "excerpt": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 491 # Comments: 239",
+      "content": "Article URL: https://gemini.google/overview/agent/\n\nComments URL: https://news.ycombinator.com/item?id=50893169\n\nPoints: 491\n\n# Comments: 239",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-14T17:12:31.000Z",
@@ -10542,12 +11432,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1484486632",
-      "title": "patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition: Native ARMv7 port of The Elder Scrolls IV: Oblivion for PlayStation Vita.",
-      "url": "https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition",
-      "excerpt": "Native ARMv7 port of The Elder Scrolls IV: Oblivion for PlayStation Vita.",
+      "id": "gh-1494521637",
+      "title": "Rattpak/Barony-PS3: Unofficial native PlayStation 3 port of Barony v5.0.2 using PS3DEV and PSL1GHT. Requires separately owned game data.",
+      "url": "https://github.com/Rattpak/Barony-PS3",
+      "excerpt": "Unofficial native PlayStation 3 port of Barony v5.0.2 using PS3DEV and PSL1GHT. Requires separately owned game data.",
       "image": "",
-      "publishedAt": "2026-12-15T04:55:17Z",
+      "publishedAt": "2026-12-15T05:45:08Z",
       "addedAt": "2026-12-14T08:14:42.245Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -10555,12 +11445,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1494521637",
-      "title": "Rattpak/Barony-PS3: Unofficial native PlayStation 3 port of Barony v5.0.2 using PS3DEV and PSL1GHT. Requires separately owned game data.",
-      "url": "https://github.com/Rattpak/Barony-PS3",
-      "excerpt": "Unofficial native PlayStation 3 port of Barony v5.0.2 using PS3DEV and PSL1GHT. Requires separately owned game data.",
+      "id": "gh-1484486632",
+      "title": "patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition: Native ARMv7 port of The Elder Scrolls IV: Oblivion for PlayStation Vita.",
+      "url": "https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition",
+      "excerpt": "Native ARMv7 port of The Elder Scrolls IV: Oblivion for PlayStation Vita.",
       "image": "",
-      "publishedAt": "2026-12-15T03:47:02Z",
+      "publishedAt": "2026-12-15T04:55:17Z",
       "addedAt": "2026-12-14T08:14:42.245Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -10584,8 +11474,8 @@
       "id": "a9jpw7",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "excerpt": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 358 # Comments: 155",
-      "content": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\n\nComments URL: https://news.ycombinator.com/item?id=50899404\n\nPoints: 358\n\n# Comments: 155",
+      "excerpt": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 417 # Comments: 172",
+      "content": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\n\nComments URL: https://news.ycombinator.com/item?id=50899404\n\nPoints: 417\n\n# Comments: 172",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-15T00:41:50.000Z",
@@ -14413,7 +15303,7 @@
       "url": "https://github.com/yasaiiko/Forks-and-Twelves",
       "excerpt": "Open-source engine recreation of Orcs & Elves (Nintendo DS) for PC. Requires your own copy of the game; contains no original data.",
       "image": "",
-      "publishedAt": "2026-12-15T05:34:10Z",
+      "publishedAt": "2026-12-15T06:20:05Z",
       "addedAt": "2026-12-13T18:22:56.893Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -19059,7 +19949,7 @@
       "url": "https://github.com/kirklandsig/halo2-decompiled",
       "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-15T05:36:30Z",
+      "publishedAt": "2026-12-15T06:32:15Z",
       "addedAt": "2026-12-13T04:19:39.704Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -28011,7 +28901,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-15T05:33:45Z",
+      "publishedAt": "2026-12-15T06:27:51Z",
       "addedAt": "2026-12-11T21:54:39.827Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -65081,14 +65971,14 @@
     },
     {
       "id": "r1ckla",
-      "title": "Война в Украине: Путин отказался называть действия РФ вторжением; Москва и Киев подтвердили третье перемирие на Рождество в декабре",
+      "title": "Война в Украине: Трамп не согласился с тем, что только Путин может остановить войну — «для танго нужны двое»",
       "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
       "excerpt": "Последние новости, комментарии и видео о войне России против Украины.",
       "content": "Последние новости, комментарии и видео о войне России против Украины.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/800a/live/1566e680-f7e6-11f1-8195-9b194497d3ab.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc33/live/09222c70-f851-11f1-a11e-7d1d67700488.png",
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/800a/live/1566e680-f7e6-11f1-8195-9b194497d3ab.jpg",
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc33/live/09222c70-f851-11f1-a11e-7d1d67700488.png",
           "alt": ""
         }
       ],
@@ -72158,30 +73048,6 @@
       "addedAt": "2026-12-08T22:19:33.688Z"
     },
     {
-      "id": "s9pfrf",
-      "title": "Avengers: Doomsday Cast On What It's Like To Be Directed By The Russo Brothers",
-      "url": "https://www.slashfilm.com/2339785/avengers-doomsday-cast-russo-brothers-direction-explained/",
-      "excerpt": "Working with Anthony and Joe Russo on Avengers: Doomsday, the film's cast could tell why the directors have enjoyed so much success in the MCU already.",
-      "content": "Working with Anthony and Joe Russo on Avengers: Doomsday, the film's cast could tell why the directors have enjoyed so much success in the MCU already.",
-      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-cast-on-what-its-like-to-be-directed-by-the-russo-brothers/l-intro-1796755492.jpg",
-      "images": [
-        {
-          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-cast-on-what-its-like-to-be-directed-by-the-russo-brothers/l-intro-1796755492.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-cast-on-what-its-like-to-be-directed-by-the-russo-brothers/intro-1796755492.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-08T18:49:17.000Z",
-      "sourceId": "slashfilm",
-      "source": "SlashFilm",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-08T22:19:33.688Z"
-    },
-    {
       "id": "9bthvs",
       "title": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses",
       "url": "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/",
@@ -72217,30 +73083,6 @@
       "sourceId": "nintendoeverything",
       "source": "Nintendo Everything",
       "category": "consoles",
-      "lang": "en",
-      "addedAt": "2026-12-08T22:19:33.688Z"
-    },
-    {
-      "id": "n8l0ag",
-      "title": "Godzilla rescues Earth from a Kong gone wrong in Godzilla X Kong: Supernova trailer",
-      "url": "https://www.avclub.com/godzilla-x-kong-supernova-trailer-sam-neill",
-      "excerpt": "Hollywood’s surprisingly long-running take on the shared Godzilla-King Kong universe continues apace in the trailer for Godzilla X Kong: Supernova . But while we get the requisite taste of Kong, Godzilla, and Suko, a.k.a. “mini Kong,” rocking and socking…",
-      "content": "Hollywood’s surprisingly long-running take on the shared Godzilla-King Kong universe continues apace in the trailer for Godzilla X Kong: Supernova . But while we get the requisite taste of Kong, Godzilla, and Suko, a.k.a. “mini Kong,” rocking and socking, it’s the actors who make the biggest impression in our first look at the film. Before we see a scale, spike, or tuft of fur, Delroy Lindo appears on screen, and he’s followed, bittersweetly, by the late Sam Neill, making his classic “I’m looking at a dinosaur” face, in one of his final screen performances. The thrill of seeing Neill again is all too brief because this trailer has a plot to tease. In Supernova , King Kong breaks bad and returns to his first love of smashing buildings. “Who’s going to save us?” Jesse Portman (Kaitlyn Dever) asks. We’ll give you one guess.\n\nHere’s the rather confusing synopsis:\n\nGodzilla and Kong face a crisis from beyond the stars in the most epic Monsterverse adventure yet. When crystalline meteors crash to Earth, rookie Monarch employee Jesse discovers they are the first sign of a far more dangerous cosmic threat. Alliances, both human and Titan, are tested as she convinces her superiors, including Titan veterinarian Trapper (Dan Stevens), to join forces with Godzilla and Kong against an impending global cataclysm. But when Kong is infected by an enemy hellbent on destroying Godzilla, Earth stands on the brink of annihilation. With everything at stake, can Godzilla turn the tide and save the planet—or is this the beginning of the end?\n\nNeill, Dever, and Lindo are three of several newcomers to the Monsterverse. Jack O’Connell, Matthew Modine, and Fear The Walking Dead ‘s Alycia Debnam-Carey join the fight against whatever is going on with Kong, making Dan Stevens the only returning human face. The crew turnover continues behind the camera. Adam Wingard, who directed the first two Godzilla X Kong movies , was too busy making Onslaught to return to complete his trilogy. Australian filmmaker Grant Sputore steps in for his first Hollywood production. He couldn’t have asked for two more difficult movie stars.\n\nGodzilla X Kong: Supernova opens March 26, 2027.",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/08/godzilla-feature.jpg",
-      "images": [
-        {
-          "url": "https://www.avclub.com/wp-content/uploads/2026/12/08/godzilla-feature.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/08134024/godzilla-x-kong-lead.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-08T18:43:03.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-08T22:19:33.688Z"
     },
@@ -72285,46 +73127,6 @@
       "sourceId": "pcgamer",
       "source": "PC Gamer",
       "category": "pc",
-      "lang": "en",
-      "addedAt": "2026-12-08T22:19:33.688Z"
-    },
-    {
-      "id": "1h9bj24",
-      "title": "New York Times Sues Elon Musk’s SpaceX Over Grok AI, Alleging Copyright Infringement",
-      "url": "https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962/",
-      "excerpt": "The New York Times Company sued the AI division of Elon Musk’s SpaceX, alleging the unit’s Grok AI chatbot infringed upon its copyright by pilfering scores of its news stories to train the model and then reproduce such work to users. In a 41-page complaint…",
-      "content": "The New York Times Company sued the AI division of Elon Musk’s SpaceX, alleging the unit’s Grok AI chatbot infringed upon its copyright by pilfering scores of its news stories to train the model and then reproduce such work to users. In a 41-page complaint, filed Monday in the U.S. District Court in the Northern […]",
-      "image": "https://variety.com/wp-content/uploads/2026/11/P115WQQ6.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/11/P115WQQ6.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-08T18:39:25.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-08T22:19:33.688Z"
-    },
-    {
-      "id": "1teh3s",
-      "title": "Skydance’s David Ellison Says One of Warner Bros.’ ‘Mistakes’ Was Not Matching Movie Budgets to ‘Addressable Audience’",
-      "url": "https://variety.com/2026/film/news/skydance-david-ellison-warner-bros-mistakes-budget-1236968697/",
-      "excerpt": "Skydance is poised to spend some $30 billion on content in 2027 — but with respect to movies, the newly merged company will be writing checks with more “discipline,” chairman and CEO David Ellison said. “I don’t want to speak about ill of anyone that was…",
-      "content": "Skydance is poised to spend some $30 billion on content in 2027 — but with respect to movies, the newly merged company will be writing checks with more “discipline,” chairman and CEO David Ellison said. “I don’t want to speak about ill of anyone that was there previously, but I think some of the mistakes […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/David-Ellison-Skydance.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/David-Ellison-Skydance.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-08T18:37:25.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-08T22:19:33.688Z"
     },
