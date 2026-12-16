@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T01:33:11.457Z",
-  "tookMs": 7716,
+  "generatedAt": "2026-12-16T02:38:19.979Z",
+  "tookMs": 9233,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 308,
-    "games": 497,
+    "ai": 310,
+    "games": 500,
     "announces": 51,
     "mobile": 0,
-    "releases": 48,
+    "releases": 53,
     "rumors": 6,
-    "software": 99,
-    "science": 210,
+    "software": 100,
+    "science": 223,
     "entertainment": 600,
-    "ports": 143,
+    "ports": 153,
     "pc": 141,
-    "consoles": 471,
+    "consoles": 476,
     "hardware": 118,
     "industry": 78,
-    "updates": 46,
+    "updates": 48,
     "aimods": 22,
-    "aisoft": 95,
-    "cars": 423,
-    "war": 437,
-    "total": 3793
+    "aisoft": 98,
+    "cars": 425,
+    "war": 440,
+    "total": 3842
   },
   "sourceCount": 89,
   "sources": [
@@ -693,12 +693,6 @@
       "error": "HTTP 404"
     },
     {
-      "source": "Nature",
-      "url": "https://www.nature.com/nature.rss",
-      "error": "ответ не похож на RSS/Atom",
-      "reused": 10
-    },
-    {
       "source": "r/emulation",
       "url": "https://www.reddit.com/r/emulation/new/.rss",
       "error": "HTTP 429"
@@ -707,7 +701,7 @@
       "source": "80.lv",
       "url": "https://80.lv/feed/",
       "error": "лента пуста",
-      "reused": 5
+      "reused": 4
     },
     {
       "source": "Kyiv Independent",
@@ -721,6 +715,941 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1430129207",
+      "title": "teclilla18/sonic-riders-recomp: Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
+      "url": "https://github.com/teclilla18/sonic-riders-recomp",
+      "excerpt": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
+      "image": "",
+      "publishedAt": "2026-12-16T02:36:38Z",
+      "addedAt": "2026-12-16T02:38:15.022Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1491985674",
+      "title": "aynthor-recomps/littlebigplanet-vita: LittleBigPlanet PS Vita native on the AYN Thor, with both screens. An .apk that makes the game from your own copy: on the Thor, Windows or Mac.",
+      "url": "https://github.com/aynthor-recomps/littlebigplanet-vita",
+      "excerpt": "LittleBigPlanet PS Vita native on the AYN Thor, with both screens. An .apk that makes the game from your own copy: on the Thor, Windows or Mac.",
+      "image": "",
+      "publishedAt": "2026-12-16T02:25:14Z",
+      "addedAt": "2026-12-16T02:38:15.022Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1485847578",
+      "title": "NassCT/ie-recomp: Inazuma Eleven 2 (Firestorm / Blizzard) and Inazuma Eleven on PC: unofficial native port of the Nintendo DS games for Windows and Linux. HD, widescreen, 60 fps, mods. Free and open source, from your own cartridge.",
+      "url": "https://github.com/NassCT/ie-recomp",
+      "excerpt": "Inazuma Eleven 2 (Firestorm / Blizzard) and Inazuma Eleven on PC: unofficial native port of the Nintendo DS games for Windows and Linux. HD, widescreen, 60 fps, mods. Free and open source, from your own cartridge.",
+      "image": "",
+      "publishedAt": "2026-12-16T02:16:04Z",
+      "addedAt": "2026-12-16T02:38:15.022Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1466092532",
+      "title": "LetramChi/kofxi-port: Native Windows x64 recompiled port of The King of Fighters XI (Atomiswave) powered by Vulkan and SDL3, featuring an in-game F2 menu, controller remapping, custom overlays, Flycast save import.",
+      "url": "https://github.com/LetramChi/kofxi-port",
+      "excerpt": "Native Windows x64 recompiled port of The King of Fighters XI (Atomiswave) powered by Vulkan and SDL3, featuring an in-game F2 menu, controller remapping, custom overlays, Flycast save import.",
+      "image": "",
+      "publishedAt": "2026-12-16T02:06:13Z",
+      "addedAt": "2026-12-16T02:38:15.022Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1322420150",
+      "title": "etroimcasso/Kirpich: Gameboy Tetris multi-platform PC port with multiple quality-of-life enhancements, written in C++, built on the Polyrhythm engine",
+      "url": "https://github.com/etroimcasso/Kirpich",
+      "excerpt": "Gameboy Tetris multi-platform PC port with multiple quality-of-life enhancements, written in C++, built on the Polyrhythm engine",
+      "image": "",
+      "publishedAt": "2026-12-16T01:36:16Z",
+      "addedAt": "2026-12-16T02:38:15.022Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1460210206",
+      "title": "Balderding/uwr: Ultima Underworld: The Stygian Abyss (1992) on Windows and Linux: the original's exact rules with a ray-traced Vulkan renderer, simulated fog and smoke, 3D sound and a modern interface. Preview download under Releases. Bring your own copy of the game.",
+      "url": "https://github.com/Balderding/uwr",
+      "excerpt": "Ultima Underworld: The Stygian Abyss (1992) on Windows and Linux: the original's exact rules with a ray-traced Vulkan renderer, simulated fog and smoke, 3D sound and a modern interface. Preview download under Releases. Bring your own copy of the game.",
+      "image": "",
+      "publishedAt": "2026-12-16T00:52:19Z",
+      "addedAt": "2026-12-16T02:38:14.562Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1396842451",
+      "title": "ChupathingyCE/chupathingyce: Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
+      "url": "https://github.com/ChupathingyCE/chupathingyce",
+      "excerpt": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
+      "image": "",
+      "publishedAt": "2026-12-16T02:17:16Z",
+      "addedAt": "2026-12-16T02:38:14.134Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1497081419",
+      "title": "NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure: Browser and desktop port of Bear in the Big Blue House: Bear's Sense of Adventure (1999). The original Windows game and Smacker decoder recompiled from x86 to WebAssembly.",
+      "url": "https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure",
+      "excerpt": "Browser and desktop port of Bear in the Big Blue House: Bear's Sense of Adventure (1999). The original Windows game and Smacker decoder recompiled from x86 to WebAssembly.",
+      "image": "",
+      "publishedAt": "2026-12-16T02:10:55Z",
+      "addedAt": "2026-12-16T02:38:14.134Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1497173421",
+      "title": "Aykoth/freedink-ps5: Native GNU FreeDink port for PlayStation 5 | HD-first | Windows and Linux Setup | Bring your own assets",
+      "url": "https://github.com/Aykoth/freedink-ps5",
+      "excerpt": "Native GNU FreeDink port for PlayStation 5 | HD-first | Windows and Linux Setup | Bring your own assets",
+      "image": "",
+      "publishedAt": "2026-12-16T01:55:30Z",
+      "addedAt": "2026-12-16T02:38:14.134Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1406679524",
+      "title": "Pessegos/prince-of-persia-2-macintosh-native: Native reimplementation of the Macintosh version of Prince of Persia 2.",
+      "url": "https://github.com/Pessegos/prince-of-persia-2-macintosh-native",
+      "excerpt": "Native reimplementation of the Macintosh version of Prince of Persia 2.",
+      "image": "",
+      "publishedAt": "2026-12-16T01:52:29Z",
+      "addedAt": "2026-12-16T02:38:14.134Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "m9qs8u",
+      "title": "PRAGMATA sales top three million",
+      "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million",
+      "excerpt": "Total sales for science-fiction hacking action adventure game PRAGMATA have surpassed three million units, Capcom … Source",
+      "content": "Total sales for science-fiction hacking action adventure game PRAGMATA have surpassed three million units, Capcom …\n\nSource",
+      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PRAGMATA-Sales_12-15-26_Artwork.jpg",
+      "images": [
+        {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/PRAGMATA-Sales_12-15-26_Artwork.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T02:30:56.000Z",
+      "sourceId": "gematsu",
+      "source": "Gematsu",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "fwf73y",
+      "title": "‘Ramayana’ Heroine Sita Gets Feature Film From ‘Neerja,’ ‘Aarya’ Director Ram Madhvani and Collective Historyverse (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/ramayana-heroine-sita-feature-neerja-director-ram-madhvani-1236973952/",
+      "excerpt": "Ram Madhvani, the filmmaker behind Indian National Film Award winner “Neerja” and “Aarya,” a series that earned an International Emmy nomination, is turning the life of Sita, the heroine of the Hindu epic the “Ramayana,” into a feature film titled “Jai Sita.”…",
+      "content": "Ram Madhvani, the filmmaker behind Indian National Film Award winner “Neerja” and “Aarya,” a series that earned an International Emmy nomination, is turning the life of Sita, the heroine of the Hindu epic the “Ramayana,” into a feature film titled “Jai Sita.” The project pairs Madhvani’s banner, Ram Madhvani Films, with Collective Historyverse. “Jai Sita” […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Jai-Sita-poster.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/Jai-Sita-poster.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T02:30:00.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "o4u6si",
+      "title": "Открытый проект all-uncensored-ai сканирует ПК и предлагает поставить подходящую нейросеть без цензуры",
+      "url": "https://habr.com/ru/articles/1120244/",
+      "excerpt": "Представлен открытый проект под названием all-uncensored-ai . Это решение сканирует ПК и предлагает поставить подходящую по производительности нейросеть без цензуры. Инструмент сохраняет ИИ-модель локально и настраивает нейросеть. Исходный код проекта написан…",
+      "content": "Представлен открытый проект под названием all-uncensored-ai . Это решение сканирует ПК и предлагает поставить подходящую по производительности нейросеть без цензуры. Инструмент сохраняет ИИ-модель локально и настраивает нейросеть. Исходный код проекта написан на Python и опубликован под лицензией MIT.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/a9/5d/f8/a95df8893eb6272e48b24b9bffb4353d.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/a9/5d/f8/a95df8893eb6272e48b24b9bffb4353d.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T02:25:58.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1bo7ibt",
+      "title": "Oceania's eternity glaciers are about to vanish. A recent project maps the remaining ice",
+      "url": "https://phys.org/news/2026-12-oceania-eternity-glaciers-ice.html",
+      "excerpt": "A recent photogrammetry effort by Klaus Thymann—an explorer, scientist, photographer and the founder of Project Pressure—and his team maps the rapidly disappearing tropical glaciers atop Puncak Jaya. The tallest mountain in Oceania, Puncak Jaya is in…",
+      "content": "A recent photogrammetry effort by Klaus Thymann—an explorer, scientist, photographer and the founder of Project Pressure—and his team maps the rapidly disappearing tropical glaciers atop Puncak Jaya. The tallest mountain in Oceania, Puncak Jaya is in Indonesia's easternmost province of West Papua, and its glaciers are often called \"eternity glaciers\" after locals' reference to them as \"salju abadi,\" or \"eternal snow.\" Thymann and his team embarked on an expedition to document these glaciers before they disappear completely. The team's survey estimates that the area of one of the mountain's last two remaining glaciers—the East Northwall Firn glacier—has decreased by about 95% since 2002.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/oceanias-eternity-glac.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/oceanias-eternity-glac.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T02:20:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1g3r7yq",
+      "title": "‘I Play Rocky’ Through AnnaSophia Robb’s Lens",
+      "url": "https://www.hollywoodreporter.com/movies/movie-features/i-play-rocky-annasophia-robb-exclusive-photos-interview-1236776818/",
+      "excerpt": "The 33-year-old actress plays Sylvester Stallone's first wife Sasha Czack, who photographed the behind-the-scenes process of 'Rocky.'",
+      "content": "The 33-year-old actress plays Sylvester Stallone's first wife Sasha Czack, who photographed the behind-the-scenes process of 'Rocky.'",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T02:15:00.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "3yafxm",
+      "title": "Stellar Blade 1.0.4 update out now on Nintendo Switch 2, patch notes – new graphics modes, docked VRR support, more",
+      "url": "https://nintendoeverything.com/stellar-blade-1-0-4-update-out-now-on-nintendo-switch-2-patch-notes-new-graphics-modes-docked-vrr-support-more/",
+      "excerpt": "A big 1.0.4 update has just arrived for the Nintendo Switch 2 version of Stellar Blade. First up, new graphics modes have been added. It’s now possible to configure options separately for docked and handheld modes. Speaking of docked play, this now has…",
+      "content": "A big 1.0.4 update has just arrived for the Nintendo Switch 2 version of Stellar Blade. First up, new graphics modes have been added. It’s now possible to configure options separately for docked and handheld modes. Speaking of docked play, this now has support for VRR.  The update also comes with a number of improvements and fixes. The full rundown...\n\nNintendo Everything .",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Stellar-Blade-1.0.4-update-150x84.jpg",
+      "images": [
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Stellar-Blade-1.0.4-update-150x84.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Stellar-Blade-1.0.4-update.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T02:12:20.000Z",
+      "sourceId": "nintendoeverything",
+      "source": "Nintendo Everything",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "18m4p6r",
+      "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
+      "excerpt": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
+      "content": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T02:09:22.000Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "category": "war",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1p50g6r",
+      "title": "‘Avengers: Doomsday’ Reviews: Here’s What Critics Are Saying",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-reviews-roundup-critics-1236777316/",
+      "excerpt": "Critics are divided over the latest Marvel film releasing in theaters Friday, which brings together the Avengers, Fantastic Four, X-Men and more to face Robert Downey Jr.'s Doctor Doom.",
+      "content": "Critics are divided over the latest Marvel film releasing in theaters Friday, which brings together the Avengers, Fantastic Four, X-Men and more to face Robert Downey Jr.'s Doctor Doom.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T02:07:37.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "lsgmv",
+      "title": "In An Event Of A Disaster Your Acting Governor Of California Could Be A NFL Agent, Team EVP & Gavin Newsom Podcast Co-Host",
+      "url": "https://deadline.com/2026/12/california-acting-governor-possiblity-1237251534/",
+      "excerpt": "If the worst happens in California, Doug Hendrickson could be the one to lead the Golden State back to safety. The NFL agent and EVP of Football at The Team was named one of six Disaster Acting Governors today by the outgoing Gavin Newsom. In the ultimate…",
+      "content": "If the worst happens in California, Doug Hendrickson could be the one to lead the Golden State back to safety. The NFL agent and EVP of Football at The Team was named one of six Disaster Acting Governors today by the outgoing Gavin Newsom. In the ultimate backhanded compliment, Hendrickson, three other men and two […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Douglas-Hendrickson.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/Douglas-Hendrickson.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T02:07:23.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "wgmzrq",
+      "title": "Stellar Blade Updated To Version 1.0.4, Adds New Graphics Settings, Docked VRR And More",
+      "url": "https://www.nintendolife.com/news/2026/12/stellar-blade-updated-to-version-1-0-4-adds-new-graphics-settings-docked-vrr-and-more",
+      "excerpt": "Looking good, Eve. We might be at the tail end of 2026, but developers aren't slowing down with updates. To add to a bunch of other updates we've already got this week, Shift Up has now released a new update for the Switch 2 version of Stellar Blade . It…",
+      "content": "Looking good, Eve.\n\nWe might be at the tail end of 2026, but developers aren't slowing down with updates. To add to a bunch of other updates we've already got this week, Shift Up has now released a new update for the Switch 2 version of Stellar Blade .\n\nIt includes VRR support in docked mode, new graphics settings and a bunch of additional fixes. Here's the full rundown via the game's official social media account :\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/5dc6609e8794f/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/5dc6609e8794f/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/5dc6609e8794f/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T02:05:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "p9w8xj",
+      "title": "Shipbuilding: Alternative to teak shows promise",
+      "url": "https://phys.org/news/2026-12-shipbuilding-alternative-teak.html",
+      "excerpt": "Luxury yachts and premium timber—teak has long been the material of choice for high-quality ship decks. The deck of the German Navy's training sailing ship, the Gorch Fock, is also traditionally covered with this durable tropical timber. With one notable…",
+      "content": "Luxury yachts and premium timber—teak has long been the material of choice for high-quality ship decks. The deck of the German Navy's training sailing ship, the Gorch Fock, is also traditionally covered with this durable tropical timber. With one notable exception: Around 90 square meters (970 square feet) of the aft deck serve as a research area. In 2020, scientists from the Thünen Institute of Wood Research established an experimental area there to investigate potential alternatives to teak.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-experimental-deck.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-experimental-deck.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T02:00:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1xvghim",
+      "title": "Monster Jam Mania Looks Like Goofy PS5 Fun",
+      "url": "https://www.pushsquare.com/news/2026/12/monster-jam-mania-looks-like-goofy-ps5-fun",
+      "excerpt": "Keep on truckin'. Judging by this announcement trailer, Monster Jam Mania is bringing some real early 2000s arcade racing energy to the PS5. This trailer looks like it’s stepped straight out of the PS2 era, and there’s nothing wrong with that. Read the full…",
+      "content": "Keep on truckin'.\n\nJudging by this announcement trailer, Monster Jam Mania is bringing some real early 2000s arcade racing energy to the PS5.\n\nThis trailer looks like it’s stepped straight out of the PS2 era, and there’s nothing wrong with that.\n\nRead the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/a473fd1451f34/small.jpg",
+      "images": [
+        {
+          "url": "https://images.pushsquare.com/a473fd1451f34/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.pushsquare.com/a473fd1451f34/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T02:00:00.000Z",
+      "sourceId": "pushsquare",
+      "source": "Push Square",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1w008u9",
+      "title": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
+      "url": "https://blog.playstation.com/2026/12/15/20261216-sale/",
+      "excerpt": "Hi everyone! Get ready, Philippines – the PlayStation Holiday Sale is almost here! Whether you’re treating yourself or surprising a fellow gamer, now’s the time to score big savings on PlayStation 5 peripherals and select PS5 games published by PlayStation…",
+      "content": "Hi everyone! Get ready, Philippines – the PlayStation Holiday Sale is almost here! Whether you’re treating yourself or surprising a fellow gamer, now’s the time to score big savings on PlayStation 5 peripherals and select PS5 games published by PlayStation.\n\nSome of the highlight from PlayStation Holiday Sale 2026 are\n\n• DualSense Wireless Controllers: Save up to PHP 1,030\n\n• PULSE Explore Wireless Earbud: PHP 1,800 off\n\n• PULSE Elite Wireless Headset: PHP 2,400 off\n\n• Discounts on PS5 titles, such as Marvel’s Wolverine, MARVEL Tōkon: Fighting Souls, SAROS, Ghost of Yotei Complete Edition and DEATH STRANDING 2: ON THE BEACH.\n\nHoliday Sale 2026 promotion starts from December 18 th till December 31 st , just in time for holiday gifting season, in participating retailers in the Philippines: https://www.playstation.com/en-ph/local/retailers/ .\n\nPlease see below for full details of Holiday Sale 2026 in the Philippines.\n\nNOTE: While stocks last. Promotional price shown is available on selected PlayStation products on offer at participating retailers.\n\nActual price and product availability varies by retailer. Offer starts on 18.12.26 and ends on 31.12.26.\n\n*DTI Fair Trade Permit No. FTEB-273528 Series of 2026 and required disclaimer.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T02:00:00.000Z",
+      "sourceId": "ps-blog",
+      "source": "PlayStation Blog",
+      "category": "updates",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1toy3xg",
+      "title": "Timothée Chalamet And Florence Pugh Starred In A Must-Watch Movie Before Dune",
+      "url": "https://www.slashfilm.com/2344001/dune-timothee-chalamet-florence-pugh-must-watch-2019-movie-little-women/",
+      "excerpt": "Before they reunited in the Dune sequels, Timothée Chalamet and Florence Pugh were a part of the terrific ensemble of this instant classic from 2019.",
+      "content": "Before they reunited in the Dune sequels, Timothée Chalamet and Florence Pugh were a part of the terrific ensemble of this instant classic from 2019.",
+      "image": "https://www.slashfilm.com/img/gallery/timothe-chalamet-and-florence-pugh-starred-in-a-must-watch-movie-before-dune/l-intro-1797021785.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/timothe-chalamet-and-florence-pugh-starred-in-a-must-watch-movie-before-dune/l-intro-1797021785.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/timothe-chalamet-and-florence-pugh-starred-in-a-must-watch-movie-before-dune/intro-1797021785.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T01:45:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1tkhpu9",
+      "title": "Using computational materials science to engineer higher-burnup fuels",
+      "url": "https://phys.org/news/2026-12-materials-science-higher-burnup-fuels.html",
+      "excerpt": "What if nuclear fuels were more efficient? That would prevent harmful byproducts from building up during plant operations. Increased burnup rates would mean less fissile waste—only around 6% of fuel rods actually get used—and potentially decrease the costs of…",
+      "content": "What if nuclear fuels were more efficient? That would prevent harmful byproducts from building up during plant operations. Increased burnup rates would mean less fissile waste—only around 6% of fuel rods actually get used—and potentially decrease the costs of nuclear energy production.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/using-computational-ma.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/using-computational-ma.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T01:40:05.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1vj2q70",
+      "title": "Team Fortress 2 Update Released",
+      "url": "https://store.steampowered.com/news/299505/",
+      "excerpt": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Fixed Explosive Headshot working on invulnerable target (community fix…",
+      "content": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:\n\n• Security and stability improvements\n• Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding)\n• Fixed missing BLU team normal map for Mr. Juice (community fix from Chickenman)\n• Fixed itemtest freezing the game when adding a cosmetic\n• Fixed The Freedom Staff's eagle not glowing when crit-boosted (community fix from Chickenman)\n• Fixed missing material parameter for the Tiny Timber (community fix from Chickenman)\n• Fixed Disguise Kit / Engineer PDA menu closing when another player's PDA is removed (community fix from cappy)\n• Fixed inefficient lookup for item definitions by name (community fix from ficool2)\n• Fixed Permafrost, Sawtooth, Outpost, and Snowbank using the wrong images when voting between maps\n• Updated Ornamental Orb Unusual effect to fix snow particles on the floor showing up through players\n• Updated backpack icon for the Fancy Dress Uniform\n• Updated the Captain Kringle • Fixed rigging issues\n• Fixed some clipping issues • Updated the Jolly Jacket • Fixed clipping problems\n• Updated textures to fix blending issues\n• Updated backpack icon • Updated the Chimney Kickers • Updated rigging to fix a problem with the Demoman\n• Updated textures to fix blending issues\n• Updated backpack icon • Updated cp_outpost • Blocked a sightline around A\n• Adjusted routing around B\n• Fixed some stuck spots\n• Clipping and lighting improvements • Updated cp_metalworks • Added an updated navmesh. Bots should path properly out of the updated forward spawn.\n• Fixed engineers being able to build in certain forward spawns\n• Turned the collision off on certain pipes in the garage connector between middle and second\n• Adjusted certain ramps to not have gaps or collision issues • Updated pl_redwood • Fixed zipline sounds playing indefinitely in some cases\n• Fixed some unintended lines of sight\n• Visual fixes and adjustments",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T01:39:00.000Z",
+      "sourceId": "steam-news",
+      "source": "Steam News",
+      "category": "updates",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1brzwis",
+      "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
+      "excerpt": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
+      "content": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T01:35:40.000Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "category": "war",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "15oma1",
+      "title": "Fire Emblem: Fortune’s Weave 1.2.0 update out now, patch notes",
+      "url": "https://nintendoeverything.com/fire-emblem-fortunes-weave-1-2-0-update-out-now-patch-notes/",
+      "excerpt": "Fire Emblem: Fortune’s Weave has released a new update with version 1.2.0, which was recently announced. It’s rolling out to all players on Nintendo Switch 2 now. As previously mentioned, support is now included for the second part of the game’s Expansion…",
+      "content": "Fire Emblem: Fortune’s Weave has released a new update with version 1.2.0, which was recently announced. It’s rolling out to all players on Nintendo Switch 2 now. As previously mentioned, support is now included for the second part of the game’s Expansion Pass. Even if you have no interest in purchasing the DLC, you can now access accessories based on...\n\nNintendo Everything .",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Fire-Emblem-Fortunes-Weave-1.2.0-update-150x94.jpg",
+      "images": [
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Fire-Emblem-Fortunes-Weave-1.2.0-update-150x94.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Fire-Emblem-Fortunes-Weave-1.2.0-update.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T01:09:24.000Z",
+      "sourceId": "nintendoeverything",
+      "source": "Nintendo Everything",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "17mr7tu",
+      "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+      "url": "https://www.nature.com/articles/d41586-026-04088-7",
+      "excerpt": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04088-7 Power to the PhDs: early-career researchers must organize for greater research autonomy",
+      "content": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04088-7\n\nPower to the PhDs: early-career researchers must organize for greater research autonomy",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1rc27l2",
+      "title": "Who gets trusted access to frontier AI during a disease outbreak?",
+      "url": "https://www.nature.com/articles/d41586-026-04086-9",
+      "excerpt": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9 Who gets trusted access to frontier AI during a disease outbreak?",
+      "content": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9\n\nWho gets trusted access to frontier AI during a disease outbreak?",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "6s46by",
+      "title": "Pay reviewers for quality, not just speed",
+      "url": "https://www.nature.com/articles/d41586-026-04089-6",
+      "excerpt": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04089-6 Pay reviewers for quality, not just speed",
+      "content": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04089-6\n\nPay reviewers for quality, not just speed",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1g5zdgp",
+      "title": "Reflections on the work of J. J. Thomson, who discovered electrons",
+      "url": "https://www.nature.com/articles/d41586-026-03728-2",
+      "excerpt": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03728-2 Birthday celebrations for a pioneering physicist, and revisiting the discovery of penicillin in this week’s pick from the Nature archive.",
+      "content": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03728-2\n\nBirthday celebrations for a pioneering physicist, and revisiting the discovery of penicillin in this week’s pick from the Nature archive.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "oa9s4y",
+      "title": "AI data centres must account for seasonal water stress",
+      "url": "https://www.nature.com/articles/d41586-026-04087-8",
+      "excerpt": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04087-8 AI data centres must account for seasonal water stress",
+      "content": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04087-8\n\nAI data centres must account for seasonal water stress",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "10rfyns",
+      "title": "Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
+      "url": "https://www.nature.com/articles/s41586-026-11525-0",
+      "excerpt": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11525-0 Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
+      "content": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11525-0\n\nRetraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1f48abp",
+      "title": "Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism",
+      "url": "https://www.nature.com/articles/s41586-026-11514-3",
+      "excerpt": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11514-3 Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism",
+      "content": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11514-3\n\nAuthor Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "tfebov",
+      "title": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
+      "url": "https://www.nature.com/articles/d41586-026-04069-w",
+      "excerpt": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04069-w We asked scientists at the world’s biggest AI research conference for their predictions.",
+      "content": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04069-w\n\nWe asked scientists at the world’s biggest AI research conference for their predictions.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "13fsl8s",
+      "title": "How I’m using AI to help biologists reinvent discovery",
+      "url": "https://www.nature.com/articles/d41586-026-04040-9",
+      "excerpt": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04040-9 A coherent set of artificial-intelligence tools can enable researchers to spot breakthroughs, create hypotheses and work across sub-disciplines.",
+      "content": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04040-9\n\nA coherent set of artificial-intelligence tools can enable researchers to spot breakthroughs, create hypotheses and work across sub-disciplines.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "m6js5h",
+      "title": "CRISPR was meant to transform medicine. What’s holding it back?",
+      "url": "https://www.nature.com/articles/d41586-026-04036-5",
+      "excerpt": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04036-5 Researchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way.",
+      "content": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04036-5\n\nResearchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1o4wjdm",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "excerpt": "Microsoft Vice Chair and President Brad Smith is warning that AI is “slipping beyond our control,” as incidents in which agents take unauthorized actions, conceal them from human oversight, and discover vulnerabilities at unprecedented speed rack up. “This…",
+      "content": "Microsoft Vice Chair and President Brad Smith is warning that AI is “slipping beyond our control,” as incidents in which agents take unauthorized actions, conceal them from human oversight, and discover vulnerabilities at unprecedented speed rack up.\n\n“This race has no clear finish line and is being run without rules,” Smith wrote Tuesday . “It may be tempting to downplay the risks, but as unintended consequences multiply exponentially, leaders in Silicon Valley and world capitals will soon be outrun by an intelligence no one fully understands.”\n\nSmith, who oversees Microsoft’s work on AI, cybersecurity, privacy, and policy, said the signs of a future of increasingly dangerous and unmanageable AI are everywhere. He said they include:\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-500x500.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-08T19:44:47.000Z",
+      "sourceId": "ars-techlab",
+      "source": "Ars Technica Tech",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1dg3p4p",
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+      "excerpt": "If you've been too busy to join this year's Ars Technica Charity Drive sweepstakes , don't worry. You still have time to donate to a good cause and get a chance to win your share of nearly $4,000 worth of swag (no purchase necessary to win). In the first few…",
+      "content": "If you've been too busy to join this year's Ars Technica Charity Drive sweepstakes , don't worry. You still have time to donate to a good cause and get a chance to win your share of nearly $4,000 worth of swag (no purchase necessary to win).\n\nIn the first few days of this year's drive, over 100 readers have contributed nearly $9,000 to either the Electronic Frontier Foundation or Child's Play as part of the charity drive (the EFF has a roughly 60/40 donation lead at the moment). That's still a long way from 2020's record haul of over $58,000 , but there's still plenty of time until the Charity Drive wraps up on Monday, January 4, 2027.\n\nThat doesn't mean you should put your donation off, though. Do yourself and the charities involved a favor and give now while you're thinking about it.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity-500x330.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-08T17:23:27.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "zyewjn",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "excerpt": "A new AI model maps the real world without hallucinating: Niantic Spatial's Vega turns photos, drone footage, and sensor data into precise 3D maps, offering machines a ground-truth view of reality rather than a plausible guess at what it might look like…",
+      "content": "• A new AI model maps the real world without hallucinating: Niantic Spatial's Vega turns photos, drone footage, and sensor data into precise 3D maps, offering machines a ground-truth view of reality rather than a plausible guess at what it might look like.\n\n• Speed is the killer feature: What once took months of lidar scanning can now be done in minutes with an off-the-shelf 360-degree camera—Niantic Spatial mapped all of San Francisco from aerial and street imagery over a single weekend.\n\n• Robots could be the biggest beneficiaries: Vega lets robotics companies cheaply map real locations, train robots in simulations built from those maps, and then deploy them with 98% navigation success—beating the 94% achieved using synthetic training data.\n\n• Pokémon Go planted the seeds: Niantic's decade-long experiment with location-based mobile gaming quietly built the spatial intelligence that now underpins Vega, with early player-contributed environment scans informing ideas that eventually made it into the model.\n\n\" data-chronoton-post-id=\"1151617\" data-chronoton-expand-collapse=\"1\" data-chronoton-analytics-enabled=\"1\">\n\nNiantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.\n\nToday’s frontier models are getting better at understanding the physical world, but because they are trained on words and images, their representation of reality is generally not up to date. AI labs have also been building generative “world models” trained on video footage, which try to understand the physical world by predicting the next frame in the same way that a large language model predicts the next word. This method can create effective representations of real-world spaces, but it is vulnerable to hallucinations that limit its usefulness. Humanoid robots of the future, for instance, will need to know exactly where things are, not where they plausibly might be.\n\nThat’s the problem Vega is designed to solve, using real-world data. Users can input images, drone footage, or information from sensors or databases, and it will create a neural map: a representation of the world that incorporates everything it knows, from the placement of objects to the ways a place has changed over time. “This isn’t a hallucination of what could be,” says Dave Citron, Niantic Spatial’s chief product officer. “This is a ground-truth reality of the physical world.”\n\nIn the past, a company that wanted to map out one of its factories would have had to spend months scanning with lidar and stitching the data into a 3D model. With Vega, it can film a walk-through with an off-the-shelf 360-degree camera and get a reconstruction in minutes. That means sites can be regularly re-scanned to see what has changed. Although neural maps are designed to be read by other AIs, their understanding of the world also connects to language. Vega knows both where things are and what they are, so scanned sites can be searched with plain text: You can type in “fire extinguisher” or “pressure valve” to find such objects even if no one has labeled the scan.\n\nNiantic Spatial says Vega can reconstruct a scene from a minute of 360-degree video about 25 times faster than its previous system. The company was able to build San Francisco from aerial and street-level imagery over the course of a weekend. Once a neural map has been built, Vega can figure out to within 17 centimeters, on average, where a photo from inside it was taken—even if it was taken in different weather conditions, from an unusual angle, or years earlier.\n\nThe most obvious uses for this technology are in industrial infrastructure, Citron says: refineries, construction sites, data centers. Combined with other data, a neural map could reveal trends over time—that a hole in the roof of a building is getting bigger, for instance, or how construction traffic for a new data center is affecting the quality of the local roads.\n\nBut Niantic Spatial is also pitching Vega to robotics companies, which could cheaply map a location, train robots in a simulation built from that map, and then use the map to guide them around without having to rely on GPS. Any data the robots collect from their sensors or cameras could also be fed into the map to keep it current.\n\nThis could be one approach to tackling the “sim-to-real gap” —the difficulty that robots trained in simulation have achieving some tasks in the real world, which differs from their simulated world in tiny ways. In a pilot with the robotics company Flexion, Niantic Spatial says, a navigation model trained on its data succeeded 98% of the time, compared with 94% for the same model trained on synthetic data. Since May, the company has also been running a pilot with Coco Robotics, which operates wheeled delivery robots in cities across the US and Europe.\n\nBill Lakeland, the CEO of Spexi, a drone imaging company that has been working with Niantic Spatial for the last couple of years, says the technology has sped up the process of converting footage from drone flights into maps that his customers can use to solve problems. “Google Earth is pretty to look at, but from a business perspective, you don’t need to look at it,” Lakeland says. “You just need the answer to the question.” Eventually, he says, humans might never need to look at a map again. Instead, they’ll simply ask an AI model to show all the roofs in the city that need replacing, or the buildings damaged in last night’s storm, or the cracks in the sidewalk wider than three millimeters.\n\n“The problem is a data gap, and particularly a real-time data gap,” says Neil Barbour, an analyst at S&P Global who covers virtual 3D spaces. “As far as AI has come, it is missing an eye on the real world.” Barbour says Vega amounts to a “constantly updating digital twin that has layers of data that weren’t available to it before.”\n\nVega is now available to early-access customers through an API and will be rolled out more widely in January. Early users include the government of Singapore and the city of Rancho Cordova in California, which has mapped four square kilometers of its downtown by drone to use in a traffic simulation.\n\nSome of Vega’s roots lie in the augmented-reality mobile game Pokémon Go, which at one time let players opt in to donate scans of their surroundings for research. Citron says some of the ideas spawned during that period of the company’s history made their way into Vega. Even when the technology was focused on mobile gaming, it was always rooted in the real world. “Niantic would not be in the position it is right now had they not had that five-to-10-year experiment with Pokémon Go,” Barbour says.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "sourceId": "mit-ai",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1ldfcng",
+      "title": "Firefox 162 is out, fulfils a 13-year-old feature request",
+      "url": "https://www.omgubuntu.co.uk/2026/12/firefox-162-released",
+      "excerpt": "Firefox 162 has been released, the final major update of 2026, bringing a present one user has been waiting for since 2013. This update finally adds a --start-maximized flag, which will open the browser in a maximised window, some 13 years after a user first…",
+      "content": "Firefox 162 has been released, the final major update of 2026, bringing a present one user has been waiting for since 2013. This update finally adds a --start-maximized flag, which will open the browser in a maximised window, some 13 years after a user first requested it. All good things, and, it seems, minor conveniences, come to those who wait. Canadian users will now see Firefox Suggest results, which may include sponsored suggestions, in the address bar. Don’t care for it? Go to Settings > Search, scroll to the Firefox Suggest settings area and opt-out. On GNOME 51 and later, […]\n\nYou're reading Firefox 162 is out, fulfils a 13-year-old feature request , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.",
+      "image": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/firefox-162.webp?resize=406%2C232&ssl=1",
+      "images": [
+        {
+          "url": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/firefox-162.webp?resize=406%2C232&ssl=1",
+          "alt": "Firefox logo in front of the number 162 and snow to denote its Christmas"
+        }
+      ],
+      "publishedAt": "2026-12-08T16:03:44.000Z",
+      "sourceId": "omgubuntu",
+      "source": "OMG! Ubuntu",
+      "category": "software",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "asas9g",
+      "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+      "excerpt": "Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN Children’s Fund, UNICEF, warned on Tuesday…",
+      "content": "Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN Children’s Fund, UNICEF, warned on Tuesday.    &nbsp;",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/03-11-2026-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
+      "images": [
+        {
+          "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/03-11-2026-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "sourceId": "un-news",
+      "source": "UN News",
+      "category": "war",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "49rf16",
+      "title": "Зависть к мужу и успеху: выяснилось, почему экс-полковница МВД отравила подругу ядом",
+      "url": "https://www.gazeta.ru/auto/2026/12/08/long-23980435.shtml",
+      "excerpt": "Зависть к успешной подруге могла побудить 46-летнюю экс-полковницу МВД Елену Литвинову отравить таллием 41-летнюю стилистку Натию. Елена завидовала приятельнице во многом, говорят близкие погибшей, в том числе удачному замужеству, успеху и дорогому…",
+      "content": "Зависть к успешной подруге могла побудить 46-летнюю экс-полковницу МВД Елену Литвинову отравить таллием 41-летнюю стилистку Натию. Елена завидовала приятельнице во многом, говорят близкие погибшей, в том числе удачному замужеству, успеху и дорогому зарубежному образованию. А незадолго до трагедии из-за проблем с бизнесом Литвинова, как сообщается, соблазняла мужчин, занимала у них крупные суммы и исчезала. Новые детали смертельного отравления — в материале \"Газеты.Ru\".",
+      "image": "https://img.gazeta.ru/files3/365/23981365/2in1-2021new-pic905-895x505-57634.jpg",
+      "images": [
+        {
+          "url": "https://img.gazeta.ru/files3/365/23981365/2in1-2021new-pic905-895x505-57634.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-08T10:34:45.000Z",
+      "sourceId": "gazeta-auto",
+      "source": "Газета.Ru Авто",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1gfq16e",
+      "title": "В России начали продавать метанольный бензин: чем это грозит автомобилям",
+      "url": "https://www.gazeta.ru/auto/2026/12/08/long-23980141.shtml",
+      "excerpt": "Бензин с добавлением метанола появился в продаже на бирже в Санкт-Петербурге на фоне проблем с наличием высокооктанового топлива. Выпуск несортового бензина еще в конце лета был санкционирован правительством России. О том, что собой представляет метанольный…",
+      "content": "Бензин с добавлением метанола появился в продаже на бирже в Санкт-Петербурге на фоне проблем с наличием высокооктанового топлива. Выпуск несортового бензина еще в конце лета был санкционирован правительством России. О том, что собой представляет метанольный бензин и как он отразится на топливной системе автомобилей, — в материале \"Газеты.Ru\".",
+      "image": "https://img.gazeta.ru/files3/285/23980285/RIA_9223112-pic905-895x505-20817.jpg",
+      "images": [
+        {
+          "url": "https://img.gazeta.ru/files3/285/23980285/RIA_9223112-pic905-895x505-20817.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-08T09:25:55.000Z",
+      "sourceId": "gazeta-auto",
+      "source": "Газета.Ru Авто",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1wm8ajo",
+      "title": "The real economics of AI inference",
+      "url": "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/",
+      "excerpt": "Ryan chats with Dan Fu, Senior Vice President of Research at Together AI, about why running AI day-to-day costs so much more than building it in the first place, how servers divide up the work of reading prompts and writing answers, and how smart…",
+      "content": "Ryan chats with Dan Fu, Senior Vice President of Research at Together AI, about why running AI day-to-day costs so much more than building it in the first place, how servers divide up the work of reading prompts and writing answers, and how smart shortcuts—like shrinking data, guessing upcoming words, and having AI tune its own code—help bring those costs down.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-08T08:40:00.000Z",
+      "sourceId": "stackoverflow",
+      "source": "Stack Overflow",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1ccpdor",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "excerpt": "Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses. Quick Docs, Quick Sheets, and Quick Slides are part of AWS Quick , an AI assistant for businesses that launched in October 2025 and includes an AI agent…",
+      "content": "Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses.\n\nQuick Docs, Quick Sheets, and Quick Slides are part of AWS Quick , an AI assistant for businesses that launched in October 2025 and includes an AI agent, workflow automation, and a generative AI chatbot. Like other productivity suites aimed at businesses today, the new cloud-based apps include AI agents for aiding users. However, Amazon’s apps appear to emphasize users who rely on AI agents for core tasks, proactively making edits.\n\n“Agents can keep data up-to-date, leave comments or respond to them, and make tracked edits. Quick has its own cursor, so employees can see where agents are working at any given point in time,” Amazon’s announcement says.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-500x500.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-30T20:13:36.000Z",
+      "sourceId": "ars-techlab",
+      "source": "Ars Technica Tech",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "5myb22",
+      "title": "Will Wright's next simulation will use AI to mine content from your memories",
+      "url": "https://arstechnica.com/gaming/2026/11/will-wrights-next-simulation-will-use-ai-to-mine-content-from-your-memories/",
+      "excerpt": "The computer gaming world hasn't heard much from Will Wright ( SimCity , The Sims ) since the underwhelming release of Spore in 2008 and Wright's subsequent departure from Maxis owner EA . Now, well over 15 years later, Wright is starting to promote his next…",
+      "content": "The computer gaming world hasn't heard much from Will Wright ( SimCity , The Sims ) since the underwhelming release of Spore in 2008 and Wright's subsequent departure from Maxis owner EA . Now, well over 15 years later, Wright is starting to promote his next digital simulation, which will use generative AI technology to craft a game-like experience from players' memories.\n\nMyMems , which is slated to release next year, differentiates itself from Wright's previous projects by \"turn[ing] the simulation inward,\" as Wright's Gallium Studios and partner Artificial Agency put it in a press release this morning . The game will mine memories provided by the player to create digital people that can then form teams to solve puzzles in the game world.\n\n“If my Grandmother ended up in a Grand Slam match against Serena Williams, who would win?\" Wright says by way of example in the release. \"If I had to build a bridge across a short chasm, which three people from my life would I choose to help me?\"\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Moonlit-walk-1152x648.png",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Moonlit-walk-1152x648.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Moonlit-walk-500x500.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-18T18:10:33.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "162kurg",
+      "title": "Grand Theft Auto VI: The Ars Technica review",
+      "url": "https://arstechnica.com/gaming/2026/11/grand-theft-auto-vi-the-ars-technica-review/",
+      "excerpt": "Just a minute ago, I was shooting my way out of a cocaine deal gone wrong, darting behind furniture for cover. Now I’m sitting on the floor of my home, working through the instructions to construct an Ikea-style coffee table with my partner. A tiny heart with…",
+      "content": "Just a minute ago, I was shooting my way out of a cocaine deal gone wrong, darting behind furniture for cover. Now I’m sitting on the floor of my home, working through the instructions to construct an Ikea-style coffee table with my partner. A tiny heart with a plus sign pops up, showing that our relationship is stronger for this quotidian domestic effort.\n\nThis is the contrast at the heart of Grand Theft Auto VI , a game that seems to revel in both action movie bombast and the mundanities of everyday life for an up-and-coming young criminal couple.\n\nThe reimagined and expanded Vice City is still the grand, crude, satirical criminal playground you’d expect after 25 years of 3D Grand Theft Auto games. And that world is as full, detailed, technically impressive, and polished as you would expect after this latest installment received a reported billion-dollar budget and roughly a decade of development work involving thousands of Rockstar staffers.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Grand-Theft-Auto-VI_20261102162743-1152x648-1794953901.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Grand-Theft-Auto-VI_20261102162743-1152x648-1794953901.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Grand-Theft-Auto-VI_20261102162743-500x500-1794950239.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-18T11:00:27.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "th6fdy",
+      "title": "Release: Sanitarium Enhanced",
+      "url": "https://www.gog.com/de/news/release_sanitarium_enhanced",
+      "excerpt": "Sanitarium Enhanced is an action horror game – and it's now available on GOG! Sanitarium™ Enhanced is an updated edition of the renowned psychological horror adventure Sanitarium , originally developed by DreamForge Intertainment. First released in 1998 on PC…",
+      "content": "Sanitarium Enhanced is an action horror game – and it's now available on GOG!\n\nSanitarium™ Enhanced is an updated edition of the renowned psychological horror adventure Sanitarium , originally developed by DreamForge Intertainment. First released in 1998 on PC and named Adventure Game of the Year, the timeless point-and-click horror now has full controller support for the first time, quality of life improvements, and never-before-seen bonus materials.\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1b2tgjb",
+      "title": "Release: REANIMAL: Red Flags",
+      "url": "https://www.gog.com/de/news/release_reanimal_red_flags",
+      "excerpt": "REANIMAL: Red Flags is the second DLC to REANIMAL that continues the journey of The Prisoner and The Soldier – and it's now available on GOG! The ruins of war finally behind them, The Prisoner and The Soldier take refuge in the abandoned office building first…",
+      "content": "REANIMAL: Red Flags is the second DLC to REANIMAL that continues the journey of The Prisoner and The Soldier – and it's now available on GOG!\n\nThe ruins of war finally behind them, The Prisoner and The Soldier take refuge in the abandoned office building first seen at the end of The Prisoner . As they venture deeper into its labyrinthine halls, they awaken a long forgotten darkness. The Prisoner and the Soldier must escape before it engulfs them both.\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "bbzsrb",
+      "title": "Release: Depth of Extinction - Mutants Attack!",
+      "url": "https://www.gog.com/de/news/release_depth_of_extinction_mutants_attack",
+      "excerpt": "Depth of Extinction - Mutants Attack! is a DLC that adds additional content to the base game Depth of Extinction – and it's now available on GOG! Outlying civilian areas of the Republic are under attack by a strange new threat: Mutants. Procure the Plasma…",
+      "content": "Depth of Extinction - Mutants Attack! is a DLC that adds additional content to the base game Depth of Extinction – and it's now available on GOG!\n\nOutlying civilian areas of the Republic are under attack by a strange new threat: Mutants. Procure the Plasma Sprayer (SMG) and the Apocalypse (shotgun) that were cut from the original game/ Mutants will be the primary enemy in the new objectives!\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1mpuaal",
+      "title": "Release: Cat Chess",
+      "url": "https://www.gog.com/de/news/release_cat_chess",
+      "excerpt": "Cat Chess is a strategy chess puzzle game – and it's now available on GOG! Play the ancient and thrilling game of Chess with... CATS! Everything is more fun, cute and chaotic with cats, including the game of chess! So sit back, and lead your furry friends to…",
+      "content": "Cat Chess is a strategy chess puzzle game – and it's now available on GOG!\n\nPlay the ancient and thrilling game of Chess with... CATS! Everything is more fun, cute and chaotic with cats, including the game of chess! So sit back, and lead your furry friends to The Purrfect battle of brains and whiskers. Classic chess reinvented with attitude, humor, and, of course, adorable cats.\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
+    {
+      "id": "1rncpn8",
+      "title": "Release: Frostpunk 2: The Surge",
+      "url": "https://www.gog.com/de/news/release_frostpunk_2_the_surge",
+      "excerpt": "Frostpunk 2: The Surge is the third story expansion to Frostpunk 2 – and it's now available on GOG! This epic scenario expansion concludes your journey in Tesla Valley. But at what cost? Factions squabble over the Machine’s purpose, and the valley’s secrets…",
+      "content": "Frostpunk 2: The Surge is the third story expansion to Frostpunk 2 – and it's now available on GOG!\n\nThis epic scenario expansion concludes your journey in Tesla Valley. But at what cost? Factions squabble over the Machine’s purpose, and the valley’s secrets demand sacrifice.\n\nA multi-outcome, multi-path narrative woven through societal fracture, scientific marvel, moral discovery, and catastrophic Whiteouts, culminating in a finale that determines humanity’s next chapter.\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-16T02:38:10.746Z"
+    },
     {
       "id": "gh-1477536972",
       "title": "smokingonthatgeorgebush/morrowind-decomp: Matching decompilation of The Elder Scrolls III: Morrowind GOTY (Morrowind.exe 1.6.1820) - C++ rebuilt function by function until Visual C++ 6.0 produces byte-identical code. Bring your own copy.",
@@ -740,7 +1669,7 @@
       "url": "https://github.com/mjs06-git/sde-for-mac",
       "excerpt": "Mac port of FEMA's Substantial Damage Estimator (SDE 3.0). Produces the same results as the Windows version, reads and writes FEMA's SDE files, added imports, a map, owner letters, and a phone form + backups. Not associated with, produced by, or endorsed by FEMA.",
       "image": "",
-      "publishedAt": "2026-12-16T01:29:04Z",
+      "publishedAt": "2026-12-16T02:23:47Z",
       "addedAt": "2026-12-16T01:33:07.217Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -839,12 +1768,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1497081424",
-      "title": "NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That: Browser and desktop port of Bear in the Big Blue House: Bear's Imagine That! (1999). The original Atlas engine and companion modules recompiled from x86 to WebAssembly.",
-      "url": "https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That",
-      "excerpt": "Browser and desktop port of Bear in the Big Blue House: Bear's Imagine That! (1999). The original Atlas engine and companion modules recompiled from x86 to WebAssembly.",
+      "id": "gh-1417704299",
+      "title": "PresidentRaptor/Ace-Combat-04-PC-Port: Native Windows PC port of Ace Combat 04: Shattered Skies (USA, SLUS-20152). Beta; bring your own ISO. Built through static recompilation.",
+      "url": "https://github.com/PresidentRaptor/Ace-Combat-04-PC-Port",
+      "excerpt": "Native Windows PC port of Ace Combat 04: Shattered Skies (USA, SLUS-20152). Beta; bring your own ISO. Built through static recompilation.",
       "image": "",
-      "publishedAt": "2026-12-16T01:32:51Z",
+      "publishedAt": "2026-12-16T02:36:18Z",
       "addedAt": "2026-12-16T01:33:06.426Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -857,7 +1786,7 @@
       "url": "https://github.com/Pessegos/prince-of-persia-1-macintosh-native",
       "excerpt": "Native reimplementation of the Macintosh version of Prince of Persia.",
       "image": "",
-      "publishedAt": "2026-12-16T01:26:51Z",
+      "publishedAt": "2026-12-16T02:30:29Z",
       "addedAt": "2026-12-16T01:33:06.426Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -865,12 +1794,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1417704299",
-      "title": "PresidentRaptor/Ace-Combat-04-PC-Port: Native Windows PC port of Ace Combat 04: Shattered Skies (USA, SLUS-20152). Beta; bring your own ISO. Built through static recompilation.",
-      "url": "https://github.com/PresidentRaptor/Ace-Combat-04-PC-Port",
-      "excerpt": "Native Windows PC port of Ace Combat 04: Shattered Skies (USA, SLUS-20152). Beta; bring your own ISO. Built through static recompilation.",
+      "id": "gh-1497081424",
+      "title": "NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That: Browser and desktop port of Bear in the Big Blue House: Bear's Imagine That! (1999). The original Atlas engine and companion modules recompiled from x86 to WebAssembly.",
+      "url": "https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That",
+      "excerpt": "Browser and desktop port of Bear in the Big Blue House: Bear's Imagine That! (1999). The original Atlas engine and companion modules recompiled from x86 to WebAssembly.",
       "image": "",
-      "publishedAt": "2026-12-16T01:20:05Z",
+      "publishedAt": "2026-12-16T01:32:51Z",
       "addedAt": "2026-12-16T01:33:06.426Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -1290,7 +2219,7 @@
       "title": "Зеленський: У 2026 році Росія не провела жодного успішного наступу",
       "url": "https://www.pravda.com.ua/news/2026/12/16/8067954/",
       "excerpt": "За словами президента України Володимира Зеленського, Росія не змогла провести жодної успішної наступальної операції на фронті в Україні в 2026 році, а її втрати серед особового складу за останні кілька місяців зросли. Джерело : Зеленський в інтерв'ю Reuters…",
-      "content": "За словами президента України Володимира Зеленського, Росія не змогла провести жодної успішної наступальної операції на фронті в Україні в 2026 році, а її втрати серед особового складу за останні кілька місяців зросли.\n\nДжерело : Зеленський в інтерв'ю Reuters\n\nДеталі : Зеленський заявив, що захоплення Донецької області залишається головною метою російських військ, а захист цієї території – головним завданням, яке він поставив перед головнокомандувачем армії на 2027 рік.\n\nУкраїнський президент визнав, що ситуація на деяких ділянках Донецького фронту є складною.\n\nЗеленський також спростував твердження Москви про те, що російські війська перебувають за 2 км від міста Запоріжжя, заявивши, що насправді вони знаходяться приблизно за 23 кілометри від нього.\n\nЩо передувало : Зеленський заявив, що готовий піти у відставку і не балотуватися на другий термін, якщо це допоможе покласти край війні з Росією, але звинуватив лідера Кремля Володимира Путіна в тому, що той ставить під сумнів його легітимність, щоб уникнути мирних переговорів.\n\nНагадаємо : За даними Bloomberg, правитель РФ Володимир Путін повідомив своїм радникам, що до червня російські війська захоплять решту території Донбасу, і тоді він буде готовий до переговорів щодо припинення війни в Україні.\n\nВ угрупованні військ \"Південь\" наголосили, що російські заяви про нібито наближення до Запоріжжя не відповідають дійсності . Лінія бойового зіткнення в операційній зоні УВ тривалий час залишається без суттєвих змін.",
+      "content": "За словами президента України Володимира Зеленського, Росія не змогла провести жодної успішної наступальної операції на фронті в Україні в 2026 році, а її втрати серед особового складу за останні кілька місяців зросли.\n\nДжерело : Зеленський в інтерв'ю Reuters\n\nДеталі : Зеленський заявив, що захоплення Донецької області залишається головною метою російських військ, а захист цієї території – головним завданням, яке він поставив перед головнокомандувачем армії на 2027 рік.\n\nТакож він назвав цифри, які стосуються збільшення російських втрат на полі бою.\n\nПряма мова Зеленського: \"Обсяг втрат російських військових справді зріс упродовж 2026 року. У них ніколи не було таких втрат. Сьогодні це понад 50 тисяч на місяць. Ця цифра абсолютно точна. Це може бути 52, 54 тисячі або навіть трохи більше. Йдеться про військових, які загинули або отримали тяжкі поранення\".\n\nДеталі : Український президент визнав, що ситуація на деяких ділянках Донецького фронту є складною.\n\nЗеленський також спростував твердження Москви про те, що російські війська перебувають за 2 км від міста Запоріжжя, заявивши, що насправді вони знаходяться приблизно за 23 кілометри від нього.\n\nЩо передувало : Зеленський заявив, що готовий піти у відставку і не балотуватися на другий термін, якщо це допоможе покласти край війні з Росією, але звинуватив лідера Кремля Володимира Путіна в тому, що той ставить під сумнів його легітимність, щоб уникнути мирних переговорів.\n\nНагадаємо : За даними Bloomberg, правитель РФ Володимир Путін повідомив своїм радникам, що до червня російські війська захоплять решту території Донбасу, і тоді він буде готовий до переговорів щодо припинення війни в Україні.\n\nВ угрупованні військ \"Південь\" наголосили, що російські заяви про нібито наближення до Запоріжжя не відповідають дійсності . Лінія бойового зіткнення в операційній зоні УВ тривалий час залишається без суттєвих змін.",
       "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/1/978433/716b1ef8d6acee95d05c5fbd3332cbf1.jpeg",
       "images": [
         {
@@ -1452,8 +2381,8 @@
       "id": "1mtmuc4",
       "title": "VirtualBox has a new release, but does it have a future?",
       "url": "https://www.omgubuntu.co.uk/2026/12/virtualbox-7-2-24-future-in-doubt",
-      "excerpt": "Oracle has released a security update to VirtualBox, as speculation grows over the future of the virtualisation software. VirtualBox 7.2.24 comes billed as a ‘maintenance release with security-related fixes’, with no specifics linked to or listed in the…",
-      "content": "Oracle has released a security update to VirtualBox, as speculation grows over the future of the virtualisation software. VirtualBox 7.2.24 comes billed as a ‘maintenance release with security-related fixes’, with no specifics linked to or listed in the official changelog. A welcome sign of life? The arrival arrived the same time as reports that Oracle has laid off key members of the VirtualBox development team and has seen a dramatic slowdown in code commits on the project’s GitHub repository. As Phoronix reported this week, citing an insider tip: “[A] number VirtualBox developers are no longer employed by Oracle, ending in […]\n\nYou're reading VirtualBox has a new release, but does it have a future? , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.",
+      "excerpt": "Oracle has released a security update to VirtualBox, as speculation grows over the future of the virtualisation software. VirtualBox 7.2.24 is billed only as a ‘maintenance release with security-related fixes’. No specifics are linked to or listed in the…",
+      "content": "Oracle has released a security update to VirtualBox, as speculation grows over the future of the virtualisation software. VirtualBox 7.2.24 is billed only as a ‘maintenance release with security-related fixes’. No specifics are linked to or listed in the official changelog. A welcome sign of life? The arrival arrived the same time as reports that Oracle has laid off key members of the VirtualBox development team and has seen a dramatic slowdown in code commits on the project’s GitHub repository. As Phoronix reported this week, citing an insider tip: “[A] number VirtualBox developers are no longer employed by Oracle, ending […]\n\nYou're reading VirtualBox has a new release, but does it have a future? , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.",
       "image": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/oracle-virtualbox.webp?resize=406%2C232&ssl=1",
       "images": [
         {
@@ -2494,8 +3423,8 @@
       "id": "161q9xp",
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "excerpt": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 160 # Comments: 59",
-      "content": "https://artificialanalysis.ai/evaluations/artificial-analysi...\n\nComments URL: https://news.ycombinator.com/item?id=50911482\n\nPoints: 160\n\n# Comments: 59",
+      "excerpt": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 212 # Comments: 69",
+      "content": "https://artificialanalysis.ai/evaluations/artificial-analysi...\n\nComments URL: https://news.ycombinator.com/item?id=50911482\n\nPoints: 212\n\n# Comments: 69",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-15T22:07:20.000Z",
@@ -3082,7 +4011,7 @@
       "title": "Ask HN: Is Hacker News getting slower?",
       "url": "https://news.ycombinator.com/item?id=50910683",
       "excerpt": "Hacker News' speedy navigation is one of my favorite things about the site. In fact, for years HN has been my unofficial internet connectivity test. But for the past few days, there's been a noticeable lag during navigation. I'm not sure if it's my network…",
-      "content": "Hacker News' speedy navigation is one of my favorite things about the site. In fact, for years HN has been my unofficial internet connectivity test. But for the past few days, there's been a noticeable lag during navigation. I'm not sure if it's my network, my user profile, or HN itself. I'm worried that, in this age of AI, we're abusing HN's very permissive allowance of tools and scrapers that grab info from the site. The last thing I want is the saying \"That's why we can't have nice things\" to apply to Hacker News. Have you noticed any slowdown or is it just me?\n\nComments URL: https://news.ycombinator.com/item?id=50910683\n\nPoints: 178\n\n# Comments: 98",
+      "content": "Hacker News' speedy navigation is one of my favorite things about the site. In fact, for years HN has been my unofficial internet connectivity test. But for the past few days, there's been a noticeable lag during navigation. I'm not sure if it's my network, my user profile, or HN itself. I'm worried that, in this age of AI, we're abusing HN's very permissive allowance of tools and scrapers that grab info from the site. The last thing I want is the saying \"That's why we can't have nice things\" to apply to Hacker News. Have you noticed any slowdown or is it just me?\n\nComments URL: https://news.ycombinator.com/item?id=50910683\n\nPoints: 197\n\n# Comments: 110",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-15T21:02:43.000Z",
@@ -3136,8 +4065,8 @@
       "id": "h9e5co",
       "title": "A new kind of cyberattack is targeting coding agents",
       "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "excerpt": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
-      "content": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "excerpt": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "content": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-15T20:49:47.000Z",
@@ -3896,8 +4825,8 @@
       "id": "6b1x46",
       "title": "OpenPilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0/",
-      "excerpt": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 571 # Comments: 221",
-      "content": "Article URL: https://blog.comma.ai/openpilot1.0/\n\nComments URL: https://news.ycombinator.com/item?id=50909348\n\nPoints: 571\n\n# Comments: 221",
+      "excerpt": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 616 # Comments: 233",
+      "content": "Article URL: https://blog.comma.ai/openpilot1.0/\n\nComments URL: https://news.ycombinator.com/item?id=50909348\n\nPoints: 616\n\n# Comments: 233",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-15T19:14:36.000Z",
@@ -7500,8 +8429,8 @@
       "id": "1pf7p8l",
       "title": "Go Contributions in the LLM Era",
       "url": "https://go.dev/blog/llm-era",
-      "excerpt": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 323 # Comments: 109",
-      "content": "Article URL: https://go.dev/blog/llm-era\n\nComments URL: https://news.ycombinator.com/item?id=50905666\n\nPoints: 323\n\n# Comments: 109",
+      "excerpt": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 340 # Comments: 116",
+      "content": "Article URL: https://go.dev/blog/llm-era\n\nComments URL: https://news.ycombinator.com/item?id=50905666\n\nPoints: 340\n\n# Comments: 116",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-15T14:53:47.000Z",
@@ -24313,7 +25242,7 @@
       "url": "https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation",
       "excerpt": "Originally developed by Carbonated Games, the Xbox Live Arcade classic UNO (2006) returns as a native PC experience. Play online or locally and relive the Xbox 360 social experience with the RexLiveless Guide.",
       "image": "",
-      "publishedAt": "2026-12-15T05:35:53Z",
+      "publishedAt": "2026-12-16T02:37:38Z",
       "addedAt": "2026-12-13T19:29:40.977Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -29674,7 +30603,7 @@
       "url": "https://github.com/kirklandsig/halo2-decompiled",
       "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-16T00:29:07Z",
+      "publishedAt": "2026-12-16T01:46:46Z",
       "addedAt": "2026-12-13T04:19:39.704Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -74384,7 +75313,7 @@
       "url": "https://github.com/scarletnx/xspe",
       "excerpt": "Universal meta-recompiler entirely in Common Lisp",
       "image": "",
-      "publishedAt": "2026-12-16T01:29:31Z",
+      "publishedAt": "2026-12-16T02:36:02Z",
       "addedAt": "2026-12-09T07:55:21.906Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -75720,7 +76649,7 @@
       "url": "https://github.com/ablindingnight/nice-crash",
       "excerpt": "Unofficial native PC port of Excite Truck (Wii), built from the matching decompilation. Bring your own disc: no game files included.",
       "image": "",
-      "publishedAt": "2026-12-15T23:59:30Z",
+      "publishedAt": "2026-12-16T01:38:08Z",
       "addedAt": "2026-12-09T07:05:05.857Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -75733,7 +76662,7 @@
       "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp",
       "excerpt": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
       "image": "",
-      "publishedAt": "2026-12-15T04:24:14Z",
+      "publishedAt": "2026-12-16T01:29:39Z",
       "addedAt": "2026-12-09T07:05:05.857Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -77455,30 +78384,6 @@
       "addedAt": "2026-12-09T07:05:03.135Z"
     },
     {
-      "id": "16wgzxp",
-      "title": "Jeremy Leven, ‘The Notebook’ and ‘My Sister’s Keeper’ Screenwriter, Dies at 85",
-      "url": "https://variety.com/2026/film/people-news/jeremy-leven-dead-the-notebook-screenwriter-1236969685/",
-      "excerpt": "Jeremy Leven, the screenwriter behind Hollywood hits like “The Notebook” and the director of “Don Juan DeMarco,” died of prostate cancer on Tuesday in New York City. He was 85. Leven got his start in the industry in 1985, adapting his novel “Creator,” about a…",
-      "content": "Jeremy Leven, the screenwriter behind Hollywood hits like “The Notebook” and the director of “Don Juan DeMarco,” died of prostate cancer on Tuesday in New York City. He was 85. Leven got his start in the industry in 1985, adapting his novel “Creator,” about a scientist attempting to bring his deceased wife back to life […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/The-Notebook-New-Line-Cinema-Los-Angeles-Premiere-After-Party-1000.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/The-Notebook-New-Line-Cinema-Los-Angeles-Premiere-After-Party-1000.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/3f80acbb-fe78-4128-83c5-c380f326a627.jpg?h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-09T03:04:43.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-09T07:05:03.135Z"
-    },
-    {
       "id": "logmf9",
       "title": "Why cleaner technology hasn't cut emissions per worker in most countries",
       "url": "https://phys.org/news/2026-12-cleaner-technology-hasnt-emissions-worker.html",
@@ -77510,46 +78415,6 @@
       "sourceId": "sciencedaily",
       "source": "ScienceDaily",
       "category": "science",
-      "lang": "en",
-      "addedAt": "2026-12-09T07:05:03.135Z"
-    },
-    {
-      "id": "ptstmg",
-      "title": "Kaitlan Collins Says ‘The Real Housewives’ Help To Not Take Donald Trump’s Insults Personally",
-      "url": "https://deadline.com/2026/12/kaitlan-collins-the-real-housewives-donald-trump-insults-1237245085/",
-      "excerpt": "Kaitlan Collins is CNN’s Chief White House Correspondent and is frequently in Donald Trump’s presence. The President of the United States doesn’t take kindly to Collins’ pressing questions and has launched a variety of insults her way over the years. In a new…",
-      "content": "Kaitlan Collins is CNN’s Chief White House Correspondent and is frequently in Donald Trump’s presence. The President of the United States doesn’t take kindly to Collins’ pressing questions and has launched a variety of insults her way over the years. In a new interview, the CNN anchor revealed that Bravo’s franchise, The Real Housewives, keeps her […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/kaitlan-collins-donald-trump-real-housewives.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/kaitlan-collins-donald-trump-real-housewives.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-09T02:46:31.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-09T07:05:03.135Z"
-    },
-    {
-      "id": "bwm8cm",
-      "title": "Raven-Symoné Says She Finds ‘Overtly Gay’ Representation on TV ‘Irritating’: ‘I Can’t Even Watch Some Content’",
-      "url": "https://variety.com/2026/tv/news/raven-symone-gay-representation-irritating-stereotypical-1236969661/",
-      "excerpt": "Raven-Symoné, who broke out as a child star on “The Cosby Show” before starring in the hit Disney sitcom “That’s So Raven,” recently discussed representation in media and how she feels some LGBTQ+ characters have become too “overtly gay.” Symoné appeared on…",
-      "content": "Raven-Symoné, who broke out as a child star on “The Cosby Show” before starring in the hit Disney sitcom “That’s So Raven,” recently discussed representation in media and how she feels some LGBTQ+ characters have become too “overtly gay.” Symoné appeared on the “We Need to Talk” podcast on Tuesday and began by discussing the […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2276633226.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2276633226.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-09T02:45:00.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-09T07:05:03.135Z"
     },
@@ -77694,50 +78559,6 @@
       "sourceId": "physorg",
       "source": "Phys.org",
       "category": "science",
-      "lang": "en",
-      "addedAt": "2026-12-09T07:05:03.135Z"
-    },
-    {
-      "id": "127hnlx",
-      "title": "‘You Can See Everything’s Nathan Fielder Named Time’s 2026 Entertainer Of The Year",
-      "url": "https://deadline.com/2026/12/nathan-fielder-time-entertainer-of-the-year-2026-1237245049/",
-      "excerpt": "Nathan Fielder is closing out 2026 as Time magazine’s Entertainer of the Year after releasing his buzzy documentary, You Can See Everything. The Canadian writer, producer, and comedian co-directed the doc alongside Lance Oppenheim, following Elizabeth Holmes…",
-      "content": "Nathan Fielder is closing out 2026 as Time magazine’s Entertainer of the Year after releasing his buzzy documentary, You Can See Everything. The Canadian writer, producer, and comedian co-directed the doc alongside Lance Oppenheim, following Elizabeth Holmes in the days leading up to serving her 11-year prison sentence. Fielder’s 2026 honor follows Leonardo DiCaprio (2025), […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/nathan-fielder-time-icon-of-the-year.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/nathan-fielder-time-icon-of-the-year.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-09T01:48:40.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-09T07:05:03.135Z"
-    },
-    {
-      "id": "l6f5r0",
-      "title": "Zack Snyder Made His Directorial Debut With A Horror Movie Written By James Gunn",
-      "url": "https://www.slashfilm.com/2335945/zack-snyder-directorial-debut-horror-movie-james-gunn-dawn-of-the-dead/",
-      "excerpt": "Zack Snyder kicked off his filmmaking career by directing this James Gunn-written 2000s horror remake, which many folks still consider his best movie.",
-      "content": "Zack Snyder kicked off his filmmaking career by directing this James Gunn-written 2000s horror remake, which many folks still consider his best movie.",
-      "image": "https://www.slashfilm.com/img/gallery/zack-snyder-made-his-directorial-debut-with-a-horror-movie-written-by-james-gunn/l-intro-1796394890.jpg",
-      "images": [
-        {
-          "url": "https://www.slashfilm.com/img/gallery/zack-snyder-made-his-directorial-debut-with-a-horror-movie-written-by-james-gunn/l-intro-1796394890.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://www.slashfilm.com/img/gallery/zack-snyder-made-his-directorial-debut-with-a-horror-movie-written-by-james-gunn/intro-1796394890.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-09T01:45:00.000Z",
-      "sourceId": "slashfilm",
-      "source": "SlashFilm",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-09T07:05:03.135Z"
     },
