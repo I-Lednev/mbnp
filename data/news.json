@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T21:40:14.668Z",
-  "tookMs": 8193,
+  "generatedAt": "2026-12-16T22:21:24.275Z",
+  "tookMs": 62487,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 336,
+    "ai": 339,
     "games": 551,
     "announces": 63,
     "mobile": 0,
-    "releases": 56,
+    "releases": 59,
     "rumors": 8,
     "software": 107,
-    "science": 252,
+    "science": 260,
     "entertainment": 600,
-    "ports": 170,
+    "ports": 175,
     "pc": 166,
-    "consoles": 524,
+    "consoles": 526,
     "hardware": 146,
     "industry": 98,
     "updates": 50,
     "aimods": 26,
-    "aisoft": 103,
-    "cars": 476,
+    "aisoft": 106,
+    "cars": 478,
     "war": 496,
-    "total": 4228
+    "total": 4254
   },
   "sourceCount": 89,
   "sources": [
@@ -678,6 +678,12 @@
       "error": "HTTP 403"
     },
     {
+      "source": "Playground",
+      "url": "https://www.playground.ru/rss/news.xml",
+      "error": "таймаут",
+      "reused": 10
+    },
+    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -722,17 +728,638 @@
   ],
   "items": [
     {
-      "id": "gh-1391066948",
-      "title": "ArthurReboulSalze/RetroRecomp: Static recompiler for 32 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
-      "url": "https://github.com/ArthurReboulSalze/RetroRecomp",
-      "excerpt": "Static recompiler for 32 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
+      "id": "gh-1473659089",
+      "title": "HenryKun55/mina-recomp: Static recompilation of Mina the Hollower (arm64 macOS) to C, running natively on the PS Vita. No game data included.",
+      "url": "https://github.com/HenryKun55/mina-recomp",
+      "excerpt": "Static recompilation of Mina the Hollower (arm64 macOS) to C, running natively on the PS Vita. No game data included.",
       "image": "",
-      "publishedAt": "2026-12-16T21:39:36Z",
-      "addedAt": "2026-12-16T21:40:10.484Z",
+      "publishedAt": "2026-12-16T22:12:34Z",
+      "addedAt": "2026-12-16T22:20:25.558Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
       "lang": "en"
+    },
+    {
+      "id": "gh-1466677789",
+      "title": "finalpantasy/ffxii-recomp: Final Fantasy XII: The Zodiac Age statically recompiled to native PC code. No emulator, 120+ fps at normal speed, and open modding with Luau, WebAssembly and C mods.",
+      "url": "https://github.com/finalpantasy/ffxii-recomp",
+      "excerpt": "Final Fantasy XII: The Zodiac Age statically recompiled to native PC code. No emulator, 120+ fps at normal speed, and open modding with Luau, WebAssembly and C mods.",
+      "image": "",
+      "publishedAt": "2026-12-16T22:02:41Z",
+      "addedAt": "2026-12-16T22:20:25.558Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1437594480",
+      "title": "alfaiotadev/recomp.party: Tracker for playable static recompilations and source ports of classic games",
+      "url": "https://github.com/alfaiotadev/recomp.party",
+      "excerpt": "Tracker for playable static recompilations and source ports of classic games",
+      "image": "",
+      "publishedAt": "2026-12-16T21:51:28Z",
+      "addedAt": "2026-12-16T22:20:25.558Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1482433898",
+      "title": "iblowmymind/gvx-port: Port of Xerox GlobalView for X to modern UNIX platforms",
+      "url": "https://github.com/iblowmymind/gvx-port",
+      "excerpt": "Port of Xerox GlobalView for X to modern UNIX platforms",
+      "image": "",
+      "publishedAt": "2026-12-16T21:41:40Z",
+      "addedAt": "2026-12-16T22:20:25.558Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1380918033",
+      "title": "xfynx/prsche-disasm: Reverse engineering and C/C++ source recovery of Need for Speed: Porsche Unleashed / Porsche 2000 (NFS5, PC 2000), with original-binary indexes, native differential tests and Rust port research.",
+      "url": "https://github.com/xfynx/prsche-disasm",
+      "excerpt": "Reverse engineering and C/C++ source recovery of Need for Speed: Porsche Unleashed / Porsche 2000 (NFS5, PC 2000), with original-binary indexes, native differential tests and Rust port research.",
+      "image": "",
+      "publishedAt": "2026-12-16T21:24:49Z",
+      "addedAt": "2026-12-16T22:20:25.102Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "1lhfpno",
+      "title": "Dryland forests can keep growing even as heat and drought take a toll",
+      "url": "https://phys.org/news/2026-12-dryland-forests-drought-toll.html",
+      "excerpt": "Using 21 years of measurements from a pine forest at the edge of the desert and a detailed simulation model for the forest response to future climate, researchers identified early warning signs that could help forest managers spot stress while trees are still…",
+      "content": "Using 21 years of measurements from a pine forest at the edge of the desert and a detailed simulation model for the forest response to future climate, researchers identified early warning signs that could help forest managers spot stress while trees are still growing.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/dryland-forests-can-ke.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/dryland-forests-can-ke.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T22:20:03.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "abs6cm",
+      "title": "AI could increase global emissions by 11% by 2040, study finds",
+      "url": "https://phys.org/news/2026-12-ai-global-emissions.html",
+      "excerpt": "Artificial intelligence could increase cumulative global carbon dioxide emissions by 11% by 2040 or help reduce them by 1.4%, depending on how the technology develops and the policies that guide it, according to new research published in Nature Climate Change…",
+      "content": "Artificial intelligence could increase cumulative global carbon dioxide emissions by 11% by 2040 or help reduce them by 1.4%, depending on how the technology develops and the policies that guide it, according to new research published in Nature Climate Change co-authored by Dr. Hamish Beath, Professor Joeri Rogelj and Dr. Robin Lamboll, from Imperial College London's Center for Environmental Policy (CEP).",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/emissions-4.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/emissions-4.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T22:20:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "1uhz4",
+      "title": "Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт",
+      "url": "https://habr.com/ru/articles/1121014/",
+      "excerpt": "Привет, Хабр. Мне 15 лет, и я решил проверить, реально ли собрать с нуля небольшой B2B-сервис с легальным приёмом оплат, настроить эквайринг и довести всё до рабочего релиза. Сделал проект «Отзыв30» — Telegram-бота, который собирает отзывы заведения и трёх…",
+      "content": "Привет, Хабр. Мне 15 лет, и я решил проверить, реально ли собрать с нуля небольшой B2B-сервис с легальным приёмом оплат, настроить эквайринг и довести всё до рабочего релиза. Сделал проект «Отзыв30» — Telegram-бота, который собирает отзывы заведения и трёх конкурентов за последние 30 дней с 2ГИС и Яндекс Карт, прогоняет через нейросеть и выдаёт короткую сводку в чат, а чек НПД отправляется туда же отдельным сообщением.\n\nПо логам моего пайплайна и статистике использования API на разработку, итерации и отладку ушло около 2,5 миллиардов токенов DeepSeek (в основном за счёт многократных прогонов контекста проекта через агентов). Ниже — про стек, работу с двумя специализированными агентами, отказ от первоначальной модели с автоответами и подключение ЮKassa в 15 лет.\n\nСтек и почему разовые «билеты», а не подписка с автоответами\n\nПод капотом всё максимально прагматично: бэкенд и бот написаны на Python ( aiogram ) , база данных — SQLite (на старте хватает с запасом), лендинг — чистый HTML/CSS/JS за Nginx на VPS.\n\nИзначально я планировал делать сервис по подписке с тремя тарифами:\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/8b/4f/96/8b4f961f244715bccf7c56e4a453952b.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/8b/4f/96/8b4f961f244715bccf7c56e4a453952b.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T22:18:56.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "f9fnry",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "excerpt": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "content": "xkcd 3338: Internet Friends\n\nToday's xkcd is beautiful, and worth spending some time with (it's a long one).\n\nVia Lobste.rs\n\nTags: internet-history , xkcd , ai , generative-ai , llms",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T22:17:40.000Z",
+      "sourceId": "simonw",
+      "source": "Simon Willison",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "1ev7ram",
+      "title": "Avengers: Doomsday's Exclusive Post-Credits Scene Is A Staggering Betrayal",
+      "url": "https://www.slashfilm.com/2348703/avengers-doomsday-exclusive-post-credits-scene-staggering-betrayal/",
+      "excerpt": "Disney has confirmed that audiences who don't pay to see Avengers: Doomsday in so-called Infinity Vision will not see the movie's post-credits scene.",
+      "content": "Disney has confirmed that audiences who don't pay to see Avengers: Doomsday in so-called Infinity Vision will not see the movie's post-credits scene.",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-exclusive-post-credits-scene-is-a-staggering-betrayal/l-intro-1797459066.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-exclusive-post-credits-scene-is-a-staggering-betrayal/l-intro-1797459066.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-exclusive-post-credits-scene-is-a-staggering-betrayal/intro-1797459066.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T22:13:28.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "qp3jec",
+      "title": "Mega Man: Dual Override launches April 23, 2027",
+      "url": "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027",
+      "excerpt": "Mega Man: Dual Override will launch for PlayStation 5, Xbox Series, Switch 2, PlayStation 4… Source",
+      "content": "Mega Man: Dual Override will launch for PlayStation 5, Xbox Series, Switch 2, PlayStation 4…\n\nSource",
+      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/MM-Dual-Override-Date_12-16-26.jpg",
+      "images": [
+        {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/MM-Dual-Override-Date_12-16-26.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T22:11:50.000Z",
+      "sourceId": "gematsu",
+      "source": "Gematsu",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "1hekfpt",
+      "title": "Global experts publish roadmap to strengthen resilience against space weather",
+      "url": "https://phys.org/news/2026-12-global-experts-publish-roadmap-resilience.html",
+      "excerpt": "More than 300 experts from six continents have contributed to a new international roadmap that sets key priorities for strengthening society's resilience to space weather and details its impacts on critical technologies. Published through the Committee on…",
+      "content": "More than 300 experts from six continents have contributed to a new international roadmap that sets key priorities for strengthening society's resilience to space weather and details its impacts on critical technologies. Published through the Committee on Space Research (COSPAR), the updated Space Weather Roadmap comprises a total of 63 research papers across two special issues of the journal Advances in Space Research. These papers collectively set out 119 recommendations spanning research, forecasting, observations, operational services and international coordination. The recommendations are summarized and explained in the overarching paper.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/global-experts-publish.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/global-experts-publish.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T22:10:06.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "pmbm4r",
+      "title": "How static electricity makes surfaces less slippery",
+      "url": "https://phys.org/news/2026-12-static-electricity-surfaces-slippery.html",
+      "excerpt": "Rubbing surfaces together can generate static electricity: Think of what happens when you rub a balloon against your hair. One may wonder: Can the electricity generated by sliding surfaces also influence how easily they slide? In an article published in the…",
+      "content": "Rubbing surfaces together can generate static electricity: Think of what happens when you rub a balloon against your hair. One may wonder: Can the electricity generated by sliding surfaces also influence how easily they slide? In an article published in the journal Physical Review Letters, researchers from the University of Amsterdam and ARCNL have demonstrated that it can, revealing a mechanism through which surface roughness controls friction.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-static-electricity-1.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-static-electricity-1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T22:10:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "1tqo261",
+      "title": "Mega Man: Dual Override gets Nintendo Switch 2 and Switch release date, new trailer",
+      "url": "https://nintendoeverything.com/mega-man-dual-override-gets-nintendo-switch-2-and-switch-release-date-new-trailer/",
+      "excerpt": "Today, Capcom revealed the final release date for Mega Man: Dual Override. The game will be appearing on both Nintendo Switch 2 and Switch on April 23, 2027. Fans will be able to choose between a standard version and a Deluxe Edition. The latter comes with a…",
+      "content": "Today, Capcom revealed the final release date for Mega Man: Dual Override. The game will be appearing on both Nintendo Switch 2 and Switch on April 23, 2027. Fans will be able to choose between a standard version and a Deluxe Edition. The latter comes with a Deluxe Kit – this includes ‘Super Adapter Neo’ Action Chip (Mega Man only),...\n\nNintendo Everything .",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Mega-Man-Dual-Override-release-date-1-150x84.jpg",
+      "images": [
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Mega-Man-Dual-Override-release-date-1-150x84.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Mega-Man-Dual-Override-release-date-1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T22:09:57.000Z",
+      "sourceId": "nintendoeverything",
+      "source": "Nintendo Everything",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "6trrhp",
+      "title": "‘Um, Actually’ Canceled by Dropout After 11 Seasons",
+      "url": "https://variety.com/2026/digital/news/um-actually-canceled-dropout-1236977215/",
+      "excerpt": "Dropout has canceled “Um, Actually” after 11 seasons, Variety has confirmed. “’Um, Actually’ has been a tentpole show for Dropout for many years, and after 11 seasons and thousands of hours mining for compelling trivia, we’re excited to flex different…",
+      "content": "Dropout has canceled “Um, Actually” after 11 seasons, Variety has confirmed. “’Um, Actually’ has been a tentpole show for Dropout for many years, and after 11 seasons and thousands of hours mining for compelling trivia, we’re excited to flex different creative muscles and prioritize new series,” a Dropout spokesperson said in a statement to Variety. […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/um-actually.jpeg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/um-actually.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T22:02:54.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "1pdco0s",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "excerpt": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "content": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T22:01:11.000Z",
+      "sourceId": "techcrunch-ai",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "15l5m9x",
+      "title": "High-temperature superconductivity: A virtuous cooperation in 3-layer systems",
+      "url": "https://phys.org/news/2026-12-high-temperature-superconductivity-virtuous-cooperation.html",
+      "excerpt": "Far enough apart to retain their individual properties, yet close enough to interact positively—this delicate balance between layers, based on a kind of \"one for all and all for one\" at the atomic scale, could be the key to promoting high-temperature…",
+      "content": "Far enough apart to retain their individual properties, yet close enough to interact positively—this delicate balance between layers, based on a kind of \"one for all and all for one\" at the atomic scale, could be the key to promoting high-temperature superconductivity in materials with a three-layer structure. Each layer would provide the others with an essential component, enhancing the superconducting properties of the system as a whole. This is the finding of a new study published in Nature Communications, resulting from a collaboration between a theoretical and an experimental research group, led respectively by scientists at SISSA and the University of British Columbia.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-temperature-super.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-temperature-super.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T22:00:03.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "3xca60",
+      "title": "Michael McKean Joins Edie Falco in Fox Legal Drama ‘Katie Greaves’",
+      "url": "https://variety.com/2026/tv/news/michael-mckean-edie-falco-fox-katie-greaves-1236977087/",
+      "excerpt": "Michael McKean has joined the cast of the upcoming Fox drama series “Katie Greaves,” Variety has learned. The series was announced back in September with Edie Falco set to play the title role. It will debut during the 2027-2028 broadcast season. The official…",
+      "content": "Michael McKean has joined the cast of the upcoming Fox drama series “Katie Greaves,” Variety has learned. The series was announced back in September with Edie Falco set to play the title role. It will debut during the 2027-2028 broadcast season. The official logline states that the show centers on “a whip-smart, fiercely committed attorney […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Michael-McKean-2025-by-Manfred-Baumann-03-e1797451475719.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/Michael-McKean-2025-by-Manfred-Baumann-03-e1797451475719.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T22:00:00.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "10m0ail",
+      "title": "Michael McKean Boards Fox Drama ‘Katie Greaves’ for 2027-28 Season",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/michael-mckean-fox-drama-katie-greaves-1236778657/",
+      "excerpt": "The 'Better Call Saul' and 'Spinal Tap' star joins Edie Falco in the series.",
+      "content": "The 'Better Call Saul' and 'Spinal Tap' star joins Edie Falco in the series.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T22:00:00.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "jybgvx",
+      "title": "Citroën Says Production 2CV Won't Lose Its Quirkiness",
+      "url": "https://www.motor1.com/news/819127/citroen-2cv-concept-production-version/",
+      "excerpt": "The new 2CV won't be a radical departure from its concept, but engineers still have work to do before production.",
+      "content": "The new 2CV won't be a radical departure from its concept, but engineers still have work to do before production.",
+      "image": "https://cdn.motor1.com/images/mgl/AkO30P/s3/citroen-2cv-concept-2026.jpg",
+      "images": [
+        {
+          "url": "https://cdn.motor1.com/images/mgl/AkO30P/s3/citroen-2cv-concept-2026.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T22:00:00.000Z",
+      "sourceId": "motor1",
+      "source": "Motor1",
+      "category": "cars",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "1kz0njp",
+      "title": "Show Me The ‘ER’ Money: Michael Crichton Estate Now Goes After Warner Bros For Profits From Iconic Medical Drama",
+      "url": "https://deadline.com/2026/12/warner-bros-sued-er-critchton-estate-1237252587/",
+      "excerpt": "Wielding another legal surgical knife and playing the long game, the estate of Michael Crichton doesn’t just want to cut into Warner Bros over the origins of The Pitt, but now also the profits from ER. As widow Sherri Crichton and the Estate’s RoadRunner JMTC…",
+      "content": "Wielding another legal surgical knife and playing the long game, the estate of Michael Crichton doesn’t just want to cut into Warner Bros over the origins of The Pitt, but now also the profits from ER. As widow Sherri Crichton and the Estate’s RoadRunner JMTC Trust barrel toward trial with WBTV over whether or not […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/09/er-edwards.png",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/09/er-edwards.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T21:59:12.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "19chi6m",
+      "title": "Isa Briones, Chris Perfetti, Susannah Flood to Star in ‘Gloria’ on Broadway",
+      "url": "https://www.hollywoodreporter.com/lifestyle/arts/isa-briones-chris-perfetti-susannah-flood-gloria-broadway-1236778800/",
+      "excerpt": "The Branden Jacobs-Jenkins play centers on a ruthless assistants at a New York magazine.",
+      "content": "The Branden Jacobs-Jenkins play centers on a ruthless assistants at a New York magazine.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T21:56:41.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "1t1reat",
+      "title": "Epstein Fallout at LACMA: Museum’s Partners Exit New Steve Tisch Theater (Exclusive)",
+      "url": "https://www.hollywoodreporter.com/lifestyle/arts/epstein-fallout-at-lacma-museum-steve-tisch-theater-1236778809/",
+      "excerpt": "The Oscar-winning producer and LACMA board member had donated $20 million for naming rights to the new venue. Now, amid revelations about Tisch’s association with the late sex trafficker, Film Independent and fashion brand Miu Miu, which has a women’s…",
+      "content": "The Oscar-winning producer and LACMA board member had donated $20 million for naming rights to the new venue. Now, amid revelations about Tisch’s association with the late sex trafficker, Film Independent and fashion brand Miu Miu, which has a women’s programming initiative, have pulled out.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T21:53:10.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "k36c6n",
+      "title": "Near-perfect cerium oxide nanosheets assembled into ordered films conduct electricity far better",
+      "url": "https://phys.org/news/2026-12-cerium-oxide-nanosheets-electricity.html",
+      "excerpt": "Most of a solid's atoms sit deep inside it, underneath a thin outer surface. Yet the surface is where much of the chemistry happens. Researchers at Nagoya University and their collaborators have now made high-quality cerium oxide nanosheets, only four cerium…",
+      "content": "Most of a solid's atoms sit deep inside it, underneath a thin outer surface. Yet the surface is where much of the chemistry happens. Researchers at Nagoya University and their collaborators have now made high-quality cerium oxide nanosheets, only four cerium atoms thick, and stacked them into ordered structures built entirely from atoms at or just beneath the surface. Because surfaces are where catalysts work, these stacks give scientists a way to study a material's surface without interference from the interior.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-create-near.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-create-near.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T21:50:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "1uxz192",
+      "title": "Black List Fairy Tale Script ‘The Spare’ Lands at Amazon MGM with Jamie Babbit to Direct (Exclusive)",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/black-list-script-the-spare-lands-at-amazon-mgm-1236778770/",
+      "excerpt": "Becca Gleason's script has landed the filmmaker and studio behind 'Red, White & Royal Wedding.'",
+      "content": "Becca Gleason's script has landed the filmmaker and studio behind 'Red, White & Royal Wedding.'",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T21:49:42.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "55nphv",
+      "title": "Как устроен OpenAI Skydive и почему будущее за рилтайм агентами",
+      "url": "https://habr.com/ru/articles/1121004/",
+      "excerpt": "OpenAI только что громко выпустили Skydive. Теперь вы можете управлять своим маком голосом в реальном времени. Новшество в том, что всё происходит гораздо быстрее, чем раньше. Вы ещё объясняете, насколько крупнее нужно сделать заголовок, а у вас уже меняется…",
+      "content": "OpenAI только что громко выпустили Skydive. Теперь вы можете управлять своим маком голосом в реальном времени. Новшество в том, что всё происходит гораздо быстрее, чем раньше. Вы ещё объясняете, насколько крупнее нужно сделать заголовок, а у вас уже меняется размер шрифта. Можно сказать “ещё чуть-чуть, ещё чуть-чуть, ой, стоп, верни обратно”, и это работает. На практике пользоваться Skydive в разы быстрее, чем всем, что до этого было в computer use.\n\nМеня зовут Борис Цейтлин, возможно вы знаете меня по каналу Борис Опять. Так совпало, что мы в Steelman Labs последние полгода занимались как раз тем, что делали computer use в реальном времени. Буквально за четыре дня до Skydive мы выпустили в open-source Dexter-1 – vision-language-action модель, которая управляет мышкой и бьет рекорды по скорости на бенчмарках ComponentBench и HardBench. Вы уж извините, я её тут немного порекламирую. Естественно, мне было очень интересно, как они сделали Skydive.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/88/90/da/8890dac30692aaa25cbc7f37777af537.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/88/90/da/8890dac30692aaa25cbc7f37777af537.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T21:49:38.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "15yn3mr",
+      "title": "Crichton Estate Sues for Millions in ‘ER’ Profits, Widening Battle With Warner Bros.",
+      "url": "https://variety.com/2026/tv/news/crichton-estate-er-profits-lawsuit-1236977164/",
+      "excerpt": "The estate of Michael Crichton filed a lawsuit Wednesday accusing Warner Bros. of failing to pay millions of dollars in profit participation on “ER.” The suit, filed in Los Angeles Superior Court, comes as WBTV continues to fight with the estate over “The…",
+      "content": "The estate of Michael Crichton filed a lawsuit Wednesday accusing Warner Bros. of failing to pay millions of dollars in profit participation on “ER.” The suit, filed in Los Angeles Superior Court, comes as WBTV continues to fight with the estate over “The Pitt,” which the estate alleges is an unauthorized knockoff of “ER.” The […]",
+      "image": "https://variety.com/wp-content/uploads/2023/12/TSDERRR_NB005.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2023/12/TSDERRR_NB005.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T21:41:34.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "1uhq0fj",
+      "title": "Beliefs versus behavior: Study reveals how students justify AI use",
+      "url": "https://phys.org/news/2026-12-beliefs-behavior-reveals-students-ai.html",
+      "excerpt": "When does using artificial intelligence (AI) to help with a college writing assignment cross the line into academic misconduct? For some students, the answer depends less on what their instructors say and more on what they believe is reasonable or necessary…",
+      "content": "When does using artificial intelligence (AI) to help with a college writing assignment cross the line into academic misconduct? For some students, the answer depends less on what their instructors say and more on what they believe is reasonable or necessary, according to a study led by researchers in the Penn State College of Information Sciences and Technology (IST).",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/student-on-laptop-2.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/student-on-laptop-2.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T21:40:08.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "dt25ja",
+      "title": "Like a stick stuck in the spokes of a wheel, a cell membrane can jam its own scaffolding to steer movement",
+      "url": "https://phys.org/news/2026-12-stuck-spokes-wheel-cell-membrane.html",
+      "excerpt": "A new study published in Cell has suggested a fundamentally new relationship between the cell membrane and the cell's ability to shift its shape and move—pointing to a potential new target for cancer treatments.",
+      "content": "A new study published in Cell has suggested a fundamentally new relationship between the cell membrane and the cell's ability to shift its shape and move—pointing to a potential new target for cancer treatments.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cell-2.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/cell-2.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T21:40:06.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "1twq193",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "excerpt": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 140 # Comments: 46",
+      "content": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\n\nComments URL: https://news.ycombinator.com/item?id=50925298\n\nPoints: 140\n\n# Comments: 46",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T20:07:25.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "bga8q7",
+      "title": "У маленького хэтчбека Kia Picanto появилась новая версия Java",
+      "url": "https://www.kolesa.ru/news/u-malenkogo-xetcbeka-kia-picanto-poiavilas-novaia-versiia-java",
+      "excerpt": "Новый вариант, адресованный британскому авторынку, располагается между стартовым исполнением Pure и топовым GT-Line. Корейская марка начала выпускать субкомпактный хэтчбек Kia Picanto (на домашнем и тайваньском рынках – Morning) в 2003 году. За прошедшее…",
+      "content": "Новый вариант, адресованный британскому авторынку, располагается между стартовым исполнением Pure и топовым GT-Line.\n\nКорейская марка начала выпускать субкомпактный хэтчбек Kia Picanto (на домашнем и тайваньском рынках – Morning) в 2003 году. За прошедшее время модель успела дважды сменить генерацию, при этом нынешняя пятидверка третьего поколения была представлена в 2017-м, а обновление пережила в 2020 и 2023 годах. Теперь британский офис бренда рассказал о новой версии маленького хэтчбека.\n\nНовому варианту досталась прибавка Java к названию. Известно, что в гамме модели он займёт место между стартовым исполнением Pure и средней версией GT-Line. Стоимость Kia Picanto Java в Великобритании уже известна, она составляет от 17 995 фунтов стерлингов (эквивалентно примерно 1,92 млн рублей по текущему курсу) за вариант с механикой до 18 695 фунтов стерлингов (около 2 млн рублей) за исполнение с роботом.\n\nДля сравнения, за базовый Picanto Pure британские дилеры просят от 17 095 до 17 795 фунтов стерлингов (около 1,83 – 1,9 млн рублей), цена исполнения GT-Line варьируется от 18 245 до 18 945 фунтов стерлингов (около 1,95 – 2,03 млн рублей), а покупка топ-версии GT-Line S обойдётся в 19 945 – 20 645 фунтов стерлингов (около 2,13 – 2,21 млн долларов).\n\nВ палитру ситикара Kia Picanto Java вошёл эксклюзивный светлый цвет кузова, получивший название Lunar Glow. Также ему без доплаты доступны варианты Midnight Black и Clear White. Ещё модели положены 16-дюймовые легкосплавные колёсные диски, светодиодная оптика, наружные зеркала с обогревом и электроприводом складывания.\n\nИнтерьер выполнен в кофейной гамме: он отделан искусственной кожей и тканью тёмно-коричневого цвета с чёрными вставками и оранжевой прострочкой. В списке оснащения Kia Picanto Java также числятся: подогрев передних сидений и рулевого колеса, а также солнцезащитный козырек водителя с косметическим зеркалом с подсветкой. Модели положены система предотвращения лобового столкновения и столкновений в слепых зонах.\n\nТехника у новой версии стандартная. Так что под капотом Kia Picanto Java располагается 1,0-литровый трёхцилиндровый атмосферный двигатель, максимальная отдача которого составляет 68 л.с., а крутящий момент – 96 Нм. На разгон с места до «сотни» такому хэтчбеку с пятиступенчатой механикой требуется 14,6 секунды, а модификации с коробкой AMT – 17,2 секунды.\n\nНапомним, в начале текущего года появилась информация о том, что у Kia Picanto может появиться полностью электрический аналог, который, если проекту дадут «зелёный свет», вероятно, получит название в виде индекса EV1.",
+      "image": "https://kolesa-uploads.ru/-/6196e22d-78d0-48b8-9ded-d07a8093b38f/original-33135-kia-picanto-java-1.jpg",
+      "images": [
+        {
+          "url": "https://kolesa-uploads.ru/-/6196e22d-78d0-48b8-9ded-d07a8093b38f/original-33135-kia-picanto-java-1.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://kolesa-uploads.ru/r/880x/d975b56d-2a99-4baf-8d87-bf096967d81e/original-33134-kia-picanto-java-2.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://kolesa-uploads.ru/r/880x/15b21926-5bd4-40bf-bd1b-57fbb2307599/original-33135-kia-picanto-java-1-1.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://kolesa-uploads.ru/r/880x/60ab2532-af9b-47ba-a642-7544317f5761/original-33132-kia-picanto-java-2.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://kolesa-uploads.ru/r/880x/bc492a79-23ae-4860-ba45-6d9b2e667361/original-33133-kia-picanto-java-1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T19:44:50.000Z",
+      "sourceId": "kolesa",
+      "source": "Kolesa.ru",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "1mf9qro",
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "excerpt": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their…",
+      "content": "California Brown Pelican, in Pillar Point Harbor, CA, US\n\nIt's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season.\n\nInternational Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds . They have a large number of pelican patients right now, and would appreciate your financial support .\n\nTags: wildlife",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T16:35:00.000Z",
+      "sourceId": "simonw",
+      "source": "Simon Willison",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "7yr10a",
+      "title": "Release: 30 Birds",
+      "url": "https://www.gog.com/en/news/release_30_birds",
+      "excerpt": "30 Birds is a narrative puzzle game laid out on the surface of rotating lanterns – and it's now available on GOG! Lantern City is on the verge of disaster: the Goddess Simurgh has been kidnapped by the evil Scientist! Wander through a gorgeous world inspired…",
+      "content": "30 Birds is a narrative puzzle game laid out on the surface of rotating lanterns – and it's now available on GOG!\n\nLantern City is on the verge of disaster: the Goddess Simurgh has been kidnapped by the evil Scientist! Wander through a gorgeous world inspired by Persian art, meet quirky birds, and solve puzzles to rescue Simurgh.\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "1ksbnnl",
+      "title": "Release: Mark of the Deep - The Cursed Trials",
+      "url": "https://www.gog.com/en/news/release_mark_of_the_deep_the_cursed_trials",
+      "excerpt": "Mark of the Deep - The Cursed Trials challenges you with multiple runs featuring different boss selections, orders, and difficulty modifiers – and it's now available on GOG! Prove your strength in a brutal boss rush experience designed to push Rookie to the…",
+      "content": "Mark of the Deep - The Cursed Trials challenges you with multiple runs featuring different boss selections, orders, and difficulty modifiers – and it's now available on GOG!\n\nProve your strength in a brutal boss rush experience designed to push Rookie to the limit. Each run is a true test of mastery, where survival depends on smart decisions, adaptability, and skill.\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
+    },
+    {
+      "id": "lb9o1e",
+      "title": "Release: Block Story™",
+      "url": "https://www.gog.com/en/news/release_block_storytm",
+      "excerpt": "Block Story™ combines popular 3D block building and sandbox exploration with exciting, addictive role-playing game elements – and it's now available on GOG! Build a world of vast landscapes where you have ultimate control. You decide where to go and what to…",
+      "content": "Block Story™ combines popular 3D block building and sandbox exploration with exciting, addictive role-playing game elements – and it's now available on GOG!\n\nBuild a world of vast landscapes where you have ultimate control. You decide where to go and what to build. Fly on dragons and other creatures as you embark on an epic quest to save the world.\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-16T22:20:21.788Z"
     },
     {
       "id": "gh-1475262272",
@@ -740,7 +1367,20 @@
       "url": "https://github.com/goodshepherd23/Virus-SaturnRecomp",
       "excerpt": "Play Hudson's Virus (Sega Saturn, 1997) in English on SaturnRecomp, all three discs. Kit: builds the runtime and makes the English discs from your own discs.",
       "image": "",
-      "publishedAt": "2026-12-16T21:34:43Z",
+      "publishedAt": "2026-12-16T22:17:25Z",
+      "addedAt": "2026-12-16T21:40:10.484Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1391066948",
+      "title": "ArthurReboulSalze/RetroRecomp: Static recompiler for 32 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
+      "url": "https://github.com/ArthurReboulSalze/RetroRecomp",
+      "excerpt": "Static recompiler for 32 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
+      "image": "",
+      "publishedAt": "2026-12-16T21:39:36Z",
       "addedAt": "2026-12-16T21:40:10.484Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -774,12 +1414,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1417252543",
-      "title": "tmcleroy/cps2recomp: CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
-      "url": "https://github.com/tmcleroy/cps2recomp",
-      "excerpt": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+      "id": "gh-1336349050",
+      "title": "TheGh0stShip/RenegadeVita: Native PlayStation Vita/PSTV source port of C&C Renegade. Full-game work in progress. Host and ARM compile closure verified locally; campaign, visual and physical-device acceptance remain open.",
+      "url": "https://github.com/TheGh0stShip/RenegadeVita",
+      "excerpt": "Native PlayStation Vita/PSTV source port of C&C Renegade. Full-game work in progress. Host and ARM compile closure verified locally; campaign, visual and physical-device acceptance remain open.",
       "image": "",
-      "publishedAt": "2026-12-16T21:31:53Z",
+      "publishedAt": "2026-12-16T22:17:33Z",
       "addedAt": "2026-12-16T21:40:09.395Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -787,12 +1427,25 @@
       "lang": "en"
     },
     {
-      "id": "gh-1336349050",
-      "title": "TheGh0stShip/RenegadeVita: Native PlayStation Vita/PSTV source port of C&C Renegade. Full-game work in progress. Host and ARM compile closure verified locally; campaign, visual and physical-device acceptance remain open.",
-      "url": "https://github.com/TheGh0stShip/RenegadeVita",
-      "excerpt": "Native PlayStation Vita/PSTV source port of C&C Renegade. Full-game work in progress. Host and ARM compile closure verified locally; campaign, visual and physical-device acceptance remain open.",
+      "id": "gh-1492684064",
+      "title": "ShadowKingPSV/warband-vita: Unofficial native PS Vita port of Mount & Blade: Warband, based on the original Android version (1.071). Calradia is calling...",
+      "url": "https://github.com/ShadowKingPSV/warband-vita",
+      "excerpt": "Unofficial native PS Vita port of Mount & Blade: Warband, based on the original Android version (1.071). Calradia is calling...",
       "image": "",
-      "publishedAt": "2026-12-16T21:28:40Z",
+      "publishedAt": "2026-12-16T22:12:13Z",
+      "addedAt": "2026-12-16T21:40:09.395Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1417252543",
+      "title": "tmcleroy/cps2recomp: CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+      "url": "https://github.com/tmcleroy/cps2recomp",
+      "excerpt": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+      "image": "",
+      "publishedAt": "2026-12-16T22:11:34Z",
       "addedAt": "2026-12-16T21:40:09.395Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -805,7 +1458,7 @@
       "url": "https://github.com/lovish-batya/diablo-2-resurrected-recomp-android",
       "excerpt": "Diablo II: Resurrected (Switch release) on Android, prepared on the phone from your own files. Android-only fork based on jhaizhou-ops/d2r-mobile 2.3.8. No game content included.",
       "image": "",
-      "publishedAt": "2026-12-16T21:28:26Z",
+      "publishedAt": "2026-12-16T21:52:14Z",
       "addedAt": "2026-12-16T21:40:09.395Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -819,19 +1472,6 @@
       "excerpt": "Geometry Wars: Retro Evolved 2 on Windows, Linux and Steam Deck, with a global leaderboard, replays and player cards. Based on saulob's PC port.",
       "image": "",
       "publishedAt": "2026-12-16T21:09:46Z",
-      "addedAt": "2026-12-16T21:40:09.395Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1492684064",
-      "title": "ShadowKingPSV/warband-vita: Unofficial native PS Vita port of Mount & Blade: Warband, based on the original Android version (1.071). Calradia is calling...",
-      "url": "https://github.com/ShadowKingPSV/warband-vita",
-      "excerpt": "Unofficial native PS Vita port of Mount & Blade: Warband, based on the original Android version (1.071). Calradia is calling...",
-      "image": "",
-      "publishedAt": "2026-12-16T21:07:02Z",
       "addedAt": "2026-12-16T21:40:09.395Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -4860,8 +5500,8 @@
       "id": "1tiq0pf",
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 242 # Comments: 103",
-      "content": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/\n\nComments URL: https://news.ycombinator.com/item?id=50921804\n\nPoints: 242\n\n# Comments: 103",
+      "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 282 # Comments: 119",
+      "content": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/\n\nComments URL: https://news.ycombinator.com/item?id=50921804\n\nPoints: 282\n\n# Comments: 119",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-16T16:23:17.000Z",
@@ -4911,8 +5551,8 @@
       "id": "nizt9r",
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://www.allstate.com/serviceupdate",
-      "excerpt": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 336 # Comments: 258",
-      "content": "Article URL: https://www.allstate.com/serviceupdate\n\nComments URL: https://news.ycombinator.com/item?id=50921788\n\nPoints: 336\n\n# Comments: 258",
+      "excerpt": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 355 # Comments: 281",
+      "content": "Article URL: https://www.allstate.com/serviceupdate\n\nComments URL: https://news.ycombinator.com/item?id=50921788\n\nPoints: 355\n\n# Comments: 281",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-16T16:22:03.000Z",
@@ -5156,8 +5796,8 @@
       "id": "js2ppy",
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "excerpt": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 558 # Comments: 262",
-      "content": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n\nComments URL: https://news.ycombinator.com/item?id=50921547\n\nPoints: 558\n\n# Comments: 262",
+      "excerpt": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 587 # Comments: 279",
+      "content": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n\nComments URL: https://news.ycombinator.com/item?id=50921547\n\nPoints: 587\n\n# Comments: 279",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-16T16:03:28.000Z",
@@ -5503,8 +6143,8 @@
       "id": "1yrwar8",
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "excerpt": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 476 # Comments: 193",
-      "content": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/\n\nComments URL: https://news.ycombinator.com/item?id=50921426\n\nPoints: 476\n\n# Comments: 193",
+      "excerpt": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 503 # Comments: 207",
+      "content": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/\n\nComments URL: https://news.ycombinator.com/item?id=50921426\n\nPoints: 503\n\n# Comments: 207",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-16T15:54:59.000Z",
@@ -9106,7 +9746,7 @@
       "title": "Making data security an advantage in the AI era",
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
       "excerpt": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they…",
-      "content": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information. The tension is already having an impact. Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part because of security concerns.\n\nFor businesses, the answer may lie in rethinking the role of data security. Rather than treating it as a compliance benchmark that limits access, organizations can build protection into their data infrastructure, allowing teams to use information more freely while maintaining control over how it is accessed and processed. Data tokenization is one approach: Unlike traditional masking, which removes certain properties of data, tokenization can preserve those properties for downstream applications such as analytics and AI.\n\nVince Goveas, director of product management at Capital One Software, has seen the challenges of securing data at enterprise scale firsthand. Capital One was among the first large enterprises to move to the public cloud, a transition that raised two fundamental questions.\n\n“How do you federate access across business lines? That was the first problem. And how do you maintain strict data security and compliance at scale without turning your central IT into a bottleneck?” explains Goveas. That experience led it to develop an in-house tokenization solution, later brought to market as Capital One Software’s Databolt.\n\nToday, tokenization serves as the foundational layer that helps keep Capital One’s data both protected and usable downstream. Rather than maintaining separate, locked down copies of data for operational workflows versus analytical use cases, Capital One tokenizes sensitive data before it enters the data lake. This approach allows both operational and analytical data to coexist securely in one governed environment. For example, in Snowflake, analysts can safely explore, join, and analyze rich, multi-source datasets with permission and governance in place. By eliminating the need for redundant data copies and expanding data availability, analysts can build a holistic view of customers and innovate without friction.\n\nIn the AI era, that unified, governed data foundation becomes a strategic advantage. By replacing raw, sensitive data with tokens before models access it, tokenization helps Capital One scale AI initiatives safely in alignment with strict regulatory and privacy guardrails.\n\nAs Goveas highlighted, the more ambitious an organization’s AI goals become, the more critical that data foundation is. “The more complex the data,” Goveas notes, “the more important it is for companies to manage it consistently and in a secure environment.” That means knowing where sensitive information resides, ensuring it is used with appropriate permissions and consent, and protecting it throughout its lifecycle, including when it is being used to train or run AI models.\n\nThe opportunity is to make security a proactive part of innovation, rather than a barrier organizations must work around. As Goveas notes, “If you turn data security into a competitive advantage, that is a win for enterprises. It will help you unlock innovation.”\n\nThis episode of Business Lab is produced in partnership with Capital One Software.\n\nFull Transcript\n\nMegan Tatum: From MIT Technology Review, I’m Megan Tatum, and this is Business Lab, the show that helps business leaders make sense of new technologies coming out of the lab and into the marketplace.\n\nNow, amid a major push into AI, organizations increasingly face a data dilemma. Though AI is only as valuable as the data that powers it, that same reliance threatens to unlock new risks of exposure, bias, or misuse. And forced to make that trade-off between innovation and risk,\n\nenterprise adoption of AI could stall. Already, research by Seagate Technology has found that nearly 70% of enterprise data currently goes unused in part due to security concerns. But by utilizing modern data security techniques like data tokenization, some forward-looking companies are realizing they can unlock Al’s potential without compromising trust.\n\nTwo words for you: data advantage.\n\nMy guest today is Vince Goveas, director of product management at Capital One Software. This podcast is produced in partnership with Capital One Software.\n\nWelcome, Vince.\n\nVince Goveas: Hi, Megan. Thank you for having me. Happy to be here.\n\nMegan: Lovely to have you. Looking forward to this conversation, Vince. Could you start by telling us a bit more about Capital One’s own journey with data management? I understand the company was the first major US bank to transition to the cloud about a decade ago now. I wonder what questions did that raise for you at the time around data management and data security? How did you approach that transition?\n\nVince: Absolutely. And yes, you are right. Capital One was one of the first large enterprises to go all in on the public cloud. And at that time, there were not that many tools that existed in the marketplace to enable us to operate at that scale. It was a very different time back then. During this transition, we went through a massive data transformation journey, and that journey required data security to support that endeavor.\n\nIn the midst of it, we had to build our own tokenization solution to operate at that speed and scale that our business required. Now, the challenges were twofold as moving to the cloud raises two fundamental questions. Essentially, how do you federate access across business lines? That was the first problem. And how do you maintain strict data security and compliance at scale without turning your central IT into a bottleneck?\n\nOver the course of this journey, we’ve learned so much and that’s how it enabled us to build our own in-house tokenization solution and bring it to market, by the way, which we call it Capital One Databolt that we launched in April of 2025. And it’s under the Capital One Software umbrella, which is the enterprise B2B software business of Capital One.\n\nMegan: Fantastic. And I suppose we’re in the midst of another transition, if you like now in terms of AI. I wonder what new challenges does AI create when it comes to data management capabilities? What’s the tension that exists between that AI utility on the one hand and then also the security side?\n\nVince: Of course, everybody talks about AI now. AI revolution. It kind of raises the stake for all companies that manage and use data. AI, it will amplify the need for well-managed data. Now to be Al-ready, you’ll hear that term Al-ready quite a bit everywhere you go. To do that, you need an ecosystem, a data ecosystem, if I may say, that is well governed. They need to ensure that their data is easy to locate, it’s easy to understand, it’s easy to use across your company. And this is the foundation that is required to accelerate at the pace and the technology that continues to accelerate. Al requires data to be high quality. It requires to be trustworthy. There needs to be a high bar in terms of being error-free. It needs to be categorized, and it only needs to be kept if you have permission or consent.\n\nThat’s the bar. The more complex the data, the more important it is for companies to manage it consistently and in a secure environment. You will see a lot of companies are data-driven today, and that’s a comprehensive cultural shift. So how do you do that? If you have to be data-driven, you have to unlock the value of the data. And for that, you have to unleash the power of AI, which requires data accessibility and fluency across the organization. And getting this right is at the core of AI acceleration.\n\nMegan: Right. There’s a lot for an organization to consider that, quite a high bar. To what extent do you think we’re seeing AI adoption inhibited or perhaps even stalled as a result of that kind of tension that they’re navigating?\n\nVince: Well, data security becomes a critical prerequisite for any company to adopt AI. That’s the bare minimum. Training models require vast amounts of data. If you do not have proper security and governance, there is risk of exposure to that data, either during training or inference.\n\nIf you see in the news, and it happens more often than not, data breaches are on the rise. Because of that, it highlights the need for businesses to invest in a robust data security practice. Companies that are looking to accelerate their AI capabilities, they require data protection methods that can reduce that risk of sensitive data exposure, especially when they’re training AI models. Also, companies that view data security as a lever for innovation rather than just using it as a compliance checkbox, they can turn that into a\n\nstrategic asset.\n\nMegan: Right. And you touched on this a little bit, how have you approached the challenge at Capital One specifically then? You mentioned data tokenization. It’d be great to understand a bit more about how does that work? What sort of advantages does tokenization have perhaps over and above other existing data masking tools?\n\nVince: As one of the first large enterprises to go all in the public cloud, there was a mandate for us to figure out what should be our data security strategy, and at the heart of it was tokenization. Now, when we built our own tokenization and scaled it for our business, we realized\n\nthat, “Hey, you know what? Capital One went through this journey. We know for a fact that this is something that every company will either have to go through or discover along their data transformation journey. Why not bring this to market?” And this is how we adapted and brought our in-house solution to market as Capital One Databolt.\n\nWhen it comes to masking, it brought its own challenges because masking removes certain properties of that data. You cannot use that data for any, let’s say, downstream application like analytics, if you want to share data or if you want to do, let’s say cloud migration. However, tokenization allows you to retain that property. So that was the distinct advantage that we had.\n\nMegan: And given that then, what types of scenarios have you been able to use tokenization? In particular, has it enabled you to embed AI in areas where it might otherwise have been difficult to do so?\n\nVince: Tokenization can be a valuable tool in a company’s data protection approach. Here at Capital One, we view tokenization as a powerful method to secure sensitive data. That’s the foundational capability. Today, we have billions of records that we have tokenized across the enterprise, and our ability to scale has been a multi-year journey. We built our own solution to operate at the speed and scale that our business requires. We designed it in a manner that was as frictionless as possible, as easy as possible for our teams to be able to integrate, provide protection capabilities, and also integrate with our data ecosystem because that was also pretty complex and vast. That was the barrier for us as we went through this data transformation journey.\n\nMegan: Right. It’s been a real journey internally for you. And based on those learnings, as you say, you’ve now developed your own data tokenization tool, Databolt. I’d love to understand a bit more about how does that tool work? What types of data can it be applied to, and what benefits does it provide for users?\n\nVince: Capital One Databolt, you can say it’s an enterprise security solution designed to operate and operationalize data security at scale and decouple security risk from business value, whether it’s patented vaultless tokenization engine. It acts as a secure foundation for a company’s data ecosystem. It secures data directly within your native environment, whether your data is",
+      "content": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information. The tension is already having an impact. Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part because of security concerns.\n\nFor businesses, the answer may lie in rethinking the role of data security. Rather than treating it as a compliance benchmark that limits access, organizations can build protection into their data infrastructure, allowing teams to use information more freely while maintaining control over how it is accessed and processed. Data tokenization is one approach: Unlike traditional masking, which removes certain properties of data, tokenization can preserve those properties for downstream applications such as analytics and AI.\n\nVince Goveas, director of product management at Capital One Software, has seen the challenges of securing data at enterprise scale firsthand. Capital One was among the first large enterprises to move to the public cloud, a transition that raised two fundamental questions.\n\n“How do you federate access across business lines? That was the first problem. And how do you maintain strict data security and compliance at scale without turning your central IT into a bottleneck?” explains Goveas. That experience led it to develop an in-house tokenization solution, later brought to market as Capital One Software’s Databolt .\n\nToday, tokenization serves as the foundational layer that helps keep Capital One’s data both protected and usable downstream. Rather than maintaining separate, locked down copies of data for operational workflows versus analytical use cases, Capital One tokenizes sensitive data before it enters the data lake. This approach allows both operational and analytical data to coexist securely in one governed environment. For example, in Snowflake, analysts can safely explore, join, and analyze rich, multi-source datasets with permission and governance in place. By eliminating the need for redundant data copies and expanding data availability, analysts can build a holistic view of customers and innovate without friction.\n\nIn the AI era, that unified, governed data foundation becomes a strategic advantage. By replacing raw, sensitive data with tokens before models access it, tokenization helps Capital One scale AI initiatives safely in alignment with strict regulatory and privacy guardrails.\n\nAs Goveas highlighted, the more ambitious an organization’s AI goals become, the more critical that data foundation is. “The more complex the data,” Goveas notes, “the more important it is for companies to manage it consistently and in a secure environment.” That means knowing where sensitive information resides, ensuring it is used with appropriate permissions and consent, and protecting it throughout its lifecycle, including when it is being used to train or run AI models.\n\nThe opportunity is to make security a proactive part of innovation, rather than a barrier organizations must work around. As Goveas notes, “If you turn data security into a competitive advantage, that is a win for enterprises. It will help you unlock innovation.”\n\nThis episode of Business Lab is produced in partnership with Capital One Software.\n\nFull Transcript\n\nMegan Tatum: From MIT Technology Review, I’m Megan Tatum, and this is Business Lab, the show that helps business leaders make sense of new technologies coming out of the lab and into the marketplace.\n\nNow, amid a major push into AI, organizations increasingly face a data dilemma. Though AI is only as valuable as the data that powers it, that same reliance threatens to unlock new risks of exposure, bias, or misuse. And forced to make that trade-off between innovation and risk,\n\nenterprise adoption of AI could stall. Already, research by Seagate Technology has found that nearly 70% of enterprise data currently goes unused in part due to security concerns. But by utilizing modern data security techniques like data tokenization, some forward-looking companies are realizing they can unlock Al’s potential without compromising trust.\n\nTwo words for you: data advantage.\n\nMy guest today is Vince Goveas, director of product management at Capital One Software. This podcast is produced in partnership with Capital One Software.\n\nWelcome, Vince.\n\nVince Goveas: Hi, Megan. Thank you for having me. Happy to be here.\n\nMegan: Lovely to have you. Looking forward to this conversation, Vince. Could you start by telling us a bit more about Capital One’s own journey with data management? I understand the company was the first major US bank to transition to the cloud about a decade ago now. I wonder what questions did that raise for you at the time around data management and data security? How did you approach that transition?\n\nVince: Absolutely. And yes, you are right. Capital One was one of the first large enterprises to go all in on the public cloud. And at that time, there were not that many tools that existed in the marketplace to enable us to operate at that scale. It was a very different time back then. During this transition, we went through a massive data transformation journey, and that journey required data security to support that endeavor.\n\nIn the midst of it, we had to build our own tokenization solution to operate at that speed and scale that our business required. Now, the challenges were twofold as moving to the cloud raises two fundamental questions. Essentially, how do you federate access across business lines? That was the first problem. And how do you maintain strict data security and compliance at scale without turning your central IT into a bottleneck?\n\nOver the course of this journey, we’ve learned so much and that’s how it enabled us to build our own in-house tokenization solution and bring it to market, by the way, which we call it Capital One Databolt that we launched in April of 2025. And it’s under the Capital One Software umbrella, which is the enterprise B2B software business of Capital One.\n\nMegan: Fantastic. And I suppose we’re in the midst of another transition, if you like now in terms of AI. I wonder what new challenges does AI create when it comes to data management capabilities? What’s the tension that exists between that AI utility on the one hand and then also the security side?\n\nVince: Of course, everybody talks about AI now. AI revolution. It kind of raises the stake for all companies that manage and use data. AI, it will amplify the need for well-managed data. Now to be Al-ready, you’ll hear that term Al-ready quite a bit everywhere you go. To do that, you need an ecosystem, a data ecosystem, if I may say, that is well governed. They need to ensure that their data is easy to locate, it’s easy to understand, it’s easy to use across your company. And this is the foundation that is required to accelerate at the pace and the technology that continues to accelerate. Al requires data to be high quality. It requires to be trustworthy. There needs to be a high bar in terms of being error-free. It needs to be categorized, and it only needs to be kept if you have permission or consent.\n\nThat’s the bar. The more complex the data, the more important it is for companies to manage it consistently and in a secure environment. You will see a lot of companies are data-driven today, and that’s a comprehensive cultural shift. So how do you do that? If you have to be data-driven, you have to unlock the value of the data. And for that, you have to unleash the power of AI, which requires data accessibility and fluency across the organization. And getting this right is at the core of AI acceleration.\n\nMegan: Right. There’s a lot for an organization to consider that, quite a high bar. To what extent do you think we’re seeing AI adoption inhibited or perhaps even stalled as a result of that kind of tension that they’re navigating?\n\nVince: Well, data security becomes a critical prerequisite for any company to adopt AI. That’s the bare minimum. Training models require vast amounts of data. If you do not have proper security and governance, there is risk of exposure to that data, either during training or inference.\n\nIf you see in the news, and it happens more often than not, data breaches are on the rise. Because of that, it highlights the need for businesses to invest in a robust data security practice. Companies that are looking to accelerate their AI capabilities, they require data protection methods that can reduce that risk of sensitive data exposure, especially when they’re training AI models. Also, companies that view data security as a lever for innovation rather than just using it as a compliance checkbox, they can turn that into a\n\nstrategic asset.\n\nMegan: Right. And you touched on this a little bit, how have you approached the challenge at Capital One specifically then? You mentioned data tokenization. It’d be great to understand a bit more about how does that work? What sort of advantages does tokenization have perhaps over and above other existing data masking tools?\n\nVince: As one of the first large enterprises to go all in the public cloud, there was a mandate for us to figure out what should be our data security strategy, and at the heart of it was tokenization. Now, when we built our own tokenization and scaled it for our business, we realized\n\nthat, “Hey, you know what? Capital One went through this journey. We know for a fact that this is something that every company will either have to go through or discover along their data transformation journey. Why not bring this to market?” And this is how we adapted and brought our in-house solution to market as Capital One Databolt.\n\nWhen it comes to masking, it brought its own challenges because masking removes certain properties of that data. You cannot use that data for any, let’s say, downstream application like analytics, if you want to share data or if you want to do, let’s say cloud migration. However, tokenization allows you to retain that property. So that was the distinct advantage that we had.\n\nMegan: And given that then, what types of scenarios have you been able to use tokenization? In particular, has it enabled you to embed AI in areas where it might otherwise have been difficult to do so?\n\nVince: Tokenization can be a valuable tool in a company’s data protection approach. Here at Capital One, we view tokenization as a powerful method to secure sensitive data. That’s the foundational capability. Today, we have billions of records that we have tokenized across the enterprise, and our ability to scale has been a multi-year journey. We built our own solution to operate at the speed and scale that our business requires. We designed it in a manner that was as frictionless as possible, as easy as possible for our teams to be able to integrate, provide protection capabilities, and also integrate with our data ecosystem because that was also pretty complex and vast. That was the barrier for us as we went through this data transformation journey.\n\nMegan: Right. It’s been a real journey internally for you. And based on those learnings, as you say, you’ve now developed your own data tokenization tool, Databolt. I’d love to understand a bit more about how does that tool work? What types of data can it be applied to, and what benefits does it provide for users?\n\nVince: Capital One Databolt, you can say it’s an enterprise security solution designed to operate and operationalize data security at scale and decouple security risk from business value, whether it’s patented vaultless tokenization engine. It acts as a secure foundation for a company’s data ecosystem. It secures data directly within your native environment, whether your data i",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-16T13:00:00.000Z",
@@ -25664,6 +26304,19 @@
       "addedAt": "2026-12-16T01:33:03.741Z"
     },
     {
+      "id": "gh-1486494836",
+      "title": "BlashtedPC/Full-Auto-Xbox-360-Recompilation: Originally developed by Pseudo Interactive, the Xbox 360 combat racing classic Full Auto (2006) returns as a native PC experience. Battle through the single-player career, unleash destruction on the streets, or take the competition online and relive the explosive multiplayer racing experience with RexLiveless integration.",
+      "url": "https://github.com/BlashtedPC/Full-Auto-Xbox-360-Recompilation",
+      "excerpt": "Originally developed by Pseudo Interactive, the Xbox 360 combat racing classic Full Auto (2006) returns as a native PC experience. Battle through the single-player career, unleash destruction on the streets, or take the competition online and relive the explosive multiplayer racing experience with RexLiveless integration.",
+      "image": "",
+      "publishedAt": "2026-12-16T22:20:19Z",
+      "addedAt": "2026-12-15T06:32:30.396Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1439202739",
       "title": "Eladerino/jsrf-encore-nx: Jet Set Radio Future, running natively on Nintendo Switch. A static recomp built on JSRF Unleashed, with custom soundtracks and new camera options. Bring your own copy of the game. Not affiliated with Sega.",
       "url": "https://github.com/Eladerino/jsrf-encore-nx",
@@ -25690,25 +26343,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1486494836",
-      "title": "BlashtedPC/Full-Auto-Xbox-360-Recompilation: Originally developed by Pseudo Interactive, the Xbox 360 combat racing classic Full Auto (2006) returns as a native PC experience. Battle through the single-player career, unleash destruction on the streets, or take the competition online and relive the explosive multiplayer racing experience with RexLiveless integration.",
-      "url": "https://github.com/BlashtedPC/Full-Auto-Xbox-360-Recompilation",
-      "excerpt": "Originally developed by Pseudo Interactive, the Xbox 360 combat racing classic Full Auto (2006) returns as a native PC experience. Battle through the single-player career, unleash destruction on the streets, or take the competition online and relive the explosive multiplayer racing experience with RexLiveless integration.",
-      "image": "",
-      "publishedAt": "2026-12-15T06:11:58Z",
-      "addedAt": "2026-12-15T06:32:30.396Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
       "id": "gh-1437156672",
       "title": "Cirno-Labs/opentouhou: Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
       "url": "https://github.com/Cirno-Labs/opentouhou",
       "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
       "image": "",
-      "publishedAt": "2026-12-16T21:38:38Z",
+      "publishedAt": "2026-12-16T21:59:00Z",
       "addedAt": "2026-12-15T06:32:29.510Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -36368,12 +37008,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1494521637",
-      "title": "Rattpak/Barony-PS3: Unofficial native PlayStation 3 port of Barony v5.0.2 using PS3DEV and PSL1GHT. Requires separately owned game data.",
-      "url": "https://github.com/Rattpak/Barony-PS3",
-      "excerpt": "Unofficial native PlayStation 3 port of Barony v5.0.2 using PS3DEV and PSL1GHT. Requires separately owned game data.",
+      "id": "gh-1484486632",
+      "title": "patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition: Native ARMv7 port of The Elder Scrolls IV: Oblivion for PlayStation Vita.",
+      "url": "https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition",
+      "excerpt": "Native ARMv7 port of The Elder Scrolls IV: Oblivion for PlayStation Vita.",
       "image": "",
-      "publishedAt": "2026-12-15T05:45:08Z",
+      "publishedAt": "2026-12-16T22:10:31Z",
       "addedAt": "2026-12-14T08:14:42.245Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -36381,12 +37021,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1484486632",
-      "title": "patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition: Native ARMv7 port of The Elder Scrolls IV: Oblivion for PlayStation Vita.",
-      "url": "https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition",
-      "excerpt": "Native ARMv7 port of The Elder Scrolls IV: Oblivion for PlayStation Vita.",
+      "id": "gh-1494521637",
+      "title": "Rattpak/Barony-PS3: Unofficial native PlayStation 3 port of Barony v5.0.2 using PS3DEV and PSL1GHT. Requires separately owned game data.",
+      "url": "https://github.com/Rattpak/Barony-PS3",
+      "excerpt": "Unofficial native PlayStation 3 port of Barony v5.0.2 using PS3DEV and PSL1GHT. Requires separately owned game data.",
       "image": "",
-      "publishedAt": "2026-12-15T04:55:17Z",
+      "publishedAt": "2026-12-15T05:45:08Z",
       "addedAt": "2026-12-14T08:14:42.245Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -44880,12 +45520,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1400563069",
-      "title": "kirklandsig/halo2-decompiled: Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
-      "url": "https://github.com/kirklandsig/halo2-decompiled",
-      "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
+      "id": "gh-1308504857",
+      "title": "Laeresh/CSVM: Open-source remake of Crimson Skies (2000) — plays the original game using your own files",
+      "url": "https://github.com/Laeresh/CSVM",
+      "excerpt": "Open-source remake of Crimson Skies (2000) — plays the original game using your own files",
       "image": "",
-      "publishedAt": "2026-12-16T18:35:46Z",
+      "publishedAt": "2026-12-16T21:17:22Z",
       "addedAt": "2026-12-13T04:19:39.704Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -44893,12 +45533,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1308504857",
-      "title": "Laeresh/CSVM: Open-source remake of Crimson Skies (2000) — plays the original game using your own files",
-      "url": "https://github.com/Laeresh/CSVM",
-      "excerpt": "Open-source remake of Crimson Skies (2000) — plays the original game using your own files",
+      "id": "gh-1400563069",
+      "title": "kirklandsig/halo2-decompiled: Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
+      "url": "https://github.com/kirklandsig/halo2-decompiled",
+      "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-16T08:30:36Z",
+      "publishedAt": "2026-12-16T18:35:46Z",
       "addedAt": "2026-12-13T04:19:39.704Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -45805,7 +46445,7 @@
       "url": "https://github.com/joaodvalexandre/wushi-recomp",
       "excerpt": "Wu Shi Recomp (wushi-recomp): Mortal Kombat: Shaolin Monks native Windows PC port via PS2 static recompilation",
       "image": "",
-      "publishedAt": "2026-12-16T00:13:15Z",
+      "publishedAt": "2026-12-16T22:13:07Z",
       "addedAt": "2026-12-13T03:15:37.314Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -53837,7 +54477,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-16T21:35:45Z",
+      "publishedAt": "2026-12-16T22:14:39Z",
       "addedAt": "2026-12-11T21:54:39.827Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -54752,7 +55392,7 @@
       "url": "https://github.com/xmoezzz/CrySirror",
       "excerpt": "A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware.",
       "image": "",
-      "publishedAt": "2026-12-16T21:15:17Z",
+      "publishedAt": "2026-12-16T22:09:24Z",
       "addedAt": "2026-12-11T21:21:24.316Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -73713,21 +74353,6 @@
       "addedAt": "2026-12-10T11:33:11.966Z"
     },
     {
-      "id": "1rusra1",
-      "title": "Women Creators, Leads of Top Streaming Shows Increased Slightly in 2025, Though Women of Color Are Sparsely Represented",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/hollywood-diversity-report-creator-lead-top-streaming-shows-1236773469/",
-      "excerpt": "Of the 250 top streaming shows of 2025, UCLA found that zero Asian, Native or Middle Eastern and North African (MENA) women were lead characters as no Native, MENA or Latina women and very few Asian and Black women created the year's highest-streamed shows.",
-      "content": "Of the 250 top streaming shows of 2025, UCLA found that zero Asian, Native or Middle Eastern and North African (MENA) women were lead characters as no Native, MENA or Latina women and very few Asian and Black women created the year's highest-streamed shows.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-10T11:00:00.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-10T11:33:11.966Z"
-    },
-    {
       "id": "npjlfb",
       "title": "12 Xbox Games Are Releasing Today, Including An All-New Guitar Hero-Like Banger (December 10)",
       "url": "https://www.purexbox.com/news/2026/12/12-xbox-games-are-releasing-today-including-an-all-new-guitar-hero-like-banger-december-10",
@@ -73872,21 +74497,6 @@
       "addedAt": "2026-12-10T11:33:11.966Z"
     },
     {
-      "id": "1onv8sc",
-      "title": "«Человек дождя», «Мулен Руж!», «Бэтмен» и «Мстители» пополнили Национальный реестр кинофильмов Библиотеки Конгресса США",
-      "url": "https://www.intermedia.ru/news/408692",
-      "excerpt": "Библиотека Конгресса США объявила о ежегодной пополнении Национального реестра кинофильмов. В список вошли 25 картин, признанных...",
-      "content": "Библиотека Конгресса США объявила о ежегодной пополнении Национального реестра кинофильмов. В список вошли 25 картин, признанных...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-10T10:55:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
-      "addedAt": "2026-12-10T11:33:11.966Z"
-    },
-    {
       "id": "1r0373j",
       "title": "Моддеры GTA 6 готовятся полностью заменить Лусию на Мэнди, включая голос - фанаты Лусии обвиняют их в расизме",
       "url": "https://www.playground.ru/gta_6/news/moddery_gta_6_gotovyatsya_polnostyu_zamenit_lusiyu_na_mendi_vklyuchaya_golos_fanaty_lusii_obvinyayut_ih_v_rasizme-1898260",
@@ -74023,26 +74633,6 @@
       "sourceId": "rps",
       "source": "Rock Paper Shotgun",
       "category": "pc",
-      "lang": "en",
-      "addedAt": "2026-12-10T11:33:11.966Z"
-    },
-    {
-      "id": "1luncui",
-      "title": "Channel 4 News Cuts Jobs Amid Shift To Digital Storytelling",
-      "url": "https://deadline.com/2026/12/channel-4-news-cuts-jobs-amid-switch-to-digital-1237246458/",
-      "excerpt": "EXCLUSIVE: Channel 4 News is making a handful of redundancies as the service puts a greater emphasis on online platforms, including YouTube. Deadline hears that Channel 4 News is planning to close a handful of behind-the-scenes production roles, with…",
-      "content": "EXCLUSIVE: Channel 4 News is making a handful of redundancies as the service puts a greater emphasis on online platforms, including YouTube. Deadline hears that Channel 4 News is planning to close a handful of behind-the-scenes production roles, with employees currently going through a consultation period. Channel 4 News is made by ITN, the specialist […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/B81EC798-A92D-4977-900910B1EDB05E82-e1796889110986.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/B81EC798-A92D-4977-900910B1EDB05E82-e1796889110986.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-10T10:46:15.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-10T11:33:11.966Z"
     },
@@ -74588,21 +75178,6 @@
       "addedAt": "2026-12-10T10:44:59.093Z"
     },
     {
-      "id": "1odyslc",
-      "title": "Джарахов извинился за давнее видео о соблазнении пьяной поклонницы",
-      "url": "https://www.intermedia.ru/news/408689",
-      "excerpt": "Эльдар Джарахов опубликовал семиминутное видео, в котором извинился за рассказ о том, как склонил нетрезвую девушку к интимным...",
-      "content": "Эльдар Джарахов опубликовал семиминутное видео, в котором извинился за рассказ о том, как склонил нетрезвую девушку к интимным...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-10T10:35:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
-      "addedAt": "2026-12-10T10:44:59.093Z"
-    },
-    {
       "id": "sa0cca",
       "title": "Salt And Sacrilege Brings The Soulslike Series Back To Its Roots In 2027 On PS5",
       "url": "https://www.psu.com/news/salt-and-sacrilege-brings-the-soulslike-series-back-to-its-roots-in-2027-on-ps5/",
@@ -74679,26 +75254,6 @@
       "source": "DTF",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-10T10:44:59.093Z"
-    },
-    {
-      "id": "92wba4",
-      "title": "‘Chainsaw Man’ Creator’s Early Work Became Prime Video’s Emmy-Nominated ‘Tatsuki Fujimoto 17-26’ by Letting Seven Directors ‘Go All Out’",
-      "url": "https://variety.com/2026/tv/news/chainsaw-man-creator-early-work-tatsuki-fujimoto-17-26-1236971098/",
-      "excerpt": "Before “Chainsaw Man” and “Look Back,” Fujimoto Tatsuki was writing short stories, eight of them from age 17 to 26. Producer Oyama Ryo, president and CEO of Avex Animation Labels, turned them into an anime anthology by splitting them among seven directors and…",
-      "content": "Before “Chainsaw Man” and “Look Back,” Fujimoto Tatsuki was writing short stories, eight of them from age 17 to 26. Producer Oyama Ryo, president and CEO of Avex Animation Labels, turned them into an anime anthology by splitting them among seven directors and six animation studios, with no attempt to make the results match. “Tatsuki […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/A-Couple-Clucking-Chickens-Were-Still-Kickin-in-the-Schoolyard.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/A-Couple-Clucking-Chickens-Were-Still-Kickin-in-the-Schoolyard.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-10T10:26:01.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-10T10:44:59.093Z"
     },
     {
@@ -74922,21 +75477,6 @@
       "sourceId": "meduza",
       "source": "Meduza",
       "category": "war",
-      "lang": "ru",
-      "addedAt": "2026-12-10T10:44:59.093Z"
-    },
-    {
-      "id": "1rztmlz",
-      "title": "Классическая и современная хореография встретятся на сцене Кремля на Рождественском гала-вечере",
-      "url": "https://www.intermedia.ru/news/408684",
-      "excerpt": "Традиционный рождественский гала-вечер мировых звезд хореографии состоится 14 декабря 2026 года в Государственном Кремлевском дворце.- В...",
-      "content": "Традиционный рождественский гала-вечер мировых звезд хореографии состоится 14 декабря 2026 года в Государственном Кремлевском дворце.- В...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-10T10:14:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
       "lang": "ru",
       "addedAt": "2026-12-10T10:44:59.093Z"
     },
@@ -75225,46 +75765,6 @@
       "sourceId": "physorg",
       "source": "Phys.org",
       "category": "science",
-      "lang": "en",
-      "addedAt": "2026-12-10T10:44:59.093Z"
-    },
-    {
-      "id": "10m8ykn",
-      "title": "Rep. Laura Friedman Presses For Passage Of Federal Film & TV Tax Credit, Warns Of Further Production Flight: “Our Competitors Aren’t Waiting For Us”",
-      "url": "https://deadline.com/2026/12/film-incentive-laura-friedman-house-of-representatives-1237246187/",
-      "excerpt": "One of the key co-sponsors of a federal film and TV tax credit is weighing in before a highly anticipated hearing on Capitol Hill on Thursday, warning that other countries are at the ready to lure further production to their shores. “At least 65 countries…",
-      "content": "One of the key co-sponsors of a federal film and TV tax credit is weighing in before a highly anticipated hearing on Capitol Hill on Thursday, warning that other countries are at the ready to lure further production to their shores. “At least 65 countries offer national film tax credits,” Rep. Laura Friedman (D-CA) said […]",
-      "image": "https://deadline.com/wp-content/uploads/2025/09/GettyImages-2236291093.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2025/09/GettyImages-2236291093.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-10T10:00:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-10T10:44:59.093Z"
-    },
-    {
-      "id": "hm15ni",
-      "title": "Producer Who “Laughed” During Russell Brand Assault Exits ‘I May Destroy You’ Outfit Various Artists",
-      "url": "https://deadline.com/2026/12/jack-bayles-exits-various-artists-laughing-russell-brand-1237245610/",
-      "excerpt": "EXCLUSIVE: The British producer who was said to have “laughed” after Russell Brand demanded a massage from a woman he was found guilty of sexually assaulting has exited his day job. Jack Bayles “left Various Artists Limited (VAL) by mutual agreement at the…",
-      "content": "EXCLUSIVE: The British producer who was said to have “laughed” after Russell Brand demanded a massage from a woman he was found guilty of sexually assaulting has exited his day job. Jack Bayles “left Various Artists Limited (VAL) by mutual agreement at the start of December 2026 after more than four years at the company,” […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2152632394.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2152632394.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-10T10:00:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-10T10:44:59.093Z"
     },
@@ -75709,26 +76209,6 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-10T10:44:59.093Z"
-    },
-    {
-      "id": "pf3n4i",
-      "title": "Berlin Teasers: Anthony Hopkins, Nicholas Galitzine, Ella Purnell & Rachel Zegler Films Set To Debut At 2027 Edition",
-      "url": "https://deadline.com/2026/12/berlin-teasers-13-first-titles-2027-edition-1237246463/",
-      "excerpt": "Richard Eyre’s The Housekeeper, Brian Welsh’s The Return of Stanley Atwell and Julia von Heinz’s She Gets It from Me are set to premiere at the 2027 edition of the Berlin Film Festival in February. They are among 13 titles unveiled by the Berlinale on…",
-      "content": "Richard Eyre’s The Housekeeper, Brian Welsh’s The Return of Stanley Atwell and Julia von Heinz’s She Gets It from Me are set to premiere at the 2027 edition of the Berlin Film Festival in February. They are among 13 titles unveiled by the Berlinale on Thursday as a taster of the selection being lined up […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/THE_HOUSEKEEPER_CANNES_DISTRIBUTOR_STILL_0059.webp",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/THE_HOUSEKEEPER_CANNES_DISTRIBUTOR_STILL_0059.webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-10T09:40:43.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-10T10:44:59.093Z"
     },
     {
