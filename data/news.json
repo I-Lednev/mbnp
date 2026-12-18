@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T23:51:03.119Z",
-  "tookMs": 9024,
+  "generatedAt": "2026-12-18T00:29:45.612Z",
+  "tookMs": 42217,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -25,25 +25,25 @@
   },
   "counts": {
     "ai": 353,
-    "games": 599,
+    "games": 600,
     "announces": 68,
     "mobile": 0,
     "releases": 55,
     "rumors": 8,
     "software": 110,
-    "science": 284,
+    "science": 288,
     "entertainment": 600,
-    "ports": 190,
+    "ports": 194,
     "pc": 169,
     "consoles": 518,
     "hardware": 153,
     "industry": 93,
     "updates": 52,
     "aimods": 21,
-    "aisoft": 107,
+    "aisoft": 108,
     "cars": 474,
     "war": 505,
-    "total": 4359
+    "total": 4369
   },
   "sourceCount": 89,
   "sources": [
@@ -698,6 +698,12 @@
       "error": "HTTP 429"
     },
     {
+      "source": "PlayStation Universe",
+      "url": "https://www.psu.com/feed/",
+      "error": "HTTP 403",
+      "reused": 10
+    },
+    {
       "source": "80.lv",
       "url": "https://80.lv/feed/",
       "error": "лента пуста",
@@ -727,6 +733,348 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1490000845",
+      "title": "MoAttic/MonkeyWars: Turok: Rage Wars (1999) for the Nintendo 64, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+      "url": "https://github.com/MoAttic/MonkeyWars",
+      "excerpt": "Turok: Rage Wars (1999) for the Nintendo 64, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+      "image": "",
+      "publishedAt": "2026-12-18T00:21:21Z",
+      "addedAt": "2026-12-18T00:29:06.172Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1467410758",
+      "title": "batinium/gta-sa-ps2-recompiled: GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
+      "url": "https://github.com/batinium/gta-sa-ps2-recompiled",
+      "excerpt": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
+      "image": "",
+      "publishedAt": "2026-12-18T00:14:52Z",
+      "addedAt": "2026-12-18T00:29:06.172Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1433661775",
+      "title": "cheviman/robotech-decomp: Robotech: Battlecry (Xbox, 2002) statically recompiled into C and ported natively to PC with Direct3D 11, without emulation. Bring your own copy: no game data included. Not affiliated with Harmony Gold or TDK Mediactive.",
+      "url": "https://github.com/cheviman/robotech-decomp",
+      "excerpt": "Robotech: Battlecry (Xbox, 2002) statically recompiled into C and ported natively to PC with Direct3D 11, without emulation. Bring your own copy: no game data included. Not affiliated with Harmony Gold or TDK Mediactive.",
+      "image": "",
+      "publishedAt": "2026-12-17T23:59:37Z",
+      "addedAt": "2026-12-18T00:29:05.290Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1478396094",
+      "title": "finalpantasy/ffx-rust: Final Fantasy X in Rust: a 64-bit PC port of the FFX HD Remaster rebuilt from the original game, checked frame for frame against it, with an FPS unlock, fixes, VR and full modding tools. Bring your own Steam copy.",
+      "url": "https://github.com/finalpantasy/ffx-rust",
+      "excerpt": "Final Fantasy X in Rust: a 64-bit PC port of the FFX HD Remaster rebuilt from the original game, checked frame for frame against it, with an FPS unlock, fixes, VR and full modding tools. Bring your own Steam copy.",
+      "image": "",
+      "publishedAt": "2026-12-17T23:01:03Z",
+      "addedAt": "2026-12-18T00:29:05.290Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "1ycxvdc",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "excerpt": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send…",
+      "content": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily regained.\n\n&mdash; Gilad Edelman , The Literary Industry Is Destroying Its Own Credibility\n\nTags: ai-ethics , ai , llms , writing , ai-misuse , generative-ai",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-18T00:27:27.000Z",
+      "sourceId": "simonw",
+      "source": "Simon Willison",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
+    {
+      "id": "1y21532",
+      "title": "FDA approves first blood test to detect over 50 cancers—but caveats about its effectiveness remain",
+      "url": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
+      "excerpt": "When a blood test comes along that claims to be able to screen for over 50 cancers at once in a single blood draw before symptoms appear—as is the case for the Galleri test, by the biotech company GRAIL—it might seem like society has a holy grail of modern…",
+      "content": "When a blood test comes along that claims to be able to screen for over 50 cancers at once in a single blood draw before symptoms appear—as is the case for the Galleri test, by the biotech company GRAIL—it might seem like society has a holy grail of modern medicine at its fingertips, akin to the notorious claim from Elizabeth Holmes' defunct company Theranos that it could run multiple lab tests from one drop of blood.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/blood-test-1.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2025/blood-test-1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T00:20:03.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
+    {
+      "id": "1lisk60",
+      "title": "Conversational AI tool makes it easier to learn what proteins do",
+      "url": "https://phys.org/news/2026-12-conversational-ai-tool-easier-proteins.html",
+      "excerpt": "A team led by engineers at the University of California San Diego has developed an artificial intelligence tool that can predict and explain what proteins do in everyday language, as well as suggest biological roles that may not have been previously…",
+      "content": "A team led by engineers at the University of California San Diego has developed an artificial intelligence tool that can predict and explain what proteins do in everyday language, as well as suggest biological roles that may not have been previously documented.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/conversational-ai-tool.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/conversational-ai-tool.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T00:20:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
+    {
+      "id": "11ahpno",
+      "title": "Robert Pattinson, Matt Reeves to Produce ‘The Hidden’ Remake at New Line (Exclusive)",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853/",
+      "excerpt": "Pattinson reteams with 'Primetime' writer Ajon Singh, who is penning the script with Tyler Falbo of the cult sci-fi classic.",
+      "content": "Pattinson reteams with 'Primetime' writer Ajon Singh, who is penning the script with Tyler Falbo of the cult sci-fi classic.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-18T00:17:34.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
+    {
+      "id": "195mymt",
+      "title": "Verdict Reached In’Scrubs’ Producer Eric Weinberg’s Multiple Rape & Sex Crimes Trial, But …",
+      "url": "https://deadline.com/2026/12/scrubs-producer-rape-trial-to-jury-1237244548/",
+      "excerpt": "UPDATE: The jury in Scrubs producer Eric Weinberg’s multiple rape and sex crimes trial has reached a verdict. Coming at the tail end of a shortened day for the eight men and four women who hold the fate of the five time Emmy nominee in their hands, the…",
+      "content": "UPDATE: The jury in Scrubs producer Eric Weinberg’s multiple rape and sex crimes trial has reached a verdict. Coming at the tail end of a shortened day for the eight men and four women who hold the fate of the five time Emmy nominee in their hands, the announcement of a decision after over a […]",
+      "image": "https://deadline.com/wp-content/uploads/2023/01/GettyImages-1341510578.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2023/01/GettyImages-1341510578.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/weinberg-2022-cohen-courtroom-getty.jpg?w=1024&h=1000",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T00:15:00.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
+    {
+      "id": "m8t5pa",
+      "title": "Avengers: Doomsday Post-Credits Scene Explained: A Whole New World",
+      "url": "https://www.slashfilm.com/2348672/avengers-doomsday-post-credits-scene-explained/",
+      "excerpt": "The post-credits scene in Avengers: Doomsday has a couple things that no one was expecting, so let's break down what's going on here.",
+      "content": "The post-credits scene in Avengers: Doomsday has a couple things that no one was expecting, so let's break down what's going on here.",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-post-credits-scene-explained-a-whole-new-world/l-intro-1797457936.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-post-credits-scene-explained-a-whole-new-world/l-intro-1797457936.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-post-credits-scene-explained-a-whole-new-world/intro-1797457936.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T00:15:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
+    {
+      "id": "1i4tfun",
+      "title": "Letitia Wright Says Marvel Cut “Hella Fight Scenes” From ‘Avengers: Doomsday’",
+      "url": "https://deadline.com/2026/12/letitia-wright-marvel-cut-hella-fight-scenes-avengers-doomsday-1237253735/",
+      "excerpt": "As Marvel fans assemble at movie theaters worldwide to see Avengers: Doomsday on the big screen, some are wondering about Letitia Wright’s appearance in the film. In an interview with Women’s Health UK, Wright and Vanessa Kirby discussed the training they…",
+      "content": "As Marvel fans assemble at movie theaters worldwide to see Avengers: Doomsday on the big screen, some are wondering about Letitia Wright’s appearance in the film. In an interview with Women’s Health UK, Wright and Vanessa Kirby discussed the training they underwent to prepare for the superhero movie’s action scenes. However, a fan who seemingly […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/letitia-wright-avengers-doomsday.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/letitia-wright-avengers-doomsday.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/letitia-wright-avengers-doomsday-fight-scenes.jpg?w=1024&h=1000",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T00:10:19.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
+    {
+      "id": "1ct62w3",
+      "title": "Prehistorik, KKND, Wing Commander и другие - более 20 игр пополнили программу GOG Preservation Program",
+      "url": "https://www.playground.ru/misc/news/prehistorik_kknd_wing_commander_i_drugie_bolee_20_igr_popolnili_programmu_gog_preservation_program-1900776",
+      "excerpt": "GOG объявила о добавлении более 20 классических игр в программу GOG Preservation Program, направленную на сохранение старых проектов и обеспечение их совместимости с современными системами. Разработчики обновили управление, восстановили некоторые функции и…",
+      "content": "GOG объявила о добавлении более 20 классических игр в программу GOG Preservation Program, направленную на сохранение старых проектов и обеспечение их совместимости с современными системами. Разработчики обновили управление, восстановили некоторые функции и вернули дополнительный контент.",
+      "image": "https://i.playground.ru/e/tkUY-HF-3re6FOHCpb_5EA.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/tkUY-HF-3re6FOHCpb_5EA.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T00:07:31.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
+    {
+      "id": "19xka2k",
+      "title": "Scientists measure the changing aroma of Christmas trees",
+      "url": "https://phys.org/news/2026-12-scientists-aroma-christmas-trees.html",
+      "excerpt": "As many as 30 million Christmas trees are sold each year in the United States, and their piney, nostalgic aroma is an important factor for buyers. Scientists at Washington State University are studying how that scent changes as trees go from freshly cut to…",
+      "content": "As many as 30 million Christmas trees are sold each year in the United States, and their piney, nostalgic aroma is an important factor for buyers. Scientists at Washington State University are studying how that scent changes as trees go from freshly cut to fully dried out, with Christmas-season display in between.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/composite-featuring-a.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/composite-featuring-a.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T00:00:06.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
+    {
+      "id": "1v84w9d",
+      "title": "Strong hurricanes are decaying faster after landfall while weaker storms linger longer",
+      "url": "https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html",
+      "excerpt": "Strong tropical cyclones are weakening faster after landfall than they did in past decades, while weaker storms are persisting longer, according to a study led by The University of Texas at Austin. The researchers link these opposing trends to changes in wind…",
+      "content": "Strong tropical cyclones are weakening faster after landfall than they did in past decades, while weaker storms are persisting longer, according to a study led by The University of Texas at Austin. The researchers link these opposing trends to changes in wind patterns, moisture and other conditions associated with a warming climate. They say that this diverging behavior is creating different threats for inland and coastal communities.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/strong-hurricanes-are.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/strong-hurricanes-are.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T00:00:04.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
+    {
+      "id": "186o3ch",
+      "title": "Dune: Part Three Ending Explained: Paul's Final Choice Was Inevitable",
+      "url": "https://www.slashfilm.com/2345009/dune-part-three-ending-explained-paul-final-choice/",
+      "excerpt": "Dune: Part Three brings Paul Atreides' arc in the Dune trilogy to a fitting close, so let's discuss its ending (and what it means for the franchise's future).",
+      "content": "Dune: Part Three brings Paul Atreides' arc in the Dune trilogy to a fitting close, so let's discuss its ending (and what it means for the franchise's future).",
+      "image": "https://www.slashfilm.com/img/gallery/dune-part-three-ending-explained-pauls-final-choice-was-inevitable/l-intro-1797259590.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/dune-part-three-ending-explained-pauls-final-choice-was-inevitable/l-intro-1797259590.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/dune-part-three-ending-explained-pauls-final-choice-was-inevitable/intro-1797259590.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
+    {
+      "id": "euuklg",
+      "title": "Avengers: Doomsday Ending Explained: [SPOILER] Returns",
+      "url": "https://www.slashfilm.com/2348615/avengers-doomsday-ending-explained-tony-stark-return/",
+      "excerpt": "What happens at the end of Avengers: Doomsday? We break it down and speculate on what this could mean for the upcoming Avengers: Secret Wars.",
+      "content": "What happens at the end of Avengers: Doomsday? We break it down and speculate on what this could mean for the upcoming Avengers: Secret Wars.",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-ending-explained-spoiler-returns/l-intro-1797455347.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-ending-explained-spoiler-returns/l-intro-1797455347.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-ending-explained-spoiler-returns/intro-1797455347.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
+    {
+      "id": "nskgx4",
+      "title": "Крупнейшее фанатское сообщество The Witcher 4 на Reddit запретило обсуждать Леди Гагу из-за войны между фанатами",
+      "url": "https://www.playground.ru/witcher_4/news/krupnejshee_fanatskoe_soobschestvo_the_witcher_4_na_reddit_zapretilo_obsuzhdat_ledi_gagu_iz_za_vojny_mezhdu_fanatami-1900775",
+      "excerpt": "Администрация крупнейшего фанатского сообщества The Witcher 4 на Reddit ввела мораторий на дискуссии вокруг кастинга певицы и актрисы Леди Гаги в грядущей RPG от CD Projekt RED. Администрация опубликовала официальное обращение под заголовком \"Мы больше...",
+      "content": "Администрация крупнейшего фанатского сообщества The Witcher 4 на Reddit ввела мораторий на дискуссии вокруг кастинга певицы и актрисы Леди Гаги в грядущей RPG от CD Projekt RED. Администрация опубликовала официальное обращение под заголовком \"Мы больше...",
+      "image": "https://i.playground.ru/e/YKFfkJCFiv11hmmJegKEhQ.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/YKFfkJCFiv11hmmJegKEhQ.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-17T23:58:05.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
+    {
+      "id": "zei3sl",
+      "title": "Аликс Уилтон Риган высоко оценивает образ Лары Крофт в исполнении Анджелины Джоли",
+      "url": "https://www.playground.ru/tomb_raider_1996/news/aliks_uilton_rigan_vysoko_otsenivaet_obraz_lary_kroft_v_ispolnenii_andzheliny_dzholi-1900773",
+      "excerpt": "Аликс Уилтон Риган, новый голос Лары Крофт в серии видеоигр Tomb Raider, рассказала о своем восхищении тем, как этот персонаж был воплощён Анджелиной Джоли. В интервью порталу ComicBook.com Уилтон Реган сравнила интерпретацию Лары Крофт в...",
+      "content": "Аликс Уилтон Риган, новый голос Лары Крофт в серии видеоигр Tomb Raider, рассказала о своем восхищении тем, как этот персонаж был воплощён Анджелиной Джоли. В интервью порталу ComicBook.com Уилтон Реган сравнила интерпретацию Лары Крофт в...",
+      "image": "https://i.playground.ru/e/5cijvx0CFwfqg-2XUyHg5Q.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/5cijvx0CFwfqg-2XUyHg5Q.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-17T23:52:49.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-18T00:29:03.395Z"
+    },
     {
       "id": "gh-1501332441",
       "title": "Vorlain/Gex-Media-Dimension-PC-Recomp: Native N64 static recompilation of Gex 64: Enter the Gecko and Gex 3: Deep Cover Gecko for Windows PC (Direct3D 11, HLE Audio, Widescreen, Unified Launcher)",
@@ -1041,7 +1389,7 @@
     },
     {
       "id": "agiron",
-      "title": "‘Narnia’ Trailer Sparks Another Petition To Recast Aslan With “Male Voice Actor” Amid Meryl Streep Criticism",
+      "title": "‘Narnia’ Trailer Sparks Another Petition To Recast Meryl Streep’s Aslan With “Male Voice Actor”",
       "url": "https://deadline.com/2026/12/narnia-petition-recast-aslan-male-voice-actor-meryl-streep-1237253658/",
       "excerpt": "Despite a seal of approval from her predecessor, Meryl Streep is facing continued backlash about her casting as the new voice of Aslan. Following the latest trailer for Greta Gerwig’s Narnia: The Magician’s Nephew, premiering Feb. 10 in theaters and April 2…",
       "content": "Despite a seal of approval from her predecessor, Meryl Streep is facing continued backlash about her casting as the new voice of Aslan. Following the latest trailer for Greta Gerwig’s Narnia: The Magician’s Nephew, premiering Feb. 10 in theaters and April 2 on Netflix, the 3x Oscar-winning actress has sparker another petition to recast the […]",
@@ -3352,7 +3700,7 @@
       "url": "https://github.com/Alountk/OpenCrown-MAC",
       "excerpt": "Play Dragon's Crown Pro natively on Apple Silicon Macs from your own PS4 dump: a macOS contribution to OpenCrown PC, with a static recompiler, launcher, controllers and online co-op.",
       "image": "",
-      "publishedAt": "2026-12-17T20:35:23Z",
+      "publishedAt": "2026-12-17T23:30:21Z",
       "addedAt": "2026-12-17T20:31:16.954Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -5054,8 +5402,8 @@
       "id": "1s5juwu",
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "excerpt": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 816 # Comments: 223",
-      "content": "Article URL: https://mistral.ai/news/mistral-5/\n\nComments URL: https://news.ycombinator.com/item?id=50940325\n\nPoints: 816\n\n# Comments: 223",
+      "excerpt": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 879 # Comments: 240",
+      "content": "Article URL: https://mistral.ai/news/mistral-5/\n\nComments URL: https://news.ycombinator.com/item?id=50940325\n\nPoints: 879\n\n# Comments: 240",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-17T18:33:57.000Z",
@@ -6156,8 +6504,8 @@
       "id": "1l64d6y",
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
-      "excerpt": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 432 # Comments: 246",
-      "content": "Article URL: https://www.anthropic.com/conjectures\n\nComments URL: https://news.ycombinator.com/item?id=50938868\n\nPoints: 432\n\n# Comments: 246",
+      "excerpt": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 453 # Comments: 262",
+      "content": "Article URL: https://www.anthropic.com/conjectures\n\nComments URL: https://news.ycombinator.com/item?id=50938868\n\nPoints: 453\n\n# Comments: 262",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-17T17:05:34.000Z",
@@ -8438,8 +8786,8 @@
       "id": "1nrthj7",
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "excerpt": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 760 # Comments: 437",
-      "content": "Article URL: https://opencode.ai/changelog/v2.6.0\n\nComments URL: https://news.ycombinator.com/item?id=50936753\n\nPoints: 760\n\n# Comments: 437",
+      "excerpt": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 786 # Comments: 449",
+      "content": "Article URL: https://opencode.ai/changelog/v2.6.0\n\nComments URL: https://news.ycombinator.com/item?id=50936753\n\nPoints: 786\n\n# Comments: 449",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-17T15:01:06.000Z",
@@ -14978,7 +15326,7 @@
       "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
       "url": "https://news.ycombinator.com/item?id=50933107",
       "excerpt": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And…",
-      "content": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\" it flagged due to \"Frontier AI\" and sent me to opus5\n\nComments URL: https://news.ycombinator.com/item?id=50933107\n\nPoints: 690\n\n# Comments: 320",
+      "content": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\" it flagged due to \"Frontier AI\" and sent me to opus5\n\nComments URL: https://news.ycombinator.com/item?id=50933107\n\nPoints: 695\n\n# Comments: 322",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-17T09:18:12.000Z",
@@ -35346,6 +35694,19 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
+      "id": "gh-1466092532",
+      "title": "LetramChi/kofxi-port: Native Windows x64 recompiled port of The King of Fighters XI (Atomiswave) powered by Vulkan and SDL3, featuring an in-game F2 menu, controller remapping, custom overlays, Flycast save import.",
+      "url": "https://github.com/LetramChi/kofxi-port",
+      "excerpt": "Native Windows x64 recompiled port of The King of Fighters XI (Atomiswave) powered by Vulkan and SDL3, featuring an in-game F2 menu, controller remapping, custom overlays, Flycast save import.",
+      "image": "",
+      "publishedAt": "2026-12-18T00:03:06Z",
+      "addedAt": "2026-12-16T02:38:15.022Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1430129207",
       "title": "teclilla18/sonic-riders-recomp: Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
       "url": "https://github.com/teclilla18/sonic-riders-recomp",
@@ -35385,19 +35746,6 @@
       "lang": "en"
     },
     {
-      "id": "gh-1466092532",
-      "title": "LetramChi/kofxi-port: Native Windows x64 recompiled port of The King of Fighters XI (Atomiswave) powered by Vulkan and SDL3, featuring an in-game F2 menu, controller remapping, custom overlays, Flycast save import.",
-      "url": "https://github.com/LetramChi/kofxi-port",
-      "excerpt": "Native Windows x64 recompiled port of The King of Fighters XI (Atomiswave) powered by Vulkan and SDL3, featuring an in-game F2 menu, controller remapping, custom overlays, Flycast save import.",
-      "image": "",
-      "publishedAt": "2026-12-16T02:06:13Z",
-      "addedAt": "2026-12-16T02:38:15.022Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
       "id": "gh-1322420150",
       "title": "etroimcasso/Kirpich: Gameboy Tetris multi-platform PC port with multiple quality-of-life enhancements, written in C++, built on the Polyrhythm engine",
       "url": "https://github.com/etroimcasso/Kirpich",
@@ -35429,7 +35777,7 @@
       "url": "https://github.com/ChupathingyCE/chupathingyce",
       "excerpt": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-17T23:50:39Z",
+      "publishedAt": "2026-12-18T00:13:36Z",
       "addedAt": "2026-12-16T02:38:14.134Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -36448,6 +36796,30 @@
       "source": "GitHub: порты",
       "category": "ports",
       "lang": "en"
+    },
+    {
+      "id": "1nufmlj",
+      "title": "Oscar Predictions: ‘You Can See Everything,’ Christopher Nolan, John Malkovich and Julianne Moore Lead as Precursors Head Into Holiday Break",
+      "url": "https://variety.com/lists/2027-oscars-predictions/",
+      "excerpt": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards…",
+      "content": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not reflect personal preferences for any individual […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-13-1.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-13-1.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/digger-3.jpg?w=1000&h=1000",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T00:05:00.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-16T01:33:03.741Z"
     },
     {
       "id": "7mc71y",
@@ -38102,30 +38474,6 @@
       "source": "Playground",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-16T01:33:03.741Z"
-    },
-    {
-      "id": "1nufmlj",
-      "title": "Oscar Predictions: The State of the Race After Shortlists in All 24 Categories",
-      "url": "https://variety.com/lists/2027-oscars-predictions/",
-      "excerpt": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards…",
-      "content": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not reflect personal preferences for any individual […]",
-      "image": "https://variety.com/wp-content/uploads/2026/03/toy-story-5.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/03/toy-story-5.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/08/Fjord_05-1.jpg?w=1024&h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-15T22:05:00.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-16T01:33:03.741Z"
     },
     {
@@ -46111,7 +46459,7 @@
       "url": "https://github.com/Cirno-Labs/opentouhou",
       "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
       "image": "",
-      "publishedAt": "2026-12-17T20:34:13Z",
+      "publishedAt": "2026-12-17T23:08:30Z",
       "addedAt": "2026-12-15T06:32:29.510Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -60621,7 +60969,7 @@
       "url": "https://github.com/TimBuckrue/RETUBED",
       "excerpt": "Play Hot Dogs, Horseshoes & Hand Grenades 2 (Quest) natively in PC VR, built on your PC from your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-17T23:46:54Z",
+      "publishedAt": "2026-12-18T00:22:43Z",
       "addedAt": "2026-12-13T18:22:57.259Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -68644,45 +68992,6 @@
       "addedAt": "2026-12-13T03:15:34.936Z"
     },
     {
-      "id": "194lij5",
-      "title": "Scott Patterson Confirms Involvement in ‘Gilmore Girls’ Doc for HBO Max: “Something I’m Very Proud to Be a Part of”",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/scott-patterson-participating-gilmore-girls-doc-hbo-max-1236775371/",
-      "excerpt": "The actor, who plays Luke Danes on the beloved series, also opens up about channeling the character once again during the newly expanded Gilmore Girls Holidays fan event at Warner Bros. Studio Tour Hollywood.",
-      "content": "The actor, who plays Luke Danes on the beloved series, also opens up about channeling the character once again during the newly expanded Gilmore Girls Holidays fan event at Warner Bros. Studio Tour Hollywood.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-12T17:05:44.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-13T03:15:34.936Z"
-    },
-    {
-      "id": "ey41n5",
-      "title": "Robert De Niro is Saturday Night Live's gift that stopped giving",
-      "url": "https://www.avclub.com/saturday-night-live-snl-robert-de-niro",
-      "excerpt": "Robert De Niro’s relationship with Saturday Night Live started out as a surprise. At the very end of the show’s October 10, 1992 episode, the Oscar winner showed up, unannounced, to put a button on the latest appearance by Ellen Cleghorne’s mercurial NBC…",
-      "content": "Robert De Niro’s relationship with Saturday Night Live started out as a surprise. At the very end of the show’s October 10, 1992 episode, the Oscar winner showed up, unannounced, to put a button on the latest appearance by Ellen Cleghorne’s mercurial NBC page, Zoraida. He’s there for all of 15 seconds, popping into frame alongside longtime collaborator Martin Scorsese to provide some backup for their other frequent collaborator, Joe Pesci. He has one line, telling Pesci, “Nobody talks to you like that.” De Niro’s presence is the whole joke: Only someone of his stature and history of playing legendarily tough customers is going to be able to get his buddy out of this bind. And layered beneath that: Can you believe this guy is on the silly little late-night comedy show?\n\nAnd so it went for the next decade. When The Joe Pesci Show made Pesci and De Niro regular faces in SNL ’s stable of celebrity impressions, the genuine articles eventually came by to take a whack at the recurring sketch’s lone gag : Talk-show guests (or in this case, hosts) getting the snot knocked out of them. The week after Jimmy Fallon tried out his De Niro impression as part of a Weekend Update review of Meet The Parents , same deal: De Niro comes into frame, pours on the intimidation, receives a sheepish fictional apology from the comedian impersonating him, end of bit. Only this time, the famously terse actor actually has some words to trade with his temporary co-star. And while he speaks, boy can you ever see his eyes race to the cue cards.\n\nThat Update spot came during a transitional moment for De Niro. Meet The Parents was raking in cash at the box office in the fall of 2000, proving that 1998’s Analyze This was no fluke: De Niro’s onscreen formidability, along with the cultural memory of Travis Bickle, Jake LaMotta, and Max Cady, could be weaponized for comedy. Of course, anybody who’d seen Midnight Run already knew this, as did the people at SNL . And so it’s not surprising that he would return to the show two years after the faux-tangle with Fallon, taking on the role of host as part of his promotional duties for the ingeniously titled Analyze This follow-up, Analyze That . What was surprising, however, is how bad he was at it.\n\nI remember tuning into that December 7, 2002 episode with high hopes—hopes that were kept aloft by De Niro’s recitation of some Bart-Simpson-prank-call-caliber fake names in the cold open , and then swiftly dashed by a “Live from New York, it’s Saturday night” that may as well have been a sigh. Things didn’t get any better during the monologue (the stand-up in The King Of Comedy is intentionally hackneyed, but at least Rupert Pupkin has a sense of rhythm and timing) or the Thomas Jefferson sketch that juxtaposed De Niro’s own romantic history with the then-topical matter of Jefferson’s children by Sally Hemings. And all the while, De Niro’s attention was perpetually drawn away from his scene partners and toward the lines being held by an SNL staffer just offscreen. \n\nThe show is no stranger to hosts leaning hard on the cue cards—and given the race-against-the-clock, revised-until-the-last-minute nature of its sketches, why wouldn’t they? But few have sacrificed as much onscreen poise and command to do so. The disappointment only let up for a car-dealership sketch that was much closer to the host’s Analyze This / Meet The Parents wheelhouse, which cast De Niro as a shady salesman browbeating—and sometimes just regular beating—Seth Meyers into expensive upgrades while Amy Poehler sits inside the vehicle unawares. \n\nEven amid the peaks and valleys of a post-Will Ferrell rebuilding year, the episode felt like a failed experiment. De Niro had worked well for SNL in small doses, but he couldn’t hold things down for a full episode. And yet, in 2004: Another comedy sequel in theaters, another Robert De Niro episode. There seemed to be some lessons learned from the first outing: An encore of the press-conference cold open, one of the show’s sillier and uglier comments on the War On Terror; rather than hanging De Niro out to dry, the monologue gave him backup in the form of a duet with Kermit The Frog. But it was also more of the same. De Niro didn’t appear any more comfortable as host than he did in the last go-round, and at times—like the solo sketch “Christmas With The Cat Lady”—seemed like he was trying to get to goodnights as quickly as possible.\n\nRewatching these episodes now, I can almost see what the show   was trying to get out of De Niro. Christopher Walken had inverted his own reputation for cinematic menace to become an unlikely fan-favorite SNL host, turning his occasionally left-handed approach to a sketch into an asset that earned him entry into The Five-Timers Club in 2001. But there’s also a general kookiness to Walken that doesn’t come naturally to the more grounded, earnest De Niro. If Walken puts an odd emphasis on a syllable as The Continental, it’s funny; when De Niro leads his inaugural SNL monologue with “ So it’s come to this” (rather than “So it’s come to this ”), it’s just painful. For further evidence that he was never going to fit this mold, see De Niro failing to fill Walken’s oversized yellow T-shirt and “wowee zowee, whammy blammy”s in the second (and last) edition of “Pranksters.” (In the interest of fairness, I should acknowledge that Walken is pretty cue-card dependent in his “Pranksters.” Though in his case, it winds up amplifying the sinister, off-kilter vibe of his character.)\n\nA third time wasn’t exactly the charm, but with the aid of a powerhouse cast and some fresher material, we did wind up getting a halfway decent De Niro SNL . The December 10, 2010 episode played off De Niro’s caginess in interviews by making him face off with both Diondre Cole and Vinny Vedecci ; to get even more out of the actor saying even less, he was cast as the corpse in a Digital Short spoofing Weekend At Bernie ’s. A surer sign that the show finally got a grasp on how to use him: Between then and the episode coming up tonight (why is it always Christmas shows with this guy?), De Niro moved back to being solely a cameo player. Sure, by the point he turned up as an especially jowly U.S. Special Counsel Robert Mueller, SNL was deep into its phase of outsourcing its biggest political impressions. But the Mueller sketches recognized that De Niro works best on SNL as a seasoning, not the main course.\n\nHis tenure as the special counsel puts a nice bow on De-Niro-as-comic-figure and De-Niro-as- Saturday Night Live -staple, too. The first Meet The Parents led him to crash the Update Desk; his second, third, and now fourth times hosting were pegged to Meet The Fockers , Little Fockers , and Focker-In-Law , respectively. And how was De Niro’s Mueller introduced? In a reenactment of the lie detector scene from Meet The Parents , opposite Ben Stiller as Michael Cohen. (Geez, 2018 feels like it was a century ago, doesn’t it?) Maybe it didn’t make for great sketch comedy, but if your brain lights up for SNL trivia like mine does, it’s one more surprise from Robert De Niro.",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/12/MixCollage-11-Dec-2026-04-34-PM-4856.jpg",
-      "images": [
-        {
-          "url": "https://www.avclub.com/wp-content/uploads/2026/12/12/MixCollage-11-Dec-2026-04-34-PM-4856.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/11231100/NUP_206990_03057.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-12T17:00:55.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-13T03:15:34.936Z"
-    },
-    {
       "id": "pczxa3",
       "title": "Where to find Boatbug in Silksong",
       "url": "https://www.pcgamer.com/games/action/silksong-boatbug-location/",
@@ -68727,30 +69036,6 @@
       "source": "Novaya Gazeta Europe",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-13T03:15:34.936Z"
-    },
-    {
-      "id": "1miysln",
-      "title": "Author brutally slams Amazon's upcoming movie of her book: \"Almost everything of mine was erased\"",
-      "url": "https://www.avclub.com/author-slams-amazon-you-deserve-each-other-adaptation-sarah-hogle",
-      "excerpt": "2026 has been an interesting year for authors getting loud, and often loudly angry, about adaptations of their work. Even stepping around translator-on-director violence from the likes of Emily Wilson, we’ve just (possibly?) come out on the other side of…",
-      "content": "2026 has been an interesting year for authors getting loud, and often loudly angry, about adaptations of their work. Even stepping around translator-on-director violence from the likes of Emily Wilson, we’ve just (possibly?) come out on the other side of Children Of Blood And Bone  author Tomi Adeyemi’s own odyssey from “I love the movie” to “Please don’t ever talk to me about the movie ever again” to “Actually, I love the movie” with Gina Pryce-Bythewood’s film version of her novel. And now, author Sarah Hogle—who’s risen to prominence in recent years with romance novels with a bit of a mean streak built into them—has made a social media post widely denouncing Amazon MGM’s upcoming movie version of her novel  You Deserve Each Other , writing, “Almost everything of mine was erased and I’ll never understand why.”\n\nHogle actually goes into quite a bit more detail than that about the Prime-aimed romcom, inviting her readers to “Think of your favorite scene from the book. Are you imagining it? Okay, here goes. It isn’t in the movie. Think of your favorite line of dialogue. It isn’t in the movie.” Hogle seems pretty upset by the end result, asking “If my story wasn’t deemed good enough to make it into the screenplay, then why adapt this book in the first place?” (She adds that, “If all they wanted was the basic premise”—which sees Penn Badgley and Meghann Fahy play a couple each trying to goad the other into breaking off their engagement and getting stuck with the massive bill for the wedding—”Then why not just write a similar one and leave mine alone, so that I’d at least have the option of selling film rights to someone who might keep the story largely the same?”)\n\nThere’s nothing new about authors being unhappy about screenwriters and directors making changes to their original work, of course—George R.R. Martin is  still  in a running, and apparently pretty personal , feud with House Of The Dragon ‘s Ryan Condal for excising a few tertiary Targaryens from the series—but it’s interesting to see Hogle take such pointed swings. “The long and short of it is that I made a naive leap of trust, sold my film rights, and this is the outcome,” she wrote, in a post that was picked up and publicized by  THR  and will, thus, presumably be at least a data point in any future conversations about adapting her work. “I’m heartbroken but I do appreciate that the title remains the same, at least. Hopefully it’ll encourage new people to pick up the book.”",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/11/you-deserve-each-other-feature.jpg",
-      "images": [
-        {
-          "url": "https://www.avclub.com/wp-content/uploads/2026/12/11/you-deserve-each-other-feature.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/11183003/you-deserve-each-other-lead.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-12T17:00:09.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-13T03:15:34.936Z"
     },
     {
@@ -69057,26 +69342,6 @@
       "addedAt": "2026-12-13T03:15:34.936Z"
     },
     {
-      "id": "il63th",
-      "title": "Boys Noize on his tech obsessions and investing in yourself",
-      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-      "excerpt": "Alex Ridha, better known as Boys Noize , has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion . Now he's out on the road, touring the…",
-      "content": "Alex Ridha, better known as Boys Noize , has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion . Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where Alex retreats to online when he needs to unwind, what tool he can't live without, and what he thinks is worth spending money on.\n\nAlex gave a number of surprising and thoughtful answers. He also took us on a little trip down memory lane and talked about CamelPhat , a beloved effect plug-in discontinued in 2015 after the company Cam …",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Boys-Noize-pls-cr-Ian-Buosi.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "images": [
-        {
-          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Boys-Noize-pls-cr-Ian-Buosi.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "alt": "Boys Noize standing in a chainlink covered walkway."
-        }
-      ],
-      "publishedAt": "2026-12-12T16:00:00.000Z",
-      "sourceId": "verge-ent",
-      "source": "The Verge Entertainment",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-13T03:15:34.936Z"
-    },
-    {
       "id": "1xxsbxb",
       "title": "Review: 8BitDo Arcade Controller Pro For Switch 1 & 2 - A Near-Perfect Option For Most People",
       "url": "https://www.nintendolife.com/reviews/8bitdo-arcade-controller-pro-for-switch-1-and-2-a-near-perfect-option-for-most-people",
@@ -69169,26 +69434,6 @@
       "addedAt": "2026-12-13T03:15:34.936Z"
     },
     {
-      "id": "12q4mw8",
-      "title": "Is Allison Janney A Leading Actress In Broadway’s ‘Other Desert Cities’? The Tonys Make A Decision",
-      "url": "https://deadline.com/2026/12/tony-awards-eligiblity-rules-other-desert-cities-downstate-1237248919/",
-      "excerpt": "Three stars of the starry Other Desert Cities on Broadway are billed above the title in the show’s Playbill program – Julia Louis-Dreyfus, Ed Harris and Allison Janney. The other two cast members, Joe Keery and Lily Rabe, are below the title. Normally that…",
-      "content": "Three stars of the starry Other Desert Cities on Broadway are billed above the title in the show’s Playbill program – Julia Louis-Dreyfus, Ed Harris and Allison Janney. The other two cast members, Joe Keery and Lily Rabe, are below the title. Normally that hierarchy determines which cast members compete for Tony Awards in the […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/10/Other-Desert-Cities_Allison-Janney-as-Silda-Grauman-Julia-Louis-Dreyfus-as-Polly-Wyeth_by-Emilio-Madrid_6098.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/10/Other-Desert-Cities_Allison-Janney-as-Silda-Grauman-Julia-Louis-Dreyfus-as-Polly-Wyeth_by-Emilio-Madrid_6098.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-12T15:57:23.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-13T03:15:34.936Z"
-    },
-    {
       "id": "1qoq00a",
       "title": "Что делать, когда AI делает возможным всё",
       "url": "https://habr.com/ru/articles/1119262/",
@@ -69225,21 +69470,6 @@
       "sourceId": "habr-ai",
       "source": "Habr AI",
       "category": "ai",
-      "lang": "ru",
-      "addedAt": "2026-12-13T03:15:34.936Z"
-    },
-    {
-      "id": "wid7o7",
-      "title": "Тимоти Шаламе снимется в фильме «Пять декабрей» Луки Гуаданьино",
-      "url": "https://www.intermedia.ru/news/408749",
-      "excerpt": "Тимоти Шаламе вновь объединится с режиссёром Лукой Гуаданьино и сыграет главную роль в экранизации романа «Пять декабрей» (Five Decembers)....",
-      "content": "Тимоти Шаламе вновь объединится с режиссёром Лукой Гуаданьино и сыграет главную роль в экранизации романа «Пять декабрей» (Five Decembers)....",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-12T15:40:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
       "lang": "ru",
       "addedAt": "2026-12-13T03:15:34.936Z"
     },
@@ -73287,12 +73517,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1442071046",
-      "title": "BytesNRust/spirited-drive: The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
-      "url": "https://github.com/BytesNRust/spirited-drive",
-      "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
+      "id": "gh-1426406232",
+      "title": "Indie-Modding-Games/dw-engine: dw engine",
+      "url": "https://github.com/Indie-Modding-Games/dw-engine",
+      "excerpt": "dw engine",
       "image": "",
-      "publishedAt": "2026-12-17T23:13:54Z",
+      "publishedAt": "2026-12-18T00:28:27Z",
       "addedAt": "2026-12-11T21:54:39.827Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -73300,12 +73530,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1426406232",
-      "title": "Indie-Modding-Games/dw-engine: dw engine",
-      "url": "https://github.com/Indie-Modding-Games/dw-engine",
-      "excerpt": "dw engine",
+      "id": "gh-1442071046",
+      "title": "BytesNRust/spirited-drive: The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
+      "url": "https://github.com/BytesNRust/spirited-drive",
+      "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-17T22:19:50Z",
+      "publishedAt": "2026-12-17T23:13:54Z",
       "addedAt": "2026-12-11T21:54:39.827Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -73333,6 +73563,19 @@
       "image": "",
       "publishedAt": "2026-12-17T04:43:39Z",
       "addedAt": "2026-12-11T21:54:39.827Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1466092763",
+      "title": "Angle-Brackets/UprisingRecompiled: Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
+      "url": "https://github.com/Angle-Brackets/UprisingRecompiled",
+      "excerpt": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
+      "image": "",
+      "publishedAt": "2026-12-18T00:12:42Z",
+      "addedAt": "2026-12-11T21:54:39.324Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -73371,19 +73614,6 @@
       "excerpt": "Deus Ex on Linux, Windows and game consoles, on our own engine and launcher.",
       "image": "",
       "publishedAt": "2026-12-17T01:31:51Z",
-      "addedAt": "2026-12-11T21:54:39.324Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1466092763",
-      "title": "Angle-Brackets/UprisingRecompiled: Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
-      "url": "https://github.com/Angle-Brackets/UprisingRecompiled",
-      "excerpt": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
-      "image": "",
-      "publishedAt": "2026-12-11T21:27:12Z",
       "addedAt": "2026-12-11T21:54:39.324Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -73750,6 +73980,19 @@
       "lang": "en"
     },
     {
+      "id": "gh-1463376667",
+      "title": "mkalkhoven-po/New-Legends-Recomp: Static recompilation of New Legends (original Xbox) into a native Windows program. You need your own copy of the game.",
+      "url": "https://github.com/mkalkhoven-po/New-Legends-Recomp",
+      "excerpt": "Static recompilation of New Legends (original Xbox) into a native Windows program. You need your own copy of the game.",
+      "image": "",
+      "publishedAt": "2026-12-17T23:01:34Z",
+      "addedAt": "2026-12-11T21:21:24.316Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1431992587",
       "title": "xmoezzz/CrySirror: A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware.",
       "url": "https://github.com/xmoezzz/CrySirror",
@@ -73782,19 +74025,6 @@
       "excerpt": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
       "image": "",
       "publishedAt": "2026-12-11T19:46:48Z",
-      "addedAt": "2026-12-11T21:21:24.316Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1463376667",
-      "title": "mkalkhoven-po/New-Legends-Recomp: Static recompilation of New Legends (original Xbox) into a native Windows program. You need your own copy of the game.",
-      "url": "https://github.com/mkalkhoven-po/New-Legends-Recomp",
-      "excerpt": "Static recompilation of New Legends (original Xbox) into a native Windows program. You need your own copy of the game.",
-      "image": "",
-      "publishedAt": "2026-12-11T18:53:35Z",
       "addedAt": "2026-12-11T21:21:24.316Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -88078,26 +88308,6 @@
       "addedAt": "2026-12-11T04:19:55.018Z"
     },
     {
-      "id": "1tpdvzs",
-      "title": "Techland устроила раздачу ковбойского шутера Call of Juarez: Gunslinger в Steam, в том числе для российских игроков",
-      "url": "https://3dnews.ru/1152464/techland-ustroila-razdachu-kovboyskogo-shutera-call-of-juarez-gunslinger-v-steam-v-tom-chisle-dlya-rossiyskih-igrokov",
-      "excerpt": "Польская студия Techland (серия Dying Light), которая в 2026 году празднует 35-летие со своего основания, решила отметить юбилей раздачей культового ковбойского шутера от первого лица Call of Juarez: Gunslinger.",
-      "content": "Польская студия Techland (серия Dying Light), которая в 2026 году празднует 35-летие со своего основания, решила отметить юбилей раздачей культового ковбойского шутера от первого лица Call of Juarez: Gunslinger.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/10/1152464/00.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/10/1152464/00.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-10T15:53:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-11T04:19:55.018Z"
-    },
-    {
       "id": "mychbx",
       "title": "Премьера Maserati Tridente: итальянская марка будет строить машины совместно с JAC и Huawei",
       "url": "https://5koleso.ru/articles/novosti/premera-maserati-tridente-italyanskaya-marka-budet-stroit-mashiny-sovmestno-s-jac-i-huawei/",
@@ -88561,26 +88771,6 @@
       "source": "SteamDeckHQ",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-11T04:19:55.018Z"
-    },
-    {
-      "id": "1qashu1",
-      "title": "«Спасибо, что помогаете нам делать Xbox лучше»: консоли Microsoft получили за 12 месяцев больше обновлений, чем за последние четыре года вместе взятые",
-      "url": "https://3dnews.ru/1152459/spasibo-chto-pomogaete-nam-delat-xbox-luchshe-konsoli-microsoft-poluchili-za-12-mesyatsev-bolshe-obnovleniy-chem-za-poslednie-chetire-goda-vmeste-vzyatie",
-      "excerpt": "С приходом Аши Шармы (Asha Sharma) на пост гендиректора Xbox не только избавилась от пяти студий и сократила 3200 сотрудников (в перспективе), но и нарастила темпы выпуска обновлений своих консолей.",
-      "content": "С приходом Аши Шармы (Asha Sharma) на пост гендиректора Xbox не только избавилась от пяти студий и сократила 3200 сотрудников (в перспективе), но и нарастила темпы выпуска обновлений своих консолей.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/10/1152459/00.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/10/1152459/00.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-10T14:37:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-11T04:19:55.018Z"
     },
     {
