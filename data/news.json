@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T21:12:01.940Z",
-  "tookMs": 8138,
+  "generatedAt": "2026-12-19T23:27:47.740Z",
+  "tookMs": 7661,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 375,
+    "ai": 377,
     "games": 600,
     "announces": 60,
     "mobile": 0,
     "releases": 59,
     "rumors": 6,
     "software": 97,
-    "science": 323,
+    "science": 326,
     "entertainment": 600,
-    "ports": 252,
-    "pc": 166,
-    "consoles": 484,
+    "ports": 258,
+    "pc": 171,
+    "consoles": 485,
     "hardware": 180,
     "industry": 82,
     "updates": 39,
     "aimods": 19,
-    "aisoft": 107,
-    "cars": 492,
-    "war": 548,
-    "total": 4489
+    "aisoft": 108,
+    "cars": 493,
+    "war": 549,
+    "total": 4509
   },
   "sourceCount": 89,
   "sources": [
@@ -712,9 +712,757 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/ukraine/rss",
       "error": "HTTP 403"
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "error": "лента пуста",
+      "reused": 10
     }
   ],
   "items": [
+    {
+      "id": "gh-1503334969",
+      "title": "fthomys/the-found-expedition: The Found Expedition: a static recompilation of Pitfall: The Lost Expedition (Xbox) for Windows, Linux and macOS",
+      "url": "https://github.com/fthomys/the-found-expedition",
+      "excerpt": "The Found Expedition: a static recompilation of Pitfall: The Lost Expedition (Xbox) for Windows, Linux and macOS",
+      "image": "",
+      "publishedAt": "2026-12-19T23:23:29Z",
+      "addedAt": "2026-12-19T23:27:43.780Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1503777772",
+      "title": "ibuhs/XMenOfficialGameiOS: X-Men: The Official Game (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. 60 FPS in 40 of 44 windows of a first session on an iPhone Duo.",
+      "url": "https://github.com/ibuhs/XMenOfficialGameiOS",
+      "excerpt": "X-Men: The Official Game (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. 60 FPS in 40 of 44 windows of a first session on an iPhone Duo.",
+      "image": "",
+      "publishedAt": "2026-12-19T23:14:28Z",
+      "addedAt": "2026-12-19T23:27:43.780Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1503768725",
+      "title": "santiagoarce-rgb/SpookyCerberus: LEGO Harry Potter: Years 1-4 (PSP) static recompilation to native PC, a fork of Cyborg Kitty. No game files included.",
+      "url": "https://github.com/santiagoarce-rgb/SpookyCerberus",
+      "excerpt": "LEGO Harry Potter: Years 1-4 (PSP) static recompilation to native PC, a fork of Cyborg Kitty. No game files included.",
+      "image": "",
+      "publishedAt": "2026-12-19T22:51:08Z",
+      "addedAt": "2026-12-19T23:27:43.780Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1503777662",
+      "title": "fenomp12/jumanji-ps2-recomp: Jumanji PS2 Recomp: native Windows PC port of the PlayStation 2 game Jumanji (SLES-54382, PAL) by static recompilation. Launcher, upscaling, 60+ fps, auto-update. No game files included.",
+      "url": "https://github.com/fenomp12/jumanji-ps2-recomp",
+      "excerpt": "Jumanji PS2 Recomp: native Windows PC port of the PlayStation 2 game Jumanji (SLES-54382, PAL) by static recompilation. Launcher, upscaling, 60+ fps, auto-update. No game files included.",
+      "image": "",
+      "publishedAt": "2026-12-19T23:16:00Z",
+      "addedAt": "2026-12-19T23:27:42.914Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1424045681",
+      "title": "ankushKun/sh23ds: Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes. Runs on your own copy of the game.",
+      "url": "https://github.com/ankushKun/sh23ds",
+      "excerpt": "Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes. Runs on your own copy of the game.",
+      "image": "",
+      "publishedAt": "2026-12-19T22:14:13Z",
+      "addedAt": "2026-12-19T23:27:42.914Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1482973575",
+      "title": "3060226349kk-cmd/amakano3-macos: 甜蜜女友3 galgame Mac 原生移植（Apple Silicon · Metal · 基于 artemis-compat · 不含游戏文件）| アマカノ3 macOS ネイティブ移植 | Amakano 3 native macOS port for Apple Silicon",
+      "url": "https://github.com/3060226349kk-cmd/amakano3-macos",
+      "excerpt": "甜蜜女友3 galgame Mac 原生移植（Apple Silicon · Metal · 基于 artemis-compat · 不含游戏文件）| アマカノ3 macOS ネイティブ移植 | Amakano 3 native macOS port for Apple Silicon",
+      "image": "",
+      "publishedAt": "2026-12-19T21:54:00Z",
+      "addedAt": "2026-12-19T23:27:42.914Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "1goiupu",
+      "title": "Surviving is not thriving: A perspective on Earth's oxygenation",
+      "url": "https://phys.org/news/2026-12-surviving-perspective-earth-oxygenation.html",
+      "excerpt": "Oxygen is essential to most complex life on Earth today. Yet our planet's atmosphere was not always rich in oxygen. Billions of years ago, microorganisms capable of producing oxygen through photosynthesis emerged in Earth's oceans. These organisms, including…",
+      "content": "Oxygen is essential to most complex life on Earth today. Yet our planet's atmosphere was not always rich in oxygen. Billions of years ago, microorganisms capable of producing oxygen through photosynthesis emerged in Earth's oceans. These organisms, including the ancestors of modern cyanobacteria, eventually helped transform the planet's atmosphere and surface environments.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/surviving-is-not-thriv.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/surviving-is-not-thriv.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T23:20:02.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "a6avy5",
+      "title": "Как я искал свои изображения в чужих карточках на Wildberries",
+      "url": "https://habr.com/ru/articles/1122528/",
+      "excerpt": "Я хотел узнать, где ещё на Wildberries встречаются изображения из наших карточек. В выгрузке с первых ста наших карточек было 1 039 изображений. Для эксперимента я поручил ИИ-агенту с браузером искать похожие товары, открывать карточки и сравнивать галереи с…",
+      "content": "Я хотел узнать, где ещё на Wildberries встречаются изображения из наших карточек. В выгрузке с первых ста наших карточек было 1 039 изображений. Для эксперимента я поручил ИИ-агенту с браузером искать похожие товары, открывать карточки и сравнивать галереи с нашими.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/10/3b/14/103b146e5ac33f11104fc88c4a1899d3.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/10/3b/14/103b146e5ac33f11104fc88c4a1899d3.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T23:04:53.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "rfsol6",
+      "title": "Where to Stream Timothée Chalamet’s 2026 ‘SNL’ Christmas Episode Live Online",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-timothee-chalamet-snl-christmas-episode-dec-2026-free-1236780502/",
+      "excerpt": "Musical guest Charli xcx joins the fourth time host in the final 'Saturday Night Live' episode of the year.",
+      "content": "Musical guest Charli xcx joins the fourth time host in the final 'Saturday Night Live' episode of the year.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-19T23:00:00.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "16tdnaf",
+      "title": "Chloë Grace Moretz's 2020 Horror Movie With A Bonkers Premise Flew Under The Radar",
+      "url": "https://www.slashfilm.com/2347917/chloe-grace-moretz-2020-horror-movie-shadow-in-the-cloud/",
+      "excerpt": "In 2020, Chloë Grace Moretz played a World War II fighter who encounters something inhuman in a horror movie that largely flew under the radar.",
+      "content": "In 2020, Chloë Grace Moretz played a World War II fighter who encounters something inhuman in a horror movie that largely flew under the radar.",
+      "image": "https://www.slashfilm.com/img/gallery/chloe-grace-moretzs-2020-horror-movie-with-a-bonkers-premise-flew-under-the-radar/l-intro-1797434321.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/chloe-grace-moretzs-2020-horror-movie-with-a-bonkers-premise-flew-under-the-radar/l-intro-1797434321.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/chloe-grace-moretzs-2020-horror-movie-with-a-bonkers-premise-flew-under-the-radar/intro-1797434321.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T23:00:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "j281k9",
+      "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+      "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+      "excerpt": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did [insert random thing here]?\" You know, like cart racing , or pretending a piece of DLC is the final update to…",
+      "content": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did [insert random thing here]?\" You know, like cart racing , or pretending a piece of DLC is the final update to their very popular game , or, uh, making a \"couch-like\" party game that is, for some reason, an indie version of Konami's slightly niche PS1 game Poy Poy. This is, against all odds, what Vampire Party is, a game where \"accidents happen while up to 4 players throw rocks at each other.\"\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/vampire-party.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/vampire-party.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T22:55:00.000Z",
+      "sourceId": "rps",
+      "source": "Rock Paper Shotgun",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "8knx6c",
+      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+      "excerpt": "The Halo TV show was cancelled after two seasons , and the Warcraft movie was a smash hit in China , but never did get a follow-up. Why not try them the other way round? A news post on Xbox Wire from Kayleen Walters, president of Xbox XP, has announced, \"Halo…",
+      "content": "The Halo TV show was cancelled after two seasons , and the Warcraft movie was a smash hit in China , but never did get a follow-up. Why not try them the other way round? A news post on Xbox Wire from Kayleen Walters, president of Xbox XP, has announced, \"Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by Kilter Films' Jonathan Nolan, Lisa Joy, and Athena Wickham.\"\n\nKilter Films are the folks behind the excellent Fallout TV show, which is promising. Tough to imagine what they'll do with Warcraft, though. I know plenty of people love its storytelling, but generic fantasy is a tough sell for a wider audience, and obviously it's a wider audience they'll be trying to reach.\n\nXbox XP is a division focused on licensing out videogame adaptations and merchandise , and before she was its president Kayleen Walters ran Mojang and was executive producer on A Minecraft Movie. (She was also vice president of franchise marketing and integrated planning at Lucasfilm.) That's the kind of success Microsoft is obviously hoping to repeat.\n\nAs Walters wrote, \"This builds on work already underway across XBOX franchises with Skydance. On July 23, 2027, Skydance’s Warner Bros. and XBOX will release 'A Minecraft Movie Squared,' the sequel to the smash 2025 hit 'A Minecraft Movie,' which set a new record for the largest opening weekend for a video game adaptation and finished 2025 as the #1 movie at the domestic box office.\"\n\nSo yeah, more stuff to add to the overflowing list of upcoming videogame TV and movie adaptations alongside Elden Ring and Helldivers. The Call of Duty movie's still threatening to arrive as well, with a scheduled release date of June 30, 2028.\n\nBest MMOs : Most massive\nBest strategy games : Number crunching\nBest open world games : Unlimited exploration\nBest survival games : Live craft love\nBest horror games : Fight or flight",
+      "image": "https://cdn.mos.cms.futurecdn.net/cQ6vjk2kxQg9PjYKnYoLVV-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/cQ6vjk2kxQg9PjYKnYoLVV-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/UjCJY9gjRfatHZjCuGMrhR-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T22:50:57.000Z",
+      "sourceId": "pcgamer",
+      "source": "PC Gamer",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "kewomu",
+      "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+      "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+      "excerpt": "Are you old and gray? Do you remember when games were around the file size of a text email? Is the greatest high you've ever felt from that time you got Doom running on your workplace smart fridge? Well, you'll be whatever the opposite of chuffed is to know…",
+      "content": "Are you old and gray? Do you remember when games were around the file size of a text email? Is the greatest high you've ever felt from that time you got Doom running on your workplace smart fridge? Well, you'll be whatever the opposite of chuffed is to know that Persona 4 Revival's system specs are out on the game's Steam page , and they're a little intense given that this is technically a remake of a PlayStation 2 game.\n\nPersona 4 Revival recommended hardware\n\n• Processor: Intel Core i7-12700K or AMD Ryzen 7 7700X\n\n• Memory: 16 GB RAM\n\n• Graphics: NVIDIA GeForce RTX 3070Ti, 8 GB or AMD Radeon RX 6750 XT, 12 GB\n\n• Storage: 65 GB available space\n\nPersona 4 Revival recommends you show up with at least an NVIDIA GeForce RTX 3070Ti or AMD Radeon RX 6750 XT for 60 fps at 1080p \"Quality\" settings. It's not exactly bleeding edge—it's a five-year-old card, and the most popular GPU on Steam per November's Steam hardware survey is the RTX 5070 (with plenty of the runners up being comparable or better to the 3070Ti), so it won't be out of range for the bulk of players buying new games from big studios.\n\nPersona 4 Revival minimum hardware\n\n• Processor: Intel Core i7-10700K or AMD Ryzen 5 3600\n\n• Memory: 16 GB RAM\n\n• Graphics: NVIDIA GeForce GTX 1070, 8 GB or AMD Radeon RX 590, 8 GB\n\n• Storage: 65 GB available space\n\nThat said, JRPG fans in particular might be mildly put off by this. The genre tends to be a little lighter on system specs than other triple-A fare, with Final Fantasy 7 Rebirth only recommending an RTX 2070 and Granblue Fantasy: Relink, a 2080. If you've been leaning on old hardware for a library specialized in the genre, this may be a sign that times are a-changin' (or that you can expect shiny new Atlus games, even remakes, to be a little more demanding than they appear).\n\nThe good news is that the minimum requirement is just an 11-year-old GTX 1070 or nine-year-old RX 590. While that only promises a stable 30 FPS on 1080p with low settings, it's still heartening how much mileage you can get out of decade-old hardware, some of our only solace in the face of the RAMpocalypse. Storage requirements are also fairly breezy here, only asking for 65 GB of available space, which hardly even registers anymore. It's not nothing, but everyone else is trying to raid my hard drive like insatiable animals .\n\nUltimately, it's still a bit of a jump up from even the likes of Persona 5 Royal , Persona 3 Reload , and Metaphor Refantazio , each of which recommends a GeForce GTX 760, 1650, and 970, respectively. Because Persona is recognizable primarily for its fancy UI and anime-inspired stylization moreso than than its application of the latest graphics tech, it's hard to say whether this leap in spec requirements will be worth it without seeing the full game. I suppose we'll find out when Persona 4 Revival releases on Feb. 18 of next year.\n\nIf this is all out of reach for your antediluvian rig, you'll be pleased to know Persona 4 Golden is already on Steam and is a much smaller, less demanding game—it's a great fit for Steam Deck. You won't be able to marvel at all the newfangled traced rays or what have you, but it's still worth the plunge, at least in reviewer Chris Schilling's estimation: the game has \"aged like a fine malt,\" Schilling wrote in 2020 .\n\n2027 games : All the upcoming games\nBest PC games : Our all-time favorites\nFree PC games : Freebie fest\nBest FPS games : Finest gunplay\nBest RPGs : Grand adventures\nBest co-op games : Better together",
+      "image": "https://cdn.mos.cms.futurecdn.net/MMKtGTRMH4GYhxPut6LeF4-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/MMKtGTRMH4GYhxPut6LeF4-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T22:41:42.000Z",
+      "sourceId": "pcgamer",
+      "source": "PC Gamer",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "1jrkhvd",
+      "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
+      "excerpt": "PC Gamer news writer Joshua Wolens recently spoke to The Witcher 4 game director Sebastian Kalemba about the highly-anticipated RPG. While in Warsaw, Josh asked Kalemba about the recent death of BioWare: What it means, what lessons can be learned, and whether…",
+      "content": "PC Gamer news writer Joshua Wolens recently spoke to The Witcher 4 game director Sebastian Kalemba about the highly-anticipated RPG. While in Warsaw, Josh asked Kalemba about the recent death of BioWare: What it means, what lessons can be learned, and whether the studio can live on through the developers it inspired.\n\nCD Projekt's history is closely intertwined with that of BioWare, beyond the clear inspiration BioWare's RPGs have had on the Polish developer. Before The Witcher, CD Projekt's primary business was in localizing foreign games for the Polish market, including BioWare and Black Isle RPGs.\n\nBefore CD Projekt was a tech powerhouse, it licensed BioWare's storied Aurora Engine (Neverwinter Nights) and heavily modified it to create the original Witcher game in 2007.\n\nI feel for Kalemba's refusal to deliver some practical takeaway about BioWare's demise. Whatever you're inclined to believe about acquisitions, staff retention, and project management as it regards BioWare's last ten years, it doesn't change the fact that the storied studio is gone, and it sucks.\n\nBut BioWare will live on through its influence on RPG design, with modern titans like CDPR, Larian, and Owlcat all owing something to the Edmonton institution. That's to say nothing of indies like Esoteric Ebb or Skald , as well as individual developers working across disparate genres and disciplines who were inspired by BioWare. In the immediate aftermath of BioWare's closure, PCG lead SEO editor Lauren Morton spoke to 16 developers who joined the industry, at least in part, because of BioWare.\n\n2027 games : All the upcoming games\nBest PC games : Our all-time favorites\nFree PC games : Freebie fest\nBest FPS games : Finest gunplay\nBest RPGs : Grand adventures\nBest co-op games : Better together",
+      "image": "https://cdn.mos.cms.futurecdn.net/AkFacW76y85sYo8Pq9Br5-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/AkFacW76y85sYo8Pq9Br5-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T22:41:17.000Z",
+      "sourceId": "pcgamer",
+      "source": "PC Gamer",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "1w20bui",
+      "title": "The Perfect K-pop Songs for Your Christmas Playlist",
+      "url": "https://www.hollywoodreporter.com/lists/kpop-music-playlist-bts-aespa-exo-red-velvet/",
+      "excerpt": "From the Red Velvet and aespa collaboration “Beautiful Christmas” to Stray Kids’ instant classic “Christmas EveL,” these are the best K-pop songs to add to your holiday playlist.",
+      "content": "From the Red Velvet and aespa collaboration “Beautiful Christmas” to Stray Kids’ instant classic “Christmas EveL,” these are the best K-pop songs to add to your holiday playlist.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-19T22:41:04.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "163zdo4",
+      "title": "John Leguizamo Didn’t Watch ‘You Can See Everything’ Because It’s ‘Journalistically Compromised’ and Elizabeth Holmes Is a ‘Sociopath’",
+      "url": "https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017/",
+      "excerpt": "John Leguizamo isn’t holding back his feelings about “You Can See Everything,” A24’s buzzy Elizabeth Holmes-focused documentary. In a new interview with The Guardian, the actor explained his contempt for the Lance Oppenheim and Nathan Feilder-directed film…",
+      "content": "John Leguizamo isn’t holding back his feelings about “You Can See Everything,” A24’s buzzy Elizabeth Holmes-focused documentary. In a new interview with The Guardian, the actor explained his contempt for the Lance Oppenheim and Nathan Feilder-directed film. “I didn’t see it, because I’m very moralistic,” he said of the doc. “Holmes shouldn’t be normalized: she’s […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2300229419.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2300229419.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T22:36:54.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "sfzoh6",
+      "title": "Avengers: Doomsday Star Confirms Deleted Scenes Amid Fan Concerns Over An Extended Cut",
+      "url": "https://www.slashfilm.com/2351447/avengers-doomsday-star-deleted-scenes-fan-concerns-extended-cut/",
+      "excerpt": "Avengers: Doomsday star Letitia Wright did fight training for the movie, but never got to use it as 'hella fight scenes' were cut.",
+      "content": "Avengers: Doomsday star Letitia Wright did fight training for the movie, but never got to use it as 'hella fight scenes' were cut.",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-star-confirms-deleted-scenes-amid-fan-concerns-over-an-extended-cut/l-intro-1797717892.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-star-confirms-deleted-scenes-amid-fan-concerns-over-an-extended-cut/l-intro-1797717892.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-star-confirms-deleted-scenes-amid-fan-concerns-over-an-extended-cut/intro-1797717892.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T22:25:15.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "2rxkdb",
+      "title": "Создатель BioShock опроверг своё участие в разработке ремейка первой части",
+      "url": "https://www.playground.ru/bioshock/news/sozdatel_bioshock_oproverg_svoyo_uchastie_v_razrabotke_remejka_pervoj_chasti-1901388",
+      "excerpt": "Создатель BioShock Кен Левин опроверг своё участие в разработке ремейка первой части серии. По его словам, представители 2K Games действительно обращались к нему за советом, однако полноценного сотрудничества между ним и командой разработчиков не было.",
+      "content": "Создатель BioShock Кен Левин опроверг своё участие в разработке ремейка первой части серии. По его словам, представители 2K Games действительно обращались к нему за советом, однако полноценного сотрудничества между ним и командой разработчиков не было.",
+      "image": "https://i.playground.ru/e/3ZphaVhM6PjxZBzn6AI4eQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/3ZphaVhM6PjxZBzn6AI4eQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T22:16:24.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "1xumznu",
+      "title": "Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining ‘The Batman Part II’: “Maybe This Is Our Moment”",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739/",
+      "excerpt": "\"I've been trying to find something to do with Rob for a long time,\" the actress said of boarding Matt Reeves' upcoming DC sequel.",
+      "content": "\"I've been trying to find something to do with Rob for a long time,\" the actress said of boarding Matt Reeves' upcoming DC sequel.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-19T22:14:46.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "14zz9u7",
+      "title": "Protein self-assembly offers clues to how neurons build their synapses",
+      "url": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
+      "excerpt": "Every thought, memory and movement depends on billions of neurons exchanging signals with each other. For this communication to happen reliably, neurons must build specialized junctions called synapses, where chemical messages are transmitted from one cell to…",
+      "content": "Every thought, memory and movement depends on billions of neurons exchanging signals with each other. For this communication to happen reliably, neurons must build specialized junctions called synapses, where chemical messages are transmitted from one cell to the next.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/uncovering-how-protein.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/uncovering-how-protein.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T22:00:08.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "do5e9a",
+      "title": "Gravitational wave discoveries reveal black hole mysteries",
+      "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
+      "excerpt": "University of Birmingham astrophysicists are part of an international collaboration that has confirmed 100 new gravitational wave signals—revealing new clues about how black holes form, grow and collide.",
+      "content": "University of Birmingham astrophysicists are part of an international collaboration that has confirmed 100 new gravitational wave signals—revealing new clues about how black holes form, grow and collide.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gravitational-wave-1.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/gravitational-wave-1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T22:00:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "1qk5e8j",
+      "title": "Here’s Where to Watch Devin Haney vs. Liam Paro Welterweight Unification Title Boxing Match Live Online",
+      "url": "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/",
+      "excerpt": "This weekend, promoters Top Rank Boxing travels to California for unification title bout between two prime fighters. In the welterweight championships main event, American Devin Haney takes on Australian boxer Liam Paro — with Haney’s WBO and Paro’s IBF…",
+      "content": "This weekend, promoters Top Rank Boxing travels to California for unification title bout between two prime fighters. In the welterweight championships main event, American Devin Haney takes on Australian boxer Liam Paro — with Haney’s WBO and Paro’s IBF titles on the line. The bout is scheduled for 12 rounds. On Saturday, Dec. 19, Haney […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Boxing-Devin-Haney-vs.-Liam-Paro-Getty-VR-Featured.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/Boxing-Devin-Haney-vs.-Liam-Paro-Getty-VR-Featured.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T22:00:00.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "jlkyz2",
+      "title": "Jeff Goldblum's The Fly Is A Remake Of A '50s Vincent Price Horror Movie",
+      "url": "https://www.slashfilm.com/2346552/jeff-goldblum-the-fly-remake-50s-vincent-price-horror-movie/",
+      "excerpt": "Before Jeff Goldblum starred in David Cronenberg's sci-fi horror classic The Fly, Vincent Price appeared in a 1958 film version of the same terrifying tragedy.",
+      "content": "Before Jeff Goldblum starred in David Cronenberg's sci-fi horror classic The Fly, Vincent Price appeared in a 1958 film version of the same terrifying tragedy.",
+      "image": "https://www.slashfilm.com/img/gallery/jeff-goldblums-the-fly-is-a-remake-of-a-50s-vincent-price-horror-movie/l-intro-1797346966.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/jeff-goldblums-the-fly-is-a-remake-of-a-50s-vincent-price-horror-movie/l-intro-1797346966.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/jeff-goldblums-the-fly-is-a-remake-of-a-50s-vincent-price-horror-movie/intro-1797346966.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T22:00:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "o08zlb",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative…",
+      "content": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\n\nIt was hard to argue across this code/text divide without sounding condescending or like a cult member.\n\n&mdash; Maciej Cegłowski , Notes From Atop the AI Summit\n\nTags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-19T21:53:24.000Z",
+      "sourceId": "simonw",
+      "source": "Simon Willison",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "8mkzwn",
+      "title": "Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер",
+      "url": "https://habr.com/ru/articles/1122508/",
+      "excerpt": "Ruach Studio 2.2.0 вышла 14 декабря, и модель по умолчанию в ней теперь наша YuE2-RS-FTW-4.6B v2: открытая YuE2-3B от m-a-p, выращенная в глубину с 28 до 38 слоёв в каждой из двух башен и дообученная дома на трёх RTX 3090. Рядом с ней новый путь…",
+      "content": "Ruach Studio 2.2.0 вышла 14 декабря, и модель по умолчанию в ней теперь наша YuE2-RS-FTW-4.6B v2: открытая YuE2-3B от m-a-p, выращенная в глубину с 28 до 38 слоёв в каждой из двух башен и дообученная дома на трёх RTX 3090. Рядом с ней новый путь декодирования, 256-канальная цепочка U1 → D256: на 73 песнях она оставляет в 2,3 раза меньше провалов в середине, чем наши прежние декодеры x3.\n\nВнутри: замеры пяти декодеров на одних и тех же латентах, что поменялось в Студии, как попробовать без установки на Hugging Face Spaces, и честные ограничения. Промо на 26 песен — в начале статьи.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/97/52/b1/9752b1757baa0f039e7557df058b9c3f.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/97/52/b1/9752b1757baa0f039e7557df058b9c3f.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T21:45:37.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "5f7z5h",
+      "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+      "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+      "excerpt": "Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so I don't need to explain this to you. In Coinflict, by contrast, however, money is quite literally your life…",
+      "content": "Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so I don't need to explain this to you. In Coinflict, by contrast, however, money is quite literally your life, as in this roguelite RPG, every coin you have represents your health, and if you want to make any progress, you gotta spend that moola.\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/coinflict.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/coinflict.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T21:33:00.000Z",
+      "sourceId": "rps",
+      "source": "Rock Paper Shotgun",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "4pw0x",
+      "title": "Tales of the Abyss Reprise dev explains why Luke is now the only playable character",
+      "url": "https://nintendoeverything.com/tales-of-the-abyss-reprise-dev-explains-why-only-luke-is-playable/",
+      "excerpt": "Tales of the Abyss Reprise producer Yuki Ishikawa has commented on the decision to have Luke be the only playable character in the game. This is a big change from the first release of the RPG. In the original version, you were able to play as a variety of…",
+      "content": "Tales of the Abyss Reprise producer Yuki Ishikawa has commented on the decision to have Luke be the only playable character in the game. This is a big change from the first release of the RPG. In the original version, you were able to play as a variety of characters who made up the party. Ishikawa went in-depth about the...\n\nNintendo Everything .",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Tales-of-the-Abyss-Reprise-why-only-Luke-is-playable-150x84.jpg",
+      "images": [
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Tales-of-the-Abyss-Reprise-why-only-Luke-is-playable-150x84.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Tales-of-the-Abyss-Reprise-why-only-Luke-is-playable.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T21:30:01.000Z",
+      "sourceId": "nintendoeverything",
+      "source": "Nintendo Everything",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "193e70h",
+      "title": "Генштаб: на фронті від початку доби було 85 боїв, на 5 напрямках російських штурмів не було",
+      "url": "https://www.radiosvoboda.org/a/news-henshtab-front/33924181.html",
+      "excerpt": "На Куп’янському, Краматорському, Олександрівському, Оріхівському і Придніпровському напрямках російські війська наступальних дій не проводили, кажуть у Генштабі",
+      "content": "На Куп’янському, Краматорському, Олександрівському, Оріхівському і Придніпровському напрямках російські війська наступальних дій не проводили, кажуть у Генштабі",
+      "image": "https://gdb.rferl.org/1b1fb03d-145d-4f97-319e-08df3eea91f6_cx0_cy12_cw0_w800_h450.jpg",
+      "images": [
+        {
+          "url": "https://gdb.rferl.org/1b1fb03d-145d-4f97-319e-08df3eea91f6_cx0_cy12_cw0_w800_h450.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T21:23:22.000Z",
+      "sourceId": "radiosvoboda",
+      "source": "Radio Svoboda",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "1b2rs15",
+      "title": "Капли из глушителя: когда вода под машиной должна насторожить",
+      "url": "https://www.zr.ru/content/news/990085-kapli-iz-glushitelya-kogda-voda/",
+      "excerpt": "Эксперт Марков рассказал, почему из выхлопной трубы течет вода",
+      "content": "Эксперт Марков рассказал, почему из выхлопной трубы течет вода",
+      "image": "https://www.zr.ru/_ah/img/rteKdPKHeEd8rsb9Im-slA",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/rteKdPKHeEd8rsb9Im-slA",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T21:10:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "t1502",
+      "title": "Kendrick Lamar finally just drops out of his long-delayed movie with the South Park guys",
+      "url": "https://www.avclub.com/kendrick-lamar-drops-out-of-south-park-guys-movie-whitney-springs",
+      "excerpt": "You’d be forgiven for missing it, amid all the other drama that’s surrounded the Comedy Central series over the last few years— $500 million lawsuits , open war with the Trump administration, a low-key embrace of AI and deepfake production —but there’s been a…",
+      "content": "You’d be forgiven for missing it, amid all the other drama that’s surrounded the Comedy Central series over the last few years— $500 million lawsuits , open war with the Trump administration, a low-key embrace of AI and deepfake production —but there’s been a quiet issue popping up from time to time in the world of South Park for about four years at this point: The status of Matt Stone and Trey Parker’s perpetually upcoming movie with Kendrick Lamar, a film project they’ve been supposedly working on together since 2022 . And now, not so much, as Lamar and his manager and long-time collaborator Dave Free have officially announced that they’re dropping out of the project.\n\nLanguage surrounding the split sounds, let’s say, carefully amicable, with the Lamar camp writing ( per Variety ) that “Earlier this year, it became clear that our creative processes for the film were fundamentally different. As the project evolved away from the concept we helped develop, we made the decision to step away so Park County can continue with their vision. Paramount has been a great partner throughout the process, and we’re grateful for their support.”\n\nThings have not, by all accounts, been going well on the untitled project (sometimes referred to with the internal name  Whitney Springs ) for a while at this point; it was bumped multiple times around Paramount’s film schedule, after originally being set to arrive on July 4, 2025. Just a few months ago, the film was the subject of an outright apology from Stone and Parker for not getting it done. The duo issued their own statement today about fully taking over the movie, saying, “It’s been a blast working with the pgLang team. While we are bummed we couldn’t get this film over the line together, we remain friends and fans.”\n\nThe reported premise for the film—supposedly written by Vernon Chatman, the Wonder Showzen  co-creator, who also voices Towelie for the  Park  guys—does, indeed, sound like the sort of movie where creative differences could potentially crop up: Per  Variety , the film hopes to “depict the past and present coming to a head when a young Black man, who is interning as a slave re-enactor at a living history museum, discovers that his white girlfriend’s ancestors once owned his.” Given that there are already at least some reports that the movie filmed live-action footage with Lamar back in 2024, it’s not clear what his departure from the project is going to mean for the finished movie.",
+      "image": "https://img.pastemagazine.com/wp-content/avuploads/2025/02/11212425/kendrick-lamar-super-bowl-feature.jpg",
+      "images": [
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2025/02/11212425/kendrick-lamar-super-bowl-feature.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2025/02/11212420/kendrick-lamar-super-bowl-lead.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T20:43:47.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "4f61wh",
+      "title": "Well, we're getting a Halo movie",
+      "url": "https://www.avclub.com/skydance-halo-movie-warcraft-tv-show-microsoft",
+      "excerpt": "It’d be inaccurate to say that Microsoft’s Halo series of first-person video game shooters—which has now spanned 25 years, 17 games, multiple studios, and untold millions of internet-assisted teabaggings—has no story. It has huge gobs of story, in fact, which…",
+      "content": "It’d be inaccurate to say that Microsoft’s Halo  series of first-person video game shooters—which has now spanned 25 years, 17 games, multiple studios, and untold millions of internet-assisted teabaggings—has no story. It has huge gobs of story, in fact, which have been flung all over the place over the decades, appearing in cutscenes, comics, numerous novels, and, yes, a TV show , which lasted for all of two seasons in the early days of Paramount+. The issue, though, is that the vast majority of that story falls into two basic piles: Extremely rote, military jargon-heavy reasons for the player character to walk from one end of an explosion-filled field to the other, and like five first-time dungeon masters’ worth of the most proper noun-filled loreslop of all time. Neither of which, necessarily, make for good cinematic storytelling.\n\nAll of which is front of mind at the moment, as  Variety  reports that David Ellison’s Skydance has cozied up even closer to  Halo  owner Microsoft, announcing that it’s finally turning the franchise into a feature film. Those possessed with a long memory for unimportant things will remember that this is not  Halo ‘s first such dance over the decades; plans for a Halo  movie have been floating around since 2005, with big names like Peter Jackson, Alex Garland, Guillermo Del Toro, and Neill Blomkamp all either attached, or threatened to be attached, before the whole thing kept collapsing. Now, though, Ellison is pushing forward, albeit without naming any particular filmmakers; the assumption at this point, presumably, being that a Halo  movie will just sort of congeal out of a general sense of slightly weary brand recognition.\n\nThis wasn’t Ellison’s only big Microsoft announcement this weekend, either: The studio head also announced that Warcraft —which you might remember from being one of the biggest strategy and MMORPG brands of all time, and which you might  not  remember from that time they tried to turn it into a movie and it left a big flaming crater at the box office—is also getting the TV show treatment. Kilter Films, the Jonathan Nolan and Lisa Joy-headed production company that makes Fallout  for Prime Video, is reportedly working on the series, based on Blizzard’s highly successful fantasy games. Those projects join an already Microsoft-heavy slate at Skydance, which is also working on a sequel to  A Minecraft Movie, and that  Call Of Duty  movie that Ellison apparently demanded into existence last year .",
+      "image": "https://img.pastemagazine.com/wp-content/avuploads/2025/10/04162222/halo-show-feature2.jpg",
+      "images": [
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2025/10/04162222/halo-show-feature2.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2025/10/04162329/halo-show-lead2.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T19:59:03.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "15vynf",
+      "title": "China tells Denis Villeneuve to stay home as it cancels Dune 3's Beijing premiere",
+      "url": "https://www.avclub.com/dune-3-denis-villeneuve-stay-home-china-cancels-beijing-premiere",
+      "excerpt": "In what may end up being recorded as the aftermath of one of the most expensive interviews ever given by a costume designer, China doubled down on its brewing efforts to shut its doors to Denis Villeneuve’s Dune: Part Three this weekend. A day after reports…",
+      "content": "In what may end up being recorded as the aftermath of one of the most expensive interviews ever given by a costume designer, China doubled down on its brewing efforts to shut its doors to Denis Villeneuve’s Dune: Part Three  this weekend. A day after reports began circulating that the country was canceling preview screenings of the sci-fi epic—allegedly due to comments made from costume designer Jacqueline West, who’s said she lifted some of Paul Atreides’ “sad emperor” look from noted clotheshorse and Chinese persona non grata  the Dalai Lama— Variety  is now reporting that the country has told Villeneuve to stay home, canceling the movie’s planned Beijing premiere, which he was expected to appear at on Monday.\n\nThis does not, to put it lightly, bode well for the film’s hopes of actually getting a Chinese release, which is  technically  still scheduled to happen on December 31. Authorities in China haven’t actually said these “adjustments to the event schedule” are directly tied to West’s comments—in which she said that Timothée Chalamet’s clothes in the new film were ” inspired by a design I saw the Dalai Lama wear,” and were meant to evoke “a sadness and make him almost kind of a Dalai Lama figure, somebody who’s very contemplative and yet carrying the weight of the world on his shoulders.” But they’ve also been shutting the doors on the film with a quickness, with many expecting a full pulling of the film from China’s release schedule.\n\nWhich could amount to a pretty nasty hit for new  Dune  owner Skydance: Although Villeneuve’s first two  Dune  movies didn’t do, like,  Zootopia  money in the country, its audiences did make up the second-biggest pile of non-domestic revenue for each film, bringing in $39.5 million for the first movie in 2021, and $49 million for the sequel two and a half years later. Movie studios typically  don’t like leaving chunks of cash that big just lying around—especially when they’ve reportedly dropped upwards of $250 million making the movie—so it’ll be fascinating to see just how apologetic David Ellison’s freshly bought studio is about to become in the face of its terrible crime of, uh, acknowledging that the Dalai Lama exists, and is a person who sometimes wears clothes.",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/10/15/dune-part-three-set-timothee-chalamet-denis-villeneuve-featured.jpg",
+      "images": [
+        {
+          "url": "https://www.avclub.com/wp-content/uploads/2026/10/15/dune-part-three-set-timothee-chalamet-denis-villeneuve-featured.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/10/15132526/dune-part-three-set-timothee-chalamet-denis-villeneuve-lead.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T18:05:37.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "35dfvo",
+      "title": "Sophie Okonedo is breaking out by keeping it together",
+      "url": "https://www.avclub.com/sophie-okonedo-breakthrough-year-mouse-clarissa-supporting-actress",
+      "excerpt": "Long overdue for her flowers, Sophie Okonedo is ending 2026 on a high note. With two great performances in two of the best movies of the year, the long-time actress is enjoying the spotlight once more. The two roles could not be more different. In Mouse…",
+      "content": "Long overdue for her flowers, Sophie Okonedo is ending 2026 on a high note. With two great performances in two of the best movies of the year, the long-time actress is enjoying the spotlight once more. The two roles could not be more different. In Mouse , Okonedo plays a grieving mother who loses her daughter in a tragic accident. Her daughter’s grieving best friend shows up at her home, and the two attempt to reconcile the immeasurable loss. By contrast, in the Mrs. Dalloway adaptation Clarissa , Okonedo is a statuesque pillar of repressed feelings, making choices for others’ approval instead of pursuing her own desires. \n\nAcross her 30-year career , Okonedo has always been a stalwart addition to just about any movie, TV show, or stage. Her performances often show a sense of grace or restraint, making any emotional gesture or line reading stand out. This even keel has her in frequent demand for documentaries and audio dramas outside of her on-camera work. On occasion, Okonedo still performs on stage, like her show-stopping turn opposite Ralph Fiennes in the National Theatre’s production of Antony And Cleopatra . After starting out in British TV, Okonedo made her big screen jump with a less-than-promising start opposite Jim Carrey in Ace Ventura: When Nature Calls . Although she endured the thankless role of a fictional tribe’s princess, Okonedo used the springboard to stay booked and busy through the rest of the ’90s and early 2000s, starring in a number of independent movies like Dirty Pretty Things . A decade after her big-screen debut, she starred opposite Don Cheadle in Hotel Rwanda playing the role of Tatiana, a hotelier’s wife who shelters over 1,000 refugees from genocide. The film became a modest hit and earned Okonedo her first Oscar nomination for Best Supporting Actress—which Okonedo may earn again for her performance in Mouse .\n\nLike Hotel Rwanda , Mouse calls upon Okonedo to be a pillar of strength even when juggling her own feelings during trying times. As Helen, Okonedo appears to be the ideal mom her daughter’s friend, Minnie (Katherine Mallen Kupferer), wishes she had back home. Helen dotes on her daughter, trying to give her the world, do what’s best for her, be supportive, and check in on her. When her daughter dies in an accident, Helen is shattered, like the center of her world has been hollowed out, and Okonedo plays the grief to its quiet extremes. Instead of collapsing from her grief, she steps into Minnie’s life, trying to build her up, help her to audition for the school’s showcase—even lend Minnie one of her daughter’s dresses for prom. Only, Minnie isn’t her daughter, she’s grieving too, and their grief is quite different. It takes a while for Helen to confront Minnie about her misplaced needs for parental support. Over time, in both subtle and emotional moments, Okonedo embodies Helen’s internal struggle to want to be there for her daughter’s best friend, her desire to still be a supportive parent, and her own resentment that her daughter will never get the experiences Minnie will go on to enjoy. \n\nOkonedo’s deceptively cool and polished performance in Clarissa could also be an awards contender. Her character is divided between her youthful memories and her present as a socialite busy preparing a party for her successful husband. In flashback, Clarissa shows the moment when its lead character chooses to break up with her poet boyfriend in favor of a promising young man she thinks is more serious, more socially acceptable. Decades later, theirs is a staid marriage, built of respectability but not passion. As the present-day Clarissa, Okonedo holds her head up with pride, despite her mother-in-law’s ongoing judgment and others’ harsh comments. When her old beau Peter (David Oyelowo) arrives for a brief visit, she softens. She doesn’t dissolve into tears like he does, overtaken by the memories of their past and the grief over what could have been. Instead, she keeps it at a distance, refusing to indulge in the nostalgia, but is clearly still affected by it, as seen by the harsh response she has for the questions that interrupt the former couple’s reunion. Even though the mood is festive and glamorous for much of the movie’s present-day segment, there’s a sadness in Okonedo’s gaze and a knowing smile she tries to hide when she sees and speaks to Peter. Even her husband notices it from across the room, but neither of them does anything about it. Propriety will more often than not win out when it comes to Clarissa.\n\nBoth Mouse and Clarissa give younger audiences and those familiar with the actress the chance to see different sides to Okonedo’s nuanced performances. Whether her role calls for big, emotional swings into measured scenes of pettiness, or frustration turning into primly restrained displays of affection and longing, Okonedo reintroduces herself this year as a consummate performer of measured countenance. After years of great work, like playing the emotionally doomed sister in The Secret Life Of Bees or the beguiling lover in Janet Planet, Okonedo’s finally getting some overdue recognition for her consistently powerful performances. She has already picked up a few approving year-end nods from critics, as the New York Film Critics Circle, Los Angeles Film Critics Association, and Chicago Film Critics Association have all crowned her Best Supporting Actress for her work in Mouse . By visibly working through her characters’ complicated feelings, both big and small, Okonedo has found a way into audiences’ hearts this year, embodying both the crushing loss of a child and years of unspoken desire, each with a sense of grace and dedication that helps her characters keep moving forward.",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/17/mouse-sophie-header.jpg",
+      "images": [
+        {
+          "url": "https://www.avclub.com/wp-content/uploads/2026/12/17/mouse-sophie-header.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/17160210/mouse-sophie-squared.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:00:28.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "ndv2rj",
+      "title": "Best of the rest: 8 hidden TV gems from 2026",
+      "url": "https://www.avclub.com/best-tv-hidden-gems-2026-different-world-small-prophets-st-denis-medical",
+      "excerpt": "Whittling all the TV aired in a given year down to a list of the very best is a challenge. The A.V. Club is more than up to that challenge, though it’s only inevitable that a few worthy contenders would fly under our radars, including my own. And with only 15…",
+      "content": "Whittling all the TV aired in a given year down to a list of the very best is a challenge. The A.V. Club is more than up to that challenge, though it’s only inevitable that a few worthy contenders would fly under our radars, including my own. And with only 15 picks to put into consideration for the big list, not all of our favorites can make the collective cut. (Sometimes, they don’t even make our individual ballots!) As we head into 2027, here are a few overlooked shows from 2026 that are worth catching up on.\n\nColin From Accounts (Paramount+)\n\nConsidering how twisted Ashley (Harriet Dyer) and Gordon’s ( Patrick Brammall ) meet-cute was in Colin From Accounts ‘ premiere, their journey to “happily ever after” was never going to be simple or painless. The third and final season of this charming, bawdy Australian comedy gives them an intriguing new challenge as individuals and a couple. Three years after their breakup, the two reenter each other’s orbit and have to figure out what they want from themselves and each other. In the process, the show reveals that, like most of us, they are two imperfect people who make mistakes, learn from them, and grow. Despite their clashing personalities and age difference, Ashley and Gordon belong together, so it’s a relief that their roller-coaster reunion leads to the kind of hilarious, heartfelt send-off they deserve. \n\nDark Winds (AMC)  \n\nAMC’s consistently gripping Western noir delivers another affecting season , this time with an ambitious scope that shoves detectives Joe Leaphorn ( Zahn McClarnon ), Jim Chee (Kiowa Gordon), and Bernadette Manuelito (Jessica Matten) out of their Navajo County comfort zone and into Los Angeles, or facing off against an icy, obsessive German assassin, or fighting inner demons that bring creepy hallucinations with them. Dark Winds season four strikes a potent balance between its bleak overarching suspense (a teen girl on the run who is being hunted down), character introspection (Chee’s ghostsickness that relates to his family’s turbulent history), and relationship drama (Leaphorn’s strained marriage; Chee and Bernadette’s push-and-pull), all while continuing to seamlessly tie the protagonists’ Native American identities and heritage into the story. \n\nDeli Boys (Hulu)\n\nGone but never forgotten, Deli Boys made a meal out of its mere six-episode run in season two . Abdullah Saeed’s crime comedy mined new depths from Pakistani immigrant brothers Raj (Saagar Shaikh) and Mir Dar (Asif Ali), and their cool-as-hell mafia queenpin aunt, Lucky (Poorna Jagannathan), as the cast comfortably settled into their roles. In their pursuit of the American Dream—you know, getting rich at the cost of compromising their morals—Raj, Mir, and Lucky trade running a drug-smuggling ring out of the family convenience store for doing the same out of  casino. In the process, Deli Boys embraces both hilarious physical gags and sweet, subtle humor. A cutthroat Lucky even finds a love interest, bringing out a fascinating new side of her, while Jagannathan brings pathos to her deranged character. It’s a shame that Hulu gutted the comedy because in season two—it only grew sharper and funnier, while laying the foundation for a promising future. \n\nA Different World (Netflix)\n\nThis revival of the trailblazing NBC sitcom periodically brings back the original series’ stars (including Jasmine Guy, Kadeem Hardison, Cree Summer, and Jada Pinkett Smith), but its voice sharpens when it focuses on the new generation of students navigating the fictional Hillman University. Free-spirited nepo baby Deborah Wayne (Maleah Joi Moon)—the youngest child of Hardison’s Dwayne and Guy’s Whitley—deals with the present-day challenges facing historically Black colleges and universities like Hillman, including dwindling funds, the discrimination of a federal government led by Donald Trump, social media controversies, and intense competition among peers. Despite the first season’s uneven pace, it does boast engaging romantic entanglements, meaningful friendships, juicy secrets, and moving parental conflicts. Times may have changed, but showrunner Felicia Pride retains the original’s charms and grounds A Different World with refreshing stories about the Black American experience. \n\nPonies (Peacock)\n\nIt’s easy to compare Ponies —in which two spies befriend their enemies during the Cold War—to The Americans because of their superficial similarities. But Susanna Fogel’s Peacock series is more of a tremendous buddy-comedy than a thrilling suspense story (though you’ll often be on the edge of your seat). Emilia Clarke and Haley Lu Richardson play an effective, winsome duo with crackling chemistry as the widows of spies who become undercover CIA operatives in Moscow. Their agenda is to help capture the terrifying Andrei Vasiliev (Artjom Gilz), but the deeper the two women get into the case, the more they unravel an international conspiracy. Ponies gives a fresh and surprisingly joyful spin to a familiar narrative, immersing us in its 1970s setting through keen soundtrack picks and costume design. \n\nSmall Prophets (Apple TV)\n\nPlenty of other TV shows have asked and answered questions about grief and the extremes it can push us to. So the fact that Mackenzie Crook’s Small Prophets plumbs new depths with this concept is, if you’ll excuse my phrasing, a tiny miracle. In the British fantasy dramedy, a wry, gentle hardware store employee Michael (Pierce Quigley) struggles to move on seven years after his girlfriend vanished. On his dad’s advice, he makes a makeshift lab in his shed. He uses alchemy to grow tiny creatures in jars called homunculi, hoping they will prophesy about his missing lover’s whereabouts. While there’s a mystery element, the show works best on a character level. Michael’s desire to learn the truth emboldens and changes him without compromising his sweetness. You want to spend time with this guy because Small Prophets uses magical realism to tell an extremely human story, anchored by Quigley’s inherently earnest performance. \n\nSt. Denis Medical (NBC)\n\nWhen it comes to ongoing network sitcoms, the long-running (in this landscape, at least) Abbott Elementary and relative rookie The Fall And Rise Of Reggie Dinkins get their due, but St. Denis Medical is as good as ever in season three. By this point, the ensemble has established its camaraderie, so creators Justin Spitzer and Eric Ledgin can take a few risks exploring how Matt (Mekki Leeper) and Serena (Kahyun Kim) fare in a relationship, or how Ron (David Alan Grier) deals with a health crisis. The show is a comfort watch, even as it tackles serious topics about the healthcare industry from the horrors of AI to lack of funds to staff burnout. Consider it a hilarious counterpoint to The Pitt ’s nerve-jangling intensity. \n\nWar (HBO)\n\nEverything in HBO’s heady drama War is darkly scathing: the humor, the characters, and the premise of two rival law firms duking it out over their wealthy clients. Season one follows the bitter divorce between actress Carla Duval (Sienna Miller) and tech entrepreneur Morgan Henderson (Dominic West), but the more enthralling tussles take place between their respective, relentless lawyers (played by Phoebe Fox, James McArdle, Pip Torrens, Nina Sosanya, and Archie Renaux), who will leave no stone unturned to win, ethics be damned. Creator George Kay transforms the hallowed halls of the Cathcarts and Taylor & Byrne law firms turn into a stylish battlefield where good-looking characters are dressed to the nines and attack each other not with swords or guns but with fast-paced, insult-heavy, Succession -esque dialogue that, while far from realistic, makes War so damn fun. \n\nSaloni Gajjar is The A.V. Club ‘s TV critic.",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/18/2026-tv-shows-1.jpg",
+      "images": [
+        {
+          "url": "https://www.avclub.com/wp-content/uploads/2026/12/18/2026-tv-shows-1.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/18181711/dark-winds-s4-e1797635830541.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T15:00:55.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "uig3we",
+      "title": "Great Job, Internet! Family Go To The Bad House is one of the best horror supercuts we've seen in years",
+      "url": "https://www.avclub.com/gji-family-go-to-the-bad-house-horror-supercut",
+      "excerpt": "As a denizen of the internet, you’ve probably been exposed to a lot of supercuts over the years , as editors young and old hone their skills by chopping and screwing existing footage, sometimes subverting the original intention of their source movies, and…",
+      "content": "As a denizen of the internet, you’ve probably been exposed to a lot of supercuts over the years , as editors young and old hone their skills by chopping and screwing existing footage, sometimes subverting the original intention of their source movies, and sometimes highlighting its similarity to others. Still, it’s been a minute since we’ve seen a really commanding instance of the form—and years since we’ve seen one that pushed the idea out to feature length, as with Family Go To The Bad House , a new horror supercut movie from a filmmaker named Graham Hughes. (Uh, no relation.)\n\nA quick perusal of Hughes’ IMDB page shows that he’s a long-time director, editor, writer, and actor in, well, the kind of low-budget projects that tend to employ the same, very dedicated, person in all those roles. As demonstrated in its trailer—and from there, if you dig around a bit, the actual movie (which Hughes has obfuscated from discovery a bit, presumably in order to keep its copyright-exploding premise a little further from prying eyes)— Bad House  takes a different approach from those earlier movies, instead building a shockingly coherent horror movie out of existing clips of 389 different “bad house” films.\n\nWatching the full feature, we found ourselves initially viewing the project mostly as a game, playing “Name the film” as cuts from movies like Evil Dead ,  Poltergeist ,  The Ring , and, of course, The Shining  all popped up on the screen. (Along with several, much deeper pulls.) The further in you go, though, the better Hughes’ movie makes the case of telling a coherent—if inconsistently cast—story, one about a Father, Mother, and Child who do, in fact, wind up going to a pretty bad house. Notably, Hughes does an excellent job of hitting those tropes that recur in these films, highlighting, for instance, how fundamental not being believed when you tell your husband or father that your house is bad is to the feeling of alienation these movies produce. Taken in the aggregate, it’s a really fascinating accomplishment, and one worth checking out—for as long as Hughes is capable of keeping it alive online, at least.",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/19/family-bad-house-feature.jpg",
+      "images": [
+        {
+          "url": "https://www.avclub.com/wp-content/uploads/2026/12/19/family-bad-house-feature.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/18213015/family-bad-house-lead.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T12:00:34.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "upyaro",
+      "title": "What are you watching this weekend?",
+      "url": "https://www.avclub.com/film-recommendations-coyote-vs-acme-little-women",
+      "excerpt": "The Only Living Pickpocket In New York I missed The Only Living Pickpocket In New York when doing my end-of-year prep, but the combination of all the awards love that John Turturro has been getting as its star and the alluring idea of a throwback small-scale…",
+      "content": "The Only Living Pickpocket In New York\n\nI missed The Only Living Pickpocket In New York when doing my end-of-year prep, but the combination of all the awards love that John Turturro has been getting as its star and the alluring idea of a throwback small-scale crime movie (88 minutes, baby!) makes this too appealing to pass up now that it’ll be available on VOD. I wasn’t too hot on actor-turned-filmmaker Noah Segan’s last film, the sometimes-clunky vampire movie Blood Relatives , but moving that indie’s scrappiness to the story of a NYC crook who’s aging out of the game sounds like a perfect fit for the burgeoning director. Besides, Monica really liked it when she reviewed it for us, and that’s reason enough for me to give it a shot. [Jacob Oller]\n\nCoyote Vs. Acme\n\nShamefully, I missed this title when it came out earlier this year, but ‘tis the season to look for movies I can watch with my family, and Coyote Vs. Acme looks like a pretty good contender after my parents revisit I Play Rocky one more time. I tried to avoid any spoilers, so from the outset, I know Jacob liked it , which is promising, and that it looks like a successor to the Who Framed Roger Rabbit -style of live action-animation hybrid, which I enjoy. After so many additional raves from friends and a few critics awards so far, I’m curious to see the movie that Warner Bros. almost threw away. Plus, it will be fun to see those beloved Looney Tunes characters in the whole new world of a court thriller. Since it was such a good year for animation, maybe a Wildwood rewatch is also in order.  [Monica Castillo]\n\nLittle Women (2019)\n\nThe release of Dune: Part Three had me and my friend reminiscing on our favorite Timothée Chalamet roles, and one that kept coming up was his performance as Laurie in Greta Gerwig’s Little Women . Despite frequently naming it as my favorite of Gerwig’s movies, I realized that it’s been a while since I’ve seen it, and it feels like a perfect confluence of events to throw it on this weekend. It’s vaguely Christmas-y, it’ll pair well with The Gilded Age finale, and, like Dune , it’s got both Chalamet and Florence Pugh, in the role of his second-choice wife. (Kind of weird that that’s happened twice!) But all of that aside, it’s just a great movie, and I still remember how it felt seeing it in the theater for the first time when it came out ahead of Christmas 2019. So much has changed since then, which itself is a major part of the way Gerwig tells this story, so I’ll be interested to see how it resonates now. [Drew Gillis] \n\nAll Of A Sudden \n\nThe A.V. Club ‘s film team may have published our year-end list , but I’m still playing catch-up. Since submitting my list, I’ve caught Behemoth! , Josephine , and The Debut , all of which might’ve cracked my top 10. But there are still movies I need to see, including the latest from Drive My Car director Ryusuke Hamaguchi, All Of A Sudden . Hamaguchi’s movies were made for theaters, if only because a three-hour movie about two women discussing aging and dying in an elderly care facility isn’t something I’d throw on at home. It demands my attention, and my span is ravaged these days. (For the record, I watched the similarly lengthy Wheel Of Fortune And Fantasy on my couch and loved it.) Regardless, I got my ticket booked at the local art house, which only has four respectful screenings of Dune 3 and no Avengers this weekend. I think I’ll skip the Dunesday and holiday shopping mess and enjoy All Of A Sudden in peace. [Matt Schimkowitz]",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/19/MixCollage-18-Dec-2026-09-57-PM-9681.jpg",
+      "images": [
+        {
+          "url": "https://www.avclub.com/wp-content/uploads/2026/12/19/MixCollage-18-Dec-2026-09-57-PM-9681.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/18230216/MixCollage-18-Dec-2026-09-58-PM-2571.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T12:00:15.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
+    {
+      "id": "1to3tz8",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "excerpt": "After years of work on Encave , the four-person Lithuanian development studio Imagination Port was counting on Steam’s Next Fest to provide the final visibility boost ahead of an Early Access release in May. The team had already decided against putting…",
+      "content": "After years of work on Encave , the four-person Lithuanian development studio Imagination Port was counting on Steam’s Next Fest to provide the final visibility boost ahead of an Early Access release in May. The team had already decided against putting together a demo for October’s Next Fest to spend more time polishing the game. But just last week they committed to the February Next Fest and spent the last of their available marketing budget on a Reddit advertising campaign around it.\n\nDays after Imagination Port made that ad commitment, Valve announced it was canceling the February Next Fest , citing an inability to handle “the volume of demos seeking review in time to participate.” Now, Imagination Port is one of many indie developers scrambling as the sudden cancellation of February's Next Fest throws their developmental, promotional, and financial calendars into chaos.\n\n“We are currently exploring every possible way to keep the project alive,” Encave developer Lukas Kleiza told Ars.\n\n“We have now effectively exhausted our financial runway,” Imagination Port developer Lukas Kleiza told Ars. “Our commercial launch strategy was built around the February Steam Next Fest … We will have to fire all the additional people that we are hiring, because the revenue won't be there when we will need it.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam-500x360.jpeg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/encave.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-06T12:15:42.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:27:40.079Z"
+    },
     {
       "id": "gh-1502426875",
       "title": "TheRealDimas/koelsch: KOELSCH is a standalone Windows x64 fork of VODKA, a standalone Xbox Series S / X Compability Layer. It adds console and handheld profiles, upscaling and frame generation, NVIDIA RTX and AMD Radeon tuning, HDR, keyboard and mouse controls, a game-copy library, mods, saves, and diagnostics. Supply your own game copy; no game files are included.",
@@ -1715,7 +2463,7 @@
       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "excerpt": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we…",
-      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 548\n\n# Comments: 211",
+      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 896\n\n# Comments: 308",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T18:29:30.000Z",
@@ -2209,8 +2957,8 @@
       "id": "iouyib",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
-      "excerpt": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1321 # Comments: 356",
-      "content": "Article URL: https://github.com/the-shop/mitnc\n\nComments URL: https://news.ycombinator.com/item?id=50966598\n\nPoints: 1321\n\n# Comments: 356",
+      "excerpt": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1531 # Comments: 390",
+      "content": "Article URL: https://github.com/the-shop/mitnc\n\nComments URL: https://news.ycombinator.com/item?id=50966598\n\nPoints: 1531\n\n# Comments: 390",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T16:14:51.000Z",
@@ -2946,7 +3694,7 @@
     },
     {
       "id": "1sxrklc",
-      "title": "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
+      "title": "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record With $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
       "url": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
       "excerpt": "The Avengers have assembled once again, and the result was a record-breaking opening day. “Avengers: Doomsday,” Marvel and Disney’s long-awaited blockbuster, took the top spot on Friday with $180 million from 4,020 North American locations, shattering the…",
       "content": "The Avengers have assembled once again, and the result was a record-breaking opening day. “Avengers: Doomsday,” Marvel and Disney’s long-awaited blockbuster, took the top spot on Friday with $180 million from 4,020 North American locations, shattering the previous domestic opening-day record that “Spider-Man: Brand New Day” set with $168 million. The superhero extravaganza should bring […]",
@@ -7956,12 +8704,12 @@
       "addedAt": "2026-12-19T11:53:56.387Z"
     },
     {
-      "id": "gh-1501374522",
-      "title": "santiagoarce-rgb/CyborgKitty: Rengoku II: The Stairway to H.E.A.V.E.N. (PSP) static recompilation to native PC, a fork of Ocean Crab. No game files included.",
-      "url": "https://github.com/santiagoarce-rgb/CyborgKitty",
-      "excerpt": "Rengoku II: The Stairway to H.E.A.V.E.N. (PSP) static recompilation to native PC, a fork of Ocean Crab. No game files included.",
+      "id": "gh-1502917814",
+      "title": "Neguchads/cpor-nds-recomp: Castlevania: Portrait of Ruin for Nintendo DS, recompiled for Windows",
+      "url": "https://github.com/Neguchads/cpor-nds-recomp",
+      "excerpt": "Castlevania: Portrait of Ruin for Nintendo DS, recompiled for Windows",
       "image": "",
-      "publishedAt": "2026-12-19T06:52:27Z",
+      "publishedAt": "2026-12-19T23:25:33Z",
       "addedAt": "2026-12-19T06:56:34.784Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -7969,12 +8717,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1502917814",
-      "title": "Neguchads/cpor-nds-recomp: Castlevania: Portrait of Ruin for Nintendo DS, recompiled for Windows",
-      "url": "https://github.com/Neguchads/cpor-nds-recomp",
-      "excerpt": "Castlevania: Portrait of Ruin for Nintendo DS, recompiled for Windows",
+      "id": "gh-1501374522",
+      "title": "santiagoarce-rgb/CyborgKitty: Rengoku II: The Stairway to H.E.A.V.E.N. (PSP) static recompilation to native PC, a fork of Ocean Crab. No game files included.",
+      "url": "https://github.com/santiagoarce-rgb/CyborgKitty",
+      "excerpt": "Rengoku II: The Stairway to H.E.A.V.E.N. (PSP) static recompilation to native PC, a fork of Ocean Crab. No game files included.",
       "image": "",
-      "publishedAt": "2026-12-19T06:22:06Z",
+      "publishedAt": "2026-12-19T06:52:27Z",
       "addedAt": "2026-12-19T06:56:34.784Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -9724,7 +10472,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-19T21:09:20Z",
+      "publishedAt": "2026-12-19T23:26:09Z",
       "addedAt": "2026-12-19T01:14:13.906Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -9917,7 +10665,7 @@
       "url": "https://github.com/sithewok13-dev/OpenJKDF2-iOS",
       "excerpt": "Star Wars Jedi Knight: Dark Forces II and Mysteries of the Sith on iPhone and iPad, with touch controls. An unofficial iOS port of OpenJKDF2. You need your own copy of the game (Steam or GOG); game files are not included. Install with SideStore, AltStore, Feather or Sideloadly.",
       "image": "",
-      "publishedAt": "2026-12-19T04:25:29Z",
+      "publishedAt": "2026-12-19T21:51:26Z",
       "addedAt": "2026-12-19T00:24:06.732Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -9930,7 +10678,7 @@
       "url": "https://github.com/guillaumemonet/amiga-port-kit",
       "excerpt": "Shared library of Eloane Studio's Amiga → Java ports: ADF and LHA reading, game data identification via config_adf.json, start-up screen, OpenGL display with renderings (scanlines, CRT) and options, gamepads and a dressed Android touch pad, on desktop and Android. No game data included.",
       "image": "",
-      "publishedAt": "2026-12-19T20:33:08Z",
+      "publishedAt": "2026-12-19T22:27:32Z",
       "addedAt": "2026-12-19T00:24:06.299Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -27211,7 +27959,7 @@
       "url": "https://github.com/2Jet2Set/Jet2",
       "excerpt": "Jet Set Radio Future for PC, Mac, Linux and Android: a source port from a 100% byte-matching decompilation, with 64-player multiplayer",
       "image": "",
-      "publishedAt": "2026-12-18T17:34:45Z",
+      "publishedAt": "2026-12-19T22:36:03Z",
       "addedAt": "2026-12-18T05:53:01.123Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -32306,7 +33054,7 @@
       "url": "https://github.com/PolygonBearRuminate/quake-4-enhanced-engine",
       "excerpt": "Quake 4 Enhanced Engine is an open-source source port built on a modernized id Tech 4 codebase that adds Vulkan and OpenGL renderers, widescreen support, and high-refresh compatibility for Quake 4. Retro gamers and modders use it to run the shooter natively on modern operating systems and handhelds with upgraded visuals.",
       "image": "",
-      "publishedAt": "2026-12-19T20:22:44Z",
+      "publishedAt": "2026-12-19T22:22:12Z",
       "addedAt": "2026-12-17T20:31:17.528Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -36121,7 +36869,7 @@
       "url": "https://github.com/robotdevl1/Cab603",
       "excerpt": "Native PC port of Sega's Model 3 racers: Daytona USA 2: Power Edition and Scud Race Plus. The PowerPC code is recompiled on your machine from your own ROMs; Vulkan renderer, true widescreen up to 32:9, LAN linked play. Clean-room, MIT. Linux, Windows, Android.",
       "image": "",
-      "publishedAt": "2026-12-19T09:24:33Z",
+      "publishedAt": "2026-12-19T22:21:43Z",
       "addedAt": "2026-12-17T16:29:35.311Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -49488,7 +50236,7 @@
       "url": "https://github.com/xfynx/prsche-disasm",
       "excerpt": "Reverse engineering and C/C++ source recovery of Need for Speed: Porsche Unleashed / Porsche 2000 (NFS5, PC 2000), with original-binary indexes, native differential tests and Rust port research.",
       "image": "",
-      "publishedAt": "2026-12-18T22:36:06Z",
+      "publishedAt": "2026-12-19T23:26:38Z",
       "addedAt": "2026-12-16T22:20:25.102Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -50069,12 +50817,12 @@
       "addedAt": "2026-12-16T22:20:21.788Z"
     },
     {
-      "id": "gh-1443519371",
-      "title": "Dittobyte/Recompia: A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
-      "url": "https://github.com/Dittobyte/Recompia",
-      "excerpt": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
+      "id": "gh-1495574682",
+      "title": "ibuhs/Xenith: One iPhone library for your own games: 61 native Xbox 360 ports recompiled to ARM64 with Metal, Nintendo Switch games, built-in Xbox 360, PS2, GameCube, Wii and Wii U emulators, and Xbox Cloud Gaming and PlayStation Remote Play.",
+      "url": "https://github.com/ibuhs/Xenith",
+      "excerpt": "One iPhone library for your own games: 61 native Xbox 360 ports recompiled to ARM64 with Metal, Nintendo Switch games, built-in Xbox 360, PS2, GameCube, Wii and Wii U emulators, and Xbox Cloud Gaming and PlayStation Remote Play.",
       "image": "",
-      "publishedAt": "2026-12-19T19:22:49Z",
+      "publishedAt": "2026-12-19T23:08:52Z",
       "addedAt": "2026-12-16T21:40:10.484Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -50082,12 +50830,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1495574682",
-      "title": "ibuhs/Xenith: One iPhone library for your own games: 56 native Xbox 360 ports recompiled to ARM64 with Metal, Nintendo Switch games, built-in Xbox 360, PS2, GameCube, Wii and Wii U emulators, and Xbox Cloud Gaming and PlayStation Remote Play.",
-      "url": "https://github.com/ibuhs/Xenith",
-      "excerpt": "One iPhone library for your own games: 56 native Xbox 360 ports recompiled to ARM64 with Metal, Nintendo Switch games, built-in Xbox 360, PS2, GameCube, Wii and Wii U emulators, and Xbox Cloud Gaming and PlayStation Remote Play.",
+      "id": "gh-1443519371",
+      "title": "Dittobyte/Recompia: A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
+      "url": "https://github.com/Dittobyte/Recompia",
+      "excerpt": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
       "image": "",
-      "publishedAt": "2026-12-17T20:39:07Z",
+      "publishedAt": "2026-12-19T19:22:49Z",
       "addedAt": "2026-12-16T21:40:10.484Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -50121,25 +50869,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1417252543",
-      "title": "tmcleroy/cps2recomp: CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
-      "url": "https://github.com/tmcleroy/cps2recomp",
-      "excerpt": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
-      "image": "",
-      "publishedAt": "2026-12-19T19:19:01Z",
-      "addedAt": "2026-12-16T21:40:09.395Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
       "id": "gh-1336349050",
       "title": "TheGh0stShip/RenegadeVita: Native PS Vita and PSTV port of Command & Conquer: Renegade using the original EA/Westwood engine. Experimental campaign build • M13 and M01 completed on Vita • PC game files required.",
       "url": "https://github.com/TheGh0stShip/RenegadeVita",
       "excerpt": "Native PS Vita and PSTV port of Command & Conquer: Renegade using the original EA/Westwood engine. Experimental campaign build • M13 and M01 completed on Vita • PC game files required.",
       "image": "",
-      "publishedAt": "2026-12-19T04:25:00Z",
+      "publishedAt": "2026-12-19T22:04:02Z",
       "addedAt": "2026-12-16T21:40:09.395Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -50148,11 +50883,24 @@
     },
     {
       "id": "gh-1422644262",
-      "title": "rauwman/geometry-wars-retro-evolved-2-online: Geometry Wars: Retro Evolved 2 on Windows, Linux and Steam Deck, with a global leaderboard, replays and player cards. Based on saulob's PC port.",
+      "title": "rauwman/geometry-wars-retro-evolved-2-online: Geometry Wars: Retro Evolved 2 with a native Vulkan renderer and a native Steam Deck build (also Windows and Linux): global leaderboard, replays and player cards. Based on saulob's PC port.",
       "url": "https://github.com/rauwman/geometry-wars-retro-evolved-2-online",
-      "excerpt": "Geometry Wars: Retro Evolved 2 on Windows, Linux and Steam Deck, with a global leaderboard, replays and player cards. Based on saulob's PC port.",
+      "excerpt": "Geometry Wars: Retro Evolved 2 with a native Vulkan renderer and a native Steam Deck build (also Windows and Linux): global leaderboard, replays and player cards. Based on saulob's PC port.",
       "image": "",
-      "publishedAt": "2026-12-18T19:31:33Z",
+      "publishedAt": "2026-12-19T21:56:04Z",
+      "addedAt": "2026-12-16T21:40:09.395Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1417252543",
+      "title": "tmcleroy/cps2recomp: CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+      "url": "https://github.com/tmcleroy/cps2recomp",
+      "excerpt": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+      "image": "",
+      "publishedAt": "2026-12-19T19:19:01Z",
       "addedAt": "2026-12-16T21:40:09.395Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -60403,21 +61151,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "yu5jk3",
-      "title": "Лена Тронина учится выживать в мире азартных игр в трейлере сериала «Казино»",
-      "url": "https://www.intermedia.ru/news/408824",
-      "excerpt": "Первый тизер-трейлер сериала «Казино» представил 16 декабря 2026 года онлайн-кинотеатр «Кинопоиск». «ИнтерМедиа» напоминает, что главные...",
-      "content": "Первый тизер-трейлер сериала «Казино» представил 16 декабря 2026 года онлайн-кинотеатр «Кинопоиск». «ИнтерМедиа» напоминает, что главные...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T11:47:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "1lhz37a",
       "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
       "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
@@ -60434,21 +61167,6 @@
       "sourceId": "wired-ai",
       "source": "WIRED AI",
       "category": "ai",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "k8fmv",
-      "title": "‘Liminal’ Is an Atmospheric DIY Film Shot Guerrilla-Style in Barcelona (Exclusive Rotterdam First Look)",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/rotterdam-2027-iffr-liminal-diy-film-barcelona-first-look-1236777048/",
-      "excerpt": "Alberto García Ballesteros' debut feature, premiering in IFFR's Bright Futures section, follows a young Turkish woman living alone, who is pushed to the breaking point by the city's hostility.",
-      "content": "Alberto García Ballesteros' debut feature, premiering in IFFR's Bright Futures section, follows a young Turkish woman living alone, who is pushed to the breaking point by the city's hostility.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T11:45:00.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
@@ -60643,21 +61361,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "10i35px",
-      "title": "Поклонница расплакалась, увидев Егора Крида",
-      "url": "https://www.intermedia.ru/news/408822",
-      "excerpt": "Новый выпуск шоу «Слушай, кто пришёл!» с Егором Кридом опубликован на VK Video. Артист устроил сюрприз Кате, которая слушает Крида уже 13 лет:...",
-      "content": "Новый выпуск шоу «Слушай, кто пришёл!» с Егором Кридом опубликован на VK Video. Артист устроил сюрприз Кате, которая слушает Крида уже 13 лет:...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T11:31:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "1ehu159",
       "title": "\"We made a lot of mistakes over the years\" - Splitgate developer 1047 Games avoids closure after securing funding from original investors",
       "url": "https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors",
@@ -60722,34 +61425,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "o2o19i",
-      "title": "Michel Hazanavicius Details AI Use In Making Of ‘The Third Hand’: “I Would Hate For AI To Take The Pleasure Of Making A Movie” – Les Arcs",
-      "url": "https://deadline.com/2026/12/michel-hazanavicius-ai-third-hand-1237250072/",
-      "excerpt": "Oscar-winning director Michel Hazanavicius has explored a variety of genre across his 33-year career from early OSS 117 spy spoofs to silent movie The Artist, war drama The Search, biopic Godard Mon Amour, zombie movie Final Cut and animation The Most…",
-      "content": "Oscar-winning director Michel Hazanavicius has explored a variety of genre across his 33-year career from early OSS 117 spy spoofs to silent movie The Artist, war drama The Search, biopic Godard Mon Amour, zombie movie Final Cut and animation The Most Precious Of Cargoes. His upcoming film The Third Hand sees him blend techniques employed […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/CNICOLDSC_0466.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/CNICOLDSC_0466.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/CNICOLDSC_0448.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/09/The-Third-Hand-Approved-Still.jpeg?w=1024&h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T11:30:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "1xlofmv",
       "title": "Halo Is Finally Getting A Movie, Though Not The Blockbuster You'd Expect",
       "url": "https://www.purexbox.com/news/2026/12/halo-is-finally-getting-a-movie-though-not-the-blockbuster-youd-expect",
@@ -60810,26 +61485,6 @@
       "sourceId": "motor1",
       "source": "Motor1",
       "category": "cars",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "j56d53",
-      "title": "Canal+ Blasts French Government Over Tax Hike, Putting $1.1 Billion Cinema Deal at Risk",
-      "url": "https://variety.com/2026/film/global/canal-blasts-french-government-tax-hike-putting-cinema-deal-1236976402/",
-      "excerpt": "Canal+ is gearing up for a fight with the French government over a tax hike that could cost the pay-TV giant €200 million ($230 million) a year and unravel its landmark $1.1 billion deal with the French film industry. The government has surprisingly revived a…",
-      "content": "Canal+ is gearing up for a fight with the French government over a tax hike that could cost the pay-TV giant €200 million ($230 million) a year and unravel its landmark $1.1 billion deal with the French film industry. The government has surprisingly revived a measure doubling VAT on pay-TV subscriptions from 10% to 20% […]",
-      "image": "https://variety.com/wp-content/uploads/2026/09/113569-UN_BON_PETIT_SOLDAT__A_GOOD_LITLLE_SOLDIER__-_Actress_Alba_Rohrwacher.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/09/113569-UN_BON_PETIT_SOLDAT__A_GOOD_LITLLE_SOLDIER__-_Actress_Alba_Rohrwacher.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T11:28:28.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
@@ -60902,30 +61557,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "142ak98",
-      "title": "‘The Seaside Mysteries’ With Alex Jennings & Jack Davenport Brings Cozy Crime To Cape Town & South African Drama To A Wider Audience",
-      "url": "https://deadline.com/2026/12/jack-davenport-alex-jennings-seaside-mysteries-acorn-tv-1237251922/",
-      "excerpt": "“I’ve never been on a set where you’re constantly reminded to check for penguins under your car,” says Nimrod Geva of Johannesburg-based Quizzical Pictures, which is making The Seaside Mysteries for Acorn TV in the U.S. and M-Net in Africa. The cozy crime…",
-      "content": "“I’ve never been on a set where you’re constantly reminded to check for penguins under your car,” says Nimrod Geva of Johannesburg-based Quizzical Pictures, which is making The Seaside Mysteries for Acorn TV in the U.S. and M-Net in Africa. The cozy crime series features British stars Alex Jennings and Jack Davenport, with the former […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/the-seaside-mysteries-jack-davenport-credit-quizzical-pictures.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/the-seaside-mysteries-jack-davenport-credit-quizzical-pictures.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Murder-by-the-sea-26-10-26-day-11-52-episode-6-scene-59A-6334.jpg?w=1024&h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T11:24:52.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "19ock2f",
       "title": "Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, though it should at least look better",
       "url": "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro",
@@ -60943,21 +61574,6 @@
       "source": "Eurogamer",
       "category": "games",
       "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "zo4cn0",
-      "title": "Отменены концерты Миланы Хаметовой",
-      "url": "https://www.intermedia.ru/news/408821",
-      "excerpt": "Команда певицы и блогера Миланы Хаметовой сообщила об отмене ее российских концертов. Причиной форс-мажора стало то, что организатор...",
-      "content": "Команда певицы и блогера Миланы Хаметовой сообщила об отмене ее российских концертов. Причиной форс-мажора стало то, что организатор...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T11:21:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
@@ -61071,26 +61687,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "1nkw32h",
-      "title": "Kit Harington Says ‘Heartthrob’ Label Is ‘Demeaning’ and Some Sex Scenes Feel Like ‘Getting My Arse Out for No Reason’",
-      "url": "https://variety.com/2026/tv/global/kit-harington-heartthrob-label-sex-scenes-no-reason-1236976395/",
-      "excerpt": "Kit Harington is over being called a “heartthrob.” In a new interview with The Times, the “Game of Thrones” and “Industry” actor said: “I don’t know why men still get referred to as heartthrobs or hunks. It’s demeaning. It’s like referring to a female actor…",
-      "content": "Kit Harington is over being called a “heartthrob.” In a new interview with The Times, the “Game of Thrones” and “Industry” actor said: “I don’t know why men still get referred to as heartthrobs or hunks. It’s demeaning. It’s like referring to a female actor as a babe. We’re beyond that, aren’t we?” The 39-year-old […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/kit-harington.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/kit-harington.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T11:08:25.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "p7j8jq",
       "title": "«Неясно, что мы сделали не так». Латвия начала отказывать российским журналистам в продлении ВНЖ",
       "url": "https://www.bbc.com/russian/articles/cm879zq71n39o?at_medium=RSS&at_campaign=rss",
@@ -61167,21 +61763,6 @@
       "sourceId": "habr-ai",
       "source": "Habr AI",
       "category": "ai",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "zy3ybz",
-      "title": "Роберт Дауни-младший разрешил всем наступать на свою звезду на Аллее славы",
-      "url": "https://www.intermedia.ru/news/408820",
-      "excerpt": "Звезда Роберта Дауни-младшего появилась на Аллее славы Голливуда. Церемония закладки состоялась 15 декабря 2026 года - в самый разгар...",
-      "content": "Звезда Роберта Дауни-младшего появилась на Аллее славы Голливуда. Церемония закладки состоялась 15 декабря 2026 года - в самый разгар...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T11:03:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
       "lang": "ru",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
@@ -61604,21 +62185,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "2d6kwf",
-      "title": "Лариса Долина удивилась информации о своей книге",
-      "url": "https://www.intermedia.ru/news/408819",
-      "excerpt": "Певица Лариса Долина удивилась вопросу по поводу новостей о написании автобиографии. Как «ИнтерМедиа» сообщало ранее, артистка...",
-      "content": "Певица Лариса Долина удивилась вопросу по поводу новостей о написании автобиографии. Как «ИнтерМедиа» сообщало ранее, артистка...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T10:45:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "6yhigw",
       "title": "Guardians Of The Galaxy Update Improves Switch 2 Performance, Here Are The Patch Notes",
       "url": "https://www.nintendolife.com/news/2026/12/guardians-of-the-galaxy-update-improves-switch-2-performance-here-are-the-patch-notes",
@@ -61711,61 +62277,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "236z7g",
-      "title": "Дима Билан снизил гонорар за корпоративы, но требует Maybach и три гримерки",
-      "url": "https://www.intermedia.ru/news/408818",
-      "excerpt": "Дима Билан стал самым востребованным артистом на новогодних заказных мероприятиях. В этом году певец снизил свой гонорар на 1 млн...",
-      "content": "Дима Билан стал самым востребованным артистом на новогодних заказных мероприятиях. В этом году певец снизил свой гонорар на 1 млн...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T10:35:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "w11dfd",
-      "title": "Lee Sang-Yeob, Leo Of K-Pop Group VIXX & Ki Eun-Se Lead Korean Horror Film From Abner Pastoll",
-      "url": "https://deadline.com/2026/12/korean-horror-film-lee-sang-yeob-leo-vixx-ki-eun-se-cast-1237251914/",
-      "excerpt": "EXCLUSIVE: British-South African writer-director Abner Pastoll (Nervous) has quietly wrapped the first block of filming on an untitled new horror feature in Seoul, marking his first fully Korean-language film. Cast includes Lee Sang-yeob (Once We Were Us)…",
-      "content": "EXCLUSIVE: British-South African writer-director Abner Pastoll (Nervous) has quietly wrapped the first block of filming on an untitled new horror feature in Seoul, marking his first fully Korean-language film. Cast includes Lee Sang-yeob (Once We Were Us), Jung Taek-woon, known as Leo of K-pop group VIXX, and Ki Eun-se (Red Swan). Written by Pastoll and […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Lee-Sang-yeob-Jung-Taek-woon-and-Ki-Eun-se.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Lee-Sang-yeob-Jung-Taek-woon-and-Ki-Eun-se.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T10:30:12.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "612xhx",
-      "title": "Marilyn Monroe Meets Kurosawa Akira in Endo Tomuya Novel ‘Angel and Samurai,’ Optioned by Stars Collective for AI-Assisted Film (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/news/marilyn-monroe-kurosawa-novel-angel-samurai-ai-film-1236976408/",
-      "excerpt": "A meeting between Marilyn Monroe and Kurosawa Akira in 1950s Tokyo that never happened in real life is headed for the screen, after Los Angeles-based IP and entertainment group Stars Collective optioned film rights to Japanese author Endo Tomuya’s novel…",
-      "content": "A meeting between Marilyn Monroe and Kurosawa Akira in 1950s Tokyo that never happened in real life is headed for the screen, after Los Angeles-based IP and entertainment group Stars Collective optioned film rights to Japanese author Endo Tomuya’s novel “Angel and Samurai: Marilyn Monroe and Akira Kurosawa.” Stars Collective will develop and produce the […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Monroe-Kurosawa.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/Monroe-Kurosawa.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T10:30:00.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "m0yxyp",
       "title": "BYD Fights JLR Over Defender Design In Escalating Legal Battle",
       "url": "https://www.motor1.com/news/819023/byd-ti7-defender-design-rights/",
@@ -61802,26 +62313,6 @@
       "sourceId": "rps",
       "source": "Rock Paper Shotgun",
       "category": "pc",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "24cd6s",
-      "title": "‘Harry Potter’: HBO Urges Fans to Stay Away From London World Premiere",
-      "url": "https://variety.com/2026/tv/global/harry-potter-fans-urged-to-stay-away-from-london-premiere-1236976393/",
-      "excerpt": "“Harry Potter” fans — and detractors — will not be able to greet the new residents of Hogwarts at the show’s world premiere in London. HBO has gone against the grain of usual premieres in Leicester Square and is urging those without tickets to stay away on…",
-      "content": "“Harry Potter” fans — and detractors — will not be able to greet the new residents of Hogwarts at the show’s world premiere in London. HBO has gone against the grain of usual premieres in Leicester Square and is urging those without tickets to stay away on Wednesday for its grand unveiling of “Harry Potter and the […]",
-      "image": "https://variety.com/wp-content/uploads/2026/03/dominic-mclaughlin.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/03/dominic-mclaughlin.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T10:27:08.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
@@ -61956,26 +62447,6 @@
       "sourceId": "nintendoeverything",
       "source": "Nintendo Everything",
       "category": "consoles",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "1cvdsp1",
-      "title": "Berlin Film Festival To Fete Gus Van Sant With Honorary Golden Bear",
-      "url": "https://deadline.com/2026/12/berlin-film-festival-gus-van-sant-honorary-golden-bear-1237251875/",
-      "excerpt": "Good Will Hunting Oscar-nominated director Gus Van Sant will be awarded the Berlin Film Festival’s Honorary Golden Bear at its 77th edition in February. The American director, screenwriter, producer, musician and photographer will be presented with the award…",
-      "content": "Good Will Hunting Oscar-nominated director Gus Van Sant will be awarded the Berlin Film Festival’s Honorary Golden Bear at its 77th edition in February. The American director, screenwriter, producer, musician and photographer will be presented with the award during the opening ceremony at the Berlinale Palast on February 10, 2027. “Gus Van Sant is a […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Gus_Van_Sant.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Gus_Van_Sant.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T10:16:04.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
@@ -64821,7 +65292,7 @@
       "url": "https://github.com/Pessegos/prince-of-persia-1-macintosh-native",
       "excerpt": "Native reimplementation of the Macintosh version of Prince of Persia.",
       "image": "",
-      "publishedAt": "2026-12-19T15:38:12Z",
+      "publishedAt": "2026-12-19T22:22:42Z",
       "addedAt": "2026-12-16T01:33:06.426Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -83385,26 +83856,6 @@
       "addedAt": "2026-12-14T08:14:38.949Z"
     },
     {
-      "id": "19wtrhg",
-      "title": "Больше подробностей о «Ведьмаке 4»: новое Сопряжение, политическая драма и углубление сюжета",
-      "url": "https://www.igromania.ru/news/170680/bolshe-podrobnostej-o-vedmake-4-novoe-sopryazhenie-politicheskaya-drama-i-uglublenie-syuzheta/",
-      "excerpt": "Разработчики игры «Ведьмак 4» раскрыли ещё больше подробностей о грядущих похождениях Цири. Главное: в основу сюжета ляжет новое Сопряжение Сфер;",
-      "content": "Разработчики игры «Ведьмак 4» раскрыли ещё больше подробностей о грядущих похождениях Цири. Главное: в основу сюжета ляжет новое Сопряжение Сфер;",
-      "image": "https://newcdn.igromania.ru//r/0090f78f719f0edef7af8a1c7d5646c5/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/14/ecaa9072-e58f-476d-a7f0-24fb13b02cce.jpeg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/0090f78f719f0edef7af8a1c7d5646c5/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/14/ecaa9072-e58f-476d-a7f0-24fb13b02cce.jpeg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T06:47:55.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-14T08:14:38.949Z"
-    },
-    {
       "id": "1jgey6q",
       "title": "Українське командування зафіксувало 47 російських атак на Покровському напрямку за добу",
       "url": "https://www.radiosvoboda.org/a/news-komanduvannia-47-rosiiskyh-atak-pokrovskyi-napriamok/33919294.html",
@@ -83422,26 +83873,6 @@
       "source": "Radio Svoboda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-14T08:14:38.949Z"
-    },
-    {
-      "id": "1ln3eq2",
-      "title": "Очаровательная демонесса из PUKEY GODDESS SHOT TRICK получит милую фигурку",
-      "url": "https://www.playground.ru/pukey_goddes_shot_trick/news/ocharovatelnaya_demonessa_iz_pukey_goddess_shot_trick_poluchit_miluyu_figurku-1899393",
-      "excerpt": "Вирусный симулятор алкогольного выживания PUKEY GODDESS SHOT TRICK продолжает показывать феноменальный успех. Начав свой путь с полумиллиона проданных копий в день премьеры, проект уже добрался до 2 миллионов проданных копий, а значит самое время запускать...",
-      "content": "Вирусный симулятор алкогольного выживания PUKEY GODDESS SHOT TRICK продолжает показывать феноменальный успех. Начав свой путь с полумиллиона проданных копий в день премьеры, проект уже добрался до 2 миллионов проданных копий, а значит самое время запускать...",
-      "image": "https://i.playground.ru/e/JD_AenyixWuGcMaBmojBHw.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/JD_AenyixWuGcMaBmojBHw.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T06:46:52.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-14T08:14:38.949Z"
     },
     {
@@ -88105,12 +88536,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1400563069",
-      "title": "kirklandsig/halo2-decompiled: Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
-      "url": "https://github.com/kirklandsig/halo2-decompiled",
-      "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
+      "id": "gh-1308504857",
+      "title": "Laeresh/CSVM: Open-source remake of Crimson Skies (2000) — plays the original game using your own files",
+      "url": "https://github.com/Laeresh/CSVM",
+      "excerpt": "Open-source remake of Crimson Skies (2000) — plays the original game using your own files",
       "image": "",
-      "publishedAt": "2026-12-19T18:17:42Z",
+      "publishedAt": "2026-12-19T21:10:04Z",
       "addedAt": "2026-12-13T04:19:39.704Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -88118,12 +88549,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1308504857",
-      "title": "Laeresh/CSVM: Open-source remake of Crimson Skies (2000) — plays the original game using your own files",
-      "url": "https://github.com/Laeresh/CSVM",
-      "excerpt": "Open-source remake of Crimson Skies (2000) — plays the original game using your own files",
+      "id": "gh-1400563069",
+      "title": "kirklandsig/halo2-decompiled: Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
+      "url": "https://github.com/kirklandsig/halo2-decompiled",
+      "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-18T15:44:17Z",
+      "publishedAt": "2026-12-19T18:17:42Z",
       "addedAt": "2026-12-13T04:19:39.704Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -88791,7 +89222,7 @@
       "url": "https://github.com/joaodvalexandre/wushi-recomp",
       "excerpt": "Wu Shi Recomp (wushi-recomp): Mortal Kombat: Shaolin Monks native Windows PC port via PS2 static recompilation",
       "image": "",
-      "publishedAt": "2026-12-19T19:07:59Z",
+      "publishedAt": "2026-12-19T21:51:27Z",
       "addedAt": "2026-12-13T03:15:37.314Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
