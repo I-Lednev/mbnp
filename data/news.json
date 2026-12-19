@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T20:14:02.231Z",
-  "tookMs": 62463,
+  "generatedAt": "2026-12-19T21:12:01.940Z",
+  "tookMs": 8138,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 373,
+    "ai": 375,
     "games": 600,
     "announces": 60,
     "mobile": 0,
     "releases": 59,
     "rumors": 6,
     "software": 97,
-    "science": 318,
+    "science": 323,
     "entertainment": 600,
-    "ports": 246,
+    "ports": 252,
     "pc": 166,
-    "consoles": 483,
+    "consoles": 484,
     "hardware": 180,
     "industry": 82,
     "updates": 39,
     "aimods": 19,
     "aisoft": 107,
     "cars": 492,
-    "war": 547,
-    "total": 4474
+    "war": 548,
+    "total": 4489
   },
   "sourceCount": 89,
   "sources": [
@@ -678,12 +678,6 @@
       "error": "HTTP 403"
     },
     {
-      "source": "Playground",
-      "url": "https://www.playground.ru/rss/news.xml",
-      "error": "таймаут",
-      "reused": 10
-    },
-    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -699,21 +693,9 @@
       "error": "HTTP 404"
     },
     {
-      "source": "Phys.org",
-      "url": "https://phys.org/rss-feed/",
-      "error": "HTTP 429",
-      "reused": 10
-    },
-    {
       "source": "r/emulation",
       "url": "https://www.reddit.com/r/emulation/new/.rss",
       "error": "HTTP 429"
-    },
-    {
-      "source": "PlayStation Universe",
-      "url": "https://www.psu.com/feed/",
-      "error": "ответ не похож на RSS/Atom",
-      "reused": 10
     },
     {
       "source": "Kyiv Independent",
@@ -733,6 +715,511 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1502426875",
+      "title": "TheRealDimas/koelsch: KOELSCH is a standalone Windows x64 fork of VODKA, a standalone Xbox Series S / X Compability Layer. It adds console and handheld profiles, upscaling and frame generation, NVIDIA RTX and AMD Radeon tuning, HDR, keyboard and mouse controls, a game-copy library, mods, saves, and diagnostics. Supply your own game copy; no game files are included.",
+      "url": "https://github.com/TheRealDimas/koelsch",
+      "excerpt": "KOELSCH is a standalone Windows x64 fork of VODKA, a standalone Xbox Series S / X Compability Layer. It adds console and handheld profiles, upscaling and frame generation, NVIDIA RTX and AMD Radeon tuning, HDR, keyboard and mouse controls, a game-copy library, mods, saves, and diagnostics. Supply your own game copy; no game files are included.",
+      "image": "",
+      "publishedAt": "2026-12-19T20:58:20Z",
+      "addedAt": "2026-12-19T21:11:57.612Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1468305833",
+      "title": "timboat/dark-souls-ps3-recomp: Unhollowed: a native macOS (Apple silicon, Metal) port of Dark Souls (PS3) by static recompilation. Bring your own disc.",
+      "url": "https://github.com/timboat/dark-souls-ps3-recomp",
+      "excerpt": "Unhollowed: a native macOS (Apple silicon, Metal) port of Dark Souls (PS3) by static recompilation. Bring your own disc.",
+      "image": "",
+      "publishedAt": "2026-12-19T20:56:30Z",
+      "addedAt": "2026-12-19T21:11:57.612Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1467979075",
+      "title": "GameRecomp/TechnoMageRecomp: Static recompilation of TechnoMage",
+      "url": "https://github.com/GameRecomp/TechnoMageRecomp",
+      "excerpt": "Static recompilation of TechnoMage",
+      "image": "",
+      "publishedAt": "2026-12-19T20:55:36Z",
+      "addedAt": "2026-12-19T21:11:57.612Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1410990118",
+      "title": "nsmbu-recomp/nsmbu-recomp: New Super Mario Bros. U: Native Port / Recompilation",
+      "url": "https://github.com/nsmbu-recomp/nsmbu-recomp",
+      "excerpt": "New Super Mario Bros. U: Native Port / Recompilation",
+      "image": "",
+      "publishedAt": "2026-12-19T20:42:03Z",
+      "addedAt": "2026-12-19T21:11:57.612Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1069797622",
+      "title": "lunarmeadow/barrett: A modern Rise of the Triad source port deep in features and enhancements.",
+      "url": "https://github.com/lunarmeadow/barrett",
+      "excerpt": "A modern Rise of the Triad source port deep in features and enhancements.",
+      "image": "",
+      "publishedAt": "2026-12-19T20:19:24Z",
+      "addedAt": "2026-12-19T21:11:57.291Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1468096508",
+      "title": "guillaumemonet/fears-java: Portage Java / jMonkeyEngine 3.9 de Fears (Amiga AGA, 1995) : moteur réécrit depuis l'assembleur 68k, rendu 3D, données extraites des disquettes d'origine",
+      "url": "https://github.com/guillaumemonet/fears-java",
+      "excerpt": "Portage Java / jMonkeyEngine 3.9 de Fears (Amiga AGA, 1995) : moteur réécrit depuis l'assembleur 68k, rendu 3D, données extraites des disquettes d'origine",
+      "image": "",
+      "publishedAt": "2026-12-19T20:32:19Z",
+      "addedAt": "2026-12-19T21:11:56.777Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "2iy7be",
+      "title": "Willie Geist Says Goodbye To Joe & Mika In Final ‘Morning Joe’ Segment: “Twenty Years Is Not A Job, It’s A Life”",
+      "url": "https://deadline.com/2026/12/willie-geist-morning-joe-final-appearance-1237255070/",
+      "excerpt": "Willie Geist said goodbye to Morning Joe yesterday in a segment that saw his MS NOW colleagues, including, of course, Joe Scarborough and Mika Brzezinski gathering for the send-off. “Everything good that’s happened in my life professionally started right…",
+      "content": "Willie Geist said goodbye to Morning Joe yesterday in a segment that saw his MS NOW colleagues, including, of course, Joe Scarborough and Mika Brzezinski gathering for the send-off. “Everything good that’s happened in my life professionally started right her,” co-anchor Geist said at the end of the segment. “Thank you Joe, thank you, Mika. […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2207751462.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2207751462.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T21:08:06.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "inqp5t",
+      "title": "Guns of Eschaton — сырой алмаз. Рецензия",
+      "url": "https://3dnews.ru/1152724/guns-of-eschaton-review",
+      "excerpt": "Под конец года вышел любопытный проект — соулслайк с видом от первого лица в антураже вестерна, Guns of Eschaton. А ещё это последняя работа прославленного Виктора Антонова, художественного директора Half-Life 2. Такое точно нельзя пропускать, хоть игра и…",
+      "content": "Под конец года вышел любопытный проект — соулслайк с видом от первого лица в антураже вестерна, Guns of Eschaton. А ещё это последняя работа прославленного Виктора Антонова, художественного директора Half-Life 2. Такое точно нельзя пропускать, хоть игра и определённо не для всех. Но, может, именно вас она заинтересует — узнайте наверняка в рецензии",
+      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/16/1152724/Guns_of_Eschaton_screenshot_onpage_1.jpg",
+      "images": [
+        {
+          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/16/1152724/Guns_of_Eschaton_screenshot_onpage_1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T21:00:00.000Z",
+      "sourceId": "3dnews-games",
+      "source": "3DNews Игры",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "1x2lf0v",
+      "title": "How Dune: Part Three Offers A Taste Of Denis Villeneuve's James Bond Movie",
+      "url": "https://www.slashfilm.com/2350336/dune-part-three-taste-denis-villeneuve-james-bond-movie/",
+      "excerpt": "You can see how Denis Villeneuve may approach his James Bond movie based on Dune: Part Three, particularly in terms of the film's tone and action.",
+      "content": "You can see how Denis Villeneuve may approach his James Bond movie based on Dune: Part Three, particularly in terms of the film's tone and action.",
+      "image": "https://www.slashfilm.com/img/gallery/how-dune-part-three-offers-a-taste-of-denis-villeneuves-james-bond-movie/l-intro-1797602909.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/how-dune-part-three-offers-a-taste-of-denis-villeneuves-james-bond-movie/l-intro-1797602909.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/how-dune-part-three-offers-a-taste-of-denis-villeneuves-james-bond-movie/intro-1797602909.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T21:00:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "rgum69",
+      "title": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was",
+      "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
+      "excerpt": "You won't Adam & Eve it. A prominent Pro Evolution Soccer kit creator is taking a break from football shirts to re-texture a modded version of Team Soho’s The Getaway – and it looks great. While still popular among fans, the London-based open world rarely…",
+      "content": "You won't Adam & Eve it.\n\nA prominent Pro Evolution Soccer kit creator is taking a break from football shirts to re-texture a modded version of Team Soho’s The Getaway – and it looks great.\n\nWhile still popular among fans, the London-based open world rarely gets the attention it deserves.\n\nRead the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/ae2236ed5a280/small.jpg",
+      "images": [
+        {
+          "url": "https://images.pushsquare.com/ae2236ed5a280/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.pushsquare.com/ae2236ed5a280/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T21:00:00.000Z",
+      "sourceId": "pushsquare",
+      "source": "Push Square",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "86cb99",
+      "title": "Работа в эру ИИ? Please…",
+      "url": "https://habr.com/ru/articles/1122380/",
+      "excerpt": "Навеяно статьей https://habr.com/ru/articles/1122204/ - пунктом про ответственность В статье хочется порассуждать о стратегиях и ощущениях об отрасли. Как правило, статистика подхватывает тренды чуть позже. Будущее уже здесь, оно просто неравномерно…",
+      "content": "Навеяно статьей https://habr.com/ru/articles/1122204/ - пунктом про ответственность\n\nВ статье хочется порассуждать о стратегиях и ощущениях об отрасли. Как правило, статистика подхватывает тренды чуть позже. Будущее уже здесь, оно просто неравномерно распределено\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/3c/9c/de/3c9cde02b4ed68a85376ed36ebc47ea5.webp",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/3c/9c/de/3c9cde02b4ed68a85376ed36ebc47ea5.webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T20:49:54.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "e139em",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "excerpt": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "content": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "sourceId": "techcrunch-ai",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "zv3smb",
+      "title": "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
+      "url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
+      "excerpt": "While Scarlett Johansson has been tight-lipped about her involvement in “The Batman Part II” thus far, she recently explained that part of the reason she wanted to join the film was because of Robert Pattinson. Speaking with Vanity Fair alongside Adam Driver…",
+      "content": "While Scarlett Johansson has been tight-lipped about her involvement in “The Batman Part II” thus far, she recently explained that part of the reason she wanted to join the film was because of Robert Pattinson. Speaking with Vanity Fair alongside Adam Driver, with whom she co-stars in “Paper Tiger,” the “Lost in Translation” actress explained […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Newport-Beach-Film-Festival-Honors-and-Varietys-10-Actors-to-Watch-Dune-Part-Three-UK-Premiere-Arrivals-1000.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/Newport-Beach-Film-Festival-Honors-and-Varietys-10-Actors-to-Watch-Dune-Part-Three-UK-Premiere-Arrivals-1000.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T20:39:04.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "37qkg7",
+      "title": "Valve запретила проводить в Steam крупные сторонние фестивали демоверсий вместо отменённого «Играм быть»",
+      "url": "https://3dnews.ru/1152871/valve-zapretila-provodit-v-steam-krupnie-storonnie-festivali-demoversiy-vmesto-otmenyonnogo-igram-bit",
+      "excerpt": "Компания Valve обновила правила организации сторонних мероприятий в Steam, запретив устраивать в магазине общие фестивали демоверсий вместо отменённого «Играм быть» (Steam Next Fest). Получив множество заявок на проведение альтернативных показов демоверсий в…",
+      "content": "Компания Valve обновила правила организации сторонних мероприятий в Steam, запретив устраивать в магазине общие фестивали демоверсий вместо отменённого «Играм быть» (Steam Next Fest). Получив множество заявок на проведение альтернативных показов демоверсий в те же сроки (февраль 2027-го), площадка решила впредь отклонять подобные инициативы.",
+      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/19/1152871/steam_title.jpg",
+      "images": [
+        {
+          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/19/1152871/steam_title.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T20:38:00.000Z",
+      "sourceId": "3dnews-games",
+      "source": "3DNews Игры",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "1yzzgx5",
+      "title": "New shrew found hiding out in the Rockies",
+      "url": "https://phys.org/news/2026-12-shrew-rockies.html",
+      "excerpt": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly nine decades.",
+      "content": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly nine decades.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/named-after-the-ute-wo.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/named-after-the-ute-wo.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T20:30:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "1k3680x",
+      "title": "Avengers: Doomsday Repeats Marvel's Biggest Thanos Mistake",
+      "url": "https://www.slashfilm.com/2351139/avengers-doomsday-repeat-marvel-thanos-mistake/",
+      "excerpt": "Avengers: Doomsday changes Doctor Doom's origin story, creating a similar misstep that came from modifying Thanos' comic book exploits for Infinity War/Endgame",
+      "content": "Avengers: Doomsday changes Doctor Doom's origin story, creating a similar misstep that came from modifying Thanos' comic book exploits for Infinity War/Endgame",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-repeats-marvels-biggest-thanos-mistake/l-intro-1797631061.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-repeats-marvels-biggest-thanos-mistake/l-intro-1797631061.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-repeats-marvels-biggest-thanos-mistake/intro-1797631061.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T20:30:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "1g46qgk",
+      "title": "На фронті за добу сталися 85 боєзіткнень, найгарячіші - Покровський та Костянтинівський напрямки",
+      "url": "https://www.ukrinform.ua/rubric-ato/4197123-na-fronti-za-dobu-stalisa-85-boezitknen-najgaracisi-pokrovskij-ta-kostantinivskij-napramki.html",
+      "excerpt": "Протягом 19 грудня на фронті сталося 85 боєзіткнень Сил оборони України з російськими загарбниками, зокрема 7 - на Костянтинівському напрямку та 7 - на Покровському.",
+      "content": "Протягом 19 грудня на фронті сталося 85 боєзіткнень Сил оборони України з російськими загарбниками, зокрема 7 - на Костянтинівському напрямку та 7 - на Покровському.",
+      "image": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1795769810-395.jpg",
+      "images": [
+        {
+          "url": "https://static.ukrinform.com/photos/2026_11/thumb_files/630_360_1795769810-395.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T20:15:00.000Z",
+      "sourceId": "ukrinform",
+      "source": "Ukrinform",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "m22dja",
+      "title": "‘Boston Blue’ Creator Explains Casting Change As Amaury Nolasco Takes Role",
+      "url": "https://deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052/",
+      "excerpt": "Boston Blue creator Brandon Sonnier is explaining the show’s recasting of the Arturo Muñoz character earlier this month, chalking the move up to five years in prison. In an exclusive interview with Us magazine, Sonnier spoke about the decision to cast Amaury…",
+      "content": "Boston Blue creator Brandon Sonnier is explaining the show’s recasting of the Arturo Muñoz character earlier this month, chalking the move up to five years in prison. In an exclusive interview with Us magazine, Sonnier spoke about the decision to cast Amaury Nolasco in the role that had previously been played on Blue Bloods by […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2277102738-e1797710973192.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2277102738-e1797710973192.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T20:14:18.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "z00a19",
+      "title": "First images from Roman telescope foretell bright future",
+      "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+      "excerpt": "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
+      "content": "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/carina-nebula-image-fr-1.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/carina-nebula-image-fr-1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T20:00:02.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "1is1brl",
+      "title": "Крис Авеллон раскрыл судьбу Карта, Бастилы и механику HK-47 в отмененной KotOR 3",
+      "url": "https://www.playground.ru/star_wars_knights_of_the_old_republic_3/news/kris_avellon_raskryl_sudbu_karta_bastily_i_mehaniku_hk_47_v_otmenennoj_kotor_3-1901362",
+      "excerpt": "Бывший ведущий сценарист и дизайнер Obsidian Entertainment Крис Авеллон в недавней беседе с автором канала LukeKoun рассказал о планах на несостоявшуюся Star Wars: Knights of the Old Republic 3. По словам разработчика, Карт Онаси и...",
+      "content": "Бывший ведущий сценарист и дизайнер Obsidian Entertainment Крис Авеллон в недавней беседе с автором канала LukeKoun рассказал о планах на несостоявшуюся Star Wars: Knights of the Old Republic 3. По словам разработчика, Карт Онаси и...",
+      "image": "https://i.playground.ru/e/h5tuq9sKUbOgN5bIJ9x6MQ.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/h5tuq9sKUbOgN5bIJ9x6MQ.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T19:05:07.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "9rzyri",
+      "title": "New optics sharpen a ground-based telescope's view by countering atmospheric blur",
+      "url": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html",
+      "excerpt": "Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the water. In the same way, images of celestial bodies lose their sharpness when their light passes…",
+      "content": "Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the water. In the same way, images of celestial bodies lose their sharpness when their light passes through Earth's atmosphere, due to variations in temperature, humidity and pressure.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-gtc-achieves-its-h.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-gtc-achieves-its-h.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T19:00:06.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "14knr3d",
+      "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
+      "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
+      "excerpt": "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed a remarkably strong effect of a magnetic…",
+      "content": "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed a remarkably strong effect of a magnetic field on excitons in a layered magnetic semiconductor. A relatively modest field, on the order of 2 tesla, is enough to produce the effect. The results have been published in Nature Communications.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/record-breaking-effect.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/record-breaking-effect.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T19:00:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "1g0m4kn",
+      "title": "Для Fallout 4 вышел мод, добавляющий разрушаемость более 900 объектов игрового мира",
+      "url": "https://www.playground.ru/fallout_4/news/dlya_fallout_4_vyshel_mod_dobavlyayuschij_razrushaemost_bolee_900_obektov_igrovogo_mira-1901357",
+      "excerpt": "Моддер под псевдонимом Bryant21 выпустил бета-версию модификации Destructible World для Fallout 4, которая позволяет разрушать более 900 ранее статичных объектов окружающего мира, делая исследование постапокалиптического Содружества более реалистичным.",
+      "content": "Моддер под псевдонимом Bryant21 выпустил бета-версию модификации Destructible World для Fallout 4, которая позволяет разрушать более 900 ранее статичных объектов окружающего мира, делая исследование постапокалиптического Содружества более реалистичным.",
+      "image": "https://i.playground.ru/e/slZp89s7KlMVGUoGAPw8GA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/slZp89s7KlMVGUoGAPw8GA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T18:35:44.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "1o1op4k",
+      "title": "The Witcher 4 будет содержать намёки на следующие игры новой трилогии",
+      "url": "https://www.playground.ru/witcher_4/news/the_witcher_4_budet_soderzhat_namyoki_na_sleduyuschie_igry_novoj_trilogii-1901355",
+      "excerpt": "The Witcher 4 будет содержать ненавязчивые намёки на события следующих игр новой трилогии. Об этом рассказал нарративный директор CD Projekt Red Филипп Вебер в интервью Bloomberg. Разработчики уже продумывают долгосрочное развитие серии и хотят заранее...",
+      "content": "The Witcher 4 будет содержать ненавязчивые намёки на события следующих игр новой трилогии. Об этом рассказал нарративный директор CD Projekt Red Филипп Вебер в интервью Bloomberg. Разработчики уже продумывают долгосрочное развитие серии и хотят заранее...",
+      "image": "https://i.playground.ru/e/mDnoA7onLIxl6yvjDj8FnQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/mDnoA7onLIxl6yvjDj8FnQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T18:25:19.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "1matz6w",
+      "title": "Cleaner shipping fuels could be warming the planet more than previously thought",
+      "url": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html",
+      "excerpt": "In 2020, the International Maritime Organization (IMO) brought in new rules that cut the sulfur content of ship fuels, reducing sulfur dioxide emissions from shipping by roughly 80%. While this was good news for air quality, it also removed many of the tiny…",
+      "content": "In 2020, the International Maritime Organization (IMO) brought in new rules that cut the sulfur content of ship fuels, reducing sulfur dioxide emissions from shipping by roughly 80%. While this was good news for air quality, it also removed many of the tiny sulfate particles that form from these emissions—and with them, a significant source of cooling that had been partially offsetting the warming influence of greenhouse gas emissions.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cleaner-shipping-fuels.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/cleaner-shipping-fuels.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T18:20:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "8rk5o",
+      "title": "Take-Two начала напрямую угрожать судебными исками разработчикам неофициальных ПК-портов GTA VI",
+      "url": "https://www.playground.ru/gta_6/news/take_two_nachala_napryamuyu_ugrozhat_sudebnymi_iskami_razrabotchikam_neofitsialnyh_pk_portov_gta_vi-1901351",
+      "excerpt": "Take-Two Interactive перешла к более решительным мерам в борьбе с неофициальными ПК-портами Grand Theft Auto VI. Теперь издатель начал направлять непосредственно разработчикам юридические уведомления с требованием прекратить работу над переносом игры на ПК.",
+      "content": "Take-Two Interactive перешла к более решительным мерам в борьбе с неофициальными ПК-портами Grand Theft Auto VI. Теперь издатель начал направлять непосредственно разработчикам юридические уведомления с требованием прекратить работу над переносом игры на ПК.",
+      "image": "https://i.playground.ru/e/cqy73IGc2x_gY3zqhoJ5Kg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/cqy73IGc2x_gY3zqhoJ5Kg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T18:08:56.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
+    {
+      "id": "r1a20b",
+      "title": "В Steam вышла Mightmancer - RPG в духе Daggerfall и Might and Magic, которую игроки назвали нейрослопом",
+      "url": "https://www.playground.ru/misc/news/v_steam_vyshla_mightmancer_rpg_v_duhe_daggerfall_i_might_and_magic_kotoruyu_igroki_nazvali_nejroslopom-1901348",
+      "excerpt": "В Steam состоялся релиз Mightmancer - олдскульной экшен-RPG от первого лица от разработчика-одиночки под брендом Haphazardly, вдохновленной классикой 90-х вроде The Elder Scrolls II: Daggerfall и Might and Magic с 6 по 8 части. На...",
+      "content": "В Steam состоялся релиз Mightmancer - олдскульной экшен-RPG от первого лица от разработчика-одиночки под брендом Haphazardly, вдохновленной классикой 90-х вроде The Elder Scrolls II: Daggerfall и Might and Magic с 6 по 8 части. На...",
+      "image": "https://i.playground.ru/e/eMx38_bkMlo1JhDVVX-mKA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/eMx38_bkMlo1JhDVVX-mKA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T18:01:43.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-19T21:11:53.802Z"
+    },
     {
       "id": "gh-1503563098",
       "title": "ibuhs/CaptainAmericaiOS: Captain America: Super Soldier (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. 60 FPS in 86 of 91 windows of a 7.7-minute session on iPhone.",
@@ -1228,7 +1715,7 @@
       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "excerpt": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we…",
-      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 317\n\n# Comments: 130",
+      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 548\n\n# Comments: 211",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T18:29:30.000Z",
@@ -1722,8 +2209,8 @@
       "id": "iouyib",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
-      "excerpt": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1106 # Comments: 308",
-      "content": "Article URL: https://github.com/the-shop/mitnc\n\nComments URL: https://news.ycombinator.com/item?id=50966598\n\nPoints: 1106\n\n# Comments: 308",
+      "excerpt": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1321 # Comments: 356",
+      "content": "Article URL: https://github.com/the-shop/mitnc\n\nComments URL: https://news.ycombinator.com/item?id=50966598\n\nPoints: 1321\n\n# Comments: 356",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T16:14:51.000Z",
@@ -4860,7 +5347,7 @@
       "url": "https://github.com/MattSG/midtown-madness-3-recomp",
       "excerpt": "Native PC port of Midtown Madness 3 (Xbox) via static recompilation. Windows x64 playable, Linux x64 in testing. Bring your own disc. Experimental, AI-assisted.",
       "image": "",
-      "publishedAt": "2026-12-19T12:22:17Z",
+      "publishedAt": "2026-12-19T20:16:13Z",
       "addedAt": "2026-12-19T13:09:48.972Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -9074,8 +9561,8 @@
       "id": "k5foa6",
       "title": "Expanding our safeguards on AI research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 681 # Comments: 725",
-      "content": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\n\nComments URL: https://news.ycombinator.com/item?id=50960304\n\nPoints: 681\n\n# Comments: 725",
+      "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 711 # Comments: 740",
+      "content": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\n\nComments URL: https://news.ycombinator.com/item?id=50960304\n\nPoints: 711\n\n# Comments: 740",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T01:45:19.000Z",
@@ -9237,7 +9724,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-19T20:03:57Z",
+      "publishedAt": "2026-12-19T21:09:20Z",
       "addedAt": "2026-12-19T01:14:13.906Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -9439,11 +9926,11 @@
     },
     {
       "id": "gh-1502614325",
-      "title": "guillaumemonet/amiga-port-kit: Shared library of Eloane Studio's Amiga → Java ports: ADF and LHA reading, game data identification via config_adf.json, start-up screen with studio logo, import and licence-gated download, on desktop and Android. No game data included.",
+      "title": "guillaumemonet/amiga-port-kit: Shared library of Eloane Studio's Amiga → Java ports: ADF and LHA reading, game data identification via config_adf.json, start-up screen, OpenGL display with renderings (scanlines, CRT) and options, gamepads and a dressed Android touch pad, on desktop and Android. No game data included.",
       "url": "https://github.com/guillaumemonet/amiga-port-kit",
-      "excerpt": "Shared library of Eloane Studio's Amiga → Java ports: ADF and LHA reading, game data identification via config_adf.json, start-up screen with studio logo, import and licence-gated download, on desktop and Android. No game data included.",
+      "excerpt": "Shared library of Eloane Studio's Amiga → Java ports: ADF and LHA reading, game data identification via config_adf.json, start-up screen, OpenGL display with renderings (scanlines, CRT) and options, gamepads and a dressed Android touch pad, on desktop and Android. No game data included.",
       "image": "",
-      "publishedAt": "2026-12-19T17:40:20Z",
+      "publishedAt": "2026-12-19T20:33:08Z",
       "addedAt": "2026-12-19T00:24:06.299Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -23182,7 +23669,7 @@
       "url": "https://github.com/Jstar269/Nakagawa-Recomp",
       "excerpt": "PSP static recompiler. A new, recompiled life for your PSP games: 60 FPS Ace mode, widescreen and higher resolution. Hot Shots Tennis: Get a Grip plays today. Windows, with Android and Linux in the works.",
       "image": "",
-      "publishedAt": "2026-12-18T11:14:40Z",
+      "publishedAt": "2026-12-19T20:45:47Z",
       "addedAt": "2026-12-18T11:15:12.880Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -23255,6 +23742,19 @@
       "lang": "en"
     },
     {
+      "id": "gh-1434613489",
+      "title": "rigaz29/Ascension-R: God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
+      "url": "https://github.com/rigaz29/Ascension-R",
+      "excerpt": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
+      "image": "",
+      "publishedAt": "2026-12-19T20:31:38Z",
+      "addedAt": "2026-12-18T11:15:11.902Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1501346436",
       "title": "TYFALY/gt5p-native-port: Native Windows port of Gran Turismo 5 Prologue via static recompilation (PPU/SPU to C++, RSX to D3D11). No game content included.",
       "url": "https://github.com/TYFALY/gt5p-native-port",
@@ -23274,19 +23774,6 @@
       "excerpt": "Code shared between recomp ports (native ports made by static recompilation): an in-game overlay menu with no dependencies",
       "image": "",
       "publishedAt": "2026-12-18T17:44:16Z",
-      "addedAt": "2026-12-18T11:15:11.902Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1434613489",
-      "title": "rigaz29/Ascension-R: God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
-      "url": "https://github.com/rigaz29/Ascension-R",
-      "excerpt": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
-      "image": "",
-      "publishedAt": "2026-12-18T07:16:22Z",
       "addedAt": "2026-12-18T11:15:11.902Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -31819,7 +32306,7 @@
       "url": "https://github.com/PolygonBearRuminate/quake-4-enhanced-engine",
       "excerpt": "Quake 4 Enhanced Engine is an open-source source port built on a modernized id Tech 4 codebase that adds Vulkan and OpenGL renderers, widescreen support, and high-refresh compatibility for Quake 4. Retro gamers and modders use it to run the shooter natively on modern operating systems and handhelds with upgraded visuals.",
       "image": "",
-      "publishedAt": "2026-12-19T18:26:10Z",
+      "publishedAt": "2026-12-19T20:22:44Z",
       "addedAt": "2026-12-17T20:31:17.528Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -43623,7 +44110,7 @@
       "url": "https://github.com/mathewsbinny/win2win",
       "excerpt": "A Win32 (PE32/i386) source reconstruction and native 64-bit widening pipeline (Windows x64 first; Linux AMD64 and Windows/Linux/Android ARM64 planned), combining differential verification, a CRT-isolated live hybrid loader, and a compatibility x64 runtime oracle.",
       "image": "",
-      "publishedAt": "2026-12-19T12:05:28Z",
+      "publishedAt": "2026-12-19T20:25:57Z",
       "addedAt": "2026-12-17T09:39:57.851Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -61493,41 +61980,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "1htd8h9",
-      "title": "Gus Van Sant to Receive Berlinale’s Honorary Golden Bear",
-      "url": "https://variety.com/2026/film/global/gus-van-sant-berlinale-honorary-golden-bear-1236975696/",
-      "excerpt": "The Berlin Film Festival will award the Honorary Golden Bear for artistic lifetime achievement to U.S. filmmaker Gus Van Sant. The award will be presented during the opening ceremony on Feb. 10 at the Berlinale Palast. Van Sant was nominated for the Academy…",
-      "content": "The Berlin Film Festival will award the Honorary Golden Bear for artistic lifetime achievement to U.S. filmmaker Gus Van Sant. The award will be presented during the opening ceremony on Feb. 10 at the Berlinale Palast. Van Sant was nominated for the Academy Award for best director for both “Good Will Hunting” and “Milk.” For […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Gus-Van-Sant-002.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/Gus-Van-Sant-002.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T10:15:00.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "e1w3xn",
-      "title": "Gus Van Sant to Be Honored With Berlin Golden Bear",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/gus-van-sant-to-receive-berlin-golden-bear-lifetime-honor-1236778127/",
-      "excerpt": "Van Sant has been a Berlinale regular since his feature debut 'Mala Noche,' which premiered in Berlin in 1986.",
-      "content": "Van Sant has been a Berlinale regular since his feature debut 'Mala Noche,' which premiered in Berlin in 1986.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T10:15:00.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "1nr1qn7",
       "title": "Власти Японии попросили Трампа помочь с освобождением задержанного в России журналиста Юки Имаи",
       "url": "https://novayagazeta.eu/articles/2026/12/16/vlasti-iaponii-poprosili-trampa-pomoch-s-osvobozhdeniem-zaderzhannogo-v-rossii-zhurnalista-iuki-imai-news",
@@ -61608,41 +62060,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "414729",
-      "title": "«Мелодия» выпустила виолончельные дуэты",
-      "url": "https://www.intermedia.ru/news/408817",
-      "excerpt": "«Фирма Мелодия» выпустила в цифре альбом «Музыка для двух виолончелей. Боккерини, Глиэр, Тищенко» в исполнении Александра Загоринского...",
-      "content": "«Фирма Мелодия» выпустила в цифре альбом «Музыка для двух виолончелей. Боккерини, Глиэр, Тищенко» в исполнении Александра Загоринского...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T10:06:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "1keqb7c",
-      "title": "Rotterdam International Film Festival Unveils 2027 Lineup Featuring Tim Heidecker Dark Comedy ‘Raccoon’ In Competition",
-      "url": "https://deadline.com/2026/12/rotterdam-international-film-festival-2027-lineup-1237251906/",
-      "excerpt": "The International Film Festival Rotterdam (IFFR) has unveiled the complete lineup of films selected across the Tiger, Big Screen and Tiger Short competitions for its upcoming 56th edition, running from 28 January to 7 February 2027. “How do we imagine the…",
-      "content": "The International Film Festival Rotterdam (IFFR) has unveiled the complete lineup of films selected across the Tiger, Big Screen and Tiger Short competitions for its upcoming 56th edition, running from 28 January to 7 February 2027. “How do we imagine the future of cinema? This is always the question at the heart of our Tiger […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Raccoon_Film-Still-1.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Raccoon_Film-Still-1.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T10:01:43.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "2vblzf",
       "title": "GTA 6 Chapter 5 Mission List: Every Mission in Order & Point Of No Return",
       "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return/",
@@ -61699,26 +62116,6 @@
       "sourceId": "physorg",
       "source": "Phys.org",
       "category": "science",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "xso6sc",
-      "title": "French TV Export Awards: ‘Montmartre,’ ‘Miffy And Friends’ & Hayao Miyazaki Doc Take Top Honors",
-      "url": "https://deadline.com/2026/12/montmartre-miffy-miyazaki-french-tv-export-awards-1237251883/",
-      "excerpt": "France has crowned its top TV exports. Montmartre scooped the drama award for its distributor Studio TF1 while the latest Miffy series landed the animation accolade. The third category is for docs with Miyazaki, Spirit of Nature the winner. Montmartre has…",
-      "content": "France has crowned its top TV exports. Montmartre scooped the drama award for its distributor Studio TF1 while the latest Miffy series landed the animation accolade. The third category is for docs with Miyazaki, Spirit of Nature the winner. Montmartre has sold to the MHz Choice in the U.S. among other international buyers. The colorful […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/02/MONTMARTRE-crop.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/02/MONTMARTRE-crop.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T10:00:13.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
@@ -63544,7 +63941,7 @@
       "url": "https://github.com/ChupathingyCE/chupathingyce",
       "excerpt": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-19T20:11:52Z",
+      "publishedAt": "2026-12-19T21:11:42Z",
       "addedAt": "2026-12-16T02:38:14.134Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -72840,7 +73237,7 @@
       "url": "https://github.com/Cirno-Labs/opentouhou",
       "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
       "image": "",
-      "publishedAt": "2026-12-19T20:11:28Z",
+      "publishedAt": "2026-12-19T20:56:02Z",
       "addedAt": "2026-12-15T06:32:29.510Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -81779,7 +82176,7 @@
       "url": "https://github.com/XiONDiGiTaL/EmblemWeave",
       "excerpt": "A feature-rich recompilation launcher for Fire Emblem: Fortune's Weave, with integrated mod management and in-game enhancements.",
       "image": "",
-      "publishedAt": "2026-12-19T17:16:22Z",
+      "publishedAt": "2026-12-19T21:05:59Z",
       "addedAt": "2026-12-14T08:45:25.838Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -82128,6 +82525,19 @@
       "lang": "en"
     },
     {
+      "id": "gh-1469091346",
+      "title": "RetrogamingNaBalkone/gamecom2gba: обновлённый порт",
+      "url": "https://github.com/RetrogamingNaBalkone/gamecom2gba",
+      "excerpt": "",
+      "image": "",
+      "publishedAt": "2026-12-19T20:38:49Z",
+      "addedAt": "2026-12-14T08:14:42.245Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1484486632",
       "title": "patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition: Native ARMv7 port of The Elder Scrolls IV: Oblivion for PlayStation Vita.",
       "url": "https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition",
@@ -82147,19 +82557,6 @@
       "excerpt": "Unofficial native PlayStation 3 port of Barony v5.0.2 using PS3DEV and PSL1GHT. Requires separately owned game data.",
       "image": "",
       "publishedAt": "2026-12-15T05:45:08Z",
-      "addedAt": "2026-12-14T08:14:42.245Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1469091346",
-      "title": "RetrogamingNaBalkone/gamecom2gba: обновлённый порт",
-      "url": "https://github.com/RetrogamingNaBalkone/gamecom2gba",
-      "excerpt": "",
-      "image": "",
-      "publishedAt": "2026-12-14T08:28:46Z",
       "addedAt": "2026-12-14T08:14:42.245Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -83088,26 +83485,6 @@
       "addedAt": "2026-12-14T08:14:38.949Z"
     },
     {
-      "id": "1jsy9p9",
-      "title": "«Проект вполне могли отменить»: продюсер Pragmata рассказал о крайне негативных отзывах после ранних тестирований",
-      "url": "https://dtf.ru/games/5472260-pragmata-prodyuser-capcom-nagativnye-otzyvy",
-      "excerpt": "Поэтому игра вышла через шесть лет после анонса.",
-      "content": "Поэтому игра вышла через шесть лет после анонса.",
-      "image": "https://leonardo.osnova.io/b365d2f6-7f8f-5118-8aca-9ae1c0641193/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/b365d2f6-7f8f-5118-8aca-9ae1c0641193/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T06:37:16.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-14T08:14:38.949Z"
-    },
-    {
       "id": "vgt2zf",
       "title": "Минцифры может получить право устанавливать ограничения на зарубежный интернет для россиян. По данным «Коммерсанта», рассматривается лимит в 50 гигабайт",
       "url": "https://meduza.io/news/2026/12/14/mintsifry-mozhet-poluchit-pravo-ustanavlivat-ogranicheniya-na-zarubezhnyy-internet-dlya-rossiyan-po-dannym-kommersanta-rassmatrivaetsya-limit-v-50-gigabayt",
@@ -83139,26 +83516,6 @@
       "sourceId": "habr-ai",
       "source": "Habr AI",
       "category": "ai",
-      "lang": "ru",
-      "addedAt": "2026-12-14T08:14:38.949Z"
-    },
-    {
-      "id": "1d7cgm6",
-      "title": "Онлайн Path of Exile 2 достиг 958 тысяч одновременных игроков на всех платформах",
-      "url": "https://dtf.ru/games/5472263-path-of-exile-2-dostig-bolshogo-onlaina",
-      "excerpt": "Большая часть пришлась на Steam.",
-      "content": "Большая часть пришлась на Steam.",
-      "image": "https://leonardo.osnova.io/8f42aba0-d07a-51ba-bbe2-8f1548154793/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/8f42aba0-d07a-51ba-bbe2-8f1548154793/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T06:26:14.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-14T08:14:38.949Z"
     },
@@ -83219,26 +83576,6 @@
       "sourceId": "habr-ai",
       "source": "Habr AI",
       "category": "ai",
-      "lang": "ru",
-      "addedAt": "2026-12-14T08:14:38.949Z"
-    },
-    {
-      "id": "114uyk7",
-      "title": "Разработчики Lords of the Fallen 2 рассказали о производительности игры на консолях и PC",
-      "url": "https://www.igromania.ru/news/170679/razrabotchiki-lords-of-the-fallen-2-rasskazali-o-proizvoditelnosti-igryi-na-konsolyah-i-pc/",
-      "excerpt": "Грядущая Lords of the Fallen 2 уже в целом стабильно работает на PS5 и Xbox Series, рассказал глава CI Games Марек Тыминский По его словам, на консолях в режиме производительности игра выдаёт 60 FPS с небольшими просадками в некоторых моментах.",
-      "content": "Грядущая Lords of the Fallen 2 уже в целом стабильно работает на PS5 и Xbox Series, рассказал глава CI Games Марек Тыминский По его словам, на консолях в режиме производительности игра выдаёт 60 FPS с небольшими просадками в некоторых моментах.",
-      "image": "https://newcdn.igromania.ru//r/dc9f6ec9b8e845a43a9c3f34898a3d02/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/14/889c6d92-393b-404c-9238-358159ed998a.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/dc9f6ec9b8e845a43a9c3f34898a3d02/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/14/889c6d92-393b-404c-9238-358159ed998a.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T06:10:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-14T08:14:38.949Z"
     },
@@ -83359,26 +83696,6 @@
       "sourceId": "habr-ai",
       "source": "Habr AI",
       "category": "ai",
-      "lang": "ru",
-      "addedAt": "2026-12-14T08:14:38.949Z"
-    },
-    {
-      "id": "zlpn28",
-      "title": "Path of Exile 2 установила новый рекорд по пиковому онлайну в Steam",
-      "url": "https://www.igromania.ru/news/170678/path-of-exile2-ustanovila-novyij-rekord-po-pikovomu-onlajnu-v-steam/",
-      "excerpt": "После выхода из раннего доступа Path of Exile 2 продолжает привлекать игроков. Вчера игра обновила рекорд по пиковому онлайну в Steam — свыше 682 тысяч пользователей.",
-      "content": "После выхода из раннего доступа Path of Exile 2 продолжает привлекать игроков. Вчера игра обновила рекорд по пиковому онлайну в Steam — свыше 682 тысяч пользователей.",
-      "image": "https://newcdn.igromania.ru//r/72b148adc55ea92988a57934cc34775e/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/14/4a2e8e88-4c0b-4801-9394-4427c4389ff6.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/72b148adc55ea92988a57934cc34775e/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/14/4a2e8e88-4c0b-4801-9394-4427c4389ff6.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T05:40:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-14T08:14:38.949Z"
     },
@@ -84134,26 +84451,6 @@
       "addedAt": "2026-12-14T08:14:38.949Z"
     },
     {
-      "id": "q97pnp",
-      "title": "The Witcher 4 добавили в список желаемого более 1 миллиона раз меньше чем за сутки",
-      "url": "https://3dnews.ru/1152586/the-witcher-4-dobavili-v-spisok-gelaemogo-bolee-1-milliona-raz-menshe-chem-za-sutki",
-      "excerpt": "Польская студия CD Projekt Red на прошедшей церемонии The Game Awards 2026 представила сюжетный трейлер The Witcher 4, параллельно открыв страницы игры на всех целевых платформах. Меньше чем за сутки более 1 млн человек добавили проект в свой список желаемого.",
-      "content": "Польская студия CD Projekt Red на прошедшей церемонии The Game Awards 2026 представила сюжетный трейлер The Witcher 4, параллельно открыв страницы игры на всех целевых платформах. Меньше чем за сутки более 1 млн человек добавили проект в свой список желаемого.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/13/1152586/w4_1m_ws.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/13/1152586/w4_1m_ws.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-13T20:41:49.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-14T08:14:38.949Z"
-    },
-    {
       "id": "s75087",
       "title": "Путин: Ракетный комплекс \"Сармат\" поставлен на боевое дежурство",
       "url": "https://www.dw.com/ru/%D0%BF%D1%83%D1%82%D0%B8%D0%BD-%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81-%D1%81%D0%B0%D1%80%D0%BC%D0%B0%D1%82-%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD-%D0%BD%D0%B0-%D0%B1%D0%BE%D0%B5%D0%B2%D0%BE%D0%B5-%D0%B4%D0%B5%D0%B6%D1%83%D1%80%D1%81%D1%82%D0%B2%D0%BE/a-80214015?maca=rus-rss-ru-all-1126-rdf",
@@ -84355,34 +84652,6 @@
       "addedAt": "2026-12-14T08:14:38.949Z"
     },
     {
-      "id": "1to3tz8",
-      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-      "excerpt": "After years of work on Encave , the four-person Lithuanian development studio Imagination Port was counting on Steam’s Next Fest to provide the final visibility boost ahead of an Early Access release in May. The team had already decided against putting…",
-      "content": "After years of work on Encave , the four-person Lithuanian development studio Imagination Port was counting on Steam’s Next Fest to provide the final visibility boost ahead of an Early Access release in May. The team had already decided against putting together a demo for October’s Next Fest to spend more time polishing the game. But just last week they committed to the February Next Fest and spent the last of their available marketing budget on a Reddit advertising campaign around it.\n\nDays after Imagination Port made that ad commitment, Valve announced it was canceling the February Next Fest , citing an inability to handle “the volume of demos seeking review in time to participate.” Now, Imagination Port is one of many indie developers scrambling as the sudden cancellation of February's Next Fest throws their developmental, promotional, and financial calendars into chaos.\n\n“We are currently exploring every possible way to keep the project alive,” Encave developer Lukas Kleiza told Ars.\n\n“We have now effectively exhausted our financial runway,” Imagination Port developer Lukas Kleiza told Ars. “Our commercial launch strategy was built around the February Steam Next Fest … We will have to fire all the additional people that we are hiring, because the revenue won't be there when we will need it.\n\nRead full article\n\nComments",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
-      "images": [
-        {
-          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
-          "alt": ""
-        },
-        {
-          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam-500x360.jpeg",
-          "alt": ""
-        },
-        {
-          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/encave.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-06T12:15:42.000Z",
-      "sourceId": "ars-gaming",
-      "source": "Ars Technica Gaming",
-      "category": "games",
-      "lang": "en",
-      "addedAt": "2026-12-14T08:14:38.949Z"
-    },
-    {
       "id": "gh-1466890039",
       "title": "nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo: Native Windows port of Crimson Skies: High Road to Revenge (original Xbox) via static recompilation with Xbox XBE Recomp. 30-240 fps, launcher, FXAA. No emulator, no game data: bring your own disc.",
       "url": "https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo",
@@ -84511,26 +84780,6 @@
       "source": "GitHub: порты",
       "category": "ports",
       "lang": "en"
-    },
-    {
-      "id": "1hn5f1g",
-      "title": "Lords of the Fallen II ещё не вышла, но уже известно время выхода дополнения с новым биомом - 2028 год",
-      "url": "https://www.playground.ru/lords_of_the_fallen_2/news/lords_of_the_fallen_ii_eschyo_ne_vyshla_no_uzhe_izvestno_vremya_vyhoda_dopolneniya_s_novym_biomom_2028_god-1899298",
-      "excerpt": "Компания CI Games официально подтвердила, что для Lords of the Fallen II выйдет крупное дополнение. Его релиз намечен на 2028 год - примерно через год после выхода основной игры. Вместе с анонсом студия представила первый...",
-      "content": "Компания CI Games официально подтвердила, что для Lords of the Fallen II выйдет крупное дополнение. Его релиз намечен на 2028 год - примерно через год после выхода основной игры. Вместе с анонсом студия представила первый...",
-      "image": "https://i.playground.ru/e/o2YoAE_67Qs-d3NsKpGmMQ.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/o2YoAE_67Qs-d3NsKpGmMQ.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-13T19:26:50.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-13T19:29:37.785Z"
     },
     {
       "id": "1j6hp2",
@@ -88498,12 +88747,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1174059600",
-      "title": "SlickAmogus/sh1pc: Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
-      "url": "https://github.com/SlickAmogus/sh1pc",
-      "excerpt": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
+      "id": "gh-1430248168",
+      "title": "mitchivin/rugby08: Play Rugby 08, the 2007 PC rugby game, in your browser: recompiled to WebAssembly and WebGL 2, with online multiplayer for up to four players.",
+      "url": "https://github.com/mitchivin/rugby08",
+      "excerpt": "Play Rugby 08, the 2007 PC rugby game, in your browser: recompiled to WebAssembly and WebGL 2, with online multiplayer for up to four players.",
       "image": "",
-      "publishedAt": "2026-12-19T08:16:33Z",
+      "publishedAt": "2026-12-19T21:00:38Z",
       "addedAt": "2026-12-13T03:15:37.315Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -88511,12 +88760,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1430248168",
-      "title": "mitchivin/rugby08: Play Rugby 08, the 2007 PC rugby game, in your browser: recompiled to WebAssembly and WebGL 2, with online multiplayer for up to four players.",
-      "url": "https://github.com/mitchivin/rugby08",
-      "excerpt": "Play Rugby 08, the 2007 PC rugby game, in your browser: recompiled to WebAssembly and WebGL 2, with online multiplayer for up to four players.",
+      "id": "gh-1174059600",
+      "title": "SlickAmogus/sh1pc: Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
+      "url": "https://github.com/SlickAmogus/sh1pc",
+      "excerpt": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
       "image": "",
-      "publishedAt": "2026-12-19T04:16:10Z",
+      "publishedAt": "2026-12-19T08:16:33Z",
       "addedAt": "2026-12-13T03:15:37.315Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
