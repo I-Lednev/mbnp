@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T16:56:14.893Z",
-  "tookMs": 10520,
+  "generatedAt": "2026-12-19T17:52:53.436Z",
+  "tookMs": 10112,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -26,24 +26,24 @@
   "counts": {
     "ai": 365,
     "games": 600,
-    "announces": 59,
+    "announces": 60,
     "mobile": 0,
     "releases": 59,
     "rumors": 6,
     "software": 97,
-    "science": 315,
+    "science": 318,
     "entertainment": 600,
-    "ports": 235,
-    "pc": 158,
-    "consoles": 476,
+    "ports": 243,
+    "pc": 159,
+    "consoles": 478,
     "hardware": 179,
     "industry": 82,
     "updates": 39,
     "aimods": 19,
     "aisoft": 105,
-    "cars": 489,
-    "war": 538,
-    "total": 4421
+    "cars": 491,
+    "war": 541,
+    "total": 4441
   },
   "sourceCount": 89,
   "sources": [
@@ -703,6 +703,12 @@
       "error": "HTTP 404"
     },
     {
+      "source": "Ukrinform",
+      "url": "https://www.ukrinform.ua/rss/block-lastnews",
+      "error": "лента пуста",
+      "reused": 10
+    },
+    {
       "source": "BBC Ukrainian",
       "url": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
       "error": "лента пуста",
@@ -715,6 +721,582 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1405451768",
+      "title": "consolesplayingconsoles/crazy-taxi-decomp: Crazy Taxi (Sega Dreamcast) complete decompilation, Linux port and example mods. No game code: builds from your own disc.",
+      "url": "https://github.com/consolesplayingconsoles/crazy-taxi-decomp",
+      "excerpt": "Crazy Taxi (Sega Dreamcast) complete decompilation, Linux port and example mods. No game code: builds from your own disc.",
+      "image": "",
+      "publishedAt": "2026-12-19T17:50:59Z",
+      "addedAt": "2026-12-19T17:52:48.257Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1421388779",
+      "title": "koaque/Metropolismania-PC: Metropolismania PC: a native PC port of Metropolismania (PS2) by static recompilation with PS2Recomp. Bring your own disc.",
+      "url": "https://github.com/koaque/Metropolismania-PC",
+      "excerpt": "Metropolismania PC: a native PC port of Metropolismania (PS2) by static recompilation with PS2Recomp. Bring your own disc.",
+      "image": "",
+      "publishedAt": "2026-12-19T17:47:42Z",
+      "addedAt": "2026-12-19T17:52:47.799Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1370873846",
+      "title": "yozander2009-stack/Metroid-Dread-Recomp: Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
+      "url": "https://github.com/yozander2009-stack/Metroid-Dread-Recomp",
+      "excerpt": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
+      "image": "",
+      "publishedAt": "2026-12-19T17:08:28Z",
+      "addedAt": "2026-12-19T17:52:47.799Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1492963407",
+      "title": "MoAttic/DutyFree2000: [UNSTABLE] TimeSplitters (2000) for the PlayStation 2, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+      "url": "https://github.com/MoAttic/DutyFree2000",
+      "excerpt": "[UNSTABLE] TimeSplitters (2000) for the PlayStation 2, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+      "image": "",
+      "publishedAt": "2026-12-19T16:49:23Z",
+      "addedAt": "2026-12-19T17:52:47.799Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1502635246",
+      "title": "vanseters/ChipsChallenge: Chip's Challenge (Microsoft Entertainment Pack, 1992) ported to Apple Silicon Macs and Windows 10/11. Runs the original game from your own copy.",
+      "url": "https://github.com/vanseters/ChipsChallenge",
+      "excerpt": "Chip's Challenge (Microsoft Entertainment Pack, 1992) ported to Apple Silicon Macs and Windows 10/11. Runs the original game from your own copy.",
+      "image": "",
+      "publishedAt": "2026-12-19T17:41:58Z",
+      "addedAt": "2026-12-19T17:52:46.880Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1503513697",
+      "title": "keduzbyte/nfsmw-ptbr-dublado: Need for Speed Most Wanted (2005) PT-BR dublado — port nativo Android ARM64 (base Android Evolved 0.1.20, controles v3 Rockport Carbon, N₂O acelera junto, sem seta de mouse)",
+      "url": "https://github.com/keduzbyte/nfsmw-ptbr-dublado",
+      "excerpt": "Need for Speed Most Wanted (2005) PT-BR dublado — port nativo Android ARM64 (base Android Evolved 0.1.20, controles v3 Rockport Carbon, N₂O acelera junto, sem seta de mouse)",
+      "image": "",
+      "publishedAt": "2026-12-19T17:39:34Z",
+      "addedAt": "2026-12-19T17:52:46.880Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1431992587",
+      "title": "xmoezzz/CrySirror: A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware.",
+      "url": "https://github.com/xmoezzz/CrySirror",
+      "excerpt": "A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware.",
+      "image": "",
+      "publishedAt": "2026-12-19T17:29:57Z",
+      "addedAt": "2026-12-19T17:52:46.880Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1484283578",
+      "title": "vVKamiVv/New-Persona-3D: Persona Q and Persona Q2 (3DS) on PC: recompiled with 3dsrecomp, run by Zakuro",
+      "url": "https://github.com/vVKamiVv/New-Persona-3D",
+      "excerpt": "Persona Q and Persona Q2 (3DS) on PC: recompiled with 3dsrecomp, run by Zakuro",
+      "image": "",
+      "publishedAt": "2026-12-19T17:26:19Z",
+      "addedAt": "2026-12-19T17:52:46.880Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "8d4ose",
+      "title": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top",
+      "excerpt": "No Kratos? No problem. Even with a new playable protagonist, God of War Laufey looks set to dominate the PS5 in 2027, as Alinea Analytics tips the title to be the most pre-ordered release heading into the New Year. As always with the research firm, it’s worth…",
+      "content": "No Kratos? No problem.\n\nEven with a new playable protagonist, God of War Laufey looks set to dominate the PS5 in 2027, as Alinea Analytics tips the title to be the most pre-ordered release heading into the New Year.\n\nAs always with the research firm, it’s worth noting that its numbers are not official, and are just estimates based on its own internal algorithm. It hasn’t communicated officially how it tracks this data, although it certainly doesn’t have access to official information on Sony’s backend.\n\nRead the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/cc2201c5d51bd/small.jpg",
+      "images": [
+        {
+          "url": "https://images.pushsquare.com/cc2201c5d51bd/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.pushsquare.com/cc2201c5d51bd/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T18:00:00.000Z",
+      "sourceId": "pushsquare",
+      "source": "Push Square",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "1m2ru30",
+      "title": "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/",
+      "excerpt": "“Avengers: Doomsday” has earned a “B” CinemaScore, tying with “The Marvels,” “Eternals” and “Ant-Man and the Wasp: Quantumania” as the lowest-scoring Marvel film — and marking the first time an “Avengers” movie hasn’t earned an A-rank. In contrast to…",
+      "content": "“Avengers: Doomsday” has earned a “B” CinemaScore, tying with “The Marvels,” “Eternals” and “Ant-Man and the Wasp: Quantumania” as the lowest-scoring Marvel film — and marking the first time an “Avengers” movie hasn’t earned an A-rank. In contrast to “Doomsday,” prior entries in the “Avengers” franchise have maintained a pristine streak on CinemaScore. 2015’s “Avengers: […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD057.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD057.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:47:39.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "13c0kql",
+      "title": "The Legend of Zelda Film Direct Set for December 22nd",
+      "url": "https://gamingbolt.com/the-legend-of-zelda-film-direct-set-for-december-22nd",
+      "excerpt": "If it felt strange that Nintendo was doing nothing to hype up The Legend of Zelda’s film, good news. The company has announced a new Direct with a “first look” at the upcoming live-action movie. And in case it wasn’t clear, much like all the Directs for the…",
+      "content": "If it felt strange that Nintendo was doing nothing to hype up The Legend of Zelda’s film, good news. The company has announced a new Direct with a “first look” at the upcoming live-action movie. And in case it wasn’t clear, much like all the Directs for the Mario movies, you shouldn’t expect any information on the games.\n\nProduced by Nintendo in collaboration with OddBall Entertainment and Columbia Pictures, The Legend of Zelda premieres in theaters on April 30th, 2027 . There haven’t been details on the plot or whether it will adapt an existing title in the franchise. Benjamin Evan Ainsworth plays Link , and Bo Bragason plays Princess Zelda. Uli Latukefu plays Ganondorf, and Dichen Lachman plays Impa.\n\nOther actors include the late Sam Neill, Lydia Peckham, and Yvonne Strahovski, though their roles remain unknown. Wes Ball ( The Maze Runner franchise, Kingdom of the Planet of the Apes ) will direct, while T. S. Nowlin has written the screenplay (who also worked on The Maze Runner movies).\n\nWith The Legend of Zelda: Ocarina of Time remake receiving universal acclaim, the movie should have plenty of hype. Its financial success seems a given, but hopefully the critical reception is above The Super Mario Galaxy Movie . Stay tuned for more details when the Direct premieres next week.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-19T17:39:57.000Z",
+      "sourceId": "gamingbolt",
+      "source": "GamingBolt",
+      "category": "announces",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "121p4vb",
+      "title": "Epic Games Is Giving Away 1000xRESIST For 24 Hours To Celebrate The Holidays",
+      "url": "https://steamdeckhq.com/news/epic-games-giving-away-1000xresist-for-24-hours/",
+      "excerpt": "Epic Games is giving away 1000xRESIST for the next 24 hours to celebrate the holidays, and it's a great sci-fi story to experience on the Steam Deck.",
+      "content": "Epic Games is giving away 1000xRESIST for the next 24 hours to celebrate the holidays, and it's a great sci-fi story to experience on the Steam Deck.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-19T17:33:23.000Z",
+      "sourceId": "steamdeckhq",
+      "source": "SteamDeckHQ",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "1y51tpl",
+      "title": "Paradox Interactive принуждает сотрудников использовать ИИ в разработке, угрожая «последствиями» за отказ",
+      "url": "https://3dnews.ru/1152865/paradox-interactive-prinugdaet-sotrudnikov-ispolzovat-iivrazrabotke-ugrogaya-posledstviyami-zaotkaz",
+      "excerpt": "Издательство игр Paradox Interactive, несмотря на прошлые нейросетевые скандалы, продолжает усердно внедрять искусственный интеллект в процессы разработки игр. На этот раз разработчиков в принудительной мере заставляют использовать ИИ в работе, в противном…",
+      "content": "Издательство игр Paradox Interactive, несмотря на прошлые нейросетевые скандалы, продолжает усердно внедрять искусственный интеллект в процессы разработки игр. На этот раз разработчиков в принудительной мере заставляют использовать ИИ в работе, в противном случае обещая «последствия» за неподчинение.",
+      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/19/1152865/HeaderArt.jpeg",
+      "images": [
+        {
+          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/19/1152865/HeaderArt.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:31:00.000Z",
+      "sourceId": "3dnews-games",
+      "source": "3DNews Игры",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "1e6o90u",
+      "title": "AI amplifies injustice already embedded in policing, study argues",
+      "url": "https://phys.org/news/2026-12-ai-amplifies-injustice-embedded-policing.html",
+      "excerpt": "Artificial intelligence amplifies existing inequalities in policing because it is being introduced into a justice system that is not itself neutral, new University of Bath research argues.",
+      "content": "Artificial intelligence amplifies existing inequalities in policing because it is being introduced into a justice system that is not itself neutral, new University of Bath research argues.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/riot-police.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/riot-police.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:30:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "eqxfh",
+      "title": "Young Mazino & Christopher Eccleston Topline Sci-Fi Thriller ‘Starfish’",
+      "url": "https://deadline.com/2026/12/young-mazino-christopher-eccleston-sci-fi-movie-starfish-1237254282/",
+      "excerpt": "EXCLUSIVE: Emmy nominee Young Mazino (Beef, The Last Of Us) and International Emmy winner Christopher Eccleston (The Leftovers, Doctor Who) will topline independent science-fiction thriller Starfish, directed by Micah Groenevelt (Honey Bee). Mazino will star…",
+      "content": "EXCLUSIVE: Emmy nominee Young Mazino (Beef, The Last Of Us) and International Emmy winner Christopher Eccleston (The Leftovers, Doctor Who) will topline independent science-fiction thriller Starfish, directed by Micah Groenevelt (Honey Bee). Mazino will star as Jonah, “a grief-stricken scientist pressured by his investor into cloning his deceased wife. As the cloned child grows, he’s […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Young-Mazino-and-Christopher-Eccleston.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/Young-Mazino-and-Christopher-Eccleston.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:30:00.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "18w1pm4",
+      "title": "Avengers: Doomsday Sneaks In A Subtle Stan Lee Easter Egg",
+      "url": "https://www.slashfilm.com/2349707/avengers-doomsday-stan-lee-easter-egg-explained/",
+      "excerpt": "Since Stan Lee passed away in 2018, he's no longer around to make cameos in Marvel movies, but Avengers: Doomsday still pays tribute to the comic creator.",
+      "content": "Since Stan Lee passed away in 2018, he's no longer around to make cameos in Marvel movies, but Avengers: Doomsday still pays tribute to the comic creator.",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-sneaks-in-a-subtle-stan-lee-easter-egg/l-intro-1797608144.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-sneaks-in-a-subtle-stan-lee-easter-egg/l-intro-1797608144.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-sneaks-in-a-subtle-stan-lee-easter-egg/intro-1797608144.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:30:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "3j8awh",
+      "title": "RedOctane объяснила задержки Stage Tour высоким спросом и праздничной логистикой",
+      "url": "https://www.playground.ru/stage_tour/news/redoctane_obyasnila_zaderzhki_stage_tour_vysokim_sprosom_i_prazdnichnoj_logistikoj-1901341",
+      "excerpt": "Компания RedOctane Games прокомментировала задержки с доставкой ритм-игры Stage Tour. По словам разработчика, причиной стали повышенный спрос и праздничный период. Обновления публикуются на официальном сайте игры.",
+      "content": "Компания RedOctane Games прокомментировала задержки с доставкой ритм-игры Stage Tour. По словам разработчика, причиной стали повышенный спрос и праздничный период. Обновления публикуются на официальном сайте игры.",
+      "image": "https://i.playground.ru/e/TotY9w8ZBZ4624KYhFefvg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/TotY9w8ZBZ4624KYhFefvg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:29:44.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "14pk7g6",
+      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "excerpt": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+      "content": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg",
+      "images": [
+        {
+          "url": "https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:26:26.000Z",
+      "sourceId": "nyt-world",
+      "source": "The New York Times",
+      "category": "war",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "zahmjp",
+      "title": "GeForce RTX 3070 Ti возвращается в Европу - обновлённую модель Gigabyte с чипом от RTX 3080 Ti оценили в 707",
+      "url": "https://www.playground.ru/misc/news/geforce_rtx_3070_ti_vozvraschaetsya_v_evropu_obnovlyonnuyu_model_gigabyte_s_chipom_ot_rtx_3080_ti_otsenili_v_707-1901340",
+      "excerpt": "Вслед за компанией Gainward, выпустившей обновлённую GeForce RTX 3070 Ti в Китае, к возвращению видеокарты на рынок присоединилась Gigabyte. Журналисты VideoCardz обнаружили в каталогах европейских продавцов модель GeForce RTX 3070 Ti GAMING OC 8G Rev...",
+      "content": "Вслед за компанией Gainward, выпустившей обновлённую GeForce RTX 3070 Ti в Китае, к возвращению видеокарты на рынок присоединилась Gigabyte. Журналисты VideoCardz обнаружили в каталогах европейских продавцов модель GeForce RTX 3070 Ti GAMING OC 8G Rev...",
+      "image": "https://i.playground.ru/e/w2iFoA2GX5Uk0Fpl-1jK7w.webp",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/w2iFoA2GX5Uk0Fpl-1jK7w.webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:26:01.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "19amdbw",
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "excerpt": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.",
+      "content": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
+      "images": [
+        {
+          "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:12:56.000Z",
+      "sourceId": "nyt-world",
+      "source": "The New York Times",
+      "category": "war",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "1t6o9qu",
+      "title": "14 пистолетов вместо кнопок: эпатажный кабриолет выставят на торги",
+      "url": "https://www.zr.ru/content/news/990136-14-pistoletov-vmesto-knopok-k/",
+      "excerpt": "Pontiac Bonneville Roy Rogers Nudie Mobile 1963 года оценили в $250-350 тысяч",
+      "content": "Pontiac Bonneville Roy Rogers Nudie Mobile 1963 года оценили в $250-350 тысяч",
+      "image": "https://www.zr.ru/_ah/img/5TyWnWUEbVqX0QqJ78MZ5Q",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/5TyWnWUEbVqX0QqJ78MZ5Q",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:10:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "1t70znv",
+      "title": "Румыния обвинила Россию в нападениях на торговые суда в Черном море",
+      "url": "https://www.dw.com/ru/%D1%80%D1%83%D0%BC%D1%8B%D0%BD%D0%B8%D1%8F-%D0%BE%D0%B1%D0%B2%D0%B8%D0%BD%D0%B8%D0%BB%D0%B0-%D1%80%D0%BE%D1%81%D1%81%D0%B8%D1%8E-%D0%B2-%D0%BD%D0%B0%D0%BF%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%D1%85-%D0%BD%D0%B0-%D1%82%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5-%D1%81%D1%83%D0%B4%D0%B0-%D0%B2-%D1%87%D0%B5%D1%80%D0%BD%D0%BE%D0%BC-%D0%BC%D0%BE%D1%80%D0%B5/a-80266859?maca=rus-rss-ru-all-1126-rdf",
+      "excerpt": "На брифинге по вопросам безопасности, посвященном инцидентам в Черном море, президент Румынии Никушор Дан обвинил Россию в совершении накануне атак с использованием БПЛА, при которых пострадали три торговых судна.",
+      "content": "На брифинге по вопросам безопасности, посвященном инцидентам в Черном море, президент Румынии Никушор Дан обвинил Россию в совершении накануне атак с использованием БПЛА, при которых пострадали три торговых судна.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-19T17:05:00.000Z",
+      "sourceId": "dw-ru",
+      "source": "DW Russian",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "48m8bj",
+      "title": "God of War: Laufey возглавила рейтинг самых предзаказываемых игр 2027 года на PS5, Forza Horizon 6 и Fable - в 5-ке",
+      "url": "https://www.playground.ru/god_of_war_laufey/news/god_of_war_laufey_vozglavila_rejting_samyh_predzakazyvaemyh_igr_2027_goda_na_ps5_forza_horizon_6_i_fable_v_5_ke-1901336",
+      "excerpt": "По оценкам аналитиков Alinea Analytics, лидером по количеству предзаказов среди игр 2027 года на PS5 стала God of War: Laufey. Крупный спин-офф серии, посвящённый Фэй и выходящий без Кратоса, уже собрал около $20 млн на...",
+      "content": "По оценкам аналитиков Alinea Analytics, лидером по количеству предзаказов среди игр 2027 года на PS5 стала God of War: Laufey. Крупный спин-офф серии, посвящённый Фэй и выходящий без Кратоса, уже собрал около $20 млн на...",
+      "image": "https://i.playground.ru/e/i4rICBa2Lq7chA1FIhtwCA.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/i4rICBa2Lq7chA1FIhtwCA.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:01:26.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "1ycw8cx",
+      "title": "Genomes reveal the unique history of Norway's ancient brewing yeast",
+      "url": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
+      "excerpt": "For thousands of years, people have relied on the yeast species Saccharomyces cerevisiae to make food and drink. Kveik is a distinctive variety of this yeast that has been used to brew beer in Western Norway for generations.",
+      "content": "For thousands of years, people have relied on the yeast species Saccharomyces cerevisiae to make food and drink. Kveik is a distinctive variety of this yeast that has been used to brew beer in Western Norway for generations.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/detail-of-a-yeast-ring.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/detail-of-a-yeast-ring.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:00:02.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "4rttmg",
+      "title": "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’",
+      "url": "https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/",
+      "excerpt": "Not many people can understand the whirlwind success that 27-year-old “Obsession” filmmaker Curry Barker is experiencing right now. But Chris Rock does — he was around the same age when he shot to stardom on “Saturday Night Live” in the early 1990s. “Holy…",
+      "content": "Not many people can understand the whirlwind success that 27-year-old “Obsession” filmmaker Curry Barker is experiencing right now. But Chris Rock does — he was around the same age when he shot to stardom on “Saturday Night Live” in the early 1990s. “Holy cow, you look so young!” Barker says to Rock, 61, when the […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Chris-Rock-and-Curry-Barker-Variety-Directors-on-Directors-2.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/Chris-Rock-and-Curry-Barker-Variety-Directors-on-Directors-2.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/Chris-Rock-and-Curry-Barker-Variety-Directors-on-Directors-1.jpg?w=792&h=1000",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/Curry-Barker-Variety-Directors-on-Directors-1.jpg?w=792&h=1000",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/Chris-Rock-Variety-Directors-on-Directors-1.jpg?w=792&h=1000",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:00:00.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "haq5uu",
+      "title": "The '60s Western Movie That Landed Alan Hale Jr. His Role On Gilligan's Island",
+      "url": "https://www.slashfilm.com/2345687/alan-hale-jr-60s-western-movie-gilligans-island-bullet-for-a-madman/",
+      "excerpt": "Alan Hale Jr. was a prolific Western actor before he became the Skipper on Gilligan's Island, and this '60s movie is what he made right before he got the role.",
+      "content": "Alan Hale Jr. was a prolific Western actor before he became the Skipper on Gilligan's Island, and this '60s movie is what he made right before he got the role.",
+      "image": "https://www.slashfilm.com/img/gallery/the-60s-western-movie-that-landed-alan-hale-jr-his-role-on-gilligans-island/l-intro-1797275007.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/the-60s-western-movie-that-landed-alan-hale-jr-his-role-on-gilligans-island/l-intro-1797275007.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/the-60s-western-movie-that-landed-alan-hale-jr-his-role-on-gilligans-island/intro-1797275007.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:00:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "r7537m",
+      "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
+      "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
+      "excerpt": "Dungeon Master (Image credit: Future) Welcome to Dungeon Master , PC Gamer's regular RPG column, where Online Editor Fraser Brown delves into PC gaming's most beloved and enduring genre. Grab a seat in our badly-lit tavern and please ignore the goblin puke…",
+      "content": "Dungeon Master\n\nWelcome to Dungeon Master , PC Gamer's regular RPG column, where Online Editor Fraser Brown delves into PC gaming's most beloved and enduring genre. Grab a seat in our badly-lit tavern and please ignore the goblin puke.\n\nBig Geoff's Game Awards Extravaganza 2026 has done RPGs dirty (but at least it's not as bad as the strategy category). This year saw The Blood of Dawnwalker go up against a bunch of big JRPGs and one SRPG and take home the award. This is some classic TGA bullshit.\n\nThe Game Awards is a deeply homogenised, corporate, shallow show—but so are most award ceremonies. I'm not throwing shade at the nominees—they are, for the most part, deserving, if dreadfully vanilla, picks. But they don't remotely reflect the vibrancy of the genre.\n\nIndies, as always, get the short shrift. With only the occasional exception, your best bet as an indie developer is to hope you'll be nominated for Best Independent Game or the broad, barely-thought-out Games for Impact. Most categories aren't just dominated by blockbuster games, they're filled with them exclusively .\n\nGOTY, Best Game Direction, Best Narrative, Best Audio Design, Best Performance, Best Ongoing and all the genre awards—not a single indie game among them. It's shockingly bad. It's also not entirely The Game Awards' fault. These nominations come from a jury made up of games media and influencers, including PC Gamer.\n\nWhen you get 100 outlets and influencers putting forward their favourite games, you are inevitably going to get the most boring collection of games imaginable. For every site going to bat for something like Esoteric Ebb , you've got so many more just trotting out the Big Games. You also get folk nominating things in categories where they have zero expertise. Do you really care what PCG thinks is the best mobile game of 2026?\n\nFor a genuinely novel indie to make a splash at The Game Awards, it has to be so much more impressive and all-consuming than its AAA cousins. Which happened in 2019, when Disco Elysium won Best Narrative, Best Independent Game, Best RPG and, most important of all, Fresh Indie Game Presented By Subway.\n\nDisco was an outlier. It remains one of the greatest RPGs ever made—not just a high point for 2019, but for the history of the medium. It had universal critical acclaim and became a fixture in any RPG discussion. But that should not be the bar for a nomination. It certainly isn't for blockbuster games. It's not as if absolute garbage slips though (Wolverine's accessibility win notwithstanding), but the standard for big games is so much lower.\n\nEsoteric Ebb has an Overwhelmingly Positive rating on Steam with almost 11,000 reviews, along with a metascore of 85. Queen's Domain also has an Overwhelmingly Positive rating on Steam from more than 17,000 reviews and a metascore of 90. Both games have a higher rating on Steam and Metacritic than TGA's Best RPG of 2026. Of the nominees, only Trails in the Sky 2nd Chapter scores higher on both Steam and Metacritic (though with significantly fewer user reviews).\n\nI'm not suggesting that this means either game deserves an award. Scores are not taken into account, and I don't think they should be. But it does show that this is not an even playing field. That two of the most critically acclaimed RPGs of the year didn't even get a look in is absolutely wild .\n\nThe thing is, The Game Awards are important. It's easy to dismiss them as meaningless bits of marketing—a bunch of awards smuggled into a show that's far more interested in advertisements and celebrity appearances. It's easy because it's true. But that's not all they are. Geoff Keighley, the Game Awards creator and host, has successfully made the show the final word on a given year's games. The branding, the very name itself, paints the show as definitive.\n\nThat influence needs to come with some responsibility. Not just tossing the occasional indie developer a bone with a bullshit Games for Impact award—though I applaud House House co-founder Jake Strasser for using his platform to call for a boycott of Xbox over Microsoft's military contracts.\n\nBut this starts with the jury. It starts with critics and influencers. We need to treat RPGs designed by a couple of people in the same way we treat big expensive RPGs designed by gargantuan teams. And we need to play more games, because that's ultimately why things like Queen's Domain and Esoteric Ebb didn't make the cut this year. Most outlets didn't review them.\n\nAnd yes, I know, Queen's Domain didn't launch until October 30, which definitely must have had an impact. But that was a week before the nomination deadline, and this year's GOTY winner was GTA 6, which didn't launch until two weeks after the deadline. I absolutely think GTA 6 is a deserving GOTY, but the entire process is skewed in favour of games like this.\n\nFor this, my last Dungeon Master column of the year, I'm going to commit myself to dive deeper into my game list. I have no idea how many games or RPGs I played this year, but I do know I completed 40 (I have a spreadsheet because I am a deeply dull man). It'll be hard to beat that number, but I can at least play more things, even if I don't finish them. It might be time to retire my MMO obsession to free up some time.\n\nThis will not have any impact on The Game Awards 2027, I suspect, but at least I'll have a good excuse to act all superior and smug in a year's time.\n\nOne last thing, because I want to go out on a more positive, less self-congratulatory note. The Christmas hols are a great time to delve into the ol' backlog, so I'd love to know what RPGs you're spending the festive break with. I'll likely be getting back into Xenoblade Chronicles 3, now that it's finally had a Switch 2 glow up. If I can get a new prescription for my garbage eyes (I am now very shortsighted and very longsighted), I will also be playing a bunch of Nighthawks on my Steam Deck—at the moment the text is just a smidge too small for me.\n\nOK, those are my plans, what about you lot?\n\n2027 games : All the upcoming games\nBest PC games : Our all-time favorites\nFree PC games : Freebie fest\nBest FPS games : Finest gunplay\nBest RPGs : Grand adventures\nBest co-op games : Better together",
+      "image": "https://cdn.mos.cms.futurecdn.net/DcXuqGA5nFsLVHWEtHP64d-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/DcXuqGA5nFsLVHWEtHP64d-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/ckZUwfxbakq5yXMJMfSmBW-1920-80.png",
+          "alt": "The Dungeon Master column logo"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/CUXsZt3zZgszJMhs78Y52G-1920-80.jpg",
+          "alt": "The Blood of Dawnwalker"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/5wgbndFhTNAgEjedLRiHTK-1920-80.jpg",
+          "alt": "Esoteric Ebb helmeted medieval cleric reading book next to open window with city below"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg",
+          "alt": "Queen"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/f2wevQQK2ztHPfa53T8Xec-1920-80.jpg",
+          "alt": "Big Geoff looking sad"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/yp5PjYV4KkbEAHhxq3DCij-1920-80.jpg",
+          "alt": "A woman in a leather jacket and skull top holds a baseball bat over her shoulder"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:00:00.000Z",
+      "sourceId": "pcgamer",
+      "source": "PC Gamer",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "1dekh16",
+      "title": "This Man Has An Incredible Ford Mustang Collection. Here's What's Inside",
+      "url": "https://www.motor1.com/news/819388/ford-mustang-collection-video/",
+      "excerpt": "A video tour shows everything from rare Saleens to a one-of-two Fox-body prototype.",
+      "content": "A video tour shows everything from rare Saleens to a one-of-two Fox-body prototype.",
+      "image": "https://cdn.motor1.com/images/mgl/2N9mWz/s3/ford-mustang-collection.jpg",
+      "images": [
+        {
+          "url": "https://cdn.motor1.com/images/mgl/2N9mWz/s3/ford-mustang-collection.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T17:00:00.000Z",
+      "sourceId": "motor1",
+      "source": "Motor1",
+      "category": "cars",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "1rjn7f8",
+      "title": "XBOX и Skydance готовят кино по Halo и сериал по Warcraft",
+      "url": "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft",
+      "excerpt": "XBOX объявила о расширении сотрудничества с компанией Skydance. Партнёры намерены выпустить полнометражный фильм по мотивам Halo и телесериал по Warcraft.… […]",
+      "content": "XBOX объявила о расширении сотрудничества с компанией Skydance. Партнёры намерены выпустить полнометражный фильм по мотивам Halo и телесериал по Warcraft.… […]",
+      "image": "https://images.stopgame.ru/news/2026/12/19/XrXxEWF_u.jpg",
+      "images": [
+        {
+          "url": "https://images.stopgame.ru/news/2026/12/19/XrXxEWF_u.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T16:58:22.000Z",
+      "sourceId": "stopgame",
+      "source": "StopGame",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
+    {
+      "id": "1frtc01",
+      "title": "100 Years of Attenborough: a festive song by Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04164-y",
+      "excerpt": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+      "content": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y\n\nTo celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "sourceId": "nature",
+      "source": "Nature",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-19T17:52:43.324Z"
+    },
     {
       "id": "gh-1464695827",
       "title": "wiirevs/wiirevs.com: WiiRevs discussion and global issues go here",
@@ -867,8 +1449,8 @@
       "id": "1sxrklc",
       "title": "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
       "url": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
-      "excerpt": "The Avengers have assembled once again, and the result was a record-breaking opening day. Marvel and Disney’s long-awaited blockbuster took the top spot on Friday with $180 million from 4,020 North American locations, shattering the previous domestic…",
-      "content": "The Avengers have assembled once again, and the result was a record-breaking opening day. Marvel and Disney’s long-awaited blockbuster took the top spot on Friday with $180 million from 4,020 North American locations, shattering the previous domestic opening-day record that “Spider-Man: Brand New Day” set with $168 million. The superhero extravaganza should bring in a […]",
+      "excerpt": "The Avengers have assembled once again, and the result was a record-breaking opening day. “Avengers: Doomsday,” Marvel and Disney’s long-awaited blockbuster, took the top spot on Friday with $180 million from 4,020 North American locations, shattering the…",
+      "content": "The Avengers have assembled once again, and the result was a record-breaking opening day. “Avengers: Doomsday,” Marvel and Disney’s long-awaited blockbuster, took the top spot on Friday with $180 million from 4,020 North American locations, shattering the previous domestic opening-day record that “Spider-Man: Brand New Day” set with $168 million. The superhero extravaganza should bring […]",
       "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD055.jpg",
       "images": [
         {
@@ -1072,7 +1654,7 @@
     },
     {
       "id": "eqw8te",
-      "title": "‘Dune 3’ China Controversy: Denis Villeneuve No Longer Traveling As Beijing Premiere & Press Are Canceled – Update",
+      "title": "‘Dune 3’ China Controversy: Denis Villeneuve No Longer Traveling As Beijing Premiere & Press Are Canceled",
       "url": "https://deadline.com/2026/12/dune-3-china-ban-1237254423/",
       "excerpt": "UPDATE: Dune: Part Three Beijing premiere is no longer happening, and as a result the pic’s director Denis Villeneuve is no longer traveling to China for what was scheduled to be a bulk of press activities on Monday and Tuesday. This comes in the wake of…",
       "content": "UPDATE: Dune: Part Three Beijing premiere is no longer happening, and as a result the pic’s director Denis Villeneuve is no longer traveling to China for what was scheduled to be a bulk of press activities on Monday and Tuesday. This comes in the wake of China’s film authorities pulling preview screenings of the Timothee […]",
@@ -7643,7 +8225,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-19T16:43:56Z",
+      "publishedAt": "2026-12-19T17:49:00Z",
       "addedAt": "2026-12-19T01:14:13.906Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -7844,12 +8426,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1502594394",
-      "title": "alexandercorp287/The-Suffering-Android: Unofficial Android arm64 port of The Suffering (Xbox static recompilation). Second part: https://github.com/alexandercorp287/The-Suffering2-Android",
-      "url": "https://github.com/alexandercorp287/The-Suffering-Android",
-      "excerpt": "Unofficial Android arm64 port of The Suffering (Xbox static recompilation). Second part: https://github.com/alexandercorp287/The-Suffering2-Android",
+      "id": "gh-1502614325",
+      "title": "guillaumemonet/amiga-port-kit: Shared library of Eloane Studio's Amiga → Java ports: ADF and LHA reading, game data identification via config_adf.json, start-up screen with studio logo, import and licence-gated download, on desktop and Android. No game data included.",
+      "url": "https://github.com/guillaumemonet/amiga-port-kit",
+      "excerpt": "Shared library of Eloane Studio's Amiga → Java ports: ADF and LHA reading, game data identification via config_adf.json, start-up screen with studio logo, import and licence-gated download, on desktop and Android. No game data included.",
       "image": "",
-      "publishedAt": "2026-12-19T15:10:45Z",
+      "publishedAt": "2026-12-19T17:40:20Z",
       "addedAt": "2026-12-19T00:24:06.299Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -7857,12 +8439,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1502614325",
-      "title": "guillaumemonet/amiga-port-kit: Shared library of Eloane Studio's Amiga → Java ports: ADF and LHA reading, game data identification via config_adf.json, start-up screen with studio logo, import and licence-gated download, on desktop and Android. No game data included.",
-      "url": "https://github.com/guillaumemonet/amiga-port-kit",
-      "excerpt": "Shared library of Eloane Studio's Amiga → Java ports: ADF and LHA reading, game data identification via config_adf.json, start-up screen with studio logo, import and licence-gated download, on desktop and Android. No game data included.",
+      "id": "gh-1502594394",
+      "title": "alexandercorp287/The-Suffering-Android: Unofficial Android arm64 port of The Suffering (Xbox static recompilation). Second part: https://github.com/alexandercorp287/The-Suffering2-Android",
+      "url": "https://github.com/alexandercorp287/The-Suffering-Android",
+      "excerpt": "Unofficial Android arm64 port of The Suffering (Xbox static recompilation). Second part: https://github.com/alexandercorp287/The-Suffering2-Android",
       "image": "",
-      "publishedAt": "2026-12-19T09:17:33Z",
+      "publishedAt": "2026-12-19T15:10:45Z",
       "addedAt": "2026-12-19T00:24:06.299Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -10331,7 +10913,7 @@
       "url": "https://github.com/Thaolia/FZeroGX-nx",
       "excerpt": "Native Nintendo Switch port of F-Zero GX (libnx + deko3d), built from the fzero-gx-decomp sources compiled for AArch64. No emulation and no game data: assets load at run time from your own disc. Includes a launcher, a GX→deko3d renderer, Dolphin-compatible memory cards and porting tools.",
       "image": "",
-      "publishedAt": "2026-12-19T00:39:02Z",
+      "publishedAt": "2026-12-19T17:27:22Z",
       "addedAt": "2026-12-18T21:04:55.553Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -14470,8 +15052,8 @@
       "id": "qxgka1",
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "excerpt": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 775 # Comments: 629",
-      "content": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\n\nComments URL: https://news.ycombinator.com/item?id=50953587\n\nPoints: 775\n\n# Comments: 629",
+      "excerpt": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 786 # Comments: 636",
+      "content": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\n\nComments URL: https://news.ycombinator.com/item?id=50953587\n\nPoints: 786\n\n# Comments: 636",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-18T16:33:12.000Z",
@@ -42848,7 +43430,7 @@
       "url": "https://github.com/starboard-nx/sm3dl-switch",
       "excerpt": "Unofficial native Nintendo Switch port of Super Mario 3D Land",
       "image": "",
-      "publishedAt": "2026-12-19T16:34:50Z",
+      "publishedAt": "2026-12-19T17:35:24Z",
       "addedAt": "2026-12-17T08:49:10.251Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -48040,6 +48622,19 @@
       "lang": "en"
     },
     {
+      "id": "gh-1417252543",
+      "title": "tmcleroy/cps2recomp: CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+      "url": "https://github.com/tmcleroy/cps2recomp",
+      "excerpt": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+      "image": "",
+      "publishedAt": "2026-12-19T17:32:31Z",
+      "addedAt": "2026-12-16T21:40:09.395Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1336349050",
       "title": "TheGh0stShip/RenegadeVita: Native PS Vita and PSTV port of Command & Conquer: Renegade using the original EA/Westwood engine. Experimental campaign build • M13 and M01 completed on Vita • PC game files required.",
       "url": "https://github.com/TheGh0stShip/RenegadeVita",
@@ -48059,19 +48654,6 @@
       "excerpt": "Geometry Wars: Retro Evolved 2 on Windows, Linux and Steam Deck, with a global leaderboard, replays and player cards. Based on saulob's PC port.",
       "image": "",
       "publishedAt": "2026-12-18T19:31:33Z",
-      "addedAt": "2026-12-16T21:40:09.395Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1417252543",
-      "title": "tmcleroy/cps2recomp: CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
-      "url": "https://github.com/tmcleroy/cps2recomp",
-      "excerpt": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
-      "image": "",
-      "publishedAt": "2026-12-18T07:17:26Z",
       "addedAt": "2026-12-16T21:40:09.395Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -54488,7 +55070,7 @@
       "url": "https://github.com/scarletnx/xspe",
       "excerpt": "Universal meta-recompiler entirely in Common Lisp",
       "image": "",
-      "publishedAt": "2026-12-19T12:59:29Z",
+      "publishedAt": "2026-12-19T17:52:30Z",
       "addedAt": "2026-12-16T14:13:30.417Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -61787,21 +62369,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "hg19dl",
-      "title": "The Best of Nike’s Holiday Gift Shop, From Archival ‘Space Jam’ Tees to NikeSkims Sneakers",
-      "url": "https://www.hollywoodreporter.com/lifestyle/shopping/best-nike-christmas-gifts-2026-shoes-clothing-for-him-her-1236777856/",
-      "excerpt": "Fresh fleeces, classic trainers and the latest Takashi Murakami Dodgers drop are also among Nike's last-minute gifting goldmine.",
-      "content": "Fresh fleeces, classic trainers and the latest Takashi Murakami Dodgers drop are also among Nike's last-minute gifting goldmine.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T06:25:07.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "1xa5fg8",
       "title": "Valve запустила итоги Steam с персональной статистикой игроков за 2026 год и напомнила про зимнюю распродажу",
       "url": "https://3dnews.ru/1152705/valve-zapustila-itogi-steam-s-personalnoy-statistikoy-igrokov-za-2026-god-i-napomnila-pro-zimnyuyu-rasprodagu",
@@ -61862,21 +62429,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "14a0jb3",
-      "title": "Keke Palmer to Host SAG-AFTRA’s Actor Awards",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/keke-palmer-hosting-sag-aftras-actor-awards-2027-1236778069/",
-      "excerpt": "The Emmy-winning actress succeeds Kristen Bell, who hosted the last two Actor Awards ceremonies.",
-      "content": "The Emmy-winning actress succeeds Kristen Bell, who hosted the last two Actor Awards ceremonies.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T05:42:03.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "9xgkbf",
       "title": "datasette 1.0a49",
       "url": "https://simonwillison.net/2026/Dec/16/datasette/",
@@ -61908,21 +62460,6 @@
       "sourceId": "gematsu",
       "source": "Gematsu",
       "category": "consoles",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "1mbu1t3",
-      "title": "Hollywood’s Most Notable Deaths of 2026",
-      "url": "https://www.hollywoodreporter.com/lists/notable-deaths-2026-hollywood-entertainment/",
-      "excerpt": "Dolly Parton, Patrick Stewart, Catherine O’Hara, Tim Curry, James Van Der Beek, Robert Duvall, Eric Dane, James Tolkan and Michael Caine are among the entertainment legends the industry lost this year.",
-      "content": "Dolly Parton, Patrick Stewart, Catherine O’Hara, Tim Curry, James Van Der Beek, Robert Duvall, Eric Dane, James Tolkan and Michael Caine are among the entertainment legends the industry lost this year.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T04:33:56.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
@@ -62145,54 +62682,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "1gt9o96",
-      "title": "Johnny Depp's image rehab continues with four-part Netflix documentary",
-      "url": "https://www.avclub.com/johnny-depp-netflix-docuseries",
-      "excerpt": "After announcing its upcoming Roseanne Barr documentary , Netflix will be adding to its gallery of disgraced-celebrity portraits with a four-part docuseries on the Hollywood Vampire himself, Johnny Depp. This is per Variety , which reports the miniseries will…",
-      "content": "After announcing its upcoming Roseanne Barr documentary , Netflix will be adding to its gallery of disgraced-celebrity portraits with a four-part docuseries on the Hollywood Vampire himself, Johnny Depp. This is per Variety , which reports the miniseries will feature interviews with our modern Scrooge and have access to his personal archive, including journals and artwork. Netflix’s documentary is expected next year.\n\nDepp retreated from the media after he sued his ex-wife Amber Heard for claiming she was a survivor of sexual violence and domestic abuse in a Washington Post op-ed. The claim led to years-long court battles both in the U.S. and abroad, which ended with Depp losing a defamation suit in the U.K . and winning a defamation suit in Virginia . While the initial claims damaged Depp’s movie-star run, leading to his firing from the Fantastic Beasts series, where he played the magical criminal Grindelwald, he returned to the mainstream via Skydance’s Ebenezer , a retelling of A Christmas Carol . Ebenezer ‘s entire marketing push was based around Depp’s return, calling the man formerly accused of domestic violence the “ master of misfits .” In fact, the film itself made clear that the poor, not Scrooge, were actually more problematic than one of literature’s most notorious misers.\n\nNetflix docuseries are rarely as incisive as they claim, especially when the subjects are deeply involved with the production. In this case, Depp’s From Hell co-director Allen Hughes will helm the movie after years “embedded” with the actor who Hughes claims “has remained largely an enigma,” if you ignore the years of reporting on his personal life. The director promises “nothing was off limits” and he received “unrestricted access to his life, his journals, and his personal archives.” We wonder if he’ll speak to Heard for the series.\n\nVariety reports that Netflix has final cut on the film. Depp joins a growing gallery of celebrity portraits, which includes documentaries on Martha Stewart, Diddy, Eddie Murphy, and David Beckham.",
-      "image": "https://img.pastemagazine.com/wp-content/avuploads/2025/06/23093823/johnny-depp-interview-screenshot-feature.jpg",
-      "images": [
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2025/06/23093823/johnny-depp-interview-screenshot-feature.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2025/06/23093750/johnny-depp-interview-screenshot-square.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-15T23:20:05.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "q3yup2",
-      "title": "Who will save the world from Avengers: Doomsday?",
-      "url": "https://www.avclub.com/avengers-doomsday-review-robert-downey-jr-chris-evans-chris-hemsworth",
-      "excerpt": "The first two Avengers movies were potentially crowded affairs, with a six-member superhero team augmented by various government officials, supervillains, and sequel additions. Yet both movies made sure to take time out to show superheroes, you know, saving…",
-      "content": "The first two Avengers movies were potentially crowded affairs, with a six-member superhero team augmented by various government officials, supervillains, and sequel additions. Yet both movies made sure to take time out to show superheroes, you know, saving people—specific people, not just the world at large. (It seemed like a particular matter of pride for Age Of Ultron to rebuke the implied collateral damage of then-recent Superman reboot Man Of Steel with scenes of people being ferried to safety by our heroes. And yes, there’s unavoidable irony that these sequences were assembled by Joss Whedon, a man subsequently accused of actively causing harm to those he perceived as lesser.) The Avengers and Avengers: Age Of Ultron were many years and even more Marvel movies ago, but thoughts of them may drift back during Avengers: Doomsday , and not necessarily with the nostalgic fondness the movie is transparently hoping for. Instead, they’re an obvious point of contrast for an Avengers movie concerned, first and foremost, with saving its own ass.\n\nTo be fair, Doomsday makes that state-of-the-franchise subtext into text almost immediately, and then underlines that text repeatedly as the movie goes on. It starts, in true Avengers sequel fashion, in the middle of grandiose sci-fi-fantasy action. Those “incursions” between different universes glimpsed in Doctor Strange In The Multiverse Of Madness , Spider-Man: No Way Home , and other MCU entries have come to a head, with multiple planets on a collision course with each other. There’s admittedly some nerdy electricity when it becomes clear that these three planets are respective homes to most of the original MCU, the new Fantastic Four , and the X-Men from the Fox series that was folded into Disney’s master plot with Deadpool & Wolverine . (There’s no arcane numbering system here; on-screen titles literally refer to them as the Avengers, Fantastic Four, and X-Men universes, the word “universes” used confusingly interchangeably with “planets.”) Reed Richards (Pedro Pascal) and the rest of his Fantastic Fam take the lead in reaching out to the others, and soon three planets have three super-teams fighting to save all the worlds.\n\nMake that four teams: Doomsday plays along with the fact that there hasn’t been a proper Avengers confab in over seven years, roping in the so-called New Avengerz, led by Yelena (Florence Pugh), with the “z” added to make them legally distinct from the more traditional but not yet fully operational team featuring new Captain America Sam Wilson (Anthony Mackie), mystical martial artist Shang-Chi (Simu Liu), classic mainstay Thor (Chris Hemsworth), the new Black Panther (Letitia Wright), and good ol’ Ant-Man (Paul Rudd). The X-Men are represented by a skeleton crew that includes Cyclops (James Marsden), Beast (essential superhero personnel Kelsey Grammer), Gambit (Channing Tatum), Magneto (Ian McKellen), and Professor X (the late Patrick Stewart ).\n\nOh, and there’s another costumed figure lurking around the periphery of the scenes. Plenty of them, actually—fifth-stringers across the teams, like the new Falcon (Danny Ramirez), Ghost (Hannah John-Kamen), and OG Mystique (Rebecca Romijn), get maybe two lines apiece—but the guy everyone keeps side-eyeing is Victor Von Doom (Robert Downey Jr.). He tags along with Reed thanks to their shared history, spelled out with joyless half-page exposition recitations by Reed’s wife Sue (Vanessa Kirby); the stretchy scientist insists that the brilliant Victor will be able to help with this urgent problem. The Avengers, meanwhile, have an unexpected counterpart to Victor: Not his Downey-played doppelganger Tony Stark, but a retrieved Steve Rogers (Chris Evans), who has been living a quiet life with his beloved Peggy (Hayley Atwell) and their 12-year-old son (Wesley Holloway).\n\nThe specific nature of where they’ve been living provides another one of those nerd-shivers of pleasure that are nearly inevitable during these mega-team-ups, given Marvel’s ongoing access to nearly 20 years’ worth of great actors playing endearing characters. During the weirdly protracted stretch of Doomsday where the audience waits for the characters to stop lamp-shading that the perma-masked Doom looks kind of suspicious and actually realize that he’s the bad guy, there’s fun in yet another series of mismatched, regrouped missions—even if some of the mini-teams barely have time to exchange pleasantries. Any cast this big leads to a search for easy MVPs, and rather than the ballyhooed returning trio of original Avengers players, it’s Rudd and Pugh who provide the most reliable laughs and some understated pathos.\n\nAs Doom emerges from the shadows, understatement goes out the window. To be clear, Downey’s performance stays at a low-effort boil, powered by a thin, clichéd backstory. But Doomsday itself becomes sweatily desperate to recreate the apocalyptic heaving of Infinity War . At the same time, for all of the planet-smashing visual effects, every version of every world we see looks similarly flat and depopulated. To put a lid on real-life horrors—the approaching planets do look a bit like Melancholia , of all things—the imminent collision between multiple Earths seems to go largely unnoticed on two out of the three planets, and there may not be a single genuine civilian on screen as billions of lives hang in the balance. (A CG crowd at a baseball game doesn’t count.) Maybe returning directors Joe and Anthony Russo are simply allowing form to follow function when they shoot a movie with no sense of the outside world in a series of fuzzily backlit, shallow-focus close-ups. They’ve made their faux-triumphant return to Marvel with a project that displays little sci-fi imagination without ever grounding itself in a recognizable reality, instead taking place in a series of wastelandscapes where no pesky humans need saving. It’s just an endless community of superheroes fighting to preserve their own self-identified specialness, and occasionally dying dramatically, sometimes for the second, third, or fourth time.\n\nAvengers: Doomsday moves through its 150-minute graveyard with agreeable quickness; it’s not an especially punishing sit because, for a while, its stupidity lends it an unpredictability. This movie feels so panicked for approval that its characters could say or do almost anything (or nothing, as is often the case). As that novelty dissipates, Doomsday becomes a bafflingly and sometimes aggressively slapdash act of franchise preservation. Mega-producer Kevin Feige is said to enjoy fixing ill-received aspects of the MCU by incorporating them into later movies, like how Thor: The Dark World figures surprisingly heavily into the plot of Avengers: Endgame . Here, that tendency turns into maniacal overstepping. Most egregiously, Feige takes his old pals from the Fox X-Men movies, makes them grumpier and less charming than their original incarnations, terraforms their world to more closely resemble that awful burnt-out Endgame dirt pit, and centers Channing Tatum’s Gambit, presumably because he was technically an MCU introduction in Deadpool & Wolverine . (It was a cute joke in that movie; having him now play the conscience of the X-Men is a weird fit.) Forcing cinematographer Newton Thomas Sigel, who shot four good-looking X-Men movies including the deft crossover Days Of Future Past , to barely extract some color from this murk feels like a particularly cruel subjugation.\n\nThese contortions (and a wealth of additional cross-universe cameos) clearly presage an MCU reset, because Victor Von Doom hates the multiverse as much as the fanboy of Feige’s nightmares—out of proportion, in fact, with his tortured motivation to create a sub-Thanos evil plot. And all for what? Because The Marvels was a little choppy and Quantumania sucked? In a weird way, Doomsday rehabilitates the so-called Multiverse Saga not through Feige’s preferred reconfigurations, but by serving as a reminder that, hey, that Sam Raimi-directed Doctor Strange movie was a lot more fun than this, and even the worst-looking Spider-Man installment had some genuine emotion that Avengers: Doomsday can only soullessly mime. Doomsday does explore some new territory for the MCU, though: This series has occasionally been duller and uglier , but never this breathtakingly cynical.\n\nDirectors: Joe Russo, Anthony Russo\n\nWriters: Stephen McFeely, Michael Waldron\n\nStarring: Chris Evans, Chris Hemsworth, Robert Downey Jr., Pedro Pascal, Vanessa Kirby, Florence Pugh, Channing Tatum, Paul Rudd, Simu Liu\n\nRelease Date: December 18, 2026",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/15/Avengers-Doomsday.jpg",
-      "images": [
-        {
-          "url": "https://www.avclub.com/wp-content/uploads/2026/12/15/Avengers-Doomsday.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/15080346/Avengers-Doomsday-Lead.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-15T23:00:53.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "f3pap0",
       "title": "AI was cheap until we couldn't work without it",
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
@@ -62291,7 +62780,7 @@
       "url": "https://github.com/ChupathingyCE/chupathingyce",
       "excerpt": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-19T16:53:53Z",
+      "publishedAt": "2026-12-19T17:51:27Z",
       "addedAt": "2026-12-16T02:38:14.134Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -62304,7 +62793,7 @@
       "url": "https://github.com/Pessegos/prince-of-persia-2-macintosh-native",
       "excerpt": "Native reimplementation of the Macintosh version of Prince of Persia 2.",
       "image": "",
-      "publishedAt": "2026-12-18T04:15:27Z",
+      "publishedAt": "2026-12-19T16:38:09Z",
       "addedAt": "2026-12-16T02:38:14.134Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -80526,7 +81015,7 @@
       "url": "https://github.com/XiONDiGiTaL/EmblemWeave",
       "excerpt": "A feature-rich recompilation launcher for Fire Emblem: Fortune's Weave, with integrated mod management and in-game enhancements.",
       "image": "",
-      "publishedAt": "2026-12-19T16:45:04Z",
+      "publishedAt": "2026-12-19T17:16:22Z",
       "addedAt": "2026-12-14T08:45:25.838Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -83280,26 +83769,6 @@
       "addedAt": "2026-12-13T19:29:37.785Z"
     },
     {
-      "id": "sjfxrg",
-      "title": "Для Elden Ring вышел масштабный текстурный ремастер объёмом 63 ГБ, улучшающий около 10 000 текстур до разрешения 4K",
-      "url": "https://www.playground.ru/elden_ring/news/dlya_elden_ring_vyshel_masshtabnyj_teksturnyj_remaster_obyomom_63_gb_uluchshayuschij_okolo_10_000_tekstur_do_razresheniya_4k-1899297",
-      "excerpt": "Моддер под ником DeathTheReaper9 выпустил масштабную графическую модификацию для Elden Ring, которая обновляет около 10 000 текстур как в оригинальной игре, так и в дополнении Shadow of the Erdtree.",
-      "content": "Моддер под ником DeathTheReaper9 выпустил масштабную графическую модификацию для Elden Ring, которая обновляет около 10 000 текстур как в оригинальной игре, так и в дополнении Shadow of the Erdtree.",
-      "image": "https://i.playground.ru/e/IMlhnjdomV7TSYnLhVYtJg.webp",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/IMlhnjdomV7TSYnLhVYtJg.webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-13T19:26:18.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-13T19:29:37.785Z"
-    },
-    {
       "id": "1j6hp2",
       "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028",
       "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
@@ -83317,46 +83786,6 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-13T19:29:37.785Z"
-    },
-    {
-      "id": "1jui1jf",
-      "title": "Формула-1 снимет запрет на использование видеокарт для аэродинамических расчётов в 2028 году и введёт лимит в 125 кВт",
-      "url": "https://www.playground.ru/misc/news/formula_1_snimet_zapret_na_ispolzovanie_videokart_dlya_aerodinamicheskih_raschyotov_v_2028_godu_i_vvedyot_limit_v_125_kvt-1899296",
-      "excerpt": "Международная автомобильная федерация (FIA) утвердила изменения в регламенте Формулы-1, которые с 2028 года разрешат командам использовать графические процессоры для моделирования вычислительной гидродинамики (CFD). Несмотря на то что аппаратное ускорение…",
-      "content": "Международная автомобильная федерация (FIA) утвердила изменения в регламенте Формулы-1, которые с 2028 года разрешат командам использовать графические процессоры для моделирования вычислительной гидродинамики (CFD). Несмотря на то что аппаратное ускорение подобных вычислений давно применяется в инженерном...",
-      "image": "https://i.playground.ru/e/55jo1fjrEGudxC8NNlxNFg.jpeg",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/55jo1fjrEGudxC8NNlxNFg.jpeg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-13T19:21:46.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-13T19:29:37.785Z"
-    },
-    {
-      "id": "1qm14do",
-      "title": "Энтузиаст перенес боевую систему из Risen в Gothic 3 с помощью ChatGPT и Codex",
-      "url": "https://www.playground.ru/gothic_3/news/entuziast_perenes_boevuyu_sistemu_iz_risen_v_gothic_3_s_pomoschyu_chatgpt_i_codex-1899295",
-      "excerpt": "Немецкий ютубер и моддер Jorgenson, на канал которого подписано более 50 тыс. зрителей, выпустил для ролевой игры Gothic 3 модификацию Risen Combat. Проект заменяет оригинальную боевую систему 2006 года, печально известную в фанатском сообществе из-за...",
-      "content": "Немецкий ютубер и моддер Jorgenson, на канал которого подписано более 50 тыс. зрителей, выпустил для ролевой игры Gothic 3 модификацию Risen Combat. Проект заменяет оригинальную боевую систему 2006 года, печально известную в фанатском сообществе из-за...",
-      "image": "https://i.playground.ru/e/R7heNRaXAZg2-VZkE3Bchw.jpeg",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/R7heNRaXAZg2-VZkE3Bchw.jpeg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-13T19:19:15.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-13T19:29:37.785Z"
     },
     {
@@ -83525,46 +83954,6 @@
       "source": "Phys.org",
       "category": "science",
       "lang": "en",
-      "addedAt": "2026-12-13T19:29:37.785Z"
-    },
-    {
-      "id": "17g9qq2",
-      "title": "Создатели The Witcher 4 раскритиковали старую систему охоты и привязали монстров к климату",
-      "url": "https://www.playground.ru/witcher_4/news/sozdateli_the_witcher_4_raskritikovali_staruyu_sistemu_ohoty_i_privyazali_monstrov_k_klimatu-1899285",
-      "excerpt": "Во время выпуска подкаста GameStar Talk главный редактор портала GameStar Хайко Клинге и ведущий дизайнер уровней CD Projekt Red Майлз Тост раскрыли подробности переработки системы охоты на чудовищ в The Witcher 4. По словам Клинге...",
-      "content": "Во время выпуска подкаста GameStar Talk главный редактор портала GameStar Хайко Клинге и ведущий дизайнер уровней CD Projekt Red Майлз Тост раскрыли подробности переработки системы охоты на чудовищ в The Witcher 4. По словам Клинге...",
-      "image": "https://i.playground.ru/e/RUxEWnQ9QlvSiWU0dgLldA.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/RUxEWnQ9QlvSiWU0dgLldA.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-13T18:28:53.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-13T19:29:37.785Z"
-    },
-    {
-      "id": "2jnf6i",
-      "title": "Path of Exile 2 получила загадочный ящик Conquerors of Wraeclast с 60 косметическими предметами",
-      "url": "https://www.playground.ru/path_of_exile_2/news/path_of_exile_2_poluchila_zagadochnyj_yaschik_conquerors_of_wraeclast_s_60_kosmeticheskimi_predmetami-1899284",
-      "excerpt": "Grinding Gear Games выпустила новый загадочный ящик Conquerors of Wraeclast к запуску Path of Exile 2. За 50 очков ($5) игроки получают доступ к 60 микротранзакциям - косметике, питомцам, убежищам, добивающим ударам, свиткам и другим...",
-      "content": "Grinding Gear Games выпустила новый загадочный ящик Conquerors of Wraeclast к запуску Path of Exile 2. За 50 очков ($5) игроки получают доступ к 60 микротранзакциям - косметике, питомцам, убежищам, добивающим ударам, свиткам и другим...",
-      "image": "https://i.playground.ru/e/orjWct6o1fu8AApCORoAWg.jpeg",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/orjWct6o1fu8AApCORoAWg.jpeg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-13T18:25:45.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-13T19:29:37.785Z"
     },
     {
@@ -86708,7 +87097,7 @@
       "url": "https://github.com/kirklandsig/halo2-decompiled",
       "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-19T13:43:18Z",
+      "publishedAt": "2026-12-19T17:48:00Z",
       "addedAt": "2026-12-13T04:19:39.704Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
