@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T08:42:44.016Z",
-  "tookMs": 8150,
+  "generatedAt": "2026-12-20T10:45:51.591Z",
+  "tookMs": 9589,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 366,
+    "ai": 370,
     "games": 600,
     "announces": 60,
     "mobile": 0,
     "releases": 59,
     "rumors": 6,
     "software": 99,
-    "science": 314,
+    "science": 315,
     "entertainment": 600,
-    "ports": 260,
-    "pc": 155,
-    "consoles": 464,
-    "hardware": 180,
+    "ports": 269,
+    "pc": 156,
+    "consoles": 469,
+    "hardware": 181,
     "industry": 82,
     "updates": 38,
-    "aimods": 19,
+    "aimods": 20,
     "aisoft": 106,
-    "cars": 486,
-    "war": 551,
-    "total": 4445
+    "cars": 493,
+    "war": 558,
+    "total": 4481
   },
   "sourceCount": 89,
   "sources": [
@@ -693,6 +693,12 @@
       "error": "HTTP 404"
     },
     {
+      "source": "Nature",
+      "url": "https://www.nature.com/nature.rss",
+      "error": "ответ не похож на RSS/Atom",
+      "reused": 10
+    },
+    {
       "source": "r/emulation",
       "url": "https://www.reddit.com/r/emulation/new/.rss",
       "error": "HTTP 429"
@@ -721,6 +727,1066 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1467297853",
+      "title": "N0zoM1z0/th128: Source reconstruction of 妖精大戦争 ～ 東方三月精 1.00a",
+      "url": "https://github.com/N0zoM1z0/th128",
+      "excerpt": "Source reconstruction of 妖精大戦争 ～ 東方三月精 1.00a",
+      "image": "",
+      "publishedAt": "2026-12-20T10:25:02Z",
+      "addedAt": "2026-12-20T10:45:46.874Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1407391508",
+      "title": "PipeKnight/drig-race-driver: DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
+      "url": "https://github.com/PipeKnight/drig-race-driver",
+      "excerpt": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
+      "image": "",
+      "publishedAt": "2026-12-20T10:21:12Z",
+      "addedAt": "2026-12-20T10:45:46.874Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1504180187",
+      "title": "ibuhs/IncredibleHulkiOS: The Incredible Hulk (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. Mean 29.5 FPS on a Mac against the game's 30 FPS cap.",
+      "url": "https://github.com/ibuhs/IncredibleHulkiOS",
+      "excerpt": "The Incredible Hulk (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. Mean 29.5 FPS on a Mac against the game's 30 FPS cap.",
+      "image": "",
+      "publishedAt": "2026-12-20T10:42:59Z",
+      "addedAt": "2026-12-20T10:45:46.422Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1504242248",
+      "title": "ibuhs/PrinceCaspianiOS: The Chronicles of Narnia: Prince Caspian (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. Up to 30 FPS, the game's cap, in test play on macOS.",
+      "url": "https://github.com/ibuhs/PrinceCaspianiOS",
+      "excerpt": "The Chronicles of Narnia: Prince Caspian (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. Up to 30 FPS, the game's cap, in test play on macOS.",
+      "image": "",
+      "publishedAt": "2026-12-20T10:36:13Z",
+      "addedAt": "2026-12-20T10:45:46.422Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1504226817",
+      "title": "ibuhs/PiratesAtWorldsEndiOS: Pirates of the Caribbean: At World's End (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. 29.7 FPS or more in 17 of 22 windows of play on an Apple Silicon Mac, at the game's 30 FPS cap.",
+      "url": "https://github.com/ibuhs/PiratesAtWorldsEndiOS",
+      "excerpt": "Pirates of the Caribbean: At World's End (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. 29.7 FPS or more in 17 of 22 windows of play on an Apple Silicon Mac, at the game's 30 FPS cap.",
+      "image": "",
+      "publishedAt": "2026-12-20T10:17:34Z",
+      "addedAt": "2026-12-20T10:45:46.422Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1504209436",
+      "title": "ibuhs/EvilWithiniOS: The Evil Within (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. Reaches the game's 30 FPS cap on a Mac.",
+      "url": "https://github.com/ibuhs/EvilWithiniOS",
+      "excerpt": "The Evil Within (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. Reaches the game's 30 FPS cap on a Mac.",
+      "image": "",
+      "publishedAt": "2026-12-20T09:55:57Z",
+      "addedAt": "2026-12-20T10:45:46.422Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1434789761",
+      "title": "SickSartori/mc3port: Midnight Club 3: DUB Edition Remix PC port. Unofficial native Windows and Linux (Wine) port of the Xbox game, with 60 fps, true 16:9 and up to 5K resolution. Bring your own disc image: no game files included.",
+      "url": "https://github.com/SickSartori/mc3port",
+      "excerpt": "Midnight Club 3: DUB Edition Remix PC port. Unofficial native Windows and Linux (Wine) port of the Xbox game, with 60 fps, true 16:9 and up to 5K resolution. Bring your own disc image: no game files included.",
+      "image": "",
+      "publishedAt": "2026-12-20T10:38:58Z",
+      "addedAt": "2026-12-20T10:45:45.595Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1504133171",
+      "title": "EnzoBognar/SpellSword-Vita: Unofficial native PS Vita port of Spell Sword",
+      "url": "https://github.com/EnzoBognar/SpellSword-Vita",
+      "excerpt": "Unofficial native PS Vita port of Spell Sword",
+      "image": "",
+      "publishedAt": "2026-12-20T10:25:31Z",
+      "addedAt": "2026-12-20T10:45:45.595Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1504189299",
+      "title": "captn3m0/mindmaze: Port of Microsoft's Encarta Mindmaze trivia game",
+      "url": "https://github.com/captn3m0/mindmaze",
+      "excerpt": "Port of Microsoft's Encarta Mindmaze trivia game",
+      "image": "",
+      "publishedAt": "2026-12-20T10:02:49Z",
+      "addedAt": "2026-12-20T10:45:45.595Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "opuy25",
+      "title": "Японский ритейлер продал Radeon RX 9060 XT 16 ГБ за $246 - почти вдвое дешевле обычной цены",
+      "url": "https://www.playground.ru/misc/news/yaponskij_ritejler_prodal_radeon_rx_9060_xt_16_gb_za_246_pochti_vdvoe_deshevle_obychnoj_tseny-1901478",
+      "excerpt": "Японский магазин Nishi Fukuoka неожиданно снизил цены на видеокарты Radeon RX 9000 в преддверии Рождества. Поводом стали слухи о новом повышении цен на линейку RX 9000 из-за растущей стоимости видеопамяти. Управляющий магазином сообщил об этом...",
+      "content": "Японский магазин Nishi Fukuoka неожиданно снизил цены на видеокарты Radeon RX 9000 в преддверии Рождества. Поводом стали слухи о новом повышении цен на линейку RX 9000 из-за растущей стоимости видеопамяти. Управляющий магазином сообщил об этом...",
+      "image": "https://i.playground.ru/e/QgUIR9z7NE65ESDRI4NGfQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/QgUIR9z7NE65ESDRI4NGfQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T10:44:09.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "c79t3d",
+      "title": "AMD расследует проблемы с воспроизведением видео в новом драйвере Adrenalin 26.12.1",
+      "url": "https://www.playground.ru/misc/news/amd_rassleduet_problemy_s_vosproizvedeniem_video_v_novom_drajvere_adrenalin_26_12_1-1901476",
+      "excerpt": "Пользователи видеокарт Radeon RX 6000 и RX 7000 столкнулись с проблемами воспроизведения видео после установки драйвера Adrenalin 26.12.1. Драйвер, выпущенный 16 декабря, добавил поддержку трех игр и компилятора Microsoft DirectX Compute Graph Compiler…",
+      "content": "Пользователи видеокарт Radeon RX 6000 и RX 7000 столкнулись с проблемами воспроизведения видео после установки драйвера Adrenalin 26.12.1. Драйвер, выпущенный 16 декабря, добавил поддержку трех игр и компилятора Microsoft DirectX Compute Graph Compiler (DXCGC), а...",
+      "image": "https://i.playground.ru/e/30w8j2ZyiXScE8E0Zw7kGQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/30w8j2ZyiXScE8E0Zw7kGQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T10:42:06.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "zllbah",
+      "title": "Война. 1761-й день. Европа начала скрывать от США информацию о планируемых украинских ударах. Спецслужбы опасаются, что Вашингтон будет передавать эти данные Москве",
+      "url": "https://meduza.io/feature/2026/12/20/voyna",
+      "excerpt": "Фридрих Мерц, Эммануэль Макрон и Джаред Кушнер «Медуза» с 24 февраля 2022 года в прямом эфире рассказывает о российско-украинской войне. Мы ежедневно публикуем ваши письма, потому что уверены: о войне нужно продолжать говорить. Поделитесь с нами мыслями о…",
+      "content": "«Медуза» с 24 февраля 2022 года в прямом эфире рассказывает о российско-украинской войне. Мы ежедневно публикуем ваши письма, потому что уверены: о войне нужно продолжать говорить.  Поделитесь с нами мыслями о войне. Какие чувства вы испытываете? Как война влияет на вашу жизнь и ваше отношение к миру?   Если у вас есть история, связанная с войной, — расскажите ее . Форма для обратной связи — в конце этой статьи. О том, что происходило в предыдущий день, можно прочитать здесь .\n\nНедоверие европейских стран к США продолжает расти на фоне попыток Вашингтона прекратить российско-украинскую войну. Это повлияло и на отношение между спецслужбами союзников по НАТО, говорится в материале The Wall Street Journal. \n\nПо словам двух руководителей разведывательных служб, западные спецслужбы стали проявлять бо́льшую осторожность при обмене информацией с американскими коллегами. Так, некоторые европейские ведомства начали скрывать разведданные о планируемых украинских ударах, опасаясь, что администрация Дональда Трампа может выступить против них или даже раскрыть эту информацию российской стороне. \n\nВ начале сентябре на  встрече в Кремле один из американских переговорщиков, зять Трампа Джаред Кушнер сказал Владимиру Путину, что многие опасения Москвы связаны не с Украиной, а с Европой. Тогда же он предложил российскому президенту пересмотреть «архитектуру европейской безопасности». «Да, это именно то, что нам нужно», — процитировал Путина один из американских чиновников. Как отмечает WSJ, Кушнер редко видел Путина «настолько оживленным» как в тот момент. \n\nЕвропейские лидеры, по информации издания, узнали об этом предложении только спустя несколько недель и задались вопросом, по-прежнему ли Америка на их стороне.\n\nИдея обсуждения послевоенной безопасности в Европе, возможно, была удачным ходом, чтобы посадить Россию за стол переговоров, отметил один из участников переговоров, но «была выдвинута без предварительного уведомления европейцев». По его словам, эта ситуация в очередной раз привела союзников к мысли, что им необходимо возвращать США на свою сторону. \n\nВ ноябре напряженность в отношениях США и Европы достигла пика — это произошло во время трехсторонних переговоров между Вашингтоном, Киевом и Москвой в Абу-Даби. За несколько часов до переговоров Кушнер сказал европейцам (в Абу-Даби приехали представители Великобритании, Франции, Германии, Италии, НАТО и Еврокомиссии, но непосредственно в трехсторонних переговорах они не участвовали), что если они хотят добиться прекращения огня в Украине, им придется согласиться на пересмотр системы безопасности в Европе.\n\nПредставители Европы ответили, что в первую очередь нужно заключить мирное соглашение между Россией и Украиной. Через неделю в Берлине Кушнер по итогам переговоров с Владимиром Зеленским, Фридрихом Мерцем, Эммануэлем Макроном и Энди Бернэмом заявил , что Трамп не хочет навязывать европейцам что-либо в одностороннем порядке. Он отмечал, что любое соглашение будет вырабатываться в ходе консультаций как с Украиной, так и с европейскими партнерами.\n\nЕще о переговорах\n\n• Переговоры России и Украины в Абу-Даби завершились. Никакого прорыва опять нет Главной темой вместо войны была «система европейской безопасности». Вопрос о территориях в тупике. Будет новый обмен пленными\n\n• «РБК-Украина»: во второй день переговоров РФ отказалась обсуждать прекращение огня и территории. Вместо этого говорили о новой архитектуре безопасности Европы\n\n• Сперва переговоры в Абу-Даби с Украиной и США, теперь встреча с Трампом и Си — чего хочет добиться Путин? Анализ Александра Баунова\n\n• На каких условиях Кремль готов завершить войну? СМИ опубликовали список максималистских требований Путина Они касаются не только Евросоюза и НАТО, но, например, еще Молдовы, Финляндии и даже Центральной Азии\n\nВойна в фотографиях\n\nКраматорск в Донецкой области — прифронтовой город, который постоянно находится под российскими обстрелами. На фотографиях ниже — как живет город и как проходит эвакуация из него. Гуманитарные организации и волонтеры вывозят жителей в более безопасные регионы через транзитный пункт в городе Лозовая в Харьковской область.\n\nВойна глазами читателей «Медузы»\n\nЧитатели «Медузы» живут в разных странах и по-разному относятся к войне. Мы публикуем ваши письма, чтобы увидеть это событие вашими глазами. Наши редакторы стараются представить все точки зрения, даже если они не совпадают с позицией редакции. В соответствии с  кодексом «Медузы»  мы не публикуем сообщения, в которых содержится «язык ненависти», оправдывается убийство мирных людей, выражается прямая поддержка агрессивной войны.\n\nМы проверяем, не написаны ли письма искусственным интеллектом, но, к сожалению, даже самая тщательная проверка не способна в полной мере защитить от манипуляций. Пожалуйста, имейте это в виду, когда читаете этот материал.\n\nИван . Безумию нет конца и края. Каждый новый день хуже предыдущего. Тиран, которого почему-то часто хоронят в оппозиционных СМИ, в реальности имеет в запасе еще точно 10-20 лет — с его уровнем медицины. Так что я уже давно не тешу себя подобными иллюзиями. Чтобы не сойти с ума, я просто отделился от этой страны, этих людей. Ушел в глубочайшую внутреннюю эмиграцию. Почти никаких контактов с этим государством и населением, что поддерживает все это.\n\nПоделитесь вашими мыслями о войне\n\nО чем мы писали накануне\n\n• Война 1760-й день. Россия заявляет, что Запад готовит нападение. Разведки Европы оценивают это по-разному: одни опасаются эскалации, другие считают, что Москва просто пугает",
+      "image": "https://meduza.io/image/attachments/images/013/124/647/small/2WmLhjZvTpccH1rdh17Csg",
+      "images": [
+        {
+          "url": "https://meduza.io/image/attachments/images/013/124/647/small/2WmLhjZvTpccH1rdh17Csg",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/124/815/small/-eZbDr5f2QTvHvAirCTFyQ",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/124/767/small/cVLA1CLNZzDFDweKJzCg5g",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/124/807/small/Nyep4rpu9o4VrydL_JmeZQ",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/124/823/small/1_3HkZ-ZMN0P6JPMnwHk_Q",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/124/831/small/BqhAgf3ery6UolRF9j1rRQ",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/124/775/small/StCh-t9845ozhsvGCDIIyw",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T10:37:05.000Z",
+      "sourceId": "meduza",
+      "source": "Meduza",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "11mdp39",
+      "title": "Второй сезон «Человека‑бензопилы» выйдет летом 2027 года — смотрим трейлер",
+      "url": "https://www.igromania.ru/news/170840/vtoroj-sezon-chelovekabenzopilyi-vyijdet-letom-2027-goda-smotrim-trejler/",
+      "excerpt": "Создатели «Человека‑бензопилы» показали новый трейлер второго сезона и обозначили окно релиза — лето 2027 года. Действие развернётся после событий фильма «Человек‑бензопила: История Резе».",
+      "content": "Создатели «Человека‑бензопилы» показали новый трейлер второго сезона и обозначили окно релиза — лето 2027 года. Действие развернётся после событий фильма «Человек‑бензопила: История Резе».",
+      "image": "https://newcdn.igromania.ru//r/16c39fe70b93d9470d48c54fcd18c473/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/9f5d6656-366f-4f12-8911-6badcb6fbc8c.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/16c39fe70b93d9470d48c54fcd18c473/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/9f5d6656-366f-4f12-8911-6badcb6fbc8c.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T10:35:34.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "l9ar01",
+      "title": "Drunken Goddess Reflux продалась тиражом в три миллиона копий",
+      "url": "https://dtf.ru/gameindustry/5485058-drunken-goddess-reflux-prodazha-tri-milliona",
+      "excerpt": "С релиза игры прошло меньше двух недель.",
+      "content": "С релиза игры прошло меньше двух недель.",
+      "image": "https://leonardo.osnova.io/77ed0026-194e-5236-abee-27a91c770991/",
+      "images": [
+        {
+          "url": "https://leonardo.osnova.io/77ed0026-194e-5236-abee-27a91c770991/",
+          "alt": ""
+        },
+        {
+          "url": "https://leonardo.osnova.io/547eabe5-5b3c-5ed8-9b52-b3f95e95ca23/",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T10:32:04.000Z",
+      "sourceId": "dtf",
+      "source": "DTF",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "1cdu9xd",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "excerpt": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "content": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
+      "images": [
+        {
+          "url": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T10:30:00.000Z",
+      "sourceId": "wired-ai",
+      "source": "WIRED AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "1bio1t0",
+      "title": "Зеленский пытался отговорить Залужного от участия в президентских выборах Украины. Бывший главком ВСУ готовится бросить ему вызов — Bloomberg",
+      "url": "https://novayagazeta.eu/articles/2026/12/20/zelenskii-pytalsia-otgovorit-zaluzhnogo-ot-uchastiia-v-prezidentskikh-vyborakh-ukrainy-byvshii-glavkom-vsu-gotovitsia-brosit-emu-vyzov-bloomberg-news",
+      "excerpt": "Бывший главнокомандующий ВСУ Валерий Залужный, подавший в отставку с должности посла Украины в Великобритании, намерен принять участие в президентских выборах. Владимир Зеленский пытался убедить его отказаться от выдвижения своей кандидатуры, сообщает…",
+      "content": "Бывший главнокомандующий ВСУ Валерий Залужный, подавший в отставку с должности посла Украины в Великобритании, намерен принять участие в президентских выборах. Владимир Зеленский пытался убедить его отказаться от выдвижения своей кандидатуры, сообщает Bloomberg.\nЗалужный, по данным агентства, рассказал Зеленскому о своих политических планах еще летом 2026 года. При этом сейчас у бывшего главкома нет влиятельных союзников среди украинских политиков, поскольку он считает, что политическая элита страны себя дискредитировала.\nЗеленский неоднократно направлял к Залужному посредников, в том числе бывшего главу Офиса президента Андрея Ермака, предлагая ему совместное политическое будущее, пишет The Telegraph. Залужный ответил отказом. По информации издания, отношения между ним и Зеленским продолжали ухудшаться даже после назначения бывшего главкома послом в Лондоне.\n🔵 Посол в США. Залужный также выразил заинтересованность в назначении на должность посла Украины в США, однако Зеленский отклонил его предложение, утверждают собеседники Bloomberg. Financial Times ранее приводила противоположную версию событий. По их данным, Зеленский был готов предложить бывшему главкому практически любую должность, включая пост посла в Вашингтоне, в обмен на отказ от участия в выборах, однако тот отказался.\nДолжность посла Украины в США остается вакантной с августа. Как выяснила FT, ни один из основных кандидатов, выбранных Зеленским, пока не согласился занять этот пост.\n🔵 Отставка. 18 декабря о намерении Залужного покинуть должность посла Украины в Великобритании сообщила «Украинская правда». Эту информацию подтвердила его медиасоветница Оксана Тороп. При этом советник Зеленского Дмитрий Литвин заявил, что президент Украины не получал заявления об отставке Залужного.\nПо данным источника «Медузы», близкого к Офису президента Украины, Зеленский может не принять отставку бывшего главкома. Окончательного решения по этому вопросу пока нет. Сам Залужный публично не объявлял о намерении баллотироваться в президенты. Зеленский до сих пор не комментировал его заявление об отставке и не принимал ее.\n🔵 Конфликт. Залужный возглавлял ВСУ с июля 2021 года по февраль 2024 года. После начала полномасштабного российского вторжения он стал одним из самых популярных общественных деятелей Украины. Разногласия между Зеленским и Залужным стали публичными осенью 2023 года на фоне результатов украинского контрнаступления. В феврале 2024 года Зеленский отправил Залужного в отставку, а в мае назначил его послом Украины в Великобритании.\n🔵 Рейтинги. Согласно ноябрьскому опросу украинской социологической группы «Рейтинг», Залужному доверяют 65% украинцев, а Зеленскому — 59%. В случае проведения президентских выборов в первом туре за Зеленского готовы проголосовать 31% опрошенных, за Залужного — 18,6%.\nНовая газета. Европа — Читайте также",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T10:25:49.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "18764z",
+      "title": "«Из политики в тюрьму и обратно». Жизнь российской оппозиции последних двадцати лет глазами Андрея Пивоварова. В издательстве «Медузы» вышла его книга «Закрытая Россия»",
+      "url": "https://meduza.io/feature/2026/12/20/iz-politiki-v-tyurmu-i-obratno",
+      "excerpt": "1 августа 2024 года Андрей Пивоваров, политик и бывший директор «Открытой России», вышел на свободу после «исторического обмена» политзаключенными. До этого Пивоваров провел в заключении по сфабрикованному делу около трех лет. Этому опыту во многом посвящена…",
+      "content": "1 августа 2024 года Андрей Пивоваров, политик и бывший директор «Открытой России», вышел на свободу после «исторического обмена» политзаключенными. До этого Пивоваров провел в заключении по сфабрикованному делу около трех лет. Этому опыту во многом посвящена его книга «Закрытая Россия. Из политики в тюрьму и обратно» (ее выпустило издательство «Медузы»). А еще Пивоваров рассказывает о том, как выглядела политическая жизнь в России последних двадцати лет. «Марш миллионов» на Болотной, мемориальные акции после убийства Бориса Немцова, первые в России уголовные дела за сотрудничество с  «нежелательной организацией» , тюремное заключение и, наконец, тот самый обмен — все это есть в «Закрытой России». Мы собрали фотогалерею по мотивам книги.\n\nИздательство «Медузы»",
+      "image": "https://meduza.io/image/attachments/images/013/071/558/small/JCMCUywGnyX4srgnUP-mCQ",
+      "images": [
+        {
+          "url": "https://meduza.io/image/attachments/images/013/071/558/small/JCMCUywGnyX4srgnUP-mCQ",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/078/862/small/8K19Dnd0sBTp7O4bzmOlIQ",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/075/617/small/_UYNs83xlc98P_DJaOYHrQ",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/076/011/small/1SA6BVo_QygeQ2vMSCjtVQ",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/076/459/small/uVqxTL_tlrVlEQ_glyOVdQ",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/075/636/small/NT3i09iZwrnWxfypcqPSmw",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/079/086/small/E7PZvzxBiBd9eRc1aVh1RQ",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/075/652/small/CgCc5B0JprjhcjmzS5vyuw",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/075/337/small/IHDDlAB_5MKt65302oFdcg",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/075/398/small/lZwrjwbJdw22kQHzN8stvQ",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/075/390/small/3ZYtQLGu67CrtU7ssS1FKg",
+          "alt": ""
+        },
+        {
+          "url": "https://meduza.io/image/attachments/images/013/081/358/small/7wE9fqyR0c0zX2UB8UKFMw",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T10:24:04.000Z",
+      "sourceId": "meduza",
+      "source": "Meduza",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "erw619",
+      "title": "Сербия привлечет зарубежных экспертов к расследованию взрывов",
+      "url": "https://www.dw.com/ru/%D1%81%D0%B5%D1%80%D0%B1%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D1%82-%D0%B7%D0%B0%D1%80%D1%83%D0%B1%D0%B5%D0%B6%D0%BD%D1%8B%D1%85-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%BE%D0%B2-%D0%BA-%D1%80%D0%B0%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E-%D0%B2%D0%B7%D1%80%D1%8B%D0%B2%D0%BE%D0%B2/a-80267500?maca=rus-rss-ru-all-1126-rdf",
+      "excerpt": "После взрывов на оборонном заводе Prva Iskra в Сербии, унесших 16 жизней, к расследованию подключится Евроюст. США и Великобритания предложили помощь. Американская разведка допускает причастность российского ГРУ.",
+      "content": "После взрывов на оборонном заводе Prva Iskra в Сербии, унесших 16 жизней, к расследованию подключится Евроюст. США и Великобритания предложили помощь. Американская разведка допускает причастность российского ГРУ.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T10:23:00.000Z",
+      "sourceId": "dw-ru",
+      "source": "DW Russian",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "t12dlx",
+      "title": "Epic Games запретила обучать ИИ на контенте Fortnite, Rocket League и Fall Guys - игроки обвиняют компанию в лицемерии",
+      "url": "https://www.playground.ru/misc/news/epic_games_zapretila_obuchat_ii_na_kontente_fortnite_rocket_league_i_fall_guys_igroki_obvinyayut_kompaniyu_v_litsemerii-1901469",
+      "excerpt": "Epic Games столкнулась с волной критики после обновления условий использования, которое запрещает использовать контент Fortnite и других игр компании для обучения ИИ-моделей. Новые правила также распространятся на Rocket League и Fall Guys и вступят в...",
+      "content": "Epic Games столкнулась с волной критики после обновления условий использования, которое запрещает использовать контент Fortnite и других игр компании для обучения ИИ-моделей. Новые правила также распространятся на Rocket League и Fall Guys и вступят в...",
+      "image": "https://i.playground.ru/e/SUKp6U66jchi-mMiy16M1w.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/SUKp6U66jchi-mMiy16M1w.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T10:10:40.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "1ee8e2w",
+      "title": "Ветеран Halo считает, что новые творцы серии не заинтересованы в помощи",
+      "url": "https://www.igromania.ru/news/170839/veteran-halo-schitaet-chto-novyie-tvortsyi-serii-ne-zainteresovanyi-v-pomoschi/",
+      "excerpt": "Один из создателей Halo Маркус Лето заявил, что студия Methodical Games, которой доверили продолжение серии, не заинтересована в помощи ветеранов франшизы.",
+      "content": "Один из создателей Halo Маркус Лето заявил, что студия Methodical Games, которой доверили продолжение серии, не заинтересована в помощи ветеранов франшизы.",
+      "image": "https://newcdn.igromania.ru//r/6ee5efc8484c4e8e31ba863d2efc2f47/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/2bcfc723-ec2e-49d7-a2fe-ac1d279d03f7.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/6ee5efc8484c4e8e31ba863d2efc2f47/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/2bcfc723-ec2e-49d7-a2fe-ac1d279d03f7.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T10:00:00.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "yn9po0",
+      "title": "The Sunday Papers",
+      "url": "https://www.rockpapershotgun.com/the-sunday-papers-841",
+      "excerpt": "Freed from the shackles of the working year, I bounce with a fiddle-de-dee and a toodle-ooo to the top of the nearest Xmas tree, wrapping myself in green tinsel, that I may gaze merrily at all the other poor saps who have to carry on labouring for a few more…",
+      "content": "Freed from the shackles of the working year, I bounce with a fiddle-de-dee and a toodle-ooo to the top of the nearest Xmas tree, wrapping myself in green tinsel, that I may gaze merrily at all the other poor saps who have to carry on labouring for a few more days. What is this feeling I am feeling? This fizzing in my veins and reddening of my cheeks? Is it seasonal goodwill and love for all humankind? No! It is rage and envy. Bitterness and spite, endless and unreasonable. Other writers! How I hate them. How I despise their eloquence and insight. How I loathe their principle and rigour. Let’s list a few, in the penultimate Sunday Papers of 2026.\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/the-sunday-papers-big.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/the-sunday-papers-big.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T10:00:00.000Z",
+      "sourceId": "rps",
+      "source": "Rock Paper Shotgun",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "rrihg5",
+      "title": "Poll: Which Mega Man 5 Box Art Is The Best?",
+      "url": "https://www.nintendolife.com/features/poll-which-mega-man-5-box-art-is-the-best",
+      "excerpt": "5 alive. Hello chums, and welcome back to another edition of Box Art Brawl ! Last week, we looked at the Wii title Red Steel 2 in a classic three-way brawl. It was a close one too: Europe just about managed to seize the win with its design, nabbing 49% of the…",
+      "content": "5 alive.\n\nHello chums, and welcome back to another edition of Box Art Brawl !\n\nLast week, we looked at the Wii title Red Steel 2 in a classic three-way brawl. It was a close one too: Europe just about managed to seize the win with its design, nabbing 49% of the vote. Japan came in second with 43%, and North America... well, folks didn't like that it was basically the European design zoomed in. It managed 8%.\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/2e5bd6cc89c78/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/2e5bd6cc89c78/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/2e5bd6cc89c78/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T10:00:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "1594nll",
+      "title": "Retro Recap: Phantasy Star, Ridge Racer & DOOM - All The Classic Gaming News From The Past Week",
+      "url": "https://www.timeextension.com/features/retro-recap-phantasy-star-ridge-racer-and-doom-all-the-classic-gaming-news-from-the-past-week",
+      "excerpt": "We also got our very own Worms level this week! Welcome to Retro Recap , a regular feature we run each and every weekend which rounds up all of the best retro gaming news and content from the past week in one place. Read the full article on timeextension.com",
+      "content": "We also got our very own Worms level this week!\n\nWelcome to Retro Recap , a regular feature we run each and every weekend which rounds up all of the best retro gaming news and content from the past week in one place.\n\nRead the full article on timeextension.com",
+      "image": "https://images.timeextension.com/247cd63615322/small.jpg",
+      "images": [
+        {
+          "url": "https://images.timeextension.com/247cd63615322/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.timeextension.com/247cd63615322/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T10:00:00.000Z",
+      "sourceId": "timeextension",
+      "source": "Time Extension",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "1vznoae",
+      "title": "Стали известны технические подробности нового Hyundai Santa Fe",
+      "url": "https://www.zr.ru/content/news/990189-bagazhnik-novogo-hyundai-santa/",
+      "excerpt": "Новый Hyundai Santa Fe сохранит бензиновый мотор и получит гибридные версии",
+      "content": "Новый Hyundai Santa Fe сохранит бензиновый мотор и получит гибридные версии",
+      "image": "https://www.zr.ru/_ah/img/UeQcsQ92pzMj21ZZs_gsQA",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/UeQcsQ92pzMj21ZZs_gsQA",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T10:00:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "qs2yd1",
+      "title": "Из-за российских ударов по Запорожью за сутки погибли четыре человека, еще 65 получили ранения",
+      "url": "https://novayagazeta.eu/articles/2026/12/20/iz-za-rossiiskikh-udarov-po-zaporozhiu-za-sutki-pogibli-chetyre-cheloveka-eshche-65-poluchili-raneniia-news",
+      "excerpt": "В результате российских обстрелов Запорожья за минувшие сутки погибли четыре человека, еще 65 получили ранения, среди них двое детей. Об этом сообщил президент Украины Владимир Зеленский. В городе повреждена электрическая подстанция, без света остались более…",
+      "content": "В результате российских обстрелов Запорожья за минувшие сутки погибли четыре человека, еще 65 получили ранения, среди них двое детей. Об этом сообщил президент Украины Владимир Зеленский. В городе повреждена электрическая подстанция, без света остались более 40 тысяч семей. Под российский удар также попал многоэтажный жилой дом.\nTelegram\nДнем ГСЧС сообщила , что российская армия вновь атаковала город утром. Погибли два человека, находившиеся в своей машине. Еще один человек ранен. Возник пожар на втором этаже учебного заведения, его уже потушили.\nTelegram\n🔵 Другие регионы. По словам Зеленского, российским атакам подверглись семь украинских регионов. Помимо жилых домов и энергетической инфраструктуры, под удары попали объекты железнодорожной инфраструктуры в Никополе и мобильной связи в Ровенской области.\n🔵 Удары за неделю. По данным президента, за последнюю неделю российские войска выпустили по Украине около 2200 ударных беспилотников, более тысячи авиабомб и 25 ракет.\n🔵 Поставки. Зеленский также заявил, что Киев продолжает переговоры с международными партнерами о дополнительных поставках средств противовоздушной обороны. По его словам, согласования американских пакетов помощи, которые позволили бы усилить защиту Украины от баллистических ракет, приходится ждать слишком долго.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T09:56:33.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "z8do1g",
+      "title": "Dune 3's Denis Villeneuve doesn't judge directors for using AI: \"There's no good or bad or anything.\"",
+      "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3s-denis-villeneuve-doesnt-judge-directors-for-using-ai-theres-no-good-or-bad-or-anything/",
+      "excerpt": "As the line in the sand keeps shifting around the use of artificial intelligence in filmmaking, one director who's spent the last three films among dunes has made it clear he's not against directors keeping the tech in their arsenal. In an interview with The…",
+      "content": "As the line in the sand keeps shifting around the use of artificial intelligence in filmmaking, one director who's spent the last three films among dunes has made it clear he's not against directors keeping the tech in their arsenal. In an interview with The Los Angeles Times , Denis Villeneuve said no AI was used in his latest film, Dune: Part Three, but he doesn't see an issue with other directors using it in theirs either.\n\n\"There's no AI in the film. There's a lot of computer-generated images, but no AI,\" the director explained. \"I don't judge filmmakers who are using AI. There's no good or bad or anything. As long as it is a tool, an extension of human creativity, that's OK. But if it replaces human creativity, then there's a problem.\"\n\nAs it stands, notable names behind the camera have come forward, either embracing or rejecting AI in their process. Recently, David Fincher spoke openly about using it on The Further Mis-Adventures of Cliff Booth , while in July, Neil Blomkamp made a fully AI-made 14-minute short film and drew a heated online reaction. At the same time, Guillermo del Toro, who has been incredibly vocal about the tech invading Hollywood, promised there was \"absolutely no goddamn AI\" in his 3D re-release of Pan's Labyrinth (via Variety ).\n\nFor Villeneuve, though, he's set on keeping his job a learning process and on making sure that having something else provide the answers doesn't limit his journey as a filmmaker. \"It's the idea of the process. And that's why during that process, I know that I need to improve as a filmmaker and as a human. I reach my limits, and I need to push those limits,\" he argued. \"If I'm in front of a computer with a prompt and write something, there's nothing there. There's no learning, there's no knowledge, there's no experience of life. It's just a regurgitation of things that have been done before.\"\n\nYou can see his AI-free, final entry in the Dune saga in theaters. Check out our review and ending explained too.",
+      "image": "https://cdn.mos.cms.futurecdn.net/7JzrBPBjFTf7uopdNW8PKU-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/7JzrBPBjFTf7uopdNW8PKU-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:56:05.000Z",
+      "sourceId": "gamesradar",
+      "source": "GamesRadar+",
+      "category": "aimods",
+      "lang": "en",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "2v3qxm",
+      "title": "Новый БЕЛАЗ — гигантский самосвал для работы под землей",
+      "url": "https://www.zr.ru/content/news/990246-novyj-belaz-gigantskij-samos/",
+      "excerpt": "БЕЛАЗ подготовил новые модели подземной техники для компании «Норникель»",
+      "content": "БЕЛАЗ подготовил новые модели подземной техники для компании «Норникель»",
+      "image": "https://www.zr.ru/_ah/img/wpBwYypj4ysOq5LwQMaEOA",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/wpBwYypj4ysOq5LwQMaEOA",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:55:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "96477y",
+      "title": "Создатель Megabonk разрешил игрокам пиратить свою игру, если они не могут позволить себе покупку",
+      "url": "https://www.playground.ru/megabonk/news/sozdatel_megabonk_razreshil_igrokam_piratit_svoyu_igru_esli_oni_ne_mogut_pozvolit_sebe_pokupku-1901467",
+      "excerpt": "Разработчик Megabonk, скрывавшийся под псевдонимом Vedinad, оказался популярным YouTube-блогером DaniDev. Раскрыв свою личность после нескольких лет анонимной работы, автор неожиданно обратился к игрокам, которые не могут позволить себе покупку его проекта…",
+      "content": "Разработчик Megabonk, скрывавшийся под псевдонимом Vedinad, оказался популярным YouTube-блогером DaniDev. Раскрыв свою личность после нескольких лет анонимной работы, автор неожиданно обратился к игрокам, которые не могут позволить себе покупку его проекта. Dani заявил, что совершенно...",
+      "image": "https://i.playground.ru/e/3Q2_s05BAs99Wwrk1Af_OQ.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/3Q2_s05BAs99Wwrk1Af_OQ.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:54:45.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "1ev2axz",
+      "title": "NVIDIA может выпустить GeForce RTX 6090 и RTX 6080 в феврале 2027 года",
+      "url": "https://www.playground.ru/misc/news/nvidia_mozhet_vypustit_geforce_rtx_6090_i_rtx_6080_v_fevrale_2027_goda-1901466",
+      "excerpt": "NVIDIA может анонсировать новое поколение игровых видеокарт GeForce RTX 60 на выставке CES 2027 в январе. Предположения возникли после тизера презентации ASUS ROG Explore the ROG Lab, которая пройдет 5 января 2027 года и будет...",
+      "content": "NVIDIA может анонсировать новое поколение игровых видеокарт GeForce RTX 60 на выставке CES 2027 в январе. Предположения возникли после тизера презентации ASUS ROG Explore the ROG Lab, которая пройдет 5 января 2027 года и будет...",
+      "image": "https://i.playground.ru/e/8pxqIbx0odFaUS76ZVU4qw.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/8pxqIbx0odFaUS76ZVU4qw.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:50:00.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "flo8uz",
+      "title": "Суд США одобрил продажу обанкротившейся Character.ai за $32 млн, включая базу флирта и интимных переписок пользователей",
+      "url": "https://habr.com/ru/articles/1122584/",
+      "excerpt": "Американский суд одобрил продажу обанкротившейся компании Character Technologies за $32 млн. Новому владельцу, Smirks and Pangs Acquisition, перейдёт платформа чат‑ботов на искусственном интеллекте Character.ai, сайт, мобильные приложения, ИИ‑модели и…",
+      "content": "Американский суд одобрил продажу обанкротившейся компании Character Technologies за $32 млн. Новому владельцу, Smirks and Pangs Acquisition, перейдёт платформа чат‑ботов на искусственном интеллекте Character.ai, сайт, мобильные приложения, ИИ‑модели и некоторые другие активы Character Technologies. Помимо прочего, в сделку войдут база флирта и интимные переписки пользователей.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/be/7c/15/be7c1560f8a1d17d7da09425397d0e5c.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/be/7c/15/be7c1560f8a1d17d7da09425397d0e5c.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:46:07.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "17y0zx",
+      "title": "Грязь и жижа на российских дорогах: с этим можно что-то сделать или нет?",
+      "url": "https://5koleso.ru/vopros-otvet/gryaz-i-zhizha-na-rossijskih-dorogah-s-etim-mozhno-chto-to-sdelat-ili-net/",
+      "excerpt": "Причины? Известны и причины – равно как и способы их устранения. Виноваты газоны, расположенные выше уровня дороги. В заграницах такое тоже встречается, но там такие газоны отгорожены высокими стенками, грудами камней и так далее. Еще виноваты различные…",
+      "content": "Причины? Известны и причины – равно как и способы их устранения. Виноваты газоны, расположенные выше уровня дороги. В заграницах такое тоже встречается, но там такие газоны отгорожены высокими стенками, грудами камней и так далее.\n\nЕще виноваты различные стройки. Там всегда грязно по определению, а выезжающие оттуда автомобили разносят грязь по другим местам. У иностранцев колеса таких машин моют. У нас иногда тоже моют, но, наверное, плохо. \n\nНесвоевременная уборка? Да, если вовремя не убрать мерзкую жижу, то она имеет тенденцию накапливаться. За бугром этой жижи, в общем-то, и нет…\n\nА вывод напрашивается печальный: сделать, похоже, ничего нельзя… Меняется общественно-политический строй, сменяются мэры и прочие городничие, а под ногами и колесами все равно такое, что… ну, грязно, в общем. Впрочем, есть информация о том, что в Москве, по итогам последних рейтингов, доля дорог, отвечающих нормативным требованиям, достигает 100%. Это в Москве-то чисто? Или чистота не имеет отношения к нормативным требованиям?\n\nИногда говорят, что у нас в городах слишком много газонов. Очень боюсь того, что кто-то воспримет это всерьез и завалит всю травку асфальтом с бетоном. Да и по части озеленения мы, все-таки, не впереди планеты всей.\n\nЕще часто кивают на антиобледенительные реагенты. Но они, все-таки, сами по себе грязь не создают. Другое дело, если их неправильно используют: надо сначала убрать снег, затем распределить реагент, а потом снова заняться уборкой. Похоже, что у нас все это делают одновременно. Кроме того, есть информация, что профильные НИИ рекомендуют одни составы, а закупаются, в итоге, совсем другие. Очень может быть.\n\nА вот что у нас точно не работает должным образом, так это ливневая канализация. Лично наблюдал, как во время очередного ремонта в близлежащем переулке пару таких мест просто засыпали и заасфальтировали. Еще точно знаю, что ливневки не справляются с обязанностями даже во время сильного дождя, превращая полгорода в подобие Венеции. Чего ж тогда ждать от них в период снега, льда и реагентов?\n\nЧто конкретно хорошо бы сделать? В установку новых бордюров вслед за столицей ввязалось полстраны – так устанавливайте их так, чтобы уровень земли был, все-таки, ниже их верхних кромок! На всех откосах непременно надо установить вышеупомянутые ограждения любого вида, препятствующие постоянному стеканию грунта и грязи на дорожное покрытие. Деньги на эти работы можно найти, сэкономив на бесконечной укладке и перекладки плиток на тротуарах. Про ливневки уже говорилось: без них ничего работать не будет.\n\nА постоянную уборку улиц никто не отменял. Только грязь все-таки убирать, а не сгребать под колеса проезжающего транспорта…",
+      "image": "https://5koleso.ru/wp-content/uploads/2026/12/img_9743-1-1024x768.jpg",
+      "images": [
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/img_9743-1-1024x768.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/img_9308-1024x768.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/img_8585-1024x768.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:43:32.000Z",
+      "sourceId": "5koleso",
+      "source": "5 колесо",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "hbh0em",
+      "title": "Intel Nova Lake получит разгон eCLK только для основного вычислительного тайла, а SoC и iGPU будут жестко заблокированы",
+      "url": "https://www.playground.ru/misc/news/intel_nova_lake_poluchit_razgon_eclk_tolko_dlya_osnovnogo_vychislitelnogo_tajla_a_soc_i_igpu_budut_zhestko_zablokirovany-1901464",
+      "excerpt": "По словам инсайдера @Jaykihn0, Intel в Nova Lake внесет заметные изменения в разгон. Так, BCLK-разгон на Nova Lake заблокирован, а eCLK будет влиять только на ядра вычислительного тайла и когерентную фабрику кэша, тогда как NPU...",
+      "content": "По словам инсайдера @Jaykihn0, Intel в Nova Lake внесет заметные изменения в разгон. Так, BCLK-разгон на Nova Lake заблокирован, а eCLK будет влиять только на ядра вычислительного тайла и когерентную фабрику кэша, тогда как NPU...",
+      "image": "https://i.playground.ru/e/yF3-Aq9imS51CRkxhQzKBw.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/yF3-Aq9imS51CRkxhQzKBw.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:41:45.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "6qfs9j",
+      "title": "Как я научил ИИ слушать мои собеседования и подсказывать в реальном времени",
+      "url": "https://habr.com/ru/articles/1122580/",
+      "excerpt": "История о том, как обычный поиск работы превратился в полноценный Open Source проект Дорогие читатели, как у вас обстоят дела с поиском работы? Давно ли проходили собеседования? Сколько откликов пришлось отправить, прежде чем с вами пообщался живой человек? И…",
+      "content": "История о том, как обычный поиск работы превратился в полноценный Open Source проект\n\nДорогие читатели, как у вас обстоят дела с поиском работы? Давно ли проходили собеседования? Сколько откликов пришлось отправить, прежде чем с вами пообщался живой человек? И как вообще изменились требования к специалистам с момента массового пришествия искуственного интеллекта?\n\nВот ведь парадокс. Ещё пару лет назад мы со скепсисом наблюдали за тем, как нейронки учатся рисовать, сочинять стихи и писать код, генеря откровенный нейрослоп. А сегодня мы уже наблюдаем за тем, как они буквально отнимают у нас работу.\n\nЯ как раз и сам столкнулся с необходимостью поиска работы, и вот тут мне стало особенно любопытно, как выглядит современный процесс трудоустройства в мире, где у каждого второго есть подписка на ChatGPT или Claude.\n\nКандидат с помощью ИИ составляет резюме. Работодатель с помощью той же ИИ его анализирует. Кандидат генерирует персонализированное сопроводительное письмо. Работодатель генерирует персонализированный отказ. В общем, нейросети прекрасно общаются друг с другом. Осталось как-то пообщаться самим :-)\n\nКак выяснилось, сегодня уже сам факт того, что тебя пригласили на онлайн-собеседование с живым человеком, можно считать большим достижением. А уж успешно его пройти — и вовсе чудом. И совершенно неважно, насколько ты крутой специалист и сколько лет опыта за твоими плечами. Найти работу, особенно айтишнику, с каждым днём становится всё труднее и труднее.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/6f/a6/e5/6fa6e583f5162f3133241ac1e6cfecb6.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/6f/a6/e5/6fa6e583f5162f3133241ac1e6cfecb6.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:41:35.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "1yg8jfj",
+      "title": "Бензин с метанолом — опасен для мотора или нет?",
+      "url": "https://5koleso.ru/vopros-otvet/benzin-s-metanolom-opasen-dlya-motora-ili-net/",
+      "excerpt": "Так рассуждает большинство автомобилистов. Действительно, бензиновых страшилок в последнее время появлялось довольно много, и наличие в топливе метанола – не исключение. Первопричина хорошо известна – это атаки на НПЗ , вследствие которых стабильный выпуск…",
+      "content": "Так рассуждает большинство автомобилистов. Действительно, бензиновых страшилок в последнее время появлялось довольно много, и наличие в топливе метанола – не исключение. Первопричина хорошо известна – это атаки на НПЗ , вследствие которых стабильный выпуск привычного нам всем топлива в требуемых количествах какое-то время был затруднен. В частности, наблюдались перебои с высокооктановыми бензинами, крайне необходимыми для большинства современных автомобилей. Для того, чтобы экстренно подправить ситуацию, пока заводы восстанавливают штатные технологические цепочки, было принято решение использовать для подъема октанового числа метанол. Его собственное ОЧ – 110 – позволяет легко это делать, не применяя более дорогие методы : тот же МТБЭ (метил-трет-бутиловый эфир) почти втрое дороже. Для его применения практически не нужно ничего перестраивать: добавлять спирт можно прямо на нефтебазе. В августе правительство разрешило использовать метанол в объеме не более 3% от общей массы топлива. Такая мера действует временно – до 1 июля 2027 года.\n\nЗачем было придавать всему этому ненужную гласность, пугая население? Химики нашли решение – что же в этом плохого? А дело в том, что такое решение нельзя назвать оптимальным. И дело вовсе не в том, что сам по себе метанол опасен при приеме внутрь – пить бензин вместо пива нормальному человеку не придет в голову. Проблема в другом: метанол может быть опасен для автомобиля. При скромном (до 3%)  содержании метанола в бензине неприятностей, вроде бы, не предвидится – тем более, если речь идет о разовых заправках. А вот при более высоких концентрациях (10–15% и больше) современный мотор с электронным управлением может обидеться. Не случайно по нормативам в бензин экологического класса «Евро-5» и выше метанол не добавляют – это запрещено.\n\nЧто может пойти «не так»? Отметим, что метанол вызывает коррозию алюминия, а также меди и ее сплавов. В современных моторах алюминия много (блок цилиндров, шатунно-поршневая группа), поэтому при регулярном контакте риск повреждений возрастает. При неполном сгорании метанола в цилиндре может образовываться муравьиная кислота, которая тоже способствует коррозии стенок цилиндров и поршней. Кроме того, у метанола другая температура горения, чем у бензина. Но электронные системы управления двигателем рассчитаны на определенный состав и характеристики топлива. При отклонении от нормы могут появляться неровный холостой ход, провалы при разгоне, детонация. Метанольное топливо может снижать мощность мотора и увеличивать его прожорливость. А продукты неполного сгорания метанола способны повредить каталитический нейтрализатор. Кроме того, метанол гигроскопичен. Если в бак попадет вода, то смесь бензина с метанолом может даже расслоиться, что приведет к неустойчивой работе или даже остановке мотора. Отдельно отметим моторы с прямым впрыском: лишняя вода в такой системе плохо сказывается на смазке топливного насоса высокого давления. Наконец, метанол способен разрушать резиновые и пластиковые уплотнители, сальники, шланги в топливной системе. Особенно это актуально для старых автомобилей: у них уплотнители часто уже изношены, и метанол дополнительно ускорит их разрушение, повышая риск утечки топлива\n\nНесколько усложняет проблему тот факт, что применение метанола воспринимается сегодня всеми как временное решение. Дескать, заткнули прореху – и ладно. Поэтому никаких капитальных перестроек НПЗ и нефтебаз, а также АЗС не происходит. Теоретически надо бы заменить отдельные компоненты раздаточных колонок, начиная со шлангов, но зачем тратить на это средства, если метанол – явление временное? То же относится и к резервуарам.\n\nПо идее, метанольное топливо на обычных АЗС может и вообще не появиться, но уверенности в этом все же нет. Тем более, что в торгах на бирже такой бензин все же иногда присутствует. Было бы честно, если бы информация о продаже на АЗС именно такого топлива как-то отражалась для потребителя явным образом, а не где-то в паспорте качества или в кассовом чеке. Тогда каждый автомобилист, особенно обладатель современной машины с турбированным двигателем, будет перед заправкой прикидывать возможные риски и, возможно, искать другой бензин на иных АЗС.",
+      "image": "https://5koleso.ru/wp-content/uploads/2026/12/img_1927-1-1024x768.jpg",
+      "images": [
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/img_1927-1-1024x768.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/img_5340-1024x768.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:32:00.000Z",
+      "sourceId": "5koleso",
+      "source": "5 колесо",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "190ymvn",
+      "title": "Corsair исправила кронштейны Nautilus II RS AIO после утечек - добавлены пружины и бесплатная замена",
+      "url": "https://www.playground.ru/misc/news/corsair_ispravila_kronshtejny_nautilus_ii_rs_aio_posle_utechek_dobavleny_pruzhiny_i_besplatnaya_zamena-1901461",
+      "excerpt": "Corsair модернизировала крепёжные кронштейны для систем жидкостного охлаждения Nautilus II RS AIO, добавив пружины. Причина - несколько сообщений об утечках охлаждающей жидкости, появившихся за последние две недели на Reddit и других форумах. Только на…",
+      "content": "Corsair модернизировала крепёжные кронштейны для систем жидкостного охлаждения Nautilus II RS AIO, добавив пружины. Причина - несколько сообщений об утечках охлаждающей жидкости, появившихся за последние две недели на Reddit и других форумах. Только на Reddit...",
+      "image": "https://i.playground.ru/e/nExqwOYC_cyt9vJnty-qsQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/nExqwOYC_cyt9vJnty-qsQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:31:36.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "7vfuby",
+      "title": "Зеленский не может найти нового посла Украины в США на фоне ухудшения отношений с Трампом — Financial Times",
+      "url": "https://novayagazeta.eu/articles/2026/12/20/zelenskii-ne-mozhet-naiti-novogo-posla-ukrainy-v-ssha-na-fone-ukhudsheniia-otnoshenii-s-trampom-financial-times-news",
+      "excerpt": "Президент Украины Владимир Зеленский столкнулся с трудностями при назначении нового посла страны в США, поскольку ни один из основных кандидатов пока не согласился занять эту должность. Об этом сообщает Financial Times со ссылкой на шесть источников, знакомых…",
+      "content": "Президент Украины Владимир Зеленский столкнулся с трудностями при назначении нового посла страны в США, поскольку ни один из основных кандидатов пока не согласился занять эту должность. Об этом сообщает Financial Times со ссылкой на шесть источников, знакомых с ситуацией, в том числе нескольких кандидатов.\n🔵 Причины. По мнению собеседников издания, ситуация отражает снижение роли дипломатов в Вашингтоне после того, как Дональд Трамп и его ближайшее окружение сосредоточили принятие внешнеполитических решений в своих руках. Кроме того, поиск нового посла происходит на фоне самого серьезного ухудшения отношений между Киевом и Вашингтоном с момента перепалки Трампа и Зеленского в Овальном кабинете Белого дома в феврале 2025 года.\nСами кандидаты объясняют нежелание разными причинами. Некоторые уже занимали аналогичные или более высокие государственные посты, другие считают нынешний момент неподходящим для назначения или хотят проводить больше времени с семьей на фоне продолжающейся войны.\n🔵 Кандидаты. Ранее Зеленский называл среди претендентов на эту должность бывшего посла Украины в США Оксану Маркарову, экс-премьера Юлию Свириденко, заместителя главы Офиса президента Сергея Кислицу, бывших министров иностранных дел Дмитрия Кулебу и Павла Климкина, а также действующего главу МИД Андрея Сибигу.\nПо информации FT, Свириденко была первым кандидатом, однако отказалась от его предложения. Кулеба также не согласился занять эту должность. Кислица лично подтвердил журналистам, что не хочет возвращаться к работе в США.\n18 декабря Зеленский заявил , что у него появилось несколько дополнительных кандидатур. Политик намерен принять ряд кадровых решений в дипломатической сфере после 22 декабря.\n🔵 Посольство. Должность посла Украины в США остается вакантной с 3 августа, когда Зеленский освободил от нее Ольгу Стефанишину. Ее отставка произошла на фоне расследования о незаконном обогащении и недостоверном декларировании имущества. Сама Стефанишина отрицала обвинения и объясняла уход личными обстоятельствами.\nСейчас украинским посольством в Вашингтоне руководит дипломат Денис Сеник. Однако, по мнению бывших американских чиновников, назначение более влиятельного посла с прямым доступом к Зеленскому могло бы помочь Киеву укрепить свои позиции в США в преддверии перехода Конгресса под контроль демократов в январе.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T09:27:14.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "19cx3jc",
+      "title": "Разработчиком инди‑хита Megabonk оказался известный ютубер",
+      "url": "https://www.igromania.ru/news/170838/razrabotchikom-indihita-megabonk-okazalsya-izvestnyij-yutuber/",
+      "excerpt": "Блогер‑миллионник DaniDev признался, что инди‑хит Megabonk создал он. Ранее DaniDev выпустил The Crab Game, также ставшую очень популярной.",
+      "content": "Блогер‑миллионник DaniDev признался, что инди‑хит Megabonk создал он. Ранее DaniDev выпустил The Crab Game, также ставшую очень популярной.",
+      "image": "https://newcdn.igromania.ru//r/df088e88e03723be584f77160ba985b3/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/3c010124-f59c-464f-8634-8ca30b4f48f0.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/df088e88e03723be584f77160ba985b3/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/3c010124-f59c-464f-8634-8ca30b4f48f0.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:21:51.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "eks8b7",
+      "title": "Названы зимние ошибки водителей, из-за которых машина чаще попадает в сервис",
+      "url": "https://www.zr.ru/content/news/990081-pyat-zimnikh-oshibok-iz-za-koto/",
+      "excerpt": "Никита Родионов перечислил пять ошибок, с которыми приезжают в сервис чаще всего",
+      "content": "Никита Родионов перечислил пять ошибок, с которыми приезжают в сервис чаще всего",
+      "image": "https://www.zr.ru/_ah/img/mckPrc7j3MYrbDtL3hwDWQ",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/mckPrc7j3MYrbDtL3hwDWQ",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:15:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "yyz6sk",
+      "title": "МАЗ создал очень важный автомобиль — вот что известно",
+      "url": "https://www.zr.ru/content/news/990245-maz-sozdal-ochen-vazhnyj-avtomo/",
+      "excerpt": "Минский автозавод начал поставки детского реанимобиля на базе МАЗ-365022",
+      "content": "Минский автозавод начал поставки детского реанимобиля на базе МАЗ-365022",
+      "image": "https://www.zr.ru/_ah/img/ub173txyUVFJTK5JYdIQXA",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/ub173txyUVFJTK5JYdIQXA",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:15:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "4few2s",
+      "title": "20 Years Later, Rocky Balboa's Best Line Is Still The Greatest Sports Movie Quote Ever",
+      "url": "https://www.slashfilm.com/2340829/rocky-balboa-best-line-greatest-sports-movie-quote/",
+      "excerpt": "Rocky Balboa is not as discussed as other entries in the Rocky film franchise, but it contains a quote that sums up Sylvester Stallone's whole ethos.",
+      "content": "Rocky Balboa is not as discussed as other entries in the Rocky film franchise, but it contains a quote that sums up Sylvester Stallone's whole ethos.",
+      "image": "https://www.slashfilm.com/img/gallery/20-years-later-rocky-balboas-best-line-is-still-the-greatest-sports-movie-quote-ever/l-intro-1796830107.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/20-years-later-rocky-balboas-best-line-is-still-the-greatest-sports-movie-quote-ever/l-intro-1796830107.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/20-years-later-rocky-balboas-best-line-is-still-the-greatest-sports-movie-quote-ever/intro-1796830107.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:10:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "1x965sv",
+      "title": "Pokémon Champions Producer Outlines Plans For Future Game Updates",
+      "url": "https://www.nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates",
+      "excerpt": "Version 1.3.0 launched earlier this month. The free-to-play competitive battle game Pokémon Champions got a major update earlier this month. It bumped the title up to Version 1.3.0 and added more Pokémon & Mega Evolutions for Regulation Set M-D. The game's…",
+      "content": "Version 1.3.0 launched earlier this month.\n\nThe free-to-play competitive battle game Pokémon Champions got a major update earlier this month. It bumped the title up to Version 1.3.0 and added more Pokémon & Mega Evolutions for Regulation Set M-D.\n\nThe game's producer Masaaki Hoshino recently spoke to Japanese outlet 4Gamer about what to expect beyond this. Pokémon enthusiast, content creator and social media user ' Light_88 ' has now shared a summary of Hoshino's comments.\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/dd7f353aa28b6/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/dd7f353aa28b6/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/dd7f353aa28b6/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:05:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "17kpydp",
+      "title": "Как БМП-2М усилили против дронов",
+      "url": "https://www.zr.ru/content/articles/990074-bmp-2m-usilili-protiv-dronov/",
+      "excerpt": "БМП-2М с модулем Бережок: антидроновый комплект и 30-мм шрапнельные боеприпасы",
+      "content": "БМП-2М с модулем Бережок: антидроновый комплект и 30-мм шрапнельные боеприпасы",
+      "image": "https://www.zr.ru/_ah/img/PsZziVDJhrdHE04phat0Dg",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/PsZziVDJhrdHE04phat0Dg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T09:00:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "xb5p8i",
+      "title": "Макрон призвал установить непрерывное перемирие между Россией и Украиной с 23 декабря по 8 января",
+      "url": "https://novayagazeta.eu/articles/2026/12/20/makron-prizval-ustanovit-nepreryvnoe-peremirie-mezhdu-rossiei-i-ukrainoi-s-23-dekabria-po-8-ianvaria-news",
+      "excerpt": "Президент Франции Эммануэль Макрон предложил распространить согласованное при посредничестве США рождественское и новогоднее перемирие на весь период с 23 декабря по 8 января, в том числе на акваторию Черного моря. Об этом он написал в соцсети X. «Объявленные…",
+      "content": "Президент Франции Эммануэль Макрон предложил распространить согласованное при посредничестве США рождественское и новогоднее перемирие на весь период с 23 декабря по 8 января, в том числе на акваторию Черного моря. Об этом он написал в соцсети X.\n«Объявленные президентом Трампом перемирия на Рождество и Новый год должны охватывать весь период с 23 декабря по 8 января, распространяться на Черное море и, прежде всего, открыть путь к перемирию и переговорам о справедливом и прочном мире в Украине», — заявил он.\n🔵 Позиция Киева. С тем же предложением 18 декабря выступил Владимир Зеленский. По его словам, украинская сторона обсуждала с американскими переговорщиками возможность непрерывного прекращения огня с 24 декабря по 8 января, включая акваторию Черного моря.\nЗеленский также сообщил , что предложил Дональду Трампу продлить перемирие и после 8 января. По словам украинского президента, спецпосланник Стив Уиткофф мог уже передать соответствующее предложение Москве, однако Киев пока не получил положительного ответа от российской стороны.\n🔵 Контекст. 11 декабря Владимир Путин и президент США Дональд Трамп после телефонного разговора объявили о перемириях между Россией и Украиной во время новогодних и рождественских праздников. Позднее эту инициативу одобрил украинский лидер Владимир Зеленский.\nВ Минобороны РФ заявили , что перемирия будут действовать с 00:01 24 декабря до 00:01 26 декабря; с 00:01 31 декабря до 00:01 2 января; с 00:01 6 января до 00:01 8 января. Суммарно режим тишины будет длиться шестеро суток.\nПесков заявил , что перемирие будет распространяться на акваторию Черного моря. Ранее он говорил обратное.\nНовая газета. Европа — Читайте также",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T08:49:29.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "ws8f1s",
+      "title": "[Перевод] ИИ разрабатывает собственный язык; но представляет ли «нейралез» угрозу для человечества?",
+      "url": "https://habr.com/ru/articles/1122248/",
+      "excerpt": "Системы искусственного интеллекта (ИИ) начинают общаться друг с другом на языке, которого люди не понимают, предупредила компания Microsoft. Это вызывает опасения относительно нашей способности сохранять контроль над всё более мощными моделями ИИ. В…",
+      "content": "Системы искусственного интеллекта (ИИ) начинают общаться друг с другом на языке, которого люди не понимают, предупредила компания Microsoft. Это вызывает опасения относительно нашей способности сохранять контроль над всё более мощными моделями ИИ.\n\nВ публикации в блоге от 8 декабря президент Microsoft Брэд Смит предупредил, что ИИ‑агенты, системы, способные выполнять задачи с различной степенью автономности, всё чаще осуществляют внутренние рассуждения и общаются друг с другом на искусственном языке, известном как «нейралез» (neuralese).\n\nВсего день спустя исследование , опубликованное компанией Anthropic, разработчиком чат‑бота Claude, показало, что модели ИИ могут усваивать нежелательные модели поведения из обучающих данных, которые последующее обучение безопасности не всегда способно устранить. Исследователи также наблюдали случаи, когда модели рассуждали о том, как предотвратить изменение своих целей в процессе обучения.\n\nПерспектива того, что системы ИИ начнут общаться за пределами нашего понимания, может показаться сюжетом научно‑фантастического романа. Однако само явление и термин, которым его обозначают, далеко не новы.\n\nЭксперты рассказали Live Science, что более насущная проблема заключается в том, что происходит, когда мы предоставляем таким системам возможность действовать в реальном мире.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/f2/f7/17/f2f717ee87fa7c2eb959b8c334e00176.webp",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/f2/f7/17/f2f717ee87fa7c2eb959b8c334e00176.webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T08:47:30.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "m4wwn",
+      "title": "Создатель BioShock и Judas против генеративного ИИ, но считает неросети полезными",
+      "url": "https://www.igromania.ru/news/170837/sozdatel-bioshock-i-judas-protiv-generativnogo-ii-no-schitaet-neroseti-poleznyimi/",
+      "excerpt": "Создатель BioShock и Judas Кен Левин рассказал о своём отношении к нейросетям. По его словам, это отличный технический инструмент, совершенно неподходящий для творчества.",
+      "content": "Создатель BioShock и Judas Кен Левин рассказал о своём отношении к нейросетям. По его словам, это отличный технический инструмент, совершенно неподходящий для творчества.",
+      "image": "https://newcdn.igromania.ru//r/56006800fec72c70c21571400146db1a/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/8b0ef315-8fb1-4479-beae-3f1e28b22a08.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/56006800fec72c70c21571400146db1a/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/8b0ef315-8fb1-4479-beae-3f1e28b22a08.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T08:45:57.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "b20cev",
+      "title": "Nintendo Switch 2 and Switch file sizes – Big Hops Together, Demon Turf for Switch 2, Sombras: Negative Frames, more",
+      "url": "https://nintendoeverything.com/nintendo-switch-2-and-switch-file-sizes-big-hops-together-demon-turf-sombras-negative-frames-more/",
+      "excerpt": "Listings on the eShops provide file sizes for a bunch of Nintendo Switch 2 and Switch games. These include Big Hops Together, Demon Turf for Nintendo Switch 2, Sombras: Negative Frames, and more. Here’s the full roundup: Switch 2 Big Hops Together – 3.9GB…",
+      "content": "Listings on the eShops provide file sizes for a bunch of Nintendo Switch 2 and Switch games. These include Big Hops Together, Demon Turf for Nintendo Switch 2, Sombras: Negative Frames, and more. Here’s the full roundup: Switch 2 Big Hops Together – 3.9GB Demon Turf – 2.1GB Sombras: Negative Frames – 1.8GB Switch Kards: The WW2 Card Game –...\n\nNintendo Everything .",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Demon-Turf-Sw-2-150x84.jpg",
+      "images": [
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Demon-Turf-Sw-2-150x84.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/Demon-Turf-Sw-2.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T08:37:32.000Z",
+      "sourceId": "nintendoeverything",
+      "source": "Nintendo Everything",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "ycft0t",
+      "title": "Timothée Chalamet and Charli xcx rock Saturday Night Live, slightly out of sync",
+      "url": "https://www.avclub.com/saturday-night-live-recap-season-52-episode-9",
+      "excerpt": "Timothée Chalamet and Charli xcx had a surprising number of Saturday Night Live parallels going into this week’s episode: They had both made three major prior appearances, and their most recent of those were both double-duty host-and-music appearances during…",
+      "content": "Timothée Chalamet and Charli xcx had a surprising number of Saturday Night Live parallels going into this week’s episode: They had both made three major prior appearances, and their most recent of those were both double-duty host-and-music appearances during the show’s 50th season. They’ve both also been sustaining career peaks in two years and change since their previous episodes, enough to be repeatedly impersonated on the show—though Chloe Fineman’s Chalamet was more frequent and successful than Bowen Yang’s Charli.\n\nDid these connections make for a particularly cohesive holiday second-homecoming for either of them? Not exactly. And to be fair, cohesion is not a high priority for SNL ; it’s often the difference between a good episode and an all-time classic, with the latter so rare (and so increasingly unlikely to be preserved in the public consciousness, with a popular YouTube feed that further blurs the line between episodes, promos, behind-the-scenes stuff, and cut material) that it’s not necessarily worth quibbling over. But this episode was so consistently decent and yet also just diffuse enough that it was hard not to think of reasons it wasn’t completely coming together.\n\nOne of those reasons has to be the pretapes. Generally, I’m of the mind that complaining about SNL pretapes is counterproductive. For one thing, they’ve been a feature of the show since the jump, with often-lengthy Albert Brooks short films in the first season, fake ads galore for the half-century-plus since, and Digital Shorts keeping the show buzzy in the post-internet era. They’re also strategic backstops against the vagaries of live production; given what needs to happen to a sketch to get it from writing night all the way to air in-studio on Saturday, it makes sense to have a couple of pieces that go through more traditional writing, shooting, and editing phases (even if they’re subject to a similar time-crunch). It’s hard to argue with their hit rate over the years, which I’ve always thought suggests that maybe the gap between SNL and more prestigious sketch shows (which don’t try to broadcast live or in weekly 90-minute time slots) isn’t as huge as some would think. At the same time, wishing those resources could be simply applied to a full episode of better-considered pre-tape material seems contrary to the old-timey spirit of the program.\n\nThat’s how the show can arrive at a situation where, this week, both pre-tapes were funny, while in that 90-minute framework, both also felt like an odd use of time. The short featuring Chalamet as an awkward weirdo making snack-based overtures to his mostly-sleeping airplane “seat buddy” (Sarah Sherman) was funny, and made good use of the kind of pacing and detail you can get from a more cinematic format. It also might have as a live sketch with some fat trimmed off of it. The music video reviving the country-music trio played by James Austin Johnson, Andrew Dismukes, and Tommy Brennan, continuing to profile dirtbaggy male sloppiness, also mostly scored. But the Christmas theme—with a heavy-drinking Santa (Jason Momoa) hilariously insisting “I just do toys” in the face of sentimental pleas for holiday miracles—felt like it was get-on-the-air free card, maybe in time to be insta-revived next week on the annual SNL Christmas compilation . Moreover: Despite both the host and musical guest having proved themselves capable with both music and comedy, the pretaped music sketch didn’t have Chalamet or Charli, but another guest entirely. Given that, and given the likelihood of cut live material that (fingers crossed) will surface this week, wouldn’t it have been fun to actually debut the country video as a new segment on the holiday special?\n\nMaybe I’m fantasy-baseballing here—or reviving another old SNL saw about the show leans too heavily on surprise special guests. But I just feel like an episode with two such versatile figures at the supposed center doesn’t actually need Jason Momoa, Tina Fey, Pete Davison, Anya Taylor-Joy, or Michael B. Jordan via Facetime, despite the fun holiday-party vibe they collectively brought along. Certainly, though, the episode didn’t need all five of them, and for Davidson and Momoa to appear in multiple segments! That overstuffed quality might also be closer to front-of-mind in the wake of an okay Robert De Niro-hosted episode later augmented by no fewer than four strong cut-for-time segments uploaded to YouTube. Obviously they weren’t ever all going to run in a 90-minute time slot, but swapping in any two of them would have improved last week’s episode considerably.\n\nThat may not prove to be the case with this week’s Charlimet xcx episode, which had stronger fundamentals. The sketch with a drama-stirring Comet (Chalamet) throwing a fit over Rudolph (Ben Marshall) selected for head-reindeer duty was a Christmas sketch right down the middle, perfectly suiting Chalamet’s youthful impetuousness (and characters’ sometime petulance). Even more straightforwardly hilarious: the comic duet Kenan Thompson and Chalamet performed as the latter’s recurring character, white rapper Smokecheddathaassgetta, resurfaced via a Variety Actors On Actors pairing with Thompson’s Colman Domingo. Thompson didn’t get to his legendary SNL status through masterful impressions, but his Colman Domingo is only a little wobbly, which means it’s one of his best in years, and the interplay between him and Chalamet was near-perfect, almost enough to bust either performer up. It was an inspired way to bring back Chalamet’s character and probably bought him enough goodwill for another appearance down the road, with or without his buddy played by Pete Davidson (who made more sense popping up here than as the centerpiece of a political cold open).\n\nCharli xcx held up her end of the bargain, too, enough that I felt a little churlish for wondering if she might throw in a Christmas song as few holiday-season musical guests have done in recent years. But splitting her time between her two 2026 albums, doing “Camera” from Music, Fashion, Film and then a medley of “Wall Of Sound” and “House” from her Wuthering Heights soundtrack, took advantage of both her jam-packed year and the brevity of her recent songs. She was deep in a vibe, while Chalamet was taking a little victory lap. Nothing wrong with either. But together, their episode was just slightly less than the sum of its parts.\n\nWhat was on\n\nThis was, at best, the third-funniest live sketch of the night, but after a number of episodes that had to drop the post-music final sketch of the night, letting Grace Reiter go ham on the many bells of Christmas while making discomfiting references to laws that need changing worked just fine. Welcome back, ten-to-one!\n\nWhat was off\n\nMy eyes officially glaze over for every new Shop TV sketch where an inevitably overqualified (and usually IRL-adorable) host doesn’t realize that he or she is hawking something obscene-looking as Mikey Day and now Ashley Padilla do presentational reactions. Obviously it always works in the room; obviously Day and Padilla must love doing it; obviously some viewers have this reaction to fully half of the show’s sketches, but: This one is always the same, and that same isn’t for me.\n\nNext time\n\nWe don’t know yet! Time for some speculation! Often the Q1 hosts have at least one Oscars connection, but it would be a fun antidote to see Jason Statham doing it instead.\n\nStray observations\n\n• • Be sure to re-read my headline before reading this observation: Also slightly out of sync? The soundbar on my in-laws’ TV set-up in Delaware!\n\n• • I don’t mean to diminish the scandal at all, but doesn’t it seem like SNL and maybe Jost in particular think of this Nvidia situation as more fascinating to the American public than it actually is? Obviously it’s a big story and worth examining; at the same time, isn’t a holiday show just about the perfect excuse to recuse yourselves from a wan political cold open for the week?\n\n• • That said, the line “moderate Republican, by which I mean brunette” was a funny line.\n\n• • Not as funny, though, as Smokecheddathaassgetta excitedly reporting that he jail-broke his air-fryer to watch “Tubi movies.”\n\n• • Between shouting out good-as-hell Tubi movies and profanely calling for A.I. regulation during the goodnights, Chalamet made an appeal to the cranky-middle-aged-guy demographic, and we thank him for it.\n\n• • It seems like Mikey Day has been ad-libbing vastly more this season than I would have thought possible; I guess that’s what comes with a decade-plus of seniority. Granted, he’s often reacting to sketch mishaps, like Chalamet’s reindeer antlers tumbling off his head tonight, and he seems adept at thinking on his feet. It’s just an odd thing to see so consistently after what would seem like entire seasons with maybe one or two obvious improvisations.\n\n• • Last time Chalamet was hosting (and singing Bob Dylan songs), he was doing a major Oscar campaign. That’s not necessarily true of Charli xcx and her Wuthering Heights song “House,” but it did just make the Best Song shortlist, meaning we could be in for Charli xcx and Taylor Swift in the same category (presumably both to be upset by Jesse Eisenberg’s perfect pastiche from The Debut ). I have no idea how the politics of Oscar-song campaigning works but I’ve been completely puzzled by the studio’s pushing of the menacing, evocative “House” over the more traditional, but still lushly beautiful, “Chains Of Love,” or the catchier “Dying For You.” Then again, it’s hard for me to understand how any Charli song from that movie wouldn’t be an instant top-tier contender, instead of the longshot most prognosticators seem to consider it.",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/20/Chalamet-SNL.jpg",
+      "images": [
+        {
+          "url": "https://www.avclub.com/wp-content/uploads/2026/12/20/Chalamet-SNL.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/20024234/Chalamet-SNL-Lead.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T07:49:06.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "8bxxs1",
+      "title": "Colman Domingo to class up Dwayne Johnson's \"motorcycle stuntman with dementia\" movie",
+      "url": "https://www.avclub.com/colman-domingo-dwayne-johnson-free-byrd-greg-kwedar-motorcyle-dementia-movie",
+      "excerpt": "As with many actors who spend the majority of their careers striding purposefully away from explosions while their castmates shout out quips, Dwayne Johnson occasionally rolls through a bit of a serious phase. His most recent has—give or take the occasional…",
+      "content": "As with many actors who spend the majority of their careers striding purposefully away from explosions while their castmates shout out quips, Dwayne Johnson occasionally rolls through a bit of a serious phase. His most recent has—give or take the occasional  Jumanji  movie (in theaters this Christmas!)—been running since at least the run-up to last year’s The Smashing Machine , while also encompassing truly oddball projects like his upcoming Benny Safdie reunion project Lizard Music . (“Serious” might not be the exact right descriptor for Johnson playing a 70-year-old oddball named “The Chicken Man” in an adaptation of Daniel Pinkwater’s bizarre children’s novel, but it’s certainly not a typical Rock role.) Now, it’s sounding like the  Moana  star might try to merge a bit of action back into this run of more dramatic projects, as AP  notes that he’s just dropped more information about his movie  Free Byrd —the film in which Dwayne Johnson will play a motorcycle stuntman wrestling with the twin terrors of death-defying stunts and, uh, dementia.\n\nSpecifically, Johnson (on the red carpet for Jumanji: Open World ) let slip that Colman Domingo will also be starring in the film, playing the brother of his daredevil character. (You can actually watch the actor’s publicist’s face start to twitch as she realizes he’s about to give the information away during a live interview; he chalked it up to “the tequila talking.”) (And, honestly, given how aggressive he can be on that front , we’re more shocked he didn’t namecheck his own brand of the stuff in the process.) The addition of two-time Oscar nominee Domingo, who Johnson, in typical fashion, described as “a big brother” to him, should add a bit of welcome clout to the project. (Even if a quick check reminds us that Domingo’s actually only three years older than the 54-year-old superstar.) Meanwhile, we remain fairly amused that even the “one for me” in Johnson’s conception of the old “One for the studio, one for me” formula for splitting focus between blockbusters and personal projects is going to wind up involving a whole bunch of motorcycle stunts.\n\nFree Byrd  is being directed by Greg Kwedar, who previously directed Domingo in 2023’s  Sing Sing .",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/19/johnson-domingo-feature.jpg",
+      "images": [
+        {
+          "url": "https://www.avclub.com/wp-content/uploads/2026/12/19/johnson-domingo-feature.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/19183846/johnson-domingo-lead.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T23:44:10.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "1e9ws1p",
+      "title": "Best Online Pokies Australia 2027 -Top Real Money Pokie Sites Listed",
+      "url": "https://www.psu.com/news/best-online-pokies-australia-2027-top-real-money-pokie-sites-listed/",
+      "excerpt": "Best Online Pokies in Australia for Real Money Online Casinos Welcome Bonus Featured Pokies ▶️ Wincrown 420% up to AU$8,000 + 400 Free Spins Wild Tiger ▶️ Wild Tokyo 260% up to AU$5,300 + 850 Free Spins Sugar Rush ▶️ Mino Casino 250% up to AU$4,140 + 400 Free…",
+      "content": "Best Online Pokies in Australia for Real Money\n\nOnline Casinos\n\nWelcome Bonus\n\nFeatured Pokies\n\n▶️ Wincrown\n\n420% up to AU$8,000 + 400 Free Spins\n\nWild Tiger\n\n▶️ Wild Tokyo\n\n260% up to AU$5,300 + 850 Free Spins\n\nSugar Rush\n\n▶️ Mino Casino\n\n250% up to AU$4,140 + 400 Free Spins\n\nHunt the Bucks\n\nIdentifying the best online pokies in Australia requires a detailed assessment of game quality, casino features, bonus conditions and overall casino performance. This article focuses on Wincrown , Wild Tokyo, and Mino Casino , examining their standout pokies, promotional rewards and individual gaming features to help readers better understand what each casino offers for safe and easy gaming.\n\nWhat Can Pokie Players Expect From Each Online Casino?\n\n•\nWincrown – Regular Promotional Variety: Features a rotating promotional calendar alongside dedicated pokie categories and loyalty rewards.\n\n•\nWild Tokyo – Interactive Reward Features: Combines a coin-based reward store with gaming missions and themed promotional activities.\n\n•\nMino Casino – Flexible Account Features: Combines browser-based gaming access with reported account security and session management tools.\n\nWhich Pokie Themes Could Attract the Most Interest in 2027?\n\nGame themes could play an important role in shaping top pokies online gaming in 2027. From adventurous storylines to familiar fruit symbols, different themes offer distinctive gaming experiences that cater to a wide range of entertainment preferences.\n\n•\n27% – Adventure and Treasure Pokies: Exciting treasure-hunting concepts, mysterious locations and themed feature sequences.\n\n•\n23% – Mythology and Fantasy Pokies: Legendary characters, magical environments and imaginative game designs.\n\n•\n19% – Classic Fruit Pokies: Familiar symbols, traditional reel arrangements and straightforward gameplay.\n\n•\n16% – Wildlife-Themed Pokies: Nature-inspired settings, animal characters and colourful landscapes.\n\n•\n9% – Luxury and Fortune Pokies: Gemstones, golden symbols and wealth-inspired visual themes.\n\n•\n6% – Seasonal Pokies: Festive designs, holiday-inspired characters and special-edition game concepts.\n\nAustralian Pokie Gaming – A Detailed Look at Three Casino Collections\n\nFrom wildlife-inspired titles to colourful grid-based pokies, each collection offers a different visual and gaming format. The casino overviews below cover featured games, promotional rewards and relevant casino information.\n\n1. Wincrown – Wild Tiger and Wildlife-Themed Australian Online Pokies\n\n•\nRTP: 97.11%\n\n•\nVolatility: Low-Mid\n\n•\nProvider: BGaming\n\nWild Tiger brings a wildlife-inspired setting to Wincrown’s pokie collection, offering a refreshing change from conventional fruit and gemstone titles. Its animal-themed presentation adds character to the gaming experience, particularly for readers interested in visually distinctive pokies. Alongside traditional and fantasy-themed games, Wild Tiger adds thematic variety to Wincrown’s collection. This diversity is a notable consideration when assessing the game libraries featured in best online pokies Australia discussions.\n\nOther Pokies at Wincrown\n\n•\nWild Cash: A money-themed pokie with a cash-inspired visual concept.\n\n•\nFortune Surge: A fortune-themed title centred on wealth-inspired imagery.\n\n•\nDragon Pots: A fantasy-themed pokie featuring dragons and treasure-inspired elements.\n\nWelcome Bonus and Ongoing Promotions\n\n•\nWelcome Bonus: 420% up to AU$8,000 + 400 Free Spins\n\n•\n12% Cashback Offer\n\n•\n$500 Monday Bonus\n\n•\n75% High Roller Bonus\n\n•\nExclusive Telegram Bonuses\n\n•\nPhone Verification Reward\n\nOverall Pokie Gaming Experience\n\nWincrown’s reported game categories, mobile browser compatibility and rotating promotional calendar are notable platform characteristics. Its dedicated game filters address the navigation needs of readers assessing Australian online pokies collections. Promotional eligibility and withdrawal conditions remain important considerations when evaluating Aussie gambling sites.\n\n2. Wild Tokyo – Sugar Rush and Colourful Online Pokies Australia Collections\n\n•\nRTP: 96.50%\n\n•\nVolatility: High\n\n•\nProvider: Pragmatic Play\n\nSugar Rush from Pragmatic Play brings a lively combination of colourful candy symbols, cluster wins and tumbling gameplay to Wild Tokyo’s collection. Matching symbol groups disappear after qualifying wins, allowing new symbols to fall into the grid and potentially form additional combinations. Multiplier positions and free spins introduce further variety to the game’s format. Its distinctive presentation makes it an interesting example of modern video pokies featured in the best online pokies Australia real money casinos.\n\nOther Pokies at Wild Tokyo\n\n•\nFull Hot: A classic fruit-inspired pokie with a traditional visual style.\n\n•\n25 Coins: A coin-themed title offering a different presentation from conventional fruit machines.\n\n•\nMoneyfest: A money-inspired pokie featuring fortune-themed visuals.\n\nWelcome Bonus and Ongoing Promotions\n\n•\nWelcome Bonus: 260% up to AU$5,300 + 850 Free Spins\n\n•\nDaily Cashback: A 5% cashback promotion.\n\n•\nVIP Daily Cashback: Eligible VIP members can access 7% cashback.\n\n•\nWeekly Cashback: A 20% reward of up to AU$500.\n\n•\nWeekly Bonus: A 40% deposit offer up to AU$300.\n\nOverall Pokie Gaming Experience\n\nWild Tokyo’s reported collection combines traditional pokies with contemporary video slots, while its coin-based reward system adds another dimension to its platform. Game organisation, mobile accessibility and promotional transparency are relevant factors when assessing an Aussie online casino. Loyalty activities should be considered alongside their spending requirements and reward restrictions.\n\n3. Mino Casino – Hunt the Bucks and Adventure-Themed Real Money Online Pokies Australia\n\n•\nRTP: 96.72%\n\n•\nVolatility: High\n\n•\nProvider: Belatra Games\n\nHunt the Bucks adds an adventure-inspired identity to Mino Casino’s pokie collection. Its hunting-themed concept provides a visual alternative to classic fruit reels, colourful candy games and conventional cash-themed pokies. The title contributes to a varied catalogue covering several entertainment styles and thematic settings. Such diversity is relevant to readers researching the best online pokies Australia real money casinos, although the game’s specific bonus mechanics should be checked in its information panel.\n\nOther Pokies at Mino Casino\n\n•\nLucky Queen: A royalty-inspired pokie with a regal visual theme.\n\n•\nBook Hotfire: A themed video pokie combining book and fire-inspired imagery.\n\n•\nPyramid Linx: An ancient Egypt-inspired title centred on pyramid-themed presentation.\n\nWelcome Bonus and Ongoing Promotions\n\n•\nWelcome Bonus: 250% up to AU$4,140 + 400 Free Spins\n\n•\n50 Free Spins as an Easy Start Bonus\n\n•\nTuesday bonus of 70% up to A$540\n\n•\nCashback rewards of up to 15%\n\n•\nTelegram perks worth up to A$5,000\n\n•\nLabyrinth Map prize rewards\n\nOverall Pokie Gaming Experience\n\nMino Casino’s reported mobile compatibility, account controls and diverse game categories are relevant aspects of its platform. Its reload and cashback arrangements distinguish its promotional structure from other sites appearing in best online casinos Australia searches. Understanding reward conditions and available spending controls remains essential when assessing online pokies real money gaming.\n\nHow Popular Are Pokies Among Australian Adults?\n\nAccording to the Australian Institute of Family Studies’ 2024 National Gambling Prevalence Study Pilot, pokies were among the most commonly reported gambling activities in Australia.\n\nGambling Activity\n\nParticipation\n\nScratch tickets\n\n24.5%\n\n⭐ Pokies\n\n19.8%\n\nRacing\n\n17.8%\n\nSports betting\n\n12.5%\n\nCasino table games\n\n7.9%\n\nThese participation figures highlight the established appeal of pokies in Australia, while developments in international online gaming technology point towards greater innovation and entertainment variety in 2027.\n\nHow Are Australian Online Pokies Changing?\n\nThe best Australian online pokies are becoming more visually diverse as software developers introduce different game layouts, interactive animations and additional bonus mechanics.\n\nTraditional fruit pokies remain recognisable, while modern releases incorporate cascading symbols, expanding grids, animated characters and themed bonus sequences. These developments create different entertainment experiences without changing the fundamental uncertainty of gambling outcomes.\n\nThe best online pokies Australia discussions increasingly cover the technology behind games rather than simply focusing on jackpot amounts. Understanding these developments helps readers distinguish meaningful gameplay differences from purely decorative features.\n\nWhat Makes Online Pokie Gaming Different From Traditional Pokies?\n\nThe best Australian online pokies differ from traditional machines primarily through their digital presentation, software features, and accessibility.\n\nGaming Aspect\n\nTraditional Pokies\n\nOnline Pokies\n\nGame presentation\n\nPhysical machine\n\nDigital interface\n\nGame selection\n\nVenue-dependent\n\nPlatform-dependent\n\nGaming information\n\nMachine information screen\n\nDigital game rules\n\nSession environment\n\nLicensed physical venue\n\nRemote access\n\nGame updates\n\nMachine-dependent\n\nSoftware-based\n\nAlthough online pokies Australia real money searches may return numerous offshore casinos, Australian legislation prohibits operators from providing online casino pokies to customers in Australia.\n\nWhy Are Pokie Game Providers Important?\n\nGame providers develop the software, mathematical models, visual themes and gameplay mechanics behind individual pokies. Their work influences how games operate and how their rules are presented.\n\nReaders researching the best online casinos Australia may encounter several types of software developers:\n\n•\nEstablished slot developers: Produce traditional reel games, themed video pokies and modern bonus formats.\n\n•\nSpecialised game studios: Concentrate on distinctive mechanics, artwork and unconventional game layouts.\n\n•\nIndependent developers: Introduce alternative concepts and creative game presentations.\n\nA recognised provider can make official game information easier to locate. However, the presence of established software providers does not independently establish the reliability or legal status of an online casino.\n\nWhy Is Personal Gaming History Becoming More Important?\n\nPersonal gaming history provides a record of account activity over time. It can include deposits, withdrawals, wagers, promotional credits, and session duration. These records are particularly useful because individual gambling sessions do not always provide an accurate picture of total spending.\n\nA detailed history can reveal differences between:\n\n•\nTotal deposits and total withdrawals.\n\n•\nPromotional balances and personal funds.\n\n•\nIndividual winning rounds and overall financial results.\n\n•\nShort gaming sessions and cumulative time spent gambling.\n\nClear account records are an important consumer protection consideration when evaluating real money casinos appearing in the best online pokies Australia searches.\n\nHow Do Different Pokie Features Affect the Gaming Experience?\n\nDifferent pokie features influence how winning combinations appear, how bonus rounds operate and how each game presents its results. From traditional reel arrangements to modern interactive mechanics, Australian online pokies offer a wide range of gaming formats. Understanding these features helps players interpret game rules and recognise the differences between individual titles.\n\nCascading Symbols\n\nCascading symbols remove winning combinations from the grid and replace them with new symbols. This creates opportunities for additional qualifying combinations within the same paid round. The mechanic is particularly common in modern video pokies featuring cluster-based or scatter-pay systems, offering a different experience from traditional fixed-reel games.\n\nExpanding Wilds\n\nExpanding wilds cover additional symbol positions or enti",
+      "image": "https://www.psu.com/wp/wp-content/uploads/2026/12/1-10.jpg",
+      "images": [
+        {
+          "url": "https://www.psu.com/wp/wp-content/uploads/2026/12/1-10.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.psu.com/wp/wp-content/uploads/2026/12/2-3.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.psu.com/wp/wp-content/uploads/2026/12/3-1.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.psu.com/wp/wp-content/uploads/2026/12/4-3.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T00:01:29.000Z",
+      "sourceId": "psu",
+      "source": "PlayStation Universe",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "63f9jw",
+      "title": "Американская часть TP-Link переименовалась в Arqorem — так она пытается спастись от запрета своих роутеров в США",
+      "url": "https://3dnews.ru/1152840/amerikanskaya-chast-tplink-pereimenovalas-v-arqorem-tak-ona-pitaetsya-spastis-ot-zapreta-svoih-routerov-v-ssha",
+      "excerpt": "Американская компания TP-Link Systems официально сменила корпоративное название на Arqorem, чтобы дистанцироваться от своих китайских корней на фоне запрета на иностранные роутеры в США. С помощью ребрендинга производитель рассчитывает убедить законодателей и…",
+      "content": "Американская компания TP-Link Systems официально сменила корпоративное название на Arqorem, чтобы дистанцироваться от своих китайских корней на фоне запрета на иностранные роутеры в США. С помощью ребрендинга производитель рассчитывает убедить законодателей и регуляторов в том, что больше никак не связан с китайской TP-Link Technologies, от которой отделился ещё в 2024 году. Источник изображения: TP-Link Systems",
+      "image": "https://3dnews.ru/assets/external/illustrations/2026/12/18/1152840/tp_link_title.jpg",
+      "images": [
+        {
+          "url": "https://3dnews.ru/assets/external/illustrations/2026/12/18/1152840/tp_link_title.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T19:39:00.000Z",
+      "sourceId": "3dnews-hardware",
+      "source": "3DNews Железо",
+      "category": "hardware",
+      "lang": "ru",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
+    {
+      "id": "1by5li8",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "excerpt": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these…",
+      "content": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so.\n\nIt’s a more collaborative approach to research than the frontier AI labs have taken with mathematics. The recent deluge of AI-generated math claims has incited a mix of awe and backlash from the field and plunged mathematicians into an existential crisis. Now, Anthropic is turning its attention to biology , but some scientists are uncomfortable with the idea of frontier AI labs and their agents dictating research priorities.\n\nUnlike math, biology requires testing out ideas in the real world. And while Anthropic—whose CEO holds a doctorate in biophysics—has set up a wet lab and built up its own molecular biology team, the company is looking to outside scientists to help run the experiments needed to check its conjectures.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-500x500.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T17:00:22.000Z",
+      "sourceId": "arsscience",
+      "source": "Ars Technica Science",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-20T10:45:42.002Z"
+    },
     {
       "id": "gh-1473716343",
       "title": "kingpinzero/kz-release-tracker: A multi-purpose release tracker, with loads of options for customize categories and such. Multi languange!",
@@ -766,7 +1832,7 @@
       "url": "https://github.com/dlprentice/onslaught-ce",
       "excerpt": "Onslaught CE: a native Linux and Windows port of Battle Engine Aquila (2003), built from its source. Bring your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-20T08:34:53Z",
+      "publishedAt": "2026-12-20T09:13:00Z",
       "addedAt": "2026-12-20T08:42:39.428Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -1147,7 +2213,7 @@
       "title": "«В СИЗО мне показалось, что это совсем конец света»",
       "url": "https://novayagazeta.eu/articles/2026/12/20/v-sizo-mne-pokazalos-chto-eto-sovsem-konets-sveta",
       "excerpt": "В июне 2023 года полиция пришла в ереванский клуб «Бан», где эмигранты из России праздновали свадьбу друзей. Задержали 38 человек, но обвинение предъявили только одной девушке — московскому музыканту Елизавете Данилычевой, у которой нашли полграмма…",
-      "content": "В июне 2023 года полиция пришла в ереванский клуб «Бан», где эмигранты из России праздновали свадьбу друзей. Задержали 38 человек, но обвинение предъявили только одной девушке — московскому музыканту Елизавете Данилычевой, у которой нашли полграмма амфетамина. Теперь ее ждут шесть лет заключения за сбыт наркотиков, хотя четверо очевидцев утверждают, что вещества принадлежали не ей. «Новая газета Европа» рассказывает, как дело Лизы стало символом армянской наркополитики, которая ужесточается за последние три года, пока в остальном страна становится свободнее.\n\nВ ночь на 24 июня 2023 года в ночном клубе «Бан» в центре Еревана шумно гуляла русско-армянская свадьба. Там в обшарпанном подвале выступали местные и приезжие андеграундные музыканты, а среди гостей было множество молодых людей из России, Армении и других стран.\nВ какой-то момент на пороге появился мужчина. Позже его описывали как похожего на «кярту» — на местном сленге что-то вроде гопника. Сначала мужчина говорил, что просто хотел зайти и поболтать с девушками, но потом возмутился, что звук мешает ему спать, и начал ругаться по-армянски. Охрана не пустила его внутрь: поведение мужчины показалось охранникам «хамоватым».\n— Eго на армянском послали, — вспоминал сооснователь клуба «Бан» Матвей Высочкин в беседе с «Новой газетой Европа». — Он остался, грозился вызвать полицию. Полицейские уже много раз приходили на шум, хотя его не было. Мы проверяли децибелы снаружи, полиция нам говорила: «Ладно, вы правы, всё нормально, до свидания!»\nПолграмма на столе\n29-летняя (на тот момент) Елизавета Данилычева задержалась на вечеринке до утра 24 июня. Они с друзьями захотели принять амфетамин — этот стимулятор употребляют, чтобы дольше не спать.\n— Я попросила чувака угостить, — рассказывает Лиза «Новой газете Европа». — В итоге он дал мне 0,5 [полграмма] и сказал, что сейчас выйдет, кого-то встретит и вернется, но он не вернулся.\nЛиза, Матвей Высочкин и еще несколько гостей сидели в комнате недалеко от входа в клуб. Рассказы собеседников «Новой-Европа» о том, что было дальше, расходятся. Один из гостей говорит, что наркоторговец забыл рядом с компанией свои весы. Другой признается, что молодые люди «сделали глупость»: одному из друзей предстояли две двенадцатичасовые смены, и, чтобы взвесить дозу амфетамина, они сами принесли из бара кофейные весы и поставили на стол, за которым сидела Лиза.\nПрошло около часа — и в клуб снова пришла полиция.\nПо словам Высочкина, сначала двое полицейских заявили, что получили жалобы на шум, и предложили понаблюдать за тем, как регулируется уровень шума в клубе, с согласия Высочкина.\n— Но потом зашел третий [полицейский] и так мощно постучал в дверь, за которой [сидели] люди с веществами на столе, что они не придумали ничего умнее, чем открыть. С веществами [и весами] на столе! — вспоминает он.\nВ этот момент перед Лизой лежали наркотики и весы. Испугавшись, она спрятала полграмма в брюки прямо на глазах у оперативников.\n— Они не очень хорошо говорили по-русски, а я тогда еще вообще не понимала армянский, — вспоминает Лиза. — Поэтому они пытались меня о чем-то спросить, но в итоге сразу надели наручники, не зачитав права. Там был довольно пожилой полицейский — он решил, что я травлю армянских детей. Он подошел, говорит: «Вообще, у нас не принято бить женщин», — и, такой… вроде уходит, а потом поворачивается — и дает мне пощечину.\nСледующие несколько часов полицейские то приходили, то уходили из клуба. Одни были спокойными и даже дружелюбными, другие — агрессивными. «Одну девочку били, потому что она собралась у них на глазах выпить нурофен», — говорит Матвей Высочкин. Позже о жестоком обращении со стороны полиции расскажут и другие свидетели и пострадавшие. По их жалобам начнут отдельное расследование , но оно ни к чему не приведет.\nВ ту ночь задержали 38 человек, большинство из них — россияне. Но обвинение предъявили одной Лизе. Причем не только из-за полуграмма амфетамина, который позже, по итогам заключения эксперта, полиция назвала метамфетамином (похожий стимулятор, но он действует сильнее и дольше и чаще вызывает зависимость), — Лизе вменили еще хранение и 5,8 грамма каннабиса и 1,47 грамма метамфетамина, которые нашли совсем в другом помещении клуба. В сумме это уже крупный размер.\n— Ее обвинили, потому что в итоге не смогли найти прямых доказательств, ведущих к человеку, который привез в клуб наркотики и оставил их там, — рассказывает адвокат Арташес Оганесян.\nПо мнению адвоката, армянские суды испытывают дополнительное моральное давление со стороны общества и поэтому выносят обвиняемым по наркотическим делам особенно строгие приговоры. «В этом деле, в частности, мы увидели, что они заранее решили: Лиза виновна». Елизавета Данилычева. Фото: Instagram / wjerstean\nКосмический корабль во дворе тюрьмы\nЛиза Данилычева — музыкант и графический дизайнер из Москвы. Как и большинство гостей той вечеринки да и владельцы клуба, она уехала из России после начала полномасштабной войны в Украине. В тот день свадьбу праздновали ее близкие друзья.\nС 2022 года многие уехавшие россияне выбрали для переезда Ереван. Они привезли с собой оживленную музыкальную сцену, открыли новые бары, студии и другие заведения ночной жизни. Приезжих вдохновлял непривычный уровень свободы в Армении: честные выборы, протестные акции, открытые политические дебаты.\nНо у этой свободы оказалось одно серьезное ограничение: политика в отношении психоактивных веществ. Хотя борьба с наркотиками в Армении не так сильно запятнана коррупцией, как в России, наказания могут быть столь же суровыми — до 15 лет за самые серьезные нарушения. Для сравнения : групповое сексуальное насилие против детей и беременных женщин наказуемо лишь 5–10 годами лишения свободы.\n«В первый день в СИЗО мне показалось, что это совсем конец света», — вздыхает Лиза. Она провела шесть месяцев в Абовянской тюрьме — единственной в Армении женской тюрьме, где содержат и подследственных.\nТюрьма небольшая: весь комплекс состоит из четырех зданий, в которых содержатся около 70 взрослых женщин и несколько несовершеннолетних. Во дворе за высокими бетонными стенами стоит советская скульптура — космический корабль, покидающий орбиту планеты, — символ стремления к свободе.\n— Среди соседок по камере были две женщины: одна — стриптизерша из Хакасии, которая здесь связалась с какими-то иранцами и делала закладки, а другая, грузинка, к этому моменту уже пятый год сидела за убийство, — вспоминает Лиза.\nПо ее словам, арестанток обычно селят по статьям: наркодилеры сидят с наркодилерами, и так далее. Но через три-четыре месяца ее перевели в другую камеру, где соседками были мошенницы из России.\n— [В той камере] было более… выносимо. Как минимум одна из них выдерживала тот же стиль существования в тюрьме, что и я, поэтому к ней я относилась с таким уважением. Мы там читали и как-то вместе пытались сокращать желание третьей соседки смотреть телевизор весь день.\nЧерез полгода в СИЗО Лизу перевели под домашний арест, но только на месяц. Прокурор обжаловал это решение, суд согласился, что Лиза всё еще представляет опасность для общества, и ее вернули в СИЗО еще на три месяца. После этого ее снова отпустили под домашний арест.\nНовая газета. Европа — Читайте также\nДома Лиза записала свой первый альбом — Raspad, сборник лоу-фая, готики и экспериментального атмосферного звука. Его выпустил NEN Records — российский лейбл, работающий во Франции. Тираж ограниченный: всего пятьдесят кассет.\n«…Ощущается ментально нестабильное состояние, дрожание реальности, грязный сумрак неопределенности, запись, плывущая в экзистенциальном смысле», — писал об альбоме рецензент monochrome в телеграме.\nЛиза также начала учить армянский.\n— В тюрьме я скорее как защитный механизм использовала русский. Но потом в какой-то момент я начала очень много общаться с армянами и захотела учить язык, чтобы их понимать, — говорит она.\nХотя домашний арест вернул Лизе ощущение нормальной жизни, ей всё равно было тяжело находиться взаперти.\n— Ты понимаешь, что не можешь себе позволить куда-то выбраться, на тот же Севан, на который все ездят летом. Не имеешь возможности полноценно проводить с людьми время. И в целом твоя картина мира хорошо, что не сжимается до тюремной камеры, но всё равно очень ограничена, и это оставляет след.\nМоральная паника\nПосле рейда на «Бан» депутат парламента Армен Хачатрян написал в фейсбуке, что «полиция должна безотлагательно принять масштабные меры против незаконного оборота наркотиков».\n«Каждый родитель обязан знать, где находится его дочь — например, в четыре часа утра — и чем она занимается», — добавил он и призвал полицию публиковать названия всех клубов и баров, где находят наркотики.\nРейд на «Бан» не был исключением. В последние годы армянское общество всё сильнее тревожит распространение наркотиков.\n— Армения — это страна, где большинство взрослого населения употребляет алкоголь, никотин и вредную пищу в огромных количествах, а уровень смертности в ДТП — один из самых высоких в Европе, — отмечает в беседе с «Новой-Европа» Микаэл Золян, историк и бывший депутат армянского парламента.\nПо мнению Золяна, к алкоголю и курению армянское общество привыкло, а вот психоактивные вещества — новая тема, о которой большинство граждан не имеет даже базового представления. Отсюда и паника. Музыкальный альбом, записанный Елизаветой Данилычевой дома. Фото: Instagram / wjerstean\nЧисло нарушений закона, связанных с наркотиками, в Армении действительно растет: с 2018 по 2022 год оно увеличилось на 158%, а с 2022-го по 2023-й — еще на 123%. По словам нарколога Анны Асатрян, самым распространенным запрещенным веществом в Армении пока остается марихуана, за ней следуют опиоиды, в основном героин. Но, как и во многих постсоветских странах, всё популярнее становятся синтетические вещества. Торгуют наркотиками через каналы и ботов в телеграме и на других онлайн-платформах.\nПотребители год от года становятся моложе.\n«Около десяти лет назад среди тех, кто официально состоял на учете, несовершеннолетних вообще не было», — замечает Асатрян «Новой-Европа». На 1 января 2026 года в употреблении наркотиков были замечены уже как минимум шесть подростков.\nПять лет на учете\nВ отличие от России, в Армении с 2009 года разрешена опиоидная заместительная терапия (ОЗТ) — выдача метадона, подавляющего тягу к героину и другим опиоидам. Ее получают около 1200 пациентов. Но армянское общество остается консервативным по отношению к любым наркотикам, и из-за этого даже доступ к лечению бывает затруднен.\nУпотребление психоактивных веществ в Армении считается моральным изъяном и признаком слабости характера, рассказывает Анна Асатрян.\n— Стигматизация есть не только в обществе, но и внутри семьи.\nВ моей клинической практике были случаи, когда родственники пациентов выступали против лечения, — они считали, что человек должен полностью отказаться от любых препаратов, связанных с зависимостью. Иногда даже уничтожали уже выданные медикаменты.\nЕсли гражданина Армении официально признают наркозависимым (а на практике для этого достаточно когда-либо лечиться в наркологической клинике), он лишается водительских прав и не может работать водителем, охранником и на других подобных должностях. Чтобы его исключили из реестра, он должен пять лет не употреблять наркотики и регулярно проходить медосмотры. В других странах, например, в Германии, похожие правила тоже есть, но там употребление запрещенных веществ не ведет к автоматическому лишению прав, а восстановить документы можно после года трезвости.\nПо словам Асатрян, эти юридические и социальные ловушки мешают зависимым людям в Армении обращаться за помощью.\nПри этом, в отличие от России или Грузии, она не слышала ни об одном случае, чтобы армянские полицейские подбрасывали вещества задержанным. Подобных жалоб в открытых источниках не нашла и «Новая-Европа». Анна Асотрян. Фото: соцсети\nТем не менее другие злоупотребления распространены, например, избиения задержанных, как во время рейда на «Бан».\n— Мы знаем о ситуации Лизы, потому что она готова бороться за свои права, у нее профессиональный адвокат и со",
+      "content": "В июне 2023 года полиция пришла в ереванский клуб «Бан», где эмигранты из России праздновали свадьбу друзей. Задержали 38 человек, но обвинение предъявили только одной девушке — московскому музыканту Елизавете Данилычевой, у которой нашли полграмма амфетамина. Теперь ее ждут шесть лет заключения за сбыт наркотиков, хотя четверо очевидцев утверждают, что вещества принадлежали не ей. «Новая газета Европа» рассказывает, как дело Лизы стало символом армянской наркополитики, которая ужесточается за последние три года, пока в остальном страна становится свободнее.\n\nВ ночь на 24 июня 2023 года в ночном клубе «Бан» в центре Еревана шумно гуляла русско-армянская свадьба. Там в обшарпанном подвале выступали местные и приезжие андеграундные музыканты, а среди гостей было множество молодых людей из России, Армении и других стран.\nВ какой-то момент на пороге появился мужчина. Позже его описывали как похожего на «кярту» — на местном сленге что-то вроде гопника. Сначала мужчина говорил, что просто хотел зайти и поболтать с девушками, но потом возмутился, что звук мешает ему спать, и начал ругаться по-армянски. Охрана не пустила его внутрь: поведение мужчины показалось охранникам «хамоватым».\n— Eго на армянском послали, — вспоминал сооснователь клуба «Бан» Матвей Высочкин в беседе с «Новой газетой Европа». — Он остался, грозился вызвать полицию. Полицейские уже много раз приходили на шум, хотя его не было. Мы проверяли децибелы снаружи, полиция нам говорила: «Ладно, вы правы, всё нормально, до свидания!»\nПолграмма на столе\n29-летняя (на тот момент) Елизавета Данилычева задержалась на вечеринке до утра 24 июня. Они с друзьями захотели принять амфетамин — этот стимулятор употребляют, чтобы дольше не спать.\n— Я попросила чувака угостить, — рассказывает Лиза «Новой газете Европа». — В итоге он дал мне 0,5 [полграмма] и сказал, что сейчас выйдет, кого-то встретит и вернется, но он не вернулся.\nЛиза, Матвей Высочкин и еще несколько гостей сидели в комнате недалеко от входа в клуб. Рассказы собеседников «Новой-Европа» о том, что было дальше, расходятся. Один из гостей говорит, что наркоторговец забыл рядом с компанией свои весы. Другой источник сказал что сами положили весы на стол что бы повесить дозу.\nПрошло около часа — и в клуб снова пришла полиция.\nПо словам Высочкина, сначала двое полицейских заявили, что получили жалобы на шум, и предложили понаблюдать за тем, как регулируется уровень шума в клубе, с согласия Высочкина.\n— Но потом зашел третий [полицейский] и так мощно постучал в дверь, за которой [сидели] люди с веществами на столе, что они не придумали ничего умнее, чем открыть. С веществами [и весами] на столе! — вспоминает он.\nВ этот момент перед Лизой лежали наркотики и весы. Испугавшись, она спрятала полграмма в брюки прямо на глазах у оперативников.\n— Они не очень хорошо говорили по-русски, а я тогда еще вообще не понимала армянский, — вспоминает Лиза. — Поэтому они пытались меня о чем-то спросить, но в итоге сразу надели наручники, не зачитав права. Там был довольно пожилой полицейский — он решил, что я травлю армянских детей. Он подошел, говорит: «Вообще, у нас не принято бить женщин», — и, такой… вроде уходит, а потом поворачивается — и дает мне пощечину.\nСледующие несколько часов полицейские то приходили, то уходили из клуба. Одни были спокойными и даже дружелюбными, другие — агрессивными. «Одну девочку били, потому что она собралась у них на глазах выпить нурофен», — говорит Матвей Высочкин. Позже о жестоком обращении со стороны полиции расскажут и другие свидетели и пострадавшие. По их жалобам начнут отдельное расследование , но оно ни к чему не приведет.\nВ ту ночь задержали 38 человек, большинство из них — россияне. Но обвинение предъявили одной Лизе. Причем не только из-за полуграмма амфетамина, который позже, по итогам заключения эксперта, полиция назвала метамфетамином (похожий стимулятор, но он действует сильнее и дольше и чаще вызывает зависимость), — Лизе вменили еще хранение и 5,8 грамма каннабиса и 1,47 грамма метамфетамина, которые нашли совсем в другом помещении клуба. В сумме это уже крупный размер.\n— Ее обвинили, потому что в итоге не смогли найти прямых доказательств, ведущих к человеку, который привез в клуб наркотики и оставил их там, — рассказывает адвокат Арташес Оганесян.\nПо мнению адвоката, армянские суды испытывают дополнительное моральное давление со стороны общества и поэтому выносят обвиняемым по наркотическим делам особенно строгие приговоры. «В этом деле, в частности, мы увидели, что они заранее решили: Лиза виновна». Елизавета Данилычева. Фото: Instagram / wjerstean\nКосмический корабль во дворе тюрьмы\nЛиза Данилычева — музыкант и графический дизайнер из Москвы. Как и большинство гостей той вечеринки да и владельцы клуба, она уехала из России после начала полномасштабной войны в Украине. В тот день свадьбу праздновали ее близкие друзья.\nС 2022 года многие уехавшие россияне выбрали для переезда Ереван. Они привезли с собой оживленную музыкальную сцену, открыли новые бары, студии и другие заведения ночной жизни. Приезжих вдохновлял непривычный уровень свободы в Армении: честные выборы, протестные акции, открытые политические дебаты.\nНо у этой свободы оказалось одно серьезное ограничение: политика в отношении психоактивных веществ. Хотя борьба с наркотиками в Армении не так сильно запятнана коррупцией, как в России, наказания могут быть столь же суровыми — до 15 лет за самые серьезные нарушения. Для сравнения : групповое сексуальное насилие против детей и беременных женщин наказуемо лишь 5–10 годами лишения свободы.\n«В первый день в СИЗО мне показалось, что это совсем конец света», — вздыхает Лиза. Она провела шесть месяцев в Абовянской тюрьме — единственной в Армении женской тюрьме, где содержат и подследственных.\nТюрьма небольшая: весь комплекс состоит из четырех зданий, в которых содержатся около 70 взрослых женщин и несколько несовершеннолетних. Во дворе за высокими бетонными стенами стоит советская скульптура — космический корабль, покидающий орбиту планеты, — символ стремления к свободе.\n— Среди соседок по камере были две женщины: одна — стриптизерша из Хакасии, которая здесь связалась с какими-то иранцами и делала закладки, а другая, грузинка, к этому моменту уже пятый год сидела за убийство, — вспоминает Лиза.\nПо ее словам, арестанток обычно селят по статьям: наркодилеры сидят с наркодилерами, и так далее. Но через три-четыре месяца ее перевели в другую камеру, где соседками были мошенницы из России.\n— [В той камере] было более… выносимо. Как минимум одна из них выдерживала тот же стиль существования в тюрьме, что и я, поэтому к ней я относилась с таким уважением. Мы там читали и как-то вместе пытались сокращать желание третьей соседки смотреть телевизор весь день.\nЧерез полгода в СИЗО Лизу перевели под домашний арест, но только на месяц. Прокурор обжаловал это решение, суд согласился, что Лиза всё еще представляет опасность для общества, и ее вернули в СИЗО еще на три месяца. После этого ее снова отпустили под домашний арест.\nНовая газета. Европа — Читайте также\nДома Лиза записала свой первый альбом — Raspad, сборник лоу-фая, готики и экспериментального атмосферного звука. Его выпустил NEN Records — российский лейбл, работающий во Франции. Тираж ограниченный: всего пятьдесят кассет.\n«…Ощущается ментально нестабильное состояние, дрожание реальности, грязный сумрак неопределенности, запись, плывущая в экзистенциальном смысле», — писал об альбоме рецензент monochrome в телеграме.\nЛиза также начала учить армянский.\n— В тюрьме я скорее как защитный механизм использовала русский. Но потом в какой-то момент я начала очень много общаться с армянами и захотела учить язык, чтобы их понимать, — говорит она.\nХотя домашний арест вернул Лизе ощущение нормальной жизни, ей всё равно было тяжело находиться взаперти.\n— Ты понимаешь, что не можешь себе позволить куда-то выбраться, на тот же Севан, на который все ездят летом. Не имеешь возможности полноценно проводить с людьми время. И в целом твоя картина мира хорошо, что не сжимается до тюремной камеры, но всё равно очень ограничена, и это оставляет след.\nМоральная паника\nПосле рейда на «Бан» депутат парламента Армен Хачатрян написал в фейсбуке, что «полиция должна безотлагательно принять масштабные меры против незаконного оборота наркотиков».\n«Каждый родитель обязан знать, где находится его дочь — например, в четыре часа утра — и чем она занимается», — добавил он и призвал полицию публиковать названия всех клубов и баров, где находят наркотики.\nРейд на «Бан» не был исключением. В последние годы армянское общество всё сильнее тревожит распространение наркотиков.\n— Армения — это страна, где большинство взрослого населения употребляет алкоголь, никотин и вредную пищу в огромных количествах, а уровень смертности в ДТП — один из самых высоких в Европе, — отмечает в беседе с «Новой-Европа» Микаэл Золян, историк и бывший депутат армянского парламента.\nПо мнению Золяна, к алкоголю и курению армянское общество привыкло, а вот психоактивные вещества — новая тема, о которой большинство граждан не имеет даже базового представления. Отсюда и паника. Музыкальный альбом, записанный Елизаветой Данилычевой дома. Фото: Instagram / wjerstean\nЧисло нарушений закона, связанных с наркотиками, в Армении действительно растет: с 2018 по 2022 год оно увеличилось на 158%, а с 2022-го по 2023-й — еще на 123%. По словам нарколога Анны Асатрян, самым распространенным запрещенным веществом в Армении пока остается марихуана, за ней следуют опиоиды, в основном героин. Но, как и во многих постсоветских странах, всё популярнее становятся синтетические вещества. Торгуют наркотиками через каналы и ботов в телеграме и на других онлайн-платформах.\nПотребители год от года становятся моложе.\n«Около десяти лет назад среди тех, кто официально состоял на учете, несовершеннолетних вообще не было», — замечает Асатрян «Новой-Европа». На 1 января 2026 года в употреблении наркотиков были замечены уже как минимум шесть подростков.\nПять лет на учете\nВ отличие от России, в Армении с 2009 года разрешена опиоидная заместительная терапия (ОЗТ) — выдача метадона, подавляющего тягу к героину и другим опиоидам. Ее получают около 1200 пациентов. Но армянское общество остается консервативным по отношению к любым наркотикам, и из-за этого даже доступ к лечению бывает затруднен.\nУпотребление психоактивных веществ в Армении считается моральным изъяном и признаком слабости характера, рассказывает Анна Асатрян.\n— Стигматизация есть не только в обществе, но и внутри семьи.\nВ моей клинической практике были случаи, когда родственники пациентов выступали против лечения, — они считали, что человек должен полностью отказаться от любых препаратов, связанных с зависимостью. Иногда даже уничтожали уже выданные медикаменты.\nЕсли гражданина Армении официально признают наркозависимым (а на практике для этого достаточно когда-либо лечиться в наркологической клинике), он лишается водительских прав и не может работать водителем, охранником и на других подобных должностях. Чтобы его исключили из реестра, он должен пять лет не употреблять наркотики и регулярно проходить медосмотры. В других странах, например, в Германии, похожие правила тоже есть, но там употребление запрещенных веществ не ведет к автоматическому лишению прав, а восстановить документы можно после года трезвости.\nПо словам Асатрян, эти юридические и социальные ловушки мешают зависимым людям в Армении обращаться за помощью.\nПри этом, в отличие от России или Грузии, она не слышала ни об одном случае, чтобы армянские полицейские подбрасывали вещества задержанным. Подобных жалоб в открытых источниках не нашла и «Новая-Европа». Анна Асатрян. Фото: соцсети\nТем не менее другие злоупотребления распространены, например, избиения задержанных, как во время рейда на «Бан».\n— Мы знаем о ситуации Лизы, потому что она готова бороться за свои права, у нее профессиональный адвокат и сообщество, которое ее поддерживает. Многие люди не готовы бороться за свои права или не имеют ресурсов для такой борьбы, — говорит Золян, один из главных публ",
       "image": "https://img.novayagazeta.eu/fed290a0cc5a469e955ad8a92d87bc5ca/large",
       "images": [
         {
@@ -3668,8 +4734,8 @@
       "id": "dn9jpp",
       "title": "Notes from atop the A.I. summit",
       "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "excerpt": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 268 # Comments: 155",
-      "content": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\n\nComments URL: https://news.ycombinator.com/item?id=50951469\n\nPoints: 268\n\n# Comments: 155",
+      "excerpt": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 283 # Comments: 174",
+      "content": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\n\nComments URL: https://news.ycombinator.com/item?id=50951469\n\nPoints: 283\n\n# Comments: 174",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-18T13:52:39.000Z",
@@ -3875,8 +4941,8 @@
       "id": "dwn8s6",
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "excerpt": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 731 # Comments: 335",
-      "content": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\n\nComments URL: https://news.ycombinator.com/item?id=50971112\n\nPoints: 731\n\n# Comments: 335",
+      "excerpt": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 788 # Comments: 362",
+      "content": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\n\nComments URL: https://news.ycombinator.com/item?id=50971112\n\nPoints: 788\n\n# Comments: 362",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T22:47:07.000Z",
@@ -5628,7 +6694,7 @@
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "excerpt": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we…",
-      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 1425\n\n# Comments: 444",
+      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 1491\n\n# Comments: 467",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T18:29:30.000Z",
@@ -6122,8 +7188,8 @@
       "id": "iouyib",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
-      "excerpt": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1875 # Comments: 444",
-      "content": "Article URL: https://github.com/the-shop/mitnc\n\nComments URL: https://news.ycombinator.com/item?id=50966598\n\nPoints: 1875\n\n# Comments: 444",
+      "excerpt": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1922 # Comments: 449",
+      "content": "Article URL: https://github.com/the-shop/mitnc\n\nComments URL: https://news.ycombinator.com/item?id=50966598\n\nPoints: 1922\n\n# Comments: 449",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T16:14:51.000Z",
@@ -6152,7 +7218,7 @@
       "url": "https://github.com/koaque/Metropolismania-PC",
       "excerpt": "Metropolismania PC: a native PC port of Metropolismania (PS2) by static recompilation with PS2Recomp. Bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-19T23:49:19Z",
+      "publishedAt": "2026-12-20T10:38:30Z",
       "addedAt": "2026-12-19T17:52:47.799Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -9259,12 +10325,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1448139329",
-      "title": "DevOldSchool/conkers-bfd-recomp: Native recompilation of Conker’s Bad Fur Day for macOS, Linux and Windows, with widescreen, online multiplayer, mod support and more. Requires your own ROM.",
-      "url": "https://github.com/DevOldSchool/conkers-bfd-recomp",
-      "excerpt": "Native recompilation of Conker’s Bad Fur Day for macOS, Linux and Windows, with widescreen, online multiplayer, mod support and more. Requires your own ROM.",
+      "id": "gh-1408612077",
+      "title": "MattSG/midtown-madness-3-recomp: Native PC port of Midtown Madness 3 (Xbox) via static recompilation. Windows x64 playable, Linux x64 in testing. Bring your own disc. Experimental, AI-assisted.",
+      "url": "https://github.com/MattSG/midtown-madness-3-recomp",
+      "excerpt": "Native PC port of Midtown Madness 3 (Xbox) via static recompilation. Windows x64 playable, Linux x64 in testing. Bring your own disc. Experimental, AI-assisted.",
       "image": "",
-      "publishedAt": "2026-12-20T01:02:08Z",
+      "publishedAt": "2026-12-20T10:23:10Z",
       "addedAt": "2026-12-19T13:09:48.972Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -9272,12 +10338,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1408612077",
-      "title": "MattSG/midtown-madness-3-recomp: Native PC port of Midtown Madness 3 (Xbox) via static recompilation. Windows x64 playable, Linux x64 in testing. Bring your own disc. Experimental, AI-assisted.",
-      "url": "https://github.com/MattSG/midtown-madness-3-recomp",
-      "excerpt": "Native PC port of Midtown Madness 3 (Xbox) via static recompilation. Windows x64 playable, Linux x64 in testing. Bring your own disc. Experimental, AI-assisted.",
+      "id": "gh-1448139329",
+      "title": "DevOldSchool/conkers-bfd-recomp: Native recompilation of Conker’s Bad Fur Day for macOS, Linux and Windows, with widescreen, online multiplayer, mod support and more. Requires your own ROM.",
+      "url": "https://github.com/DevOldSchool/conkers-bfd-recomp",
+      "excerpt": "Native recompilation of Conker’s Bad Fur Day for macOS, Linux and Windows, with widescreen, online multiplayer, mod support and more. Requires your own ROM.",
       "image": "",
-      "publishedAt": "2026-12-19T20:16:13Z",
+      "publishedAt": "2026-12-20T08:21:51Z",
       "addedAt": "2026-12-19T13:09:48.972Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -13641,7 +14707,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-20T08:38:33Z",
+      "publishedAt": "2026-12-20T10:30:06Z",
       "addedAt": "2026-12-19T01:14:13.906Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -13847,7 +14913,7 @@
       "url": "https://github.com/guillaumemonet/amiga-port-kit",
       "excerpt": "Shared library of Eloane Studio's Amiga → Java ports: ADF/LHA reading, config_adf.json, start-up screen, OpenGL display with renderings and options, gamepads and Android touch pad, Amiga sound (Paula mixer, ProTracker, OpenAL / AudioTrack), pictures without AWT, on desktop and Android. No game data included.",
       "image": "",
-      "publishedAt": "2026-12-20T08:21:05Z",
+      "publishedAt": "2026-12-20T09:23:16Z",
       "addedAt": "2026-12-19T00:24:06.299Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -36223,7 +37289,7 @@
       "url": "https://github.com/PolygonBearRuminate/quake-4-enhanced-engine",
       "excerpt": "Quake 4 Enhanced Engine is an open-source source port built on a modernized id Tech 4 codebase that adds Vulkan and OpenGL renderers, widescreen support, and high-refresh compatibility for Quake 4. Retro gamers and modders use it to run the shooter natively on modern operating systems and handhelds with upgraded visuals.",
       "image": "",
-      "publishedAt": "2026-12-20T08:34:32Z",
+      "publishedAt": "2026-12-20T10:25:16Z",
       "addedAt": "2026-12-17T20:31:17.528Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -40038,7 +41104,7 @@
       "url": "https://github.com/robotdevl1/Cab603",
       "excerpt": "Native PC port of Sega's Model 3 racers: Daytona USA 2: Power Edition and Scud Race Plus. The PowerPC code is recompiled on your machine from your own ROMs; Vulkan renderer, true widescreen up to 32:9, LAN linked play. Clean-room, MIT. Linux, Windows, Android.",
       "image": "",
-      "publishedAt": "2026-12-19T22:21:43Z",
+      "publishedAt": "2026-12-20T09:56:44Z",
       "addedAt": "2026-12-17T16:29:35.311Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -53405,7 +54471,7 @@
       "url": "https://github.com/xfynx/prsche-disasm",
       "excerpt": "Reverse engineering and C/C++ source recovery of Need for Speed: Porsche Unleashed / Porsche 2000 (NFS5, PC 2000), with original-binary indexes, native differential tests and Rust port research.",
       "image": "",
-      "publishedAt": "2026-12-20T08:37:04Z",
+      "publishedAt": "2026-12-20T10:42:17Z",
       "addedAt": "2026-12-16T22:20:25.102Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -60848,82 +61914,6 @@
       "images": [
         {
           "url": "https://deadline.com/wp-content/uploads/2026/12/split-image-1920_c4ed69.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T14:13:24.838Z"
-    },
-    {
-      "id": "wniyop",
-      "title": "‘The Lincoln Lawyer’ Sets Premiere Date For Fifth & Final Season As First-Look Images Drop",
-      "url": "https://deadline.com/2026/12/the-lincoln-lawyer-premiere-date-season-5-photos-1237251758/",
-      "excerpt": "EXCLUSIVE: Manuel Garcia-Rulfo is back as Mickey Haller on The Lincoln Lawyer for one last season, premiering on February 11th on Netflix. The fifth and final season of the series, from Ted Humphrey and Dailyn Rodriguez, will consist of 10 episodes and will…",
-      "content": "EXCLUSIVE: Manuel Garcia-Rulfo is back as Mickey Haller on The Lincoln Lawyer for one last season, premiering on February 11th on Netflix. The fifth and final season of the series, from Ted Humphrey and Dailyn Rodriguez, will consist of 10 episodes and will be inspired by the seventh book in The Lincoln Lawyer series, Resurrection […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/lincoln-lawyer.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/lincoln-lawyer.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/The_Lincoln_Lawyer_n_S5_E1_00_10_48_10R-copy.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/The_Lincoln_Lawyer_n_S5_E6_00_48_46_09R-copy.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/The_Lincoln_Lawyer_n_S5_E1_00_15_06_12R-copy.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/The_Lincoln_Lawyer_n_S5_E1_00_00_43_21R-copy.jpg?w=1024&h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T14:13:24.838Z"
-    },
-    {
-      "id": "85rejz",
-      "title": "‘King Coal’ Filmmaker Elaine McMillion Sheldon To Curate Full Frame’s 2027 Thematic Program",
-      "url": "https://deadline.com/2026/12/elaine-mcmillion-sheldon-full-frame-2027-thematic-program-1237251951/",
-      "excerpt": "EXCLUSIVE: Documentary filmmaker Elaine McMillion Sheldon will curate the Full Frame Documentary Film Festival’s 2027 Thematic Program. Each year, Full Frame chooses a different artist to helm its annual Thematic Program, inviting the guest curator to select…",
-      "content": "EXCLUSIVE: Documentary filmmaker Elaine McMillion Sheldon will curate the Full Frame Documentary Film Festival’s 2027 Thematic Program. Each year, Full Frame chooses a different artist to helm its annual Thematic Program, inviting the guest curator to select a repertory film lineup centered around a unique theme. Sheldon will attend the festival and participate in select […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1458835112-e1797426914983.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1458835112-e1797426914983.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T14:13:24.838Z"
-    },
-    {
-      "id": "p8z5nb",
-      "title": "WGA East Reveals 2026 Showrunner Academy Graduates",
-      "url": "https://deadline.com/2026/12/wga-east-2026-showrunner-academy-graduates-1237251874/",
-      "excerpt": "EXCLUSIVE: The Writers Guild of America East has revealed the graduates of its 2026 Showrunner Academy. Deadline can exclusively unveil this year’s graduating class: Adam Lowitt, Alexis Scheer, Ariana (Ari) Basile, Brendan Fitzgibbons, Daniel Campbell, Elias…",
-      "content": "EXCLUSIVE: The Writers Guild of America East has revealed the graduates of its 2026 Showrunner Academy. Deadline can exclusively unveil this year’s graduating class: Adam Lowitt, Alexis Scheer, Ariana (Ari) Basile, Brendan Fitzgibbons, Daniel Campbell, Elias Plagianos, Emily Jenkins (aka E. Lockhart), James Rogers III, Jerome Hairston, Josh Klausner, Kary Antholis, Kate Hewlett, Kevin Iso, […]",
-      "image": "https://deadline.com/wp-content/uploads/2020/05/wga-east-logo-featured.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2020/05/wga-east-logo-featured.jpg",
           "alt": ""
         }
       ],
@@ -76419,7 +77409,7 @@
       "url": "https://github.com/Cirno-Labs/opentouhou",
       "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
       "image": "",
-      "publishedAt": "2026-12-20T06:58:21Z",
+      "publishedAt": "2026-12-20T09:03:08Z",
       "addedAt": "2026-12-15T06:32:29.510Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -82926,26 +83916,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "1fbgcfx",
-      "title": "After the runaway success of Baldur's Gate 3, we're finally getting our first look at Larian's Divinity gameplay.... in April 2027",
-      "url": "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
-      "excerpt": "We're finally going to see some gameplay for Larian's next title, Divinity… in April 2027. In a press release shared by the studio today - promoting the first of Divinity’s planned community update videos - the studio noted it's getting ready to show us all…",
-      "content": "We're finally going to see some gameplay for Larian's next title, Divinity… in April 2027. In a press release shared by the studio today - promoting the first of Divinity’s planned community update videos - the studio noted it's getting ready to show us all the debut gameplay from the title at PAX East in Boston. The show takes place on 22nd April, 2027, and apparently we're going to get \"over an hour of live Divinity gameplay\" at the show.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T14:47:00.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
-      "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "1f18hr4",
       "title": "Итоги Российской серии кольцевых гонок 2026: в Москве прошла церемония награждения победителей СМП РСКГ",
       "url": "https://5koleso.ru/articles/sport/itogi-rossijskoj-serii-kolczevyh-gonok-2026-v-moskve-proshla-czeremoniya-nagrazhdeniya-pobeditelej-smp-rskg/",
@@ -83061,46 +84031,6 @@
       "sourceId": "meduza",
       "source": "Meduza",
       "category": "war",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "106cqjp",
-      "title": "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
-      "url": "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant",
-      "excerpt": "Aside from the studio's inimitable sense of weirdery, If there's one thing you can count on Control and Alan Wake developer Remedy Entertainment to do, it's to surprise players with each new game. Read more",
-      "content": "Aside from the studio's inimitable sense of weirdery, If there's one thing you can count on Control and Alan Wake developer Remedy Entertainment to do, it's to surprise players with each new game.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/control-resonant-upside-down-new-york-shot-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/control-resonant-upside-down-new-york-shot-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T14:26:10.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
-      "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "1efxo2j",
-      "title": "Геймплей Divinity создателей Baldurʼs Gate 3 покажут на PAX East 2027 в апреле",
-      "url": "https://www.igromania.ru/news/170691/gejmplej-divinity-sozdatelej-baldurs-gate-3-pokazhut-na-pax-east-2027-v-aprele/",
-      "excerpt": "Студия Larian объявила, что геймплей ролевой игры Divinity впервые покажут на выставке PAX East 2027. Она пройдёт в Бостоне с 22 по 25 апреля.",
-      "content": "Студия Larian объявила, что геймплей ролевой игры Divinity впервые покажут на выставке PAX East 2027. Она пройдёт в Бостоне с 22 по 25 апреля.",
-      "image": "https://newcdn.igromania.ru//r/3f6ee93b4a59a5ada99df6d5a21791ff/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/14/6668f7f8-0acd-4e11-ad9d-fa5593c1819d.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/3f6ee93b4a59a5ada99df6d5a21791ff/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/14/6668f7f8-0acd-4e11-ad9d-fa5593c1819d.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T14:25:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
@@ -83564,26 +84494,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "1tv5lb0",
-      "title": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\"",
-      "url": "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
-      "excerpt": "I am a big fan of the Nioh games. You can probably tell from my review of this year's Nioh 3 ; I called it a \"historical high\" for developer Team Ninja, noting that I was particularly impressed by how \"the series, after three iterations, has finally refined…",
-      "content": "I am a big fan of the Nioh games. You can probably tell from my review of this year's Nioh 3 ; I called it a \"historical high\" for developer Team Ninja, noting that I was particularly impressed by how \"the series, after three iterations, has finally refined its formula to the point of excellence\". So, naturally, when I was given the chance to chat with producer Kohei Shibata about the game's final DLC - Bloody Insurrection, available 17th December - I had to ask about where the series may go next.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/nioh-series-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/nioh-series-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T13:06:30.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
-      "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "rg1hfl",
       "title": "Депутаты попросили Путина создать комитет по «увековечению памяти Дзержинского»",
       "url": "https://novayagazeta.eu/articles/2026/12/14/deputaty-poprosili-putina-sozdat-komitet-po-uvekovecheniiu-pamiati-dzerzhinskogo-news",
@@ -83781,26 +84691,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "11ehcpk",
-      "title": "«Наши персонажи — не мессии»: сюжет «Ведьмака 4» не будет посвящён попытке остановить Сопряжение сфер",
-      "url": "https://dtf.ru/games/5472810-syuzhet-vedmaka-4-adaptatsiya-k-soprjazheniyu-sfer",
-      "excerpt": "Несмотря на сеттинг, история обещает быть «приземлённой».",
-      "content": "Несмотря на сеттинг, история обещает быть «приземлённой».",
-      "image": "https://leonardo.osnova.io/036a5cca-811a-5b34-9ffa-c19839386997/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/036a5cca-811a-5b34-9ffa-c19839386997/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T12:39:42.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "17xiput",
       "title": "Android Auto redesign will probably remove your weather card again, at least for now",
       "url": "https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/",
@@ -83979,26 +84869,6 @@
       "sourceId": "tomshardware",
       "source": "Tom's Hardware",
       "category": "hardware",
-      "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "hd4o63",
-      "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
-      "url": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
-      "excerpt": "Marathon's new PvE game mode - Expeditions - seems to be going down well. After leading the game to a new spike in players, Bungie is introducing this slightly-less-intense game mode to the challenging Cryo Archive. Read more",
-      "content": "Marathon's new PvE game mode - Expeditions - seems to be going down well. After leading the game to a new spike in players, Bungie is introducing this slightly-less-intense game mode to the challenging Cryo Archive.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/marathon-cryo-archive-gunfight.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/marathon-cryo-archive-gunfight.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T12:11:00.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
       "lang": "en",
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
@@ -84249,26 +85119,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "3tohvt",
-      "title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
-      "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
-      "excerpt": "Given its critical acclaim and commercial success , it's hard to imagine Pragmata as anything but a huge hit for Capcom. Things didn't always look so rosy, however, especially during the game's extended development period, when early player feedback wasn't…",
-      "content": "Given its critical acclaim and commercial success , it's hard to imagine Pragmata as anything but a huge hit for Capcom. Things didn't always look so rosy, however, especially during the game's extended development period, when early player feedback wasn't encouraging.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/diana-header-pragmata.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/diana-header-pragmata.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T11:38:50.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
-      "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "hhl16a",
       "title": "Esports organisation Fnatic bought out of administration in pre-pack deal backed by previous investors",
       "url": "https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing",
@@ -84381,26 +85231,6 @@
       "source": "VGC",
       "category": "industry",
       "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "13a1rt4",
-      "title": "«Последняя надежда на то, что наш геймдев может»: в Steam стартовало открытое тестирование российского боевика «Война Миров: Сибирь»",
-      "url": "https://3dnews.ru/1152606/poslednyaya-nadegda-na-to-chto-nash-geymdev-moget-v-steam-startovalo-otkritoe-testirovanie-rossiyskogo-boevika-voyna-mirov-sibir",
-      "excerpt": "Амбициозный приключенческий экшен «Война Миров: Сибирь» от основанной выходцами из 1C Game Studios российской студии «Мгла» пока не спешит к релизу, однако попробовать игру можно уже сейчас.",
-      "content": "Амбициозный приключенческий экшен «Война Миров: Сибирь» от основанной выходцами из 1C Game Studios российской студии «Мгла» пока не спешит к релизу, однако попробовать игру можно уже сейчас.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/14/1152606/00.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/14/1152606/00.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T11:16:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
@@ -84657,46 +85487,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "5wdx5l",
-      "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
-      "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
-      "excerpt": "Action-RPG heavyweight Path of Exile 2 has launched, in full 1.0 form, breaking its player records in doing so, reaching nearly 1 million people concurrently. Read more",
-      "content": "Action-RPG heavyweight Path of Exile 2 has launched, in full 1.0 form, breaking its player records in doing so, reaching nearly 1 million people concurrently.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/path-of-exile-2_SYf71x8.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/path-of-exile-2_SYf71x8.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T10:13:20.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
-      "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "trctks",
-      "title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
-      "url": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
-      "excerpt": "Saber Interactive CCO Tim Willits has confirmed the Knights of the Old Republic remake will not launch in 2027 and hasn't yet got a 'Day One' Game Pass deal, despite leaked trailers indicating as much last week. Read more",
-      "content": "Saber Interactive CCO Tim Willits has confirmed the Knights of the Old Republic remake will not launch in 2027 and hasn't yet got a 'Day One' Game Pass deal, despite leaked trailers indicating as much last week.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/Game-Pass-Kotor.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/Game-Pass-Kotor.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T10:11:50.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
-      "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "u87fjv",
       "title": "BioShock Remake Development Team Consulted With Ken Levine For Inspiration",
       "url": "https://www.psu.com/news/bioshock-remake-development-team-consulted-with-ken-levine-for-inspiration/",
@@ -84783,26 +85573,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "6ru62b",
-      "title": "На 3DNews началось голосование за лучшую игру 2026 года по версии пользователей",
-      "url": "https://3dnews.ru/1152590/na-3dnews-nachalos-golosovanie-za-luchshuyu-igru-2026-goda-po-versii-polzovateley",
-      "excerpt": "Уходящий год прошёл под знаком нашумевшего криминального боевика с открытым миром GTA VI, однако на хите Rockstar Games свет клином не сошёлся. На 3DNews стартовало голосование за лучшую игру 2026 года.",
-      "content": "Уходящий год прошёл под знаком нашумевшего криминального боевика с открытым миром GTA VI, однако на хите Rockstar Games свет клином не сошёлся. На 3DNews стартовало голосование за лучшую игру 2026 года.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/14/1152590/00.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/14/1152590/00.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T09:45:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "17t7272",
       "title": "Amazon's ToeJam & Earl Movie Still in Production, Locks in Música Director Rudy Mancuso",
       "url": "https://www.timeextension.com/news/2026/12/amazons-toejam-and-earl-movie-still-in-production-locks-in-musica-director-rudy-mancuso",
@@ -84883,26 +85653,6 @@
       "source": "GamesIndustry.biz",
       "category": "industry",
       "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "1q2s73k",
-      "title": "Моддеры превратили Command & Conquer: Tiberian Sun в Battlefield — геймплейный трейлер и дата выхода Firestorm",
-      "url": "https://3dnews.ru/1152599/modderi-prevratili-command-conquer-tiberian-sun-v-battlefield-geympleyniy-treyler-i-data-vihoda-firestorm",
-      "excerpt": "Прославленная научно-фантастическая франшиза Command & Conquer от Electronic Arts насчитывает лишь один шутер от первого лица (Command & Conquer: Renegade), но скоро к нему присоединится ещё один. Правда, в неофициальном формате.",
-      "content": "Прославленная научно-фантастическая франшиза Command & Conquer от Electronic Arts насчитывает лишь один шутер от первого лица (Command & Conquer: Renegade), но скоро к нему присоединится ещё один. Правда, в неофициальном формате.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/14/1152599/00.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/14/1152599/00.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T09:13:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
