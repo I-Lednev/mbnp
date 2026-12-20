@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T19:33:41.716Z",
-  "tookMs": 10996,
+  "generatedAt": "2026-12-20T20:02:26.784Z",
+  "tookMs": 62180,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 373,
+    "ai": 374,
     "games": 600,
     "announces": 59,
     "mobile": 0,
     "releases": 64,
     "rumors": 6,
     "software": 95,
-    "science": 313,
+    "science": 314,
     "entertainment": 600,
-    "ports": 275,
+    "ports": 281,
     "pc": 156,
-    "consoles": 468,
+    "consoles": 469,
     "hardware": 186,
     "industry": 81,
     "updates": 38,
     "aimods": 20,
-    "aisoft": 107,
-    "cars": 484,
+    "aisoft": 108,
+    "cars": 485,
     "war": 553,
-    "total": 4478
+    "total": 4489
   },
   "sourceCount": 89,
   "sources": [
@@ -678,6 +678,12 @@
       "error": "HTTP 403"
     },
     {
+      "source": "Playground",
+      "url": "https://www.playground.ru/rss/news.xml",
+      "error": "таймаут",
+      "reused": 10
+    },
+    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -704,6 +710,12 @@
       "error": "HTTP 429"
     },
     {
+      "source": "PlayStation Universe",
+      "url": "https://www.psu.com/feed/",
+      "error": "HTTP 403",
+      "reused": 10
+    },
+    {
       "source": "Kyiv Independent",
       "url": "https://kyivindependent.com/feed/",
       "error": "HTTP 404"
@@ -721,6 +733,266 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1504773248",
+      "title": "ibuhs/Halo4iOS: Halo 4 (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. Unfinished: the campaign runs at about 30 FPS on a Mac; not played on an iPhone.",
+      "url": "https://github.com/ibuhs/Halo4iOS",
+      "excerpt": "Halo 4 (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. Unfinished: the campaign runs at about 30 FPS on a Mac; not played on an iPhone.",
+      "image": "",
+      "publishedAt": "2026-12-20T19:54:52Z",
+      "addedAt": "2026-12-20T20:01:27.537Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1504770699",
+      "title": "ibuhs/LegoHarryPotter14iOS: LEGO Harry Potter: Years 1-4 (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. Mean 59.7 FPS in a 10-minute first session on iPhone Duo.",
+      "url": "https://github.com/ibuhs/LegoHarryPotter14iOS",
+      "excerpt": "LEGO Harry Potter: Years 1-4 (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. Mean 59.7 FPS in a 10-minute first session on iPhone Duo.",
+      "image": "",
+      "publishedAt": "2026-12-20T19:51:41Z",
+      "addedAt": "2026-12-20T20:01:27.537Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1475836115",
+      "title": "guillaumemonet/walker-java: Java port of the Amiga game Walker (DMA Design / Psygnosis, 1993) for Windows and Android: native engine checked frame by frame against the original, reading your own disks through amiga-port-kit. Code only, no game data.",
+      "url": "https://github.com/guillaumemonet/walker-java",
+      "excerpt": "Java port of the Amiga game Walker (DMA Design / Psygnosis, 1993) for Windows and Android: native engine checked frame by frame against the original, reading your own disks through amiga-port-kit. Code only, no game data.",
+      "image": "",
+      "publishedAt": "2026-12-20T19:58:50Z",
+      "addedAt": "2026-12-20T20:01:26.627Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1494917835",
+      "title": "Audrey-cn/retro-android-revival: Compatibility patches and power measurement tools for legacy Android games on Android 17 and Adreno 840. Covers UE3 and Unity IL2CPP. Bring your own game files.",
+      "url": "https://github.com/Audrey-cn/retro-android-revival",
+      "excerpt": "Compatibility patches and power measurement tools for legacy Android games on Android 17 and Adreno 840. Covers UE3 and Unity IL2CPP. Bring your own game files.",
+      "image": "",
+      "publishedAt": "2026-12-20T19:41:07Z",
+      "addedAt": "2026-12-20T20:01:26.627Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1496329938",
+      "title": "Audrey-cn/odin-sphere-port: Odin Sphere Leifthrasir — WebGL / Three.js High-Clarity Port with Native Vanillaware UI & Mobile Touch UX (BYOG Research)",
+      "url": "https://github.com/Audrey-cn/odin-sphere-port",
+      "excerpt": "Odin Sphere Leifthrasir — WebGL / Three.js High-Clarity Port with Native Vanillaware UI & Mobile Touch UX (BYOG Research)",
+      "image": "",
+      "publishedAt": "2026-12-20T19:39:34Z",
+      "addedAt": "2026-12-20T20:01:26.627Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1496868164",
+      "title": "Audrey-cn/dqb-port: Dragon Quest Builders WebGL port research with Three.js, touch controls and save integrity checks. Bring your own game assets (BYOG).",
+      "url": "https://github.com/Audrey-cn/dqb-port",
+      "excerpt": "Dragon Quest Builders WebGL port research with Three.js, touch controls and save integrity checks. Bring your own game assets (BYOG).",
+      "image": "",
+      "publishedAt": "2026-12-20T19:39:31Z",
+      "addedAt": "2026-12-20T20:01:26.627Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "bs5pio",
+      "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
+      "url": "https://habr.com/ru/articles/1122756/",
+      "excerpt": "Агенту поручили посчитать заказы клиента. Он три раза вызвал list_orders и ответил, что список неполный. В эталоне тоже три вызова list_orders и тот же ответ. Сколько заказов увидел агент? Ни одного. Сервис отклонил все три запроса. А эталонный агент успел…",
+      "content": "Агенту поручили посчитать заказы клиента. Он три раза вызвал list_orders и ответил, что список неполный. В эталоне тоже три вызова list_orders и тот же ответ.\n\nСколько заказов увидел агент?\n\nНи одного. Сервис отклонил все три запроса. А эталонный агент успел прочитать три страницы и обнаружил, что следующая ссылка ведёт по кругу.\n\nЭтот случай я нашёл в логах Agent Reliability Benchmark . Когда я пересчитал результаты двумя способами, оба дали ровно 418 зачётов из 480 . Если бы я ограничился сводной таблицей, то решил бы, что проверки взаимозаменяемы. Разница обнаружилась, когда я сравнил списки прошедших тестов.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/4c/d0/e0/4cd0e0b56d57a09c6864153f961a64e1.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/4c/d0/e0/4cd0e0b56d57a09c6864153f961a64e1.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:00:05.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-20T20:01:24.604Z"
+    },
+    {
+      "id": "1b70pxu",
+      "title": "Nintendo pre-order updates – December 20, 2026",
+      "url": "https://nintendoeverything.com/nintendo-pre-order-updates-december-20-2026/",
+      "excerpt": "Below are the latest Nintendo products that can be currently pre-ordered at retailers for the week of December 20, 2026: Switch 2 Danganronpa 2×2 Psycho Tropical Vacation Package Edition – January 14 – Amazon, Best Buy, GameStop Danganronpa 2×2 – January 14…",
+      "content": "Below are the latest Nintendo products that can be currently pre-ordered at retailers for the week of December 20, 2026: Switch 2 Danganronpa 2×2 Psycho Tropical Vacation Package Edition – January 14 – Amazon, Best Buy, GameStop Danganronpa 2×2 – January 14 – Amazon, Best Buy, GameStop Terranigma – January 14 – Amazon, Best Buy Metroid Ravenous – January 28...\n\nNintendo Everything .",
+      "image": "https://nintendoeverything.com/wp-content/uploads/pre-order-updates-150x84.jpg",
+      "images": [
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/pre-order-updates-150x84.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/pre-order-updates.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:00:04.000Z",
+      "sourceId": "nintendoeverything",
+      "source": "Nintendo Everything",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-20T20:01:24.604Z"
+    },
+    {
+      "id": "vrthr7",
+      "title": "Marine invertebrates offer clues to fertility and aging",
+      "url": "https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html",
+      "excerpt": "At first glance, you might be surprised—maybe even offended—to learn that you share close to 75% of your genes with a marine invertebrate called Botryllus. After all, it is a spineless creature that forms colonies on the seafloor, reproduces both asexually…",
+      "content": "At first glance, you might be surprised—maybe even offended—to learn that you share close to 75% of your genes with a marine invertebrate called Botryllus. After all, it is a spineless creature that forms colonies on the seafloor, reproduces both asexually and sexually, and cycles rapidly through generations. But tunicates, the group to which Botryllus belongs, are our closest living invertebrate relatives, and the study of this particular invertebrate has been fruitful for decades.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/marine-invertebrates-o.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/marine-invertebrates-o.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:00:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-20T20:01:24.604Z"
+    },
+    {
+      "id": "64ejjp",
+      "title": "Annie Potts Asks Why California Govt “Not Helping Out More” Amid Production Exodus, Points To ‘Young Sheldon’ Workers “Driving Ubers”",
+      "url": "https://deadline.com/2026/12/annie-potts-why-govt-not-helping-more-production-exodus-1237255299/",
+      "excerpt": "Nearly three years after the Young Sheldon finale, Annie Potts has seen Hollywood become a barren wasteland for industry folk. The Golden Globe nominee recently questioned why the California government “is not helping out more” to keep production in the…",
+      "content": "Nearly three years after the Young Sheldon finale, Annie Potts has seen Hollywood become a barren wasteland for industry folk. The Golden Globe nominee recently questioned why the California government “is not helping out more” to keep production in the state, noting there were “crickets and tumbleweeds” at Warner Bros. the last time she filmed […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/P1067MVY-e1797795280681.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/P1067MVY-e1797795280681.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/TCDBEME_FE050.jpg?w=1024&h=1000",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T19:59:36.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T20:01:24.604Z"
+    },
+    {
+      "id": "b20lh7",
+      "title": "‘SNL’ Makes Its French Debut With Political Jabs, Poop Jokes and Plenty of Profanity",
+      "url": "https://variety.com/2026/tv/global/saturday-night-live-french-debut-political-jabs-profanity-1236980513/",
+      "excerpt": "Excuse my French! While Timothée Chalamet made headlines for dropping the F-bomb on “Saturday Night Live” during a fiery plea for AI guardrails, the show’s new French cousin debuted that same night on pay-TV channel Canal+ with plenty of profanity and a…",
+      "content": "Excuse my French! While Timothée Chalamet made headlines for dropping the F-bomb on “Saturday Night Live” during a fiery plea for AI guardrails, the show’s new French cousin debuted that same night on pay-TV channel Canal+ with plenty of profanity and a distinctly Gallic brand of humor. Lorne Michaels’ advice to the producers to make […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/mail.google-2.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/mail.google-2.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T19:49:13.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T20:01:24.604Z"
+    },
+    {
+      "id": "18brnsr",
+      "title": "Colman Domingo Reacts to Kenan Thompson’s ‘SNL’ Impression of Him: “I Am Laughing”",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/colman-domingo-reacts-kenan-thompson-snl-impression-1236780962/",
+      "excerpt": "Thompson portrayed Domingo during a sketch with host Timothée Chalamet for the final episode of 2026.",
+      "content": "Thompson portrayed Domingo during a sketch with host Timothée Chalamet for the final episode of 2026.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T19:47:50.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T20:01:24.604Z"
+    },
+    {
+      "id": "1lok7ak",
+      "title": "В России начали продавать новую «семерку» BMW с дизельным мотором: известны цены",
+      "url": "https://www.zr.ru/content/news/990154-panoramnyj-displej-pochti-vo-vs/",
+      "excerpt": "Рестайлинговый BMW 740d xDrive предлагается в России с ценами от 23,5 млн рублей",
+      "content": "Рестайлинговый BMW 740d xDrive предлагается в России с ценами от 23,5 млн рублей",
+      "image": "https://www.zr.ru/_ah/img/FLfLwpkgXaUTGV0ll2Mdhw",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/FLfLwpkgXaUTGV0ll2Mdhw",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T19:35:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-20T20:01:24.604Z"
+    },
+    {
+      "id": "4ut77j",
+      "title": "Was Steve Rogers Really Unworthy Of Mjolnir In Avengers: Doomsday?",
+      "url": "https://www.slashfilm.com/2350397/steve-rogers-unworthy-mjolnir-avengers-doomsday/",
+      "excerpt": "In a pivotal moment in Avengers: Doomsday, Steve Rogers suddenly finds himself unable to wield Thor's hammer Mjolnir. Why?",
+      "content": "In a pivotal moment in Avengers: Doomsday, Steve Rogers suddenly finds himself unable to wield Thor's hammer Mjolnir. Why?",
+      "image": "https://www.slashfilm.com/img/gallery/was-steve-rogers-really-unworthy-of-mjolnir-in-avengers-doomsday/l-intro-1797608694.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/was-steve-rogers-really-unworthy-of-mjolnir-in-avengers-doomsday/l-intro-1797608694.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/was-steve-rogers-really-unworthy-of-mjolnir-in-avengers-doomsday/intro-1797608694.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T19:30:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T20:01:24.604Z"
+    },
+    {
+      "id": "1rc2lpf",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "excerpt": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 112 # Comments: 29",
+      "content": "Article URL: https://github.com/deepseek-ai/3fs\n\nComments URL: https://news.ycombinator.com/item?id=50979897\n\nPoints: 112\n\n# Comments: 29",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T18:22:56.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-20T20:01:24.604Z"
+    },
     {
       "id": "gh-1494414807",
       "title": "rages4calm/g-nome-recomp: G-Nome (7th Level, 1997) natively recompiled for modern Windows. Original game logic, Direct3D 11, a GPU renderer with MSAA and texture packs, controller support, LAN/TCP-IP multiplayer restored, and a Companion launcher. WIP. Bring your own disc.",
@@ -1401,7 +1673,7 @@
       "title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
       "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
       "excerpt": "Disk Cleanup (Image credit: Future) Welcome to Disk Cleanup , our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a new interview, digging into the important questions, like \"How tidy is your desktop?\" and…",
-      "content": "Disk Cleanup\n\nWelcome to Disk Cleanup , our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a new interview, digging into the important questions, like \"How tidy is your desktop?\" and \"What game will you never uninstall?\"\n\nWren Brier's childhood encounters with PC gaming were on a \"very old computer\" stationed in her little brother's room. The games ranged from PC staples like Wolfenstein 3D to less famous titled like the 1989 platformer Bumpy . But the game that sticks out most in Brier's memory is Mixed-Up Mother Goose . \"It's an early Roberta Williams game,\" Brier says. \"You basically do a series of little quests based on nursery rhymes.\"\n\nAs an artist and game developer, Brier worked on Fruit Ninja and Jetpack Joyride before becoming involved with Australian studio Witch Beam. There, she served as Creative Director on Unpacking, 2021's hugely successful \"zen puzzle game\" about a life told through the medium of unpacking boxes in new homes.\n\nSince Unpacking was released, Brier has been on an extended break. But she's slowly begun returning to game development, working intermittently on a side project. \"In the last few days, I've been thinking about it a bit more again and looking at my old design docs,\" she says. \"It's in really early stages, but I think my break is ending pretty soon.\"\n\nBrier put her new project aside to help me rummage through the whirring black box of her PC. What treasured titles lie hidden among the digital packing peanuts?\n\nWhat game are you currently playing?\n\nWell, I just finished it, but it was Am I Nima .\n\nAm I Nima is a game where you play a character who is trying to convince her mother that she is her daughter, Nima. Actually, convince her mother? Question mark. Like, is she your mother, are you Nima? These are real questions for yourself as well. It's clear that it's a horror game, which, I normally don't play horror games because I'm a big weenie. But this one seemed too interesting not to play.\n\nI loved it. I loved every minute of it, and I 100%-ed it, including a very stupid achievement. It's not really about that. It's not that kind of game that you're like \"I 100%-ed\" this game. It's just how I do things. But no, it was spectacular. It was profound. I feel like, despite being about an extremely dysfunctional relationship, it's a game that really engenders empathy.\n\nIt's got such a small cast. You only ever really see two characters, including yourself, and anyone else is just mentioned, and even then it's not much. But these two characters you get to explore so deeply, and I found it really interesting, really different. The mechanic was interesting as well. You find words in the environment or in your conversations, and you also create words by putting together words in the environment that you have found … then you can use those words in your conversation with your mother.\n\nWhat was the previous game you played, and is it still installed?\n\nBecause I just came back from overseas, where I did not have a PC for a year, I had to look pretty far back, but my previously played game was Mythmatch .\n\nIt's a match-three game, but it's also kind of a town-builder game. It's hard to explain this game. I know that [the developer] had some trouble explaining it sometimes. You use match three mechanics or merge mechanics to craft things in the world, and you build yourself a little town. You play as Artemis, the goddess, and you're trying to impress Mount Olympus, but you end up building this wonderful little community around you and realise that the gods of Mount Olympus are assholes.\n\nIt's really charming, the design is wonderful. The writing's lovely. I was playtesting it actually, before it came out. Moo Yu was a friend, and I just lost 12 hours to it. And I was like \"All right, this is great,\" and I will play the full thing when it comes out. But then I didn't have my computer for a while, so I still gotta finish it.\n\nWhat is the oldest game (by release date) currently installed on your PC?\n\nThat would be Analogue: A Hate Story . The Christine Love game. I think it's the first of hers that I played.\n\nI've had it for a long time. I switched computers a few years ago, so everything that I've got installed is stuff that I would have newly installed. But I reinstalled it at some point because I was doing some kind of panel. I don't even remember about what, but it was a panel at PAX, and it might have been about games writing. But there was a question that I knew we would be asked, and it was something about the most devastating line you've ever encountered in a video game, or something like that. And it was [in] Analogue: A Hate Story.\n\nIt's kind of a massive spoiler. It's something that happens really early in the game and then gets recontextualised, once you play it through once. I was playing, and I was like 'Wait a minute! Oh my God!\" She said this thing, and it had this much deeper meaning than you would have guessed, and it was something that seemed completely about the mechanics of the game to begin with.\n\nHaving just played Am I Nima? I feel like these two games have something in common, and that is that they both have just two characters that you meet and interact with, but because of that, like they get to be extremely fleshed out. I just remember even just the number of sprites for each character was like over 100 or something crazy, because you spend this entire game just with these two characters, and I think I really like that about games.\n\nI like games that are small but dense. And in a way, that's also Unpacking, right? Unpacking is small events, so I feel like maybe that's related … When we were making it, whenever we wanted to share content updates, we couldn't just show a screenshot because that would be months of work in one screenshot revealed all at once. So we'd find ways around it, like zoom in on little things, do little vignettes of items, stuff like that, instead of showing you a screenshot of a whole room.\n\nWhat is the highest number of hours you have in any given game, according to Steam?\n\nNot a contest at all. It's Don't Starve. 355 hours.\n\nI know for most people those are rookie numbers, but my most hours on anything would be Animal Crossing, and I think that was like 2,000. And that's just on PC, actually. I've also played [Don't Starve] on Switch.\n\nI don't know why, initially I resisted it. I had friends playing it and saying how much they loved it, and for some reason I took a while to get stared. Maybe I had a suspicion that I would get too into it. It was the first game that I played of its kind, like as survival game, basically a game where if I see some creature and I go try to beat it up, I'm more likely to die.\n\nSo in the beginning, I sucked at it really bad. The first time I made it to winter, I was like \"Woe, I made it so far!\" And then I see some penguins. I'm like \"I'm just gonna go kill a penguin,\" And I go hit the penguin and all the penguins killed me.\"\n\nThere's a lot of areas of Don't Starve that I never really made it to properly, like the adventure mode. You find this gate and it takes you through a series of worlds. I don't think I've ever seen past the first of those worlds you go into. I was real bad at that. But in the base game, I've made it to hundreds and hundreds of days, and I had quite a nice base. I've played most of the DLCs. I didn't play the newest one. I found Reign of Giants a little too hard, and then I really enjoyed Shipwrecked, but I found the bosses just, I am not, I don't really consider myself particularly good at hard games.\n\nBut it's just got such a fun vibe and the world is so interesting, and the systems are fascinating. I love how they interact with each other.\n\nWhat game will you never, ever uninstall?\n\nIt's gonna be a stupid answer, but Unpacking. I can't uninstall it. It's my own game. I need to check it for various reasons here and then.\n\nI haven't gone back to it for fun. I've gone back to it when I needed to for work purposes. We did some kind of update, like a bugfixing update about a year ago, and I did a bunch of playtesting again. When we released the mobile version, I played it again. So far I haven't been able to have that distance from it to be able to play it with fresh eyes. But when I do play it, when I playtest it, I'm not suffering or anything like that.\n\nTim [Dawson] helped me figure out the ending. I didn't have the ending to begin with. I was like \"I don't know how to end this. Is this a bad idea, this whole game?\" And he's like \"No, we'll figure it out.\" But the boyfriend [level] … what we wanted to do is each level introduces something new. So first level, tutorial. Second level, you have multiple rooms and you can move items between rooms. Third level, you have your floor plan and also there are items already in the level that belong to other people. Fourth level, that introduces items that are already there that you can move, to signify, like, this is a person that you're very close with.\n\nBut what happened with that apartment is, I needed to communicate to players that they can move the items, after in the previous level, I'd taught them that they can't, right? Because you can't move the housemate's items, but you can move the boyfriend's items. So I was like 'Okay, how do I teach players that they can move the boyfriend's items? Well, by forcing them to, by making him take [up] too much space.\n\nSo his items are spread out in a way that's really inconvenient, and you actually can't fit all your items in without moving his items, and that ended up feeding really well into the narrative of making him seem more selfish and like he didn't make room for you. So, initially, he wasn't meant to be this much of a jerk, but game design necessitated it, and I love that.\n\nWhat's a piece of non-gaming software installed on your PC that you simply couldn't live without?\n\nI had to think really hard about that for a non-boring answer, but I think in the end it has to be aseprite .\n\nWhen working on Unpacking, I'd tried working in GraphicsGale, which is what I'd used back when I worked on Jetpack Joyride at Half Brick [CHECK], and also I think maybe even before that I was trying to do it in Photoshop. And they each had some real limitations for working in Pixel Art, especially for what I needed. GraphicsGale, I think, didn't have a very robust layering system, and like Unpacking files in Aseprite have hundreds and hundreds of layers per file. Photoshop has all the layers, but it hasn't got robust pixel art tools, and I was just looking for a solution. I can't remember who recommended Aseprite, but it answered all of my needs, and even ended up having pretty good capabilities for making our own exporting pipeline for it.\n\nGenerally, how tidy is your desktop screen?\n\nExtremely. Actually, insanely maybe. The only thing on my desktop is my Recycle Bin.\n\nI don't know if having nothing is considered organised. I don't use it, basically. I just don't use it these days at all.",
+      "content": "Disk Cleanup\n\nWelcome to Disk Cleanup , our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a new interview, digging into the important questions, like \"How tidy is your desktop?\" and \"What game will you never uninstall?\"\n\nWren Brier's childhood encounters with PC gaming were on a \"very old computer\" stationed in her little brother's room. The games ranged from PC staples like Wolfenstein 3D to less famous titled like the 1989 platformer Bumpy . But the game that sticks out most in Brier's memory is Mixed-Up Mother Goose . \"It's an early Roberta Williams game,\" Brier says. \"You basically do a series of little quests based on nursery rhymes.\"\n\nAs an artist and game developer, Brier worked on Fruit Ninja and Jetpack Joyride before becoming involved with Australian studio Witch Beam. There, she served as Creative Director on Unpacking, 2021's hugely successful \"zen puzzle game\" about a life told through the medium of unpacking boxes in new homes.\n\nSince Unpacking was released, Brier has been on an extended break. But she's slowly begun returning to game development, working intermittently on a side project. \"In the last few days, I've been thinking about it a bit more again and looking at my old design docs,\" she says. \"It's in really early stages, but I think my break is ending pretty soon.\"\n\nBrier put her new project aside to help me rummage through the whirring black box of her PC. What treasured titles lie hidden among the digital packing peanuts?\n\nWhat game are you currently playing?\n\nWell, I just finished it, but it was Am I Nima . Am I Nima is a game where you play a character who is trying to convince her mother that she is her daughter, Nima. Actually, convince her mother? Question mark. Like, is she your mother, are you Nima? These are real questions for yourself as well. It's clear that it's a horror game, which, I normally don't play horror games because I'm a big weenie. But this one seemed too interesting not to play.\n\nI loved it. I loved every minute of it, and I 100%-ed it, including a very stupid achievement. It's not really about that. It's not that kind of game that you're like \"I 100%-ed\" this game. It's just how I do things. But no, it was spectacular. It was profound. I feel like, despite being about an extremely dysfunctional relationship, it's a game that really engenders empathy.\n\nIt's got such a small cast. You only ever really see two characters, including yourself, and anyone else is just mentioned, and even then it's not much. But these two characters you get to explore so deeply, and I found it really interesting, really different. The mechanic was interesting as well. You find words in the environment or in your conversations, and you also create words by putting together words in the environment that you have found … then you can use those words in your conversation with your mother.\n\nWhat was the previous game you played, and is it still installed?\n\nBecause I just came back from overseas, where I did not have a PC for a year, I had to look pretty far back, but my previously played game was Mythmatch .\n\nIt's a match-three game, but it's also kind of a town-builder game. It's hard to explain this game. I know that [the developer] had some trouble explaining it sometimes. You use match three mechanics or merge mechanics to craft things in the world, and you build yourself a little town. You play as Artemis, the goddess, and you're trying to impress Mount Olympus, but you end up building this wonderful little community around you and realise that the gods of Mount Olympus are assholes.\n\nIt's really charming, the design is wonderful. The writing's lovely. I was playtesting it actually, before it came out. Moo Yu was a friend, and I just lost 12 hours to it. And I was like \"All right, this is great,\" and I will play the full thing when it comes out. But then I didn't have my computer for a while, so I still gotta finish it.\n\nWhat is the oldest game (by release date) currently installed on your PC?\n\nThat would be Analogue: A Hate Story . The Christine Love game. I think it's the first of hers that I played.\n\nI've had it for a long time. I switched computers a few years ago, so everything that I've got installed is stuff that I would have newly installed. But I reinstalled it at some point because I was doing some kind of panel. I don't even remember about what, but it was a panel at PAX, and it might have been about games writing. But there was a question that I knew we would be asked, and it was something about the most devastating line you've ever encountered in a video game, or something like that. And it was [in] Analogue: A Hate Story.\n\nIt's kind of a massive spoiler. It's something that happens really early in the game and then gets recontextualised, once you play it through once. I was playing, and I was like 'Wait a minute! Oh my God!\" She said this thing, and it had this much deeper meaning than you would have guessed, and it was something that seemed completely about the mechanics of the game to begin with.\n\nHaving just played Am I Nima? I feel like these two games have something in common, and that is that they both have just two characters that you meet and interact with, but because of that, like they get to be extremely fleshed out. I just remember even just the number of sprites for each character was like over 100 or something crazy, because you spend this entire game just with these two characters, and I think I really like that about games.\n\nI like games that are small but dense. And in a way, that's also Unpacking, right? Unpacking is small events, so I feel like maybe that's related … When we were making it, whenever we wanted to share content updates, we couldn't just show a screenshot because that would be months of work in one screenshot revealed all at once. So we'd find ways around it, like zoom in on little things, do little vignettes of items, stuff like that, instead of showing you a screenshot of a whole room.\n\nWhat is the highest number of hours you have in any given game, according to Steam?\n\nNot a contest at all. It's Don't Starve. 355 hours.\n\nI know for most people those are rookie numbers, but my most hours on anything would be Animal Crossing, and I think that was like 2,000. And that's just on PC, actually. I've also played [Don't Starve] on Switch.\n\nI don't know why, initially I resisted it. I had friends playing it and saying how much they loved it, and for some reason I took a while to get started. Maybe I had a suspicion that I would get too into it. It was the first game that I played of its kind, like as survival game, basically a game where if I see some creature and I go try to beat it up, I'm more likely to die.\n\nSo in the beginning, I sucked at it really bad. The first time I made it to winter, I was like \"Woah, I made it so far!\" And then I see some penguins. I'm like, \"I'm just gonna go kill a penguin,\" And I go hit the penguin and all the penguins killed me.\n\nThere's a lot of areas of Don't Starve that I never really made it to properly, like the adventure mode. You find this gate and it takes you through a series of worlds. I don't think I've ever seen past the first of those worlds you go into. I was real bad at that. But in the base game, I've made it to hundreds and hundreds of days, and I had quite a nice base. I've played most of the DLCs. I didn't play the newest one. I found Reign of Giants a little too hard, and then I really enjoyed Shipwrecked, but I found the bosses just, I am not, I don't really consider myself particularly good at hard games.\n\nBut it's just got such a fun vibe and the world is so interesting, and the systems are fascinating. I love how they interact with each other.\n\nWhat game will you never, ever uninstall?\n\nIt's gonna be a stupid answer, but Unpacking. I can't uninstall it. It's my own game. I need to check it for various reasons here and then.\n\nI haven't gone back to it for fun. I've gone back to it when I needed to for work purposes. We did some kind of update, like a bugfixing update about a year ago, and I did a bunch of playtesting again. When we released the mobile version, I played it again. So far I haven't been able to have that distance from it to be able to play it with fresh eyes. But when I do play it, when I playtest it, I'm not suffering or anything like that.\n\nTim [Dawson] helped me figure out the ending. I didn't have the ending to begin with. I was like \"I don't know how to end this. Is this a bad idea, this whole game?\" And he's like \"No, we'll figure it out.\" But the boyfriend [level] … what we wanted to do is each level introduces something new. So first level, tutorial. Second level, you have multiple rooms and you can move items between rooms. Third level, you have your floor plan and also there are items already in the level that belong to other people. Fourth level, that introduces items that are already there that you can move, to signify, like, this is a person that you're very close with.\n\nBut what happened with that apartment is, I needed to communicate to players that they can move the items, after in the previous level, I'd taught them that they can't, right? Because you can't move the housemate's items, but you can move the boyfriend's items. So I was like 'OK, how do I teach players that they can move the boyfriend's items? Well, by forcing them to, by making him take [up] too much space.\n\nSo his items are spread out in a way that's really inconvenient, and you actually can't fit all your items in without moving his items, and that ended up feeding really well into the narrative of making him seem more selfish and like he didn't make room for you. So, initially, he wasn't meant to be this much of a jerk, but game design necessitated it, and I love that.\n\nWhat's a piece of non-gaming software installed on your PC that you simply couldn't live without?\n\nI had to think really hard about that for a non-boring answer, but I think in the end it has to be aseprite .\n\nWhen working on Unpacking, I'd tried working in GraphicsGale, which is what I'd used back when I worked on Jetpack Joyride at Halfbrick, and also I think maybe even before that I was trying to do it in Photoshop. And they each had some real limitations for working in pixel art, especially for what I needed. GraphicsGale, I think, didn't have a very robust layering system, and like Unpacking files in Aseprite have hundreds and hundreds of layers per file. Photoshop has all the layers, but it hasn't got robust pixel art tools, and I was just looking for a solution. I can't remember who recommended Aseprite, but it answered all of my needs, and even ended up having pretty good capabilities for making our own exporting pipeline for it.\n\nGenerally, how tidy is your desktop screen?\n\nExtremely. Actually, insanely maybe. The only thing on my desktop is my Recycle Bin.\n\nI don't know if having nothing is considered organised. I don't use it, basically. I just don't use it these days at all.",
       "image": "https://cdn.mos.cms.futurecdn.net/cBJ4fGXoCT2Fvpj73suLPQ-1920-80.png",
       "images": [
         {
@@ -2464,7 +2736,7 @@
       "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp",
       "excerpt": "Breath of Fire (SNES) recompiled to native PC: widescreen up to 32:9, smooth motion, shaders, randomizer, Archipelago, Field Guide automap, jukebox, music packs, translations, RetroAchievements, Definitive Edition names and more. Bring your own ROM.",
       "image": "",
-      "publishedAt": "2026-12-20T16:04:33Z",
+      "publishedAt": "2026-12-20T19:48:47Z",
       "addedAt": "2026-12-20T16:05:42.753Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -5030,8 +5302,8 @@
       "id": "1gh81gh",
       "title": "We Still Need to Memorise",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "excerpt": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 239 # Comments: 89",
-      "content": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt\n\nComments URL: https://news.ycombinator.com/item?id=50945257\n\nPoints: 239\n\n# Comments: 89",
+      "excerpt": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 247 # Comments: 91",
+      "content": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt\n\nComments URL: https://news.ycombinator.com/item?id=50945257\n\nPoints: 247\n\n# Comments: 91",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-18T00:31:00.000Z",
@@ -11008,7 +11280,7 @@
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "excerpt": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we…",
-      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 1757\n\n# Comments: 520",
+      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 1758\n\n# Comments: 521",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T18:29:30.000Z",
@@ -11532,7 +11804,7 @@
       "url": "https://github.com/koaque/Metropolismania-PC",
       "excerpt": "Metropolismania PC: a native PC port of Metropolismania (PS2) by static recompilation with PS2Recomp. Bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-20T14:42:12Z",
+      "publishedAt": "2026-12-20T19:58:59Z",
       "addedAt": "2026-12-19T17:52:47.799Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -19016,12 +19288,12 @@
       "addedAt": "2026-12-19T05:40:59.755Z"
     },
     {
-      "id": "gh-1442071046",
-      "title": "BytesNRust/spirited-drive: The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
-      "url": "https://github.com/BytesNRust/spirited-drive",
-      "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
+      "id": "gh-1426406232",
+      "title": "Indie-Modding-Games/dw-engine: dw engine",
+      "url": "https://github.com/Indie-Modding-Games/dw-engine",
+      "excerpt": "dw engine",
       "image": "",
-      "publishedAt": "2026-12-20T19:19:33Z",
+      "publishedAt": "2026-12-20T19:54:27Z",
       "addedAt": "2026-12-19T01:14:13.906Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -19029,12 +19301,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1426406232",
-      "title": "Indie-Modding-Games/dw-engine: dw engine",
-      "url": "https://github.com/Indie-Modding-Games/dw-engine",
-      "excerpt": "dw engine",
+      "id": "gh-1442071046",
+      "title": "BytesNRust/spirited-drive: The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
+      "url": "https://github.com/BytesNRust/spirited-drive",
+      "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-20T19:10:43Z",
+      "publishedAt": "2026-12-20T19:19:33Z",
       "addedAt": "2026-12-19T01:14:13.906Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -19227,7 +19499,7 @@
       "url": "https://github.com/guillaumemonet/amiga-port-kit",
       "excerpt": "Shared library of Eloane Studio's Amiga → Java ports: ADF/LHA reading, config_adf.json, start-up screen, OpenGL display with renderings and options, gamepads and Android touch pad, Amiga sound (Paula mixer, ProTracker, OpenAL / AudioTrack), pictures without AWT, on desktop and Android. No game data included.",
       "image": "",
-      "publishedAt": "2026-12-20T09:23:16Z",
+      "publishedAt": "2026-12-20T19:58:58Z",
       "addedAt": "2026-12-19T00:24:06.299Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -24424,6 +24696,10 @@
         },
         {
           "url": "https://deadline.com/wp-content/uploads/2026/12/MCDDUPA_WB134.jpg?w=1024&h=1000",
+          "alt": ""
+        },
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/11/Ebenezer.jpg?w=1024&h=1000",
           "alt": ""
         },
         {
@@ -54272,7 +54548,7 @@
       "url": "https://github.com/Yharnam-Hunters/Paleblood",
       "excerpt": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
       "image": "",
-      "publishedAt": "2026-12-20T19:22:38Z",
+      "publishedAt": "2026-12-20T19:58:30Z",
       "addedAt": "2026-12-17T08:49:09.671Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -58805,7 +59081,7 @@
       "url": "https://github.com/xfynx/prsche-disasm",
       "excerpt": "Reverse engineering and C/C++ source recovery of Need for Speed: Porsche Unleashed / Porsche 2000 (NFS5, PC 2000), with original-binary indexes, native differential tests and Rust port research.",
       "image": "",
-      "publishedAt": "2026-12-20T19:28:26Z",
+      "publishedAt": "2026-12-20T19:47:03Z",
       "addedAt": "2026-12-16T22:20:25.102Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -59438,12 +59714,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1417252543",
-      "title": "tmcleroy/cps2recomp: CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
-      "url": "https://github.com/tmcleroy/cps2recomp",
-      "excerpt": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+      "id": "gh-1336349050",
+      "title": "TheGh0stShip/RenegadeVita: Native PS Vita and PSTV port of Command & Conquer: Renegade using the original EA/Westwood engine. Experimental campaign build • M13 and M01 completed on Vita • PC game files required.",
+      "url": "https://github.com/TheGh0stShip/RenegadeVita",
+      "excerpt": "Native PS Vita and PSTV port of Command & Conquer: Renegade using the original EA/Westwood engine. Experimental campaign build • M13 and M01 completed on Vita • PC game files required.",
       "image": "",
-      "publishedAt": "2026-12-20T07:08:08Z",
+      "publishedAt": "2026-12-20T19:55:49Z",
       "addedAt": "2026-12-16T21:40:09.395Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -59451,12 +59727,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1336349050",
-      "title": "TheGh0stShip/RenegadeVita: Native PS Vita and PSTV port of Command & Conquer: Renegade using the original EA/Westwood engine. Experimental campaign build • M13 and M01 completed on Vita • PC game files required.",
-      "url": "https://github.com/TheGh0stShip/RenegadeVita",
-      "excerpt": "Native PS Vita and PSTV port of Command & Conquer: Renegade using the original EA/Westwood engine. Experimental campaign build • M13 and M01 completed on Vita • PC game files required.",
+      "id": "gh-1417252543",
+      "title": "tmcleroy/cps2recomp: CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+      "url": "https://github.com/tmcleroy/cps2recomp",
+      "excerpt": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
       "image": "",
-      "publishedAt": "2026-12-20T05:52:54Z",
+      "publishedAt": "2026-12-20T07:08:08Z",
       "addedAt": "2026-12-16T21:40:09.395Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -60919,21 +61195,6 @@
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
     {
-      "id": "7anb5m",
-      "title": "Queen Latifah Returns as American Music Awards Host",
-      "url": "https://www.hollywoodreporter.com/music/music-news/queen-latifah-american-music-awards-host-2027-1236778664/",
-      "excerpt": "The show takes place on May 30 in Las Vegas and airs live on CBS and Paramount+.",
-      "content": "The show takes place on May 30 in Las Vegas and airs live on CBS and Paramount+.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T19:56:27.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
       "id": "2dpwd9",
       "title": "Bungie анонсировала бесплатную стартовую версию Marathon - она выйдет в марте вместе с обновлением Evolved",
       "url": "https://www.playground.ru/marathon/news/bungie_anonsirovala_besplatnuyu_startovuyu_versiyu_marathon_ona_vyjdet_v_marte_vmeste_s_obnovleniem_evolved-1900357",
@@ -61031,70 +61292,6 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "1v3rh63",
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-      "excerpt": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While…",
-      "content": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might temporarily take things in fascinating new directions, it's never too long before publishers try to goose sales numbers by starting the series over and bringing in new artists and writers. This is why there are always so many \"first\" issues of long-running books like Marvel's Avengers - something that often makes it very difficult for newcomers to …",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&strip=all&crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351",
-      "images": [
-        {
-          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&strip=all&crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351",
-          "alt": "Robert Downey Jr. as Doctor Doom in Avengers: Doomsday"
-        }
-      ],
-      "publishedAt": "2026-12-16T19:45:40.000Z",
-      "sourceId": "verge-ent",
-      "source": "The Verge Entertainment",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "ua23ge",
-      "title": "Marvel's Secret Wars Already Has One Big Advantage Over Avengers: Doomsday",
-      "url": "https://www.slashfilm.com/2348481/marvels-avengers-secret-wars-movie-advantage-over-doomsday-imax/",
-      "excerpt": "Everyone's talking about Avengers: Doomsday, but one strategic move by Marvel has already set up next year's Secret Wars for success.",
-      "content": "Everyone's talking about Avengers: Doomsday, but one strategic move by Marvel has already set up next year's Secret Wars for success.",
-      "image": "https://www.slashfilm.com/img/gallery/marvels-secret-wars-already-has-one-big-advantage-over-avengers-doomsday/l-intro-1797449848.jpg",
-      "images": [
-        {
-          "url": "https://www.slashfilm.com/img/gallery/marvels-secret-wars-already-has-one-big-advantage-over-avengers-doomsday/l-intro-1797449848.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://www.slashfilm.com/img/gallery/marvels-secret-wars-already-has-one-big-advantage-over-avengers-doomsday/intro-1797449848.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T19:45:09.000Z",
-      "sourceId": "slashfilm",
-      "source": "SlashFilm",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "1y6cefi",
-      "title": "House Democrats’ AI Bill Of Rights Calls For Protection “From Bots That Scrape Content Without Permission”",
-      "url": "https://deadline.com/2026/12/democrats-ai-bill-of-rights-copyright-1237252495/",
-      "excerpt": "Hakeem Jeffries, poised to become House speaker when Democrats take control of Congress next month, unveiled an “AI Bill of Rights” that includes a call for protections against “scraping” of content for use in training AI systems. The set of principles will…",
-      "content": "Hakeem Jeffries, poised to become House speaker when Democrats take control of Congress next month, unveiled an “AI Bill of Rights” that includes a call for protections against “scraping” of content for use in training AI systems. The set of principles will help drive the Democrats’ agenda, per members of Jeffries’ commission, including Rep. Ted […]",
-      "image": "https://deadline.com/wp-content/uploads/2025/03/GettyImages-2203037679.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2025/03/GettyImages-2203037679.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T19:44:05.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
     {
@@ -81148,12 +81345,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1437156672",
-      "title": "Cirno-Labs/opentouhou: Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
-      "url": "https://github.com/Cirno-Labs/opentouhou",
-      "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
+      "id": "gh-1496868891",
+      "title": "Audrey-cn/srwog-md-android: SRW OG: The Moon Dwellers — PS4 x86-64 to Android ARM64 AOT Static Recompilation, Turnip Vulkan & Direct Touch Port (BYOG Research)",
+      "url": "https://github.com/Audrey-cn/srwog-md-android",
+      "excerpt": "SRW OG: The Moon Dwellers — PS4 x86-64 to Android ARM64 AOT Static Recompilation, Turnip Vulkan & Direct Touch Port (BYOG Research)",
       "image": "",
-      "publishedAt": "2026-12-20T09:03:08Z",
+      "publishedAt": "2026-12-20T19:39:38Z",
       "addedAt": "2026-12-15T06:32:29.510Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -81161,12 +81358,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1496868891",
-      "title": "Audrey-cn/srwog-md-android: SRW OG: The Moon Dwellers — PS4 x86-64 to Android ARM64 AOT Static Recompilation, Turnip Vulkan & Direct Touch Port (BYOG Research)",
-      "url": "https://github.com/Audrey-cn/srwog-md-android",
-      "excerpt": "SRW OG: The Moon Dwellers — PS4 x86-64 to Android ARM64 AOT Static Recompilation, Turnip Vulkan & Direct Touch Port (BYOG Research)",
+      "id": "gh-1437156672",
+      "title": "Cirno-Labs/opentouhou: Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
+      "url": "https://github.com/Cirno-Labs/opentouhou",
+      "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
       "image": "",
-      "publishedAt": "2026-12-16T11:51:58Z",
+      "publishedAt": "2026-12-20T09:03:08Z",
       "addedAt": "2026-12-15T06:32:29.510Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -89570,7 +89767,7 @@
       "url": "https://github.com/RetrogamingNaBalkone/gamecom2gba",
       "excerpt": "",
       "image": "",
-      "publishedAt": "2026-12-20T19:32:29Z",
+      "publishedAt": "2026-12-20T19:55:35Z",
       "addedAt": "2026-12-14T08:14:42.245Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -89583,7 +89780,7 @@
       "url": "https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition",
       "excerpt": "Native ARMv7 port of The Elder Scrolls IV: Oblivion for PlayStation Vita.",
       "image": "",
-      "publishedAt": "2026-12-19T18:59:52Z",
+      "publishedAt": "2026-12-20T19:39:55Z",
       "addedAt": "2026-12-14T08:14:42.245Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
