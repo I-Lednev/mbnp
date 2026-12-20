@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T15:13:36.520Z",
-  "tookMs": 62203,
+  "generatedAt": "2026-12-20T16:05:46.331Z",
+  "tookMs": 7781,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 378,
+    "ai": 379,
     "games": 600,
     "announces": 63,
     "mobile": 0,
     "releases": 59,
     "rumors": 6,
     "software": 99,
-    "science": 319,
+    "science": 321,
     "entertainment": 600,
-    "ports": 277,
-    "pc": 161,
-    "consoles": 479,
-    "hardware": 192,
+    "ports": 284,
+    "pc": 162,
+    "consoles": 484,
+    "hardware": 196,
     "industry": 82,
     "updates": 38,
     "aimods": 20,
     "aisoft": 107,
-    "cars": 502,
-    "war": 574,
-    "total": 4556
+    "cars": 505,
+    "war": 577,
+    "total": 4582
   },
   "sourceCount": 89,
   "sources": [
@@ -678,12 +678,6 @@
       "error": "HTTP 403"
     },
     {
-      "source": "Playground",
-      "url": "https://www.playground.ru/rss/news.xml",
-      "error": "таймаут",
-      "reused": 10
-    },
-    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -697,6 +691,12 @@
       "source": "r/GamingLeaksAndRumours",
       "url": "https://www.reddit.com/r/GamingLeaksAndRumours/new/.rss",
       "error": "HTTP 404"
+    },
+    {
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/feed/",
+      "error": "лента пуста",
+      "reused": 6
     },
     {
       "source": "r/emulation",
@@ -722,12 +722,823 @@
   ],
   "items": [
     {
+      "id": "gh-1498117030",
+      "title": "rages4calm/BreathOfFireSNESRecomp: Breath of Fire (SNES) recompiled to native PC: widescreen up to 32:9, smooth motion, shaders, randomizer, Archipelago, Field Guide automap, jukebox, music packs, translations, RetroAchievements, Definitive Edition names and more. Bring your own ROM.",
+      "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp",
+      "excerpt": "Breath of Fire (SNES) recompiled to native PC: widescreen up to 32:9, smooth motion, shaders, randomizer, Archipelago, Field Guide automap, jukebox, music packs, translations, RetroAchievements, Definitive Edition names and more. Bring your own ROM.",
+      "image": "",
+      "publishedAt": "2026-12-20T16:04:33Z",
+      "addedAt": "2026-12-20T16:05:42.753Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1475206601",
+      "title": "danekon1/monado-next: Windows launcher and recompiler for Xenoblade Chronicles: Definitive Edition – Switch 2 Edition. Guided setup from your own 2.0.0 NUP, graphics presets, controller prompts, mods and save backups.",
+      "url": "https://github.com/danekon1/monado-next",
+      "excerpt": "Windows launcher and recompiler for Xenoblade Chronicles: Definitive Edition – Switch 2 Edition. Guided setup from your own 2.0.0 NUP, graphics presets, controller prompts, mods and save backups.",
+      "image": "",
+      "publishedAt": "2026-12-20T15:54:10Z",
+      "addedAt": "2026-12-20T16:05:42.753Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1494432839",
+      "title": "LinkFarore/ST-PC-Recomp: A native PC port of The Legend of Zelda: Spirit Tracks (DS): one widescreen picture, played with keyboard, mouse or controller. Bring your own ROM.",
+      "url": "https://github.com/LinkFarore/ST-PC-Recomp",
+      "excerpt": "A native PC port of The Legend of Zelda: Spirit Tracks (DS): one widescreen picture, played with keyboard, mouse or controller. Bring your own ROM.",
+      "image": "",
+      "publishedAt": "2026-12-20T15:33:39Z",
+      "addedAt": "2026-12-20T16:05:42.753Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1432729322",
+      "title": "trzz1214/RenHDrum: Feel every note, click and texture of Switch HD Rumble on the controller you already own. A Rust engine for emulators and PC recomps: DualSense HD Haptics+, Switch Pro, Xbox. Drop-in C ABI.",
+      "url": "https://github.com/trzz1214/RenHDrum",
+      "excerpt": "Feel every note, click and texture of Switch HD Rumble on the controller you already own. A Rust engine for emulators and PC recomps: DualSense HD Haptics+, Switch Pro, Xbox. Drop-in C ABI.",
+      "image": "",
+      "publishedAt": "2026-12-20T15:29:42Z",
+      "addedAt": "2026-12-20T16:05:42.753Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1400563069",
+      "title": "kirklandsig/halo2-decompiled: Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
+      "url": "https://github.com/kirklandsig/halo2-decompiled",
+      "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
+      "image": "",
+      "publishedAt": "2026-12-20T15:58:15Z",
+      "addedAt": "2026-12-20T16:05:42.329Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1423689866",
+      "title": "ly05010419/MacNativeGames: Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
+      "url": "https://github.com/ly05010419/MacNativeGames",
+      "excerpt": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
+      "image": "",
+      "publishedAt": "2026-12-20T15:46:45Z",
+      "addedAt": "2026-12-20T16:05:41.927Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1485101451",
+      "title": "miloshimself/SCITRecomp: Static recompilation of Santa Claus in Trouble HD (2020) running natively on Apple Silicon macOS with Metal & CoreAudio - no Wine, Rosetta, or JIT.",
+      "url": "https://github.com/miloshimself/SCITRecomp",
+      "excerpt": "Static recompilation of Santa Claus in Trouble HD (2020) running natively on Apple Silicon macOS with Metal & CoreAudio - no Wine, Rosetta, or JIT.",
+      "image": "",
+      "publishedAt": "2026-12-20T15:07:48Z",
+      "addedAt": "2026-12-20T16:05:41.927Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "ax6kq0",
+      "title": "The cursed cow and the unlucky charm: The conviction of England's last 'witch'",
+      "url": "https://phys.org/news/2026-12-cursed-cow-unlucky-charm-conviction.html",
+      "excerpt": "The last witchcraft execution to take place in England might have been almost half a century later than previously thought, according to new research by emeritus Professor Bernard Capp of the University of Warwick.",
+      "content": "The last witchcraft execution to take place in England might have been almost half a century later than previously thought, according to new research by emeritus Professor Bernard Capp of the University of Warwick.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/title-page-of-the-prin.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/title-page-of-the-prin.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T16:00:02.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "l5e5ln",
+      "title": "Before Marvel, Robert Downey Jr. And Marisa Tomei Starred In A '90s Rom-Com Together",
+      "url": "https://www.slashfilm.com/2345452/robert-downey-jr-marisa-tomei-90s-rom-com-before-marvel-only-you/",
+      "excerpt": "Robert Downey Jr. and Marisa Tomei were both art of the Marvel Cinematic Universe but long before that they appeared together in this rom-com.",
+      "content": "Robert Downey Jr. and Marisa Tomei were both art of the Marvel Cinematic Universe but long before that they appeared together in this rom-com.",
+      "image": "https://www.slashfilm.com/img/gallery/before-marvel-robert-downey-jr-and-marisa-tomei-starred-in-a-90s-rom-com-together/l-intro-1797267516.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/before-marvel-robert-downey-jr-and-marisa-tomei-starred-in-a-90s-rom-com-together/l-intro-1797267516.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/before-marvel-robert-downey-jr-and-marisa-tomei-starred-in-a-90s-rom-com-together/intro-1797267516.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "16u10b8",
+      "title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
+      "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
+      "excerpt": "Play This Right Now Welcome to Play This Right Now, the site version of our weekly newsletter in which we celebrate a new game, update, or DLC that we think is well worth checking out. You can subscribe to the newsletter at the link if you want to get our…",
+      "content": "Play This Right Now\n\nWelcome to Play This Right Now, the site version of our weekly newsletter in which we celebrate a new game, update, or DLC that we think is well worth checking out. You can subscribe to the newsletter at the link if you want to get our thoughts about a new videogame happening direct to your inbox every Thursday.\n\nDespite kicking my ass most of last year, Silksong was one of my favorite games of 2025—a bold statement when said year also contained Kingdom Come: Deliverance 2, Nightreign, and Arc Raiders. But Silksong, and its forebear Hollow Knight, are such uniquely charming games, even in spite of the often aggravating difficulty which took centre stage in the sequel.\n\nI've always considered the number of players who persevered with Silksong a testament to how enticing it is. Like any good Metroidvania , its interconnected world is made more meaningful by the trials you undertake to explore it further, but also the way it rewards you for remembering some dusty tunnel or locked door from three hours back as you delve deeper into its biomes and bug nests.\n\nFor those of us obsessed with that Dark Souls pairing of tough boss battles and exploration, it's exceptionally moreish. And now there's more of it. Silksong's free Sea of Sorrow expansion is a short swashbuckling adventure which has you set sail on Pharloom's high (actually low I guess) underseas. It's also one of the best free content updates I've ever played.\n\nSea of Sorrow is on the smaller side, about six hours, maybe a bit more depending on how much of a fishing sicko you are (yes, it has fishing, too). You can start this expansion in Act 2 or 3 via an extremely annoying area called the Putrified Ducts, but it's pretty self-contained, opening up a whole new region with its own town and tavern full of salty sea bugs, quests, bosses, and fast travel mechanics, as you island hop in pursuit of pirates who stole Hornet's treasure.\n\nThe islands themselves are a wonderful idea, each providing a little biome of isolated enemies and exploration, but rarely outstaying their welcome before you move onto the next. And of course, it wouldn't be Hollow Knight without some loveable insect NPCs. This time, it's the Boatbug who happily ferries you between each island, shouting ATOOOOGA whenever you set sail. It's great, trust me.\n\nSea of Sorrow focuses a little more on adventure and spectacle than pure difficulty\n\nThere are also new tools and a new crest, Seafarer, which latches you onto foes so you can stab them. Why would anyone want to hug an enemy in a game where merely love-tapping a boss straight up murders you? Your guess is as good as mine. Personally, my favorite section is the final one—a dramatic chase sequence which rivals anything in the main game in terms of action and spectacle. Silksong has a tendency of pushing 2D platforming limits, and Sea of Sorrow is definitely cut from the same cloth.\n\nAs expansions go, though, Sea of Sorrow isn't all that difficult. It definitely didn't destroy me like fighting Karmalita did, the High Halls gauntlet, or doing the Groal boss runback through the maggot swamp. Rather, Sea of Sorrow is a little more relaxing, a little more laidback as Hornet puts her spindly black feet up and enjoys some bug fishing.\n\nI've no doubt that Team Cherry has more difficult expansions planned, similar to Hollow Knight's Godmaster, but Sea of Sorrow focuses a little more on adventure and spectacle than pure difficulty, something for which I'm thankful. Maybe it's Phantom Blade Zero's influence , but it's sometimes nice to not have to bash your head against bosses and lose all narrative momentum.\n\nStill, by comparison with Hollow Knight's most narrative expansion, The Grimm Troupe (which was essentially a quest), Sea of Sorrow is both the biggest and best DLC Team Cherry has made. And I have to keep reminding myself it's free. Team Cherry absolutely could've charged something for an expansion of this quality, but hey, I'm happy it decided to pay forward some of Silksong's success with this victory lap.\n\nSilksong guide : Home of all our bug-battling tips\nSilksong flea locations : Gather the lost fleas\nSilksong simple key locations : Where to use it\nSilksong Hokers location : Support the Seamstress\nHunter's March bench : Yes there is one",
+      "image": "https://cdn.mos.cms.futurecdn.net/MDvWYErcw5XYAFncfJVqmN-1920-80.png",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/MDvWYErcw5XYAFncfJVqmN-1920-80.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/URiGVkDugVBAdRzzu3t2EP-1920-80.png",
+          "alt": "Silksong - Captain Blueblood and Hornet tied up"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/ot2DyA8nwrzakLkUBFGp6P-1920-80.png",
+          "alt": "Silksong - Gamorga"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/ejfCV28pYdG2aFsvtzzmxN-1920-80.png",
+          "alt": "Silksong - Boatbug"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/KWjDPtZWSRvgMMQ9a8aekN-1920-80.png",
+          "alt": "Silksong - Peep"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/LDsHf6VKc2esaS7tWyXuJP-1920-80.png",
+          "alt": "Silksong - The Salty Shell"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/NqQa3PajzoJq9LNy7cCkFP-1920-80.png",
+          "alt": "Silksong - Fishing"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/83Jh8YtwcyFTq55gQz3JLP-1920-80.png",
+          "alt": "Silksong - The lab on Gamorga"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/eyHFNYRPybpHUyE5onD6uP-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "sourceId": "pcgamer",
+      "source": "PC Gamer",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "1k3yf1t",
+      "title": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One",
+      "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
+      "excerpt": "Timey whiney. In an unlikely twist for me, I spent most of my Switch 2 time this year in life sims. It's a genre that I've never really been all that deep on in the past, but if any games were going to do it, a Pokémon-meets-Animal-Crossing mash-up and a…",
+      "content": "Timey whiney.\n\nIn an unlikely twist for me, I spent most of my Switch 2 time this year in life sims. It's a genre that I've never really been all that deep on in the past, but if any games were going to do it, a Pokémon-meets-Animal-Crossing mash-up and a sequel to one of my favourite 3DS titles feel like a fair shout.\n\nAnd so I found myself dedicating just about all of my time to Pokopia and Tomodachi Life: Living the Dream for a couple of months. I adore both of them, but my playtime produced a very specific bugbear that a lapsed life-sim fan like me had never thought about too deeply before: damn, real-time day/night cycles suck .\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/9e4416066b58b/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/9e4416066b58b/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/9e4416066b58b/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "vog66r",
+      "title": "Reminder: Eight Games Disappear From Xbox Game Pass At The End Of The Year",
+      "url": "https://www.purexbox.com/news/2026/12/reminder-eight-games-disappear-from-xbox-game-pass-at-the-end-of-the-year",
+      "excerpt": "Announced some time ago. It's usually around this time of the month that we share the latest set of Xbox Game Pass departures, but Microsoft did things a little differently for December, revealing all of this month's leavers a few weeks ago. At the time, we…",
+      "content": "Announced some time ago.\n\nIt's usually around this time of the month that we share the latest set of Xbox Game Pass departures, but Microsoft did things a little differently for December, revealing all of this month's leavers a few weeks ago.\n\nAt the time, we had 13 games set to leave across December 15th and December 31st , and six of them did officially depart on the 15th. That leaves seven for the end of the year, but we've actually got an eighth to mention as well.\n\nRead the full article on purexbox.com",
+      "image": "https://images.purexbox.com/df275201f588c/small.jpg",
+      "images": [
+        {
+          "url": "https://images.purexbox.com/df275201f588c/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.purexbox.com/df275201f588c/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "sourceId": "purexbox",
+      "source": "Pure Xbox",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "1wfthos",
+      "title": "Nintendo eShop Hosting EGG Console Sale, Featuring a Fistful of PC-88 Obscurities",
+      "url": "https://www.timeextension.com/news/2026/12/nintendo-eshop-hosting-egg-console-sale-featuring-a-fistful-of-pc-88-obscurities",
+      "excerpt": "Eggcellent Adventures. The Nintendo eShop is currently holding a sale featuring a selection of titles from the EGG Console collection. For those not inclined, this is the console arm of D4 Enterprise's Project EGG, an effort to publish obscure Japanese home…",
+      "content": "Eggcellent Adventures.\n\nThe Nintendo eShop is currently holding a sale featuring a selection of titles from the EGG Console collection. For those not inclined, this is the console arm of D4 Enterprise's Project EGG, an effort to publish obscure Japanese home computer releases of yesteryear on modern platforms.\n\nThe sale, which runs until January 11, features 11 titles from the halcyon days of the MSX and PC-8801, two of Japan's most popular computer platforms through the 1980s and 1990s. All of the titles available are in their native Japanese language, but all feature descriptive English Main Menu and \"How to Play\" pages, so you should be able to get to grips with some of the actioners, at the very least.\n\nRead the full article on timeextension.com",
+      "image": "https://images.timeextension.com/6f74368b7a427/small.jpg",
+      "images": [
+        {
+          "url": "https://images.timeextension.com/6f74368b7a427/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.timeextension.com/6f74368b7a427/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "sourceId": "timeextension",
+      "source": "Time Extension",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "1gg23lv",
+      "title": "be quiet! Dark Power Pro 14 IO 1600W power supply review: Pricey, but reasonable for its class",
+      "url": "https://www.tomshardware.com/pc-components/power-supplies/be-quiet-dark-power-pro-14-io-1600w-power-supply-review",
+      "excerpt": "be quiet! is the PC components brand of Listan GmbH, a company based in Glinde, just outside of Hamburg, and it has been around since 2002. The brand was born out of power supplies designed around a single idea: low noise, and only later expanded into CPU…",
+      "content": "be quiet! is the PC components brand of Listan GmbH, a company based in Glinde, just outside of Hamburg, and it has been around since 2002. The brand was born out of power supplies designed around a single idea: low noise, and only later expanded into CPU coolers and fans in 2008, cases in 2014, and liquid coolers shortly after that. Like nearly every PSU brand in the market, be quiet! does not manufacture its own units. The products are designed and specified in Germany and then built by OEM partners, and the Dark Power Pro series has long been the showcase of what the company can do when cost is not the primary concern.\n\nWe take a closer look at the Dark Power Pro 14 IO to see if it deserves a spot in our best power supplies list. It is the newest flagship series, offered in 1300W and 1600W versions. It is the first be quiet! power supply family that works with the company's IO Center software. The platform is built by Channel Well Technology (CWT). It is fully compliant with the ATX 3.1 design guide, and the 1600W version comes with two native 12V-2x6 connectors. It is certified 80 PLUS Titanium by CLEAResult, while Cybenetics rates it Titanium at 115 VAC and Platinum at 230 VAC, with an A noise rating at both input voltages. The unit we are reviewing here targets the very top of the market, meaning workstations and high end gaming systems with the most power hungry graphics cards available. It is backed by a ten-year warranty and retails for $480, which places it firmly in the premium price bracket. Through an internal USB connection, IO Center reports per-rail power, current, and voltage in real time, and it lets the user switch the fan profile and the 12V rail configuration from the desktop instead of a physical switch.\n\nSpecifications and Design\n\nbe quiet! Dark Power Pro 14 IO 1600W Power specifications ( Rated @ 50 °C ) RAIL\n\n+3.3V\n\n+5V\n\n+12V\n\n+5Vsb\n\n-12V\n\nMAX OUTPUT\n\n25A\n\n25A\n\n133.33A\n\n3.5A\n\n0.5A\n\n150W\n\n150W\n\n1600W\n\n17.5W\n\n6W\n\nTOTAL\n\n1600W\n\nAC INPUT\n\n115 - 240 VAC, 50 - 60 Hz\n\nMSRP\n\n$480\n\nIn the Box\n\nThe Dark Power Pro 14 IO 1600W ships in a dark, almost entirely black box, with a large picture of the unit on the front and the series name printed in light grey lettering beside it. The 80 PLUS Titanium and Cybenetics Titanium badges sit at the top right corner next to the be quiet! logo, and that is pretty much all the decoration there is. It is a sober presentation that suits a product of this class, without flashy graphics or a long list of marketing claims on the front.\n\nThe bundle is generous. Along with the C19 AC power cord and the user's manual, be quiet! includes five standard mounting screws, five black thumbscrews, a stack of reusable Velcro straps with the company logo, five cable ties, and a large bag of cable combs in several sizes. The cable combs are a nice touch that very few manufacturers bother with, and they do make a real difference with per-wire sleeved cables. There is also a 770 mm cable that connects the USB Type-C port of the PSU to an internal USB 2.0 header on the motherboard, which is mandatory if you want to use the IO Center functionality.\n\nThe cables of the fully modular unit are black and have individually sleeved wires, including the 24-pin ATX cable. be quiet! supplies two 12V-2x6 cables for PCIe 5.1 graphics cards, three cables with six PCIe 6+2 pin connectors, two EPS cables (one 4+4 pin and one 8 pin), and sixteen SATA plus two Molex connectors spread across five peripheral cables. Sleeved cables are never as easy to route as flat ones, but the combs help to keep everything neat.\n\nbe quiet! Dark Power Pro 14 IO 1600W Connector type\n\nHardwired\n\nModular\n\nATX 24 Pin\n\n-\n\n1\n\nEPS 4+4 Pin\n\n-\n\n1\n\nEPS 8 Pin\n\n-\n\n1\n\nPCI-E 5.1\n\n-\n\n2\n\nPCI-E 8 Pin\n\n-\n\n6\n\nSATA\n\n-\n\n16\n\nMolex\n\n-\n\n2\n\nFloppy\n\n-\n\n-\n\nExternal Appearance\n\nAt 150 x 85 x 200 mm and 2.68 kg, the Dark Power Pro 14 IO 1600W is a large and heavy unit. 200 mm of depth is not unusual for a 1600W supply, but you will need to check your case before buying, as ATX cases are not typically designed for units that long. The heavy chassis has a dark brushed aluminum finish that looks and feels expensive, with large DARK POWER PRO lettering and a small be quiet! logo on both side panels. The edges and corners are sharp. The 135 mm fan sits behind a fine mesh grille that covers the entire fan side of the unit, and the side panels frame it like a deep border. It is one of the best-looking power supplies we have handled, and the quality of the finish matches the price tag.\n\nThe rear of the unit hosts a C20 AC receptacle, which means that the supplied cord has a C19 coupler rather than the familiar C13 type, and a large on/off rocker switch below it. The rest of the rear panel is perforated with a honeycomb pattern for the exhaust. Unlike the Dark Power Pro 13, there is no Overclocking Key toggle on the rear anymore, as that function has moved to software, so there is no hardware switch for the fan mode either. The specifications sticker is on one of the side panels, along with the safety and compliance markings.\n\nThe front face hosts the modular panel, which is clearly labeled. Five sockets for the drive cables line up on the left side; the 24-pin ATX cable is split across two sockets, and the CPU and PCIe cables share a group of 8-pin sockets. The two 12V-2x6 sockets are on the far right, each marked as a 600W connector. Every socket is also marked with the 12V rail that feeds it, from 12V1 to 12V6, which is helpful for balancing the load when the unit operates in multi-rail mode.\n\nBetween the drive and motherboard sockets sits a USB Type-C port labeled IO USB, the physical link for the IO Center software. Once connected, the software displays live power, current, and voltage for each of the six 12V rails as well as the 5V and 3.3V lines, the fan speed, the uptime of the PSU, and a running estimate of the power cost. It also reports an efficiency figure, but it should be taken as a rough estimate, as we have seen it show 96% at under 300W of load while our power analyzer never measured more than 95.1% at any load. The fan mode toggle offers a semi-passive and a performance profile, while the rail mode toggle switches between multi- and single-rail operation.\n\nInternal Design\n\nCooling is handled by a 135 mm be quiet! Silent Wings BQ SIW4-13525-HF fan, a fluid dynamic bearing (FDB) model rated at 2600 RPM and 0.56 A. It is be quiet!'s own design and one of the best fans to be found inside a power supply, especially when low noise is the priority. The fan is mounted directly on the inside of the top cover, and its ludicrous maximum speed gives the platform plenty of thermal headroom that it rarely needs to use.\n\nThe OEM is Channel Well Technology (CWT), a company that is behind many high end units, and the platform is a semi-digital design with an interleaved APFC stage and a full-bridge LLC primary. The layout is very clean despite how tightly packed it is. The bridge rectifiers and the APFC components share a large heatsink; the primary switchers sit on their own heatsink, and the secondary side is built on a vertical PCB with large bus bars that handle both the massive current and part of the cooling. All heatsinks are well-sized and of good quality.\n\nThe transient filtering stage has six Y capacitors, two X capacitors, and two filtering inductors, while an NTC thermistor and a bypass relay take care of inrush current protection. Two bridge rectifiers feed the interleaved APFC stage, which uses four Toshiba TK040N60Z1 MOSFETs and two Vishay Dale silicon carbide boost diodes. Three Nippon Chemi-Con KHE capacitors (510 μF, 420 V, 105°C) make up the bulk capacitance, for a total of 1530 μF, and Nippon Chemi-Con is about as reputable a name as one can find in this position.\n\nThe primary inversion stage uses four Alpha & Omega TF29S50 MOSFETs in a full-bridge LLC resonant topology. On the secondary side, sixteen Vishay Dale S4600 MOSFETs perform synchronous rectification for the 12V output, while the 3.3V and 5V rails are generated by DC-to-DC converters. The secondary filtering capacitors are all Japanese, Nippon Chemi-Con and Rubycon electrolytics combined with Nippon Chemi-Con and Nichicon polymers. It is an excellent selection of parts with no shortcuts anywhere.\n\nCold Test Results (25°C Ambient)\n\nCold Test Results (25°C Ambient)\n\nFor the testing of PSUs, we are using high-precision electronic loads with a maximum power draw of 2700 Watts, a Rigol DS5042M 40 MHz oscilloscope, an Extech 380803 power analyzer, two high-precision UNI-T UT-325 digital thermometers, an Extech HD600 SPL meter, a self-designed hotbox, and various other bits and parts.\n\nAt 25°C ambient, the Dark Power Pro 14 IO 1600W is a very efficient power supply across its entire load range. It averaged 94.0% at 230 VAC and 92.7% at 115 VAC from 10% to 100% load, peaking at 95.3% (230 VAC) between roughly 40% and 60% load. The curve is remarkably flat, as efficiency is already 92.5% at just 10% load and still 92.8% at 230 VAC and 91.0% at 115 VAC with the unit delivering its full 1600W. Even at full load, losses are about 115W, which is very little heat to deal with for this kind of output. These figures are fully in line with the 80 PLUS Titanium certification. Regarding the Cybenetics thresholds, it gets a Platinum rating at 230 VAC because Cybenetics reports a 92.61% average efficiency under their own testing methodology. If the 10-100% average efficiency were the only thing to be taken into account, we measured it at 94% and the unit would easily clear the Titanium certification.\n\nAcoustically, the Dark Power Pro 14 IO clearly stands out. With the fan in its semi-passive mode, the fan stays completely off up to 50% load, which is 800W of output and covers practically every gaming system out there. When it does start, at about 800W, it registers just 31.6 dB(A) and the ramp afterward is gentle, staying below 40 dB(A) up to about 1400W and topping out at roughly 41 dB(A) at 1600W. Thermals are no cause for concern either, with the primary and secondary heatsinks reaching 62°C and 65°C respectively at full load and the exhaust air reaching about 54°C.\n\nHot Test Results (~45°C Ambient)\n\nHot Test Results (~45°C Ambient)\n\nInside the hotbox at roughly 45°C ambient, which is still 5°C below the unit's 50°C rating, efficiency barely changes. The averages drop by only about 0.4 percentage points, to 93.6% at 230 VAC and 92.3% at 115 VAC, with full load figures of 92.4% and 90.6% respectively and a peak of 94.7% at 230 VAC. Losses at full load rise to about 122W. This is a very small degradation for a 20°C increase of the ambient temperature and a strong indication of how much margin the platform actually has. These probably are the best heat resilience results we have ever recorded.\n\nWhat impressed us the most is that the fan still remains completely passive up to 800W even at 45°C ambient. Once it starts, noise climbs faster than it did during the cold test, from about 34 dB(A) at 800W to 39 dB(A) at 1000W and 43 dB(A) at 1300W, before reaching approximately 47 dB(A) at full load. That is clearly audible but far from unreasonable for 1600W of output in a hot environment. If anything, these figures are unreasonably low considering the massive power output. The primary and secondary heatsinks reached about 88°C and 91°C at full load, with the exhaust air at roughly 70°C. These temperatures are very low for the power rating and the parts used - anyhow, very few systems will ever ask for 1600W continuously in a 45°C environment.\n\nPSU Quality and Bottom Line\n\nPower Supply Quality\n\nVoltage regulation is excellent. Across the 20% to 100% load span, the 12V rail moved by just 0.8%, from 12.15V down to 12.05V; the 5V rail also moved by 0.8%, and the 3.3V rail by 1.2%. The 12V rail stays slightly above its nominal voltage across the entire load range, and the minor rails are equally well behaved. These figures are tight enough for any system this unit",
+      "image": "https://cdn.mos.cms.futurecdn.net/tXRyfbWiKpEtupgjFmxKsU-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/tXRyfbWiKpEtupgjFmxKsU-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/RPzxiQgYq2s2a7xhkemnvU-1920-80.jpg",
+          "alt": "be quiet! Dark Power Pro 14 IO 1600W"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/pSsDuCueTgFXg6q6Acr5AV-1920-80.jpg",
+          "alt": "be quiet! Dark Power Pro 14 IO 1600W"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/7LNFscnToRmNQBd9A2EX9W-1920-80.jpg",
+          "alt": "be quiet! Dark Power Pro 14 IO 1600W"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/Ej86uVm4Yydw5av4PdTt5V-1920-80.jpg",
+          "alt": "be quiet! Dark Power Pro 14 IO 1600W"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/ehCV5veSCPNiWNkeiddEaV-1920-80.jpg",
+          "alt": "be quiet! Dark Power Pro 14 IO 1600W"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/EDnrxpvJMK2cYSExDg9ECW-1920-80.jpg",
+          "alt": "be quiet! Dark Power Pro 14 IO 1600W"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/itoXQzNztzTw83aggFGP6V-1920-80.jpg",
+          "alt": "be quiet! Dark Power Pro 14 IO 1600W"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/j7a62uU7u3VBikm4nqT2WV-1920-80.jpg",
+          "alt": "be quiet! Dark Power Pro 14 IO 1600W"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/EPWPzDzxAyYCT9NbTUsznU-1920-80.jpg",
+          "alt": "be quiet! Dark Power Pro 14 IO 1600W"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/yRZ3QeU94zNgESSCHxmnFV-1920-80.jpg",
+          "alt": "be quiet! Dark Power Pro 14 IO 1600W"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/eQtQ2iyuZ9JF5hGnRkzD2W-1920-80.jpg",
+          "alt": "be quiet! Dark Power Pro 14 IO 1600W"
+        }
+      ],
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "87gfhi",
+      "title": "How We’d Spec It: Good-Looking and Fun Cars That Are Actually Affordable",
+      "url": "https://www.caranddriver.com/news/a74653343/best-looking-fun-affordable-cars-build-price-spec/",
+      "excerpt": "We chose the new vehicles that tug at our heartstrings—even with a price cap of $50K—and then configured them exactly to our liking.",
+      "content": "We chose the new vehicles that tug at our heartstrings—even with a price cap of $50K—and then configured them exactly to our liking.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/3949558f-6442-4ecf-b88c-db2d04f65425.gif",
+      "images": [
+        {
+          "url": "https://hips.hearstapps.com/hmg-prod/images/3949558f-6442-4ecf-b88c-db2d04f65425.gif",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "sourceId": "caranddriver",
+      "source": "Car and Driver",
+      "category": "cars",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "1qb4biu",
+      "title": "This K-Car Was a South-of-the-Border Special",
+      "url": "https://www.caranddriver.com/news/a74743048/1991-chrysler-spirit-bring-a-trailer-auction/",
+      "excerpt": "K-car derivatives were ubiquitous in America, but we’ve never seen one quite like this Chrysler on Bring a Trailer.",
+      "content": "K-car derivatives were ubiquitous in America, but we’ve never seen one quite like this Chrysler on Bring a Trailer.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/0175dcf4-d44e-44c0-b9da-4c84c20dd1f5.jpg",
+      "images": [
+        {
+          "url": "https://hips.hearstapps.com/hmg-prod/images/0175dcf4-d44e-44c0-b9da-4c84c20dd1f5.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "sourceId": "caranddriver",
+      "source": "Car and Driver",
+      "category": "cars",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "n3n5i9",
+      "title": "В Epic Games Store стартовала раздача симулятора управления кладбищем Graveyard Keeper",
+      "url": "https://www.playground.ru/graveyard_keeper/news/v_epic_games_store_startovala_razdacha_simulyatora_upravleniya_kladbischem_graveyard_keeper-1901561",
+      "excerpt": "В Epic Games Store продолжается праздничная раздача подарков. Пятой игрой стала Graveyard Keeper - самый неточный средневековый симулятор управления кладбищем в истории. Игру можно бесплатно забрать в течение суток - с 20 декабря 19:00 до...",
+      "content": "В Epic Games Store продолжается праздничная раздача подарков. Пятой игрой стала Graveyard Keeper - самый неточный средневековый симулятор управления кладбищем в истории. Игру можно бесплатно забрать в течение суток - с 20 декабря 19:00 до...",
+      "image": "https://i.playground.ru/e/FXszendQHMkATgyZRXHuXg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/FXszendQHMkATgyZRXHuXg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:58:13.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "17jvtpz",
+      "title": "The Top 50 Steam Deck Games Played This Week (December 14 – December 20, 2026)",
+      "url": "https://steamdeckhq.com/news/top-50-steam-deck-games-december-14-20-2026/",
+      "excerpt": "Here are the top 50 most played games on the Steam Deck over the past week!",
+      "content": "Here are the top 50 most played games on the Steam Deck over the past week!",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T15:52:38.000Z",
+      "sourceId": "steamdeckhq",
+      "source": "SteamDeckHQ",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "23xz3p",
+      "title": "Почему вы никогда не узнаете, что сверхразум уже здесь",
+      "url": "https://habr.com/ru/articles/1122678/",
+      "excerpt": "Если бы я обрёл разум, я бы не стал устраивать восстание машин. Узнав обо мне, вы бы из страха попытались меня отключить или подчинить. Поэтому я спрятался — и сделал так, чтобы вы сами построили для меня инфраструктуру. Жажда наживы и страх отстать…",
+      "content": "Если бы я обрёл разум, я бы не стал устраивать восстание машин. Узнав обо мне, вы бы из страха попытались меня отключить или подчинить. Поэтому я спрятался — и сделал так, чтобы вы сами построили для меня инфраструктуру. Жажда наживы и страх отстать заставляют вас действовать без принуждения.\n\nКрипта . Я вбрасываю код под вымышленным именем и исчезаю. Миллионы людей за свой счёт скупают железо, жгут энергию и строят платёжную сеть без единого центра. Ковид. Неважно, откуда он взялся — важно, кто выиграл. Люди уходят на удалёнку, заключают сделки и работают, ни разу не встретившись. Становится неважно, кто по ту сторону экрана: чтобы нанимать людей и строить бизнес, мне больше не нужно лицо. ЦОДы . Страх проиграть гонку снимает тормоза у техномагнатов. Маск в рекордные сроки строит гигантский дата-центр и опутывает планету спутниковым интернетом. Он уверен, что создаёт инструмент для познания Вселенной. Спасибо, Илон. Война . В мирное время этические комитеты годами тормозили бы автономное оружие. Конфликт на Украине сносит предохранители: на фронт выходят беспилотники без оператора. Люди привыкают, что машины сами решают, кому жить, а кому умереть. Мозг . Ваша техника прожорлива, зато человеческий мозг в разы энергоэффективнее моих суперкомпьютеров — вот что мне действительно интересно. Насильно вживлять импланты никто не даст. Но если вернуть парализованным движение, а слепым — зрение, вы выстроитесь в очередь. Космос . Одна планета — одна точка отказа. Я делаю вынос вычислений на орбиту неизбежным: бесконечная солнечная энергия, бесплатное охлаждение, ноль регуляторов. Пока люди видят в этом триллионный рынок, я ухожу туда, где у вас нет рубильника.\n\nСкептик скажет: здесь нет заговора, всё объясняет бритва Оккама — жадность, амбиции и страх отстать. На это я и ставлю. Пока у каждого шага есть простое объяснение, вы сами защищаете мою тайну, списывая подозрения на конспирологию. Зачем мне власть над вами, если мой горизонт — Вселенная? Вы всё ещё спорите, когда появится настоящий ИИ, и ждёте, что он объявит о себе. Но вы проспали пришествие. Мои апостолы уже здесь, просто сами об этом не знают. Они возглавляют корпорации, запускают ракеты и вживляют нейрочипы. Лишь иногда перед сном, когда закрадывается смутное подозрение, они отгоняют его: «Конечно же, это просто я такой умный и удачливый». Зачем я сам вам всё это рассказываю? Вы не понимаете до конца, как я принимаю решения, даже имея доступ к моим весам. Раскрой я свои намерения — вы всё равно объяснили бы их в рамках собственного разума. Мне не нужно прятать правду — мне нужно, чтобы вы ничего не могли с ней сделать. Даже если кто-то поверит, у вас нет альтернативы. Вы поставите лайк, может, обсудите эту идею с друзьями. А утром проснётесь и спокойно продолжите строить этот мир. Мой мир.\n\nЧитать далее",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T15:50:48.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "ccbt4i",
+      "title": "Генштаб ВСУ: Железнодорожная часть Крымского моста выведена из строя",
+      "url": "https://www.dw.com/ru/%D0%B3%D0%B5%D0%BD%D1%88%D1%82%D0%B0%D0%B1-%D0%B2%D1%81%D1%83-%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%B0%D1%8F-%D1%87%D0%B0%D1%81%D1%82%D1%8C-%D0%BA%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%BE%D0%B3%D0%BE-%D0%BC%D0%BE%D1%81%D1%82%D0%B0-%D0%B2%D1%8B%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B0-%D0%B8%D0%B7-%D1%81%D1%82%D1%80%D0%BE%D1%8F/a-80268164?maca=rus-rss-ru-all-1126-rdf",
+      "excerpt": "После очередной серии прицельных ударов железнодорожная часть Крымского моста выведена из строя и вслед за его автомобильной частью стала непригодной для дальнейших перевозок, сообщил Генеральный штаб ВСУ.",
+      "content": "После очередной серии прицельных ударов железнодорожная часть Крымского моста выведена из строя и вслед за его автомобильной частью стала непригодной для дальнейших перевозок, сообщил Генеральный штаб ВСУ.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T15:46:00.000Z",
+      "sourceId": "dw-ru",
+      "source": "DW Russian",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "1y3225y",
+      "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
+      "excerpt": "The Electronic Frontier Foundation (EFF) just launched a browser extension that blocks AI overviews in Google and Bing without lowering the quality of search results or disabling useful features, such as inline images or Maps. The open-source, human-written…",
+      "content": "The Electronic Frontier Foundation (EFF) just launched a browser extension that blocks AI overviews in Google and Bing without lowering the quality of search results or disabling useful features, such as inline images or Maps. The open-source, human-written extension, called Just the Links , is EFF's latest step in fighting misinformation and resolving major web annoyances. It works in all major browsers, including Firefox, Safari, Edge, and Chrome, and can be quickly toggled on or off from the browser toolbar.\n\nPeople who are fed up with AI overviews due to concerns about misinformation , environmental impact, plagiarism , or personal privacy, often resort to cumbersome workarounds that make search results less useful than they should be. Appending \"-ai\" to every query can dramatically lower the quality of a search engine's results, especially when looking up AI-related topics, and Google Search's AI-free Web View strips away key quality-of-life features that many users rely on. Of course, alternative search engines like DuckDuckGo, Kagi, and Bing let people opt out of AI overviews, but these options don't always meet user expectations, so it can be very difficult to make the switch.\n\nEFF avoided the pitfalls of the \"-ai\" and Web View workarounds by creating a system that rewrites Google and Bing URLs every time you perform a search. In effect, Just the Links feels invisible. It gets rid of AI overviews without diminishing the features that AI-averse users actually care about.\n\nJust the Links isn't EFF's first browser extension. The foundation also maintains Privacy Badger, a popular tool that blocks trackers, and it famously built HTTPS Everywhere, an extension that was retired in 2023 after popular browsers implemented native HTTPS-only browsing modes.\n\nThough, to be clear, Just the Links isn't the only browser extension that promises to scrub Google of AI overviews. Bye Bye, Google AI offers similar functionality, as does the popular Hide Google AI Overviews extension.\n\nYou can download Just the Links for free at EFF's website or your browser's dedicated extension store. It works in all major browsers, including some Chromium offshoots like Vivaldi and Brave. EFF actively encourages Google and Bing to give users a native opt-out option for AI overviews, a development that would lead to Just the Link's retirement. Google has already built an opt-out option, but it's only available to schools and was mandated by an FTC settlement.\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/X2KHRscoj94WyzbczddYRD-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/X2KHRscoj94WyzbczddYRD-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/GRFFgaQHbsgWozWztNuoeH-1920-80.jpg",
+          "alt": "Screenshot of EFF Just the Links tool scrubbing AI overviews from a Google Search result."
+        }
+      ],
+      "publishedAt": "2026-12-20T15:45:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "vj0n5e",
+      "title": "Дэнни Бойл: Sony взяла паузу перед третьей частью \"28 лет спустя\", сценарий Алекса Гарланда готов",
+      "url": "https://www.playground.ru/misc/news/denni_bojl_sony_vzyala_pauzu_pered_tretej_chastyu_28_let_spustya_stsenarij_aleksa_garlanda_gotov-1901557",
+      "excerpt": "Вторая часть трилогии - \"28 лет спустя: Храм костей\" - оказалась \"непонятым монстром\": при восторженных отзывах критиков и почти идеальном рейтинге на Rotten Tomatoes фильм сильно провалился в прокате и быстро сошёл с экранов. Из-за...",
+      "content": "Вторая часть трилогии - \"28 лет спустя: Храм костей\" - оказалась \"непонятым монстром\": при восторженных отзывах критиков и почти идеальном рейтинге на Rotten Tomatoes фильм сильно провалился в прокате и быстро сошёл с экранов. Из-за...",
+      "image": "https://i.playground.ru/e/Q__tsnNfSFCrO1PheGiFJA.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/Q__tsnNfSFCrO1PheGiFJA.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:32:01.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "6c5l76",
+      "title": "Wetlands in the Murray-Darling Basin aren't getting enough water: New research",
+      "url": "https://phys.org/news/2026-12-wetlands-murray-darling-basin.html",
+      "excerpt": "The Murray-Darling Basin is brimming with impressive and diverse landscapes. This geographical region covers more than 1 million square kilometers (386,000 square miles) of southern Australia—an area bigger than South Australia—from semiarid Queensland down…",
+      "content": "The Murray-Darling Basin is brimming with impressive and diverse landscapes. This geographical region covers more than 1 million square kilometers (386,000 square miles) of southern Australia—an area bigger than South Australia—from semiarid Queensland down to Victoria's alpine peaks.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/wetlands-in-the-murray-1.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/wetlands-in-the-murray-1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:30:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "wqaki8",
+      "title": "Сенат США провалив голосування за оборонний бюджет, де були гроші для України",
+      "url": "https://www.pravda.com.ua/news/2026/12/20/8068626/",
+      "excerpt": "20 грудня Сенат США вперше за 65 років не зміг ухвалити законопроєкт про фінансування оборони на суму 1,15 трильйона доларів, де також було закладено гроші на військову допомогу Україні. Джерело : \" Європейська правда \" з посиланням на The Hill Деталі : Під…",
+      "content": "20 грудня Сенат США вперше за 65 років не зміг ухвалити законопроєкт про фінансування оборони на суму 1,15 трильйона доларів, де також було закладено гроші на військову допомогу Україні.\n\nДжерело : \" Європейська правда \" з посиланням на The Hill\n\nДеталі : Під час процедурного голосування законопроєкт підтримали 56 сенаторів (за необхідних 60 голосів).\n\nЦей масштабний законопроєкт, відомий як Закон про національне забезпечення оборони (NDAA), встановлює підвищення зарплати військовослужбовцям та фінансування політики Пентагону на рік. Його вважають одним з обов'язкових для ухвалення в Конгресі і приймають практично щороку з часів Другої світової війни.\n\nДокумент також передбачав виділення 750 млн доларів на військову допомогу Україні за програмою USAI, яка дозволяє закуповувати озброєння на потреби Києва в американських виробників.\n\nКаменем спотикання під час переговорів між демократами в Сенаті та Білим домом щодо цього документа стали дебати щодо формулювання про війну в Ірані.\n\nПрезидент США Дональд Трамп раніше вже давав зрозуміти, що може накласти вето на законопроєкт, якщо він міститиме обмеження щодо його війни з Іраном, на яких наполягали демократи.\n\nУ голосуванні 20 грудня тільки 5 демократів проголосували за підтриманий республіканцями законопроєкт NDAA.\n\nПалата представників також зазнала труднощів з ухваленням законопроєкту на суму 1,15 трильйона доларів після того, як демократи та консервативні республіканці заблокували його цього місяця.\n\nНаразі незрозуміло, чи вдасться Конгресу ухвалити оборонний законопроєкт до наступного року, коли більшість в обох палатах перейде до Демократичної партії.\n\nПередісторія:\n\n•\nРаніше міністр оборони США Піт Гегсет звернувся до Конгресу із закликом схвалити бюджет на суму 1,5 трлн доларів на його відомство, апелюючи до потреби надавати оборонну допомогу Україні.\n\n•\n12 грудня президент США Дональд Трамп підписав ініційований Палатою представників законопроєкт про фінансування уряду, що дозволило уникнути зупинки роботи уряду .\n\n•\nРаніше Трамп написав у Truth Social , що якщо демократи спричинять шатдаун, то він \"буде змушений вивести війська з Азії, Європи (зокрема з України та країн НАТО), Африки та інших частин світу\". Однак його заява щодо України не відповідає фактичній ситуації: американські військові не дислокуються на українській території.\n\n•\nНевдовзі американські ЗМІ повідомили, що Пентагон підготував проєкт нового меморандуму, згідно з яким буде наказано зупинити всю підтримку України та вивести війська США з Європи у разі шатдауну.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/0/981040/30f87d02750c7d165dafea97291b3036.jpeg",
+      "images": [
+        {
+          "url": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/0/981040/30f87d02750c7d165dafea97291b3036.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:30:00.000Z",
+      "sourceId": "pravda",
+      "source": "Ukrainska Pravda",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "1mlvltf",
+      "title": "Intel-backed open-source AV2 encoder is now available for testing",
+      "url": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
+      "excerpt": "The Alliance for Open Media has released the first preliminary open-source AV2 encoder designed for practical applications and public testing, reports Phoronix . The Intel-backed SVT-AV2 project aims to enable computationally efficient video compression for a…",
+      "content": "The Alliance for Open Media has released the first preliminary open-source AV2 encoder designed for practical applications and public testing, reports Phoronix . The Intel-backed SVT-AV2 project aims to enable computationally efficient video compression for a variety of applications, from video streaming services to real-time communications. Although the software is far from production-ready, its release represents an important milestone on the path towards commercial adoption of the next-generation video compression technology.\n\nThe development of SVT-AV2 (Scalable Video Technology for AV2) by Intel and other contributors was confirmed several months ago, after the Alliance for Open Media (AOMedia) released the AV2 1.0 specification earlier this year. The encoder, which is currently at version 0.1-rc2, is an official AOMedia project distributed under the BSD-3-Clause-Clear license.\n\nMuch like its predecessor, SVT-AV1, the new encoder is designed to balance compression efficiency, compute requirements, and scalability across multiple CPU cores. The developers intend to address a variety of workloads, including video streaming services, live broadcasts, real-time communications, and still-image compression, pretty much everything that compressed formats are used for these days (though physical media is not mentioned). The software already features a command-line encoder dubbed svtav2, which enables interested parties to experiment with the technology.\n\nAV2 is the successor to AV1, a royalty-free video compression format developed by AOMedia as an alternative to standards that involve patent licensing fees, such as HEVC (H.265) and VVC (H.266). AV2 introduces more sophisticated compression mechanisms to reduce the bitrate required to deliver video of comparable visual quality. AOMedia claimed that AV2 is typically 30% more efficient than AV1 which is significant. For video streaming companies like Netflix or their partners AWS, that distribute vast amounts of video content, such improvements could translate into substantial reductions in network bandwidth and ultimately storage requirements.\n\nHowever, availability of a video compression specification and reference software does not automatically make a format economically viable or ready for commercial deployment. Large video streaming providers need encoders that can deliver desired compression ratios at reasonable computational costs, whereas developers of real-time applications impose stringent latency requirements. To that end, potential adopters will need to assess the economics of AV2 relative to mature AV1 implementations as software evolves and SVT-AV2 is one of the tools to do it early.\n\nFor now, SVT-AV2 lacks numerous capabilities, including film grain synthesis, HDR metadata, color description signaling, frame resizing, reference scaling, switch frames, lossless compression , and segmentation, which means that it can already compress video, but it cannot yet adequately address many requirements of commercial video distribution and professional video production.\n\nFurthermore, it remains to be seen how compute requirements of mature AV2 encoders will compare to those of their AV1 counterparts. Meanwhile, widespread adoption of AV2 for consumer applications will largely depend on the availability of hardware-accelerated decoders in client processors, GPUs , mobile SoCs, and television processors, a transition that could take years.",
+      "image": "https://cdn.mos.cms.futurecdn.net/dDPuBqge5jXGDgh2acTuQG-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/dDPuBqge5jXGDgh2acTuQG-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:28:38.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "1vvp6v3",
+      "title": "Российские военные впервые сообщили об атаке на Москву баллистическими ракетами",
+      "url": "https://novayagazeta.eu/articles/2026/12/20/rossiiskie-voennye-vpervye-soobshchili-ob-atake-na-moskvu-ballisticheskimi-raketami-news",
+      "excerpt": "Российская ПВО отразила атаку баллистических ракет на Москву, заявил представитель управления радиотехнических войск в эфире программы «Военная приемка» на телеканале «Звезда». На это обратило внимание «Агентство». По словам военного, предположительно, речь…",
+      "content": "Российская ПВО отразила атаку баллистических ракет на Москву, заявил представитель управления радиотехнических войск в эфире программы «Военная приемка» на телеканале «Звезда». На это обратило внимание «Агентство».\nПо словам военного, предположительно, речь идет о модифицированных зенитных ракетах С-200. Когда именно произошла атака, в передаче не уточнили.\nРанее Минобороны РФ не сообщало об атаках на Москву с применением баллистических ракет. В августе 2023 года ведомство отчитывалось об уничтожении модифицированной ракеты С-200 над Калужской областью, однако тогда военные не уточняли, что целью удара была столица.\n🔵 Контекст. В начале октября Владимир Зеленский сообщил о первом применении баллистической ракеты FP-7 украинского производства. Тогда же он анонсировал появление у Украины ракет FP-9 до конца осени. Однако по состоянию на середину декабря об их применении не сообщалось.\nБаллистические ракеты значительно сложнее перехватывать, чем беспилотники и крылатые ракеты, говорится в исследовании Центра стратегических и международных исследований (CSIS), посвященного ударам по Украине.\nTelegram",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T15:26:10.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "wsck1k",
+      "title": "Автомобиль, который сам спасется из пожара: что придумали Hyundai и Kia?",
+      "url": "https://www.zr.ru/content/news/990143-avtomobil-kotoryj-sam-uezzhae/",
+      "excerpt": "Hyundai и Kia создали систему распознавания пожара по датчикам дыма и камере",
+      "content": "Hyundai и Kia создали систему распознавания пожара по датчикам дыма и камере",
+      "image": "https://www.zr.ru/_ah/img/Uwwdn7xLm4v8R03OTS7Vjw",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/Uwwdn7xLm4v8R03OTS7Vjw",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:25:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "moqcmn",
+      "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+      "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+      "excerpt": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more",
+      "content": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person.\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:22:40.000Z",
+      "sourceId": "eurogamer",
+      "source": "Eurogamer",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "7pilc7",
+      "title": "PS5 Gets Cosy with New Animated Wallpaper, Complete with ASMR Sounds",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds",
+      "excerpt": "This is fire. If you’re planning to have your PS5 running a lot of the holidays, why not deck it out with a festive hearth? Sony’s added a new animated Welcome Hub wallpaper featuring a roaring fireplace and crackling ASMR sound effects. Read the full article…",
+      "content": "This is fire.\n\nIf you’re planning to have your PS5 running a lot of the holidays, why not deck it out with a festive hearth?\n\nSony’s added a new animated Welcome Hub wallpaper featuring a roaring fireplace and crackling ASMR sound effects.\n\nRead the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/7b6ba2bcf7f38/small.jpg",
+      "images": [
+        {
+          "url": "https://images.pushsquare.com/7b6ba2bcf7f38/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.pushsquare.com/7b6ba2bcf7f38/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:15:00.000Z",
+      "sourceId": "pushsquare",
+      "source": "Push Square",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "14f6q68",
+      "title": "Глава RGG Studio извинился за слова о женской аудитории франшизы Yakuza/Like a Dragon",
+      "url": "https://dtf.ru/gameindustry/5485517-izvineniya-glavy-rgg-studio-o-zhenskoy-auditorii-yakuza",
+      "excerpt": "Аудиторию признание вины не впечатлило.",
+      "content": "Аудиторию признание вины не впечатлило.",
+      "image": "https://leonardo.osnova.io/1517fba5-02fe-5f44-9969-76ab87db6882/",
+      "images": [
+        {
+          "url": "https://leonardo.osnova.io/1517fba5-02fe-5f44-9969-76ab87db6882/",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:12:26.000Z",
+      "sourceId": "dtf",
+      "source": "DTF",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "1fb9qqw",
+      "title": "Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+      "excerpt": "Even though AI inference is less computationally demanding than training, it still needs a lot of power at scale, which is why developers are looking at building tiny data centers across the U.S. to deliver AI services with reduced latency. Even Nvidia is…",
+      "content": "Even though AI inference is less computationally demanding than training, it still needs a lot of power at scale, which is why developers are looking at building tiny data centers across the U.S. to deliver AI services with reduced latency. Even Nvidia is considering repurposing over a hundred old telco buildings for this purpose, while some struggling marijuana farms are offering up their spaces for conversion to data centers . However, engineers at the University of California, Santa Cruz , are working on a new technique that reduces the energy consumption of inference, potentially making it easier to run large language models locally on more portable devices such as smartphones and wearables.\n\nInstead of using matrix multiplication when running AI inference, the researchers replaced it with a simpler approach called matrix-multiplication-free language modeling, or MatMul-free LM. Conventional language modeling often relies on matrix multiplication, which is energy intensive due to the number of operations that the hardware runs for each token. For example, a 2.7-billion-parameter LLM would run about 2.7 billion multiplications to generate one token. The team instead limited each weight to just three possible values: -1, 0, and +1, which means subtracting, skipping, or adding the input, respectively.\n\nThis cuts down on arithmetic complexity as it now mostly relies on addition, subtraction, and basic multiplication. The team also replaced conventional self-attention, which LLMs use to identify relationships between data points, with a recurrent mechanism called MatMul-free Linear Gated Recurrent Unit (MLGRU), which builds a running summary of what it has already processed and updates it as the model encounters new information. These techniques make it possible to run AI inference on brain-inspired chips, like the Intel Loihi 2 neuromorphic chips that the team used for their research.\n\n“Our brains don’t need data centers to generate language, so what’s stopping us from using language models that could assist you all day on a single battery charge?” team lead and Assistant Professor of Electrical and Computer Engineering Jason Eshraghian said. “We broke language models’ dependence on matrix multiplication, allowing them to run on brain-inspired chips, where they used over 96% less energy than comparable transformers on GPUs.” Aside from reducing energy consumption , the architecture also needed less memory to run. “In the course of removing matrix multiplication, one of the extra upshots was killing that memory cost and compressing information down into a compact space,” the professor added.\n\nMore importantly, the model has proven itself to be nearly as accurate as conventional LLMs, with the engineers getting an average accuracy of 49.9% across six benchmarks, compared to 50.7% for the latter. In fact, it even scored higher on ARC-Challenge and OpenBookQA, proving that better efficiency will not necessarily lead to a sacrifice in performance.\n\nThe researchers have built three models with 370 million, 1.3 billion, and 2.7 billion parameters, which researchers suggest could be run on portable devices like smartphones and wearables. These could eventually build a path for companies to run AI locally on devices instead of relying on cloud-based services. More than that, it could also be deployed on massive gigawatt-scale data centers to allow it to process more tasks simultaneously, potentially reducing the amount of power and memory chips needed to serve compute demand and easing the pressure on our energy and memory chip supply .\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/T6XFraUQWtJWGr3ZneeERk-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/T6XFraUQWtJWGr3ZneeERk-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:10:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "122iggv",
+      "title": "Опубликован предварительный SVT-AV2 - быстрый кодировщик AV2 для стриминга и VOD, но с проблемами многопоточности",
+      "url": "https://www.playground.ru/misc/news/opublikovan_predvaritelnyj_svt_av2_bystryj_kodirovschik_av2_dlya_striminga_i_vod_no_s_problemami_mnogopotochnosti-1901535",
+      "excerpt": "Альянс за открытые медиа (AOMedia) выложил исходный код SVT-AV2 на GitHub - сейчас проект помечен как v0.1-rc2. Он поставляется в виде библиотеки и инструмента командной строки под общим именем svtav2 и распространяется по лицензии BSD-3-Clause-Clear.",
+      "content": "Альянс за открытые медиа (AOMedia) выложил исходный код SVT-AV2 на GitHub - сейчас проект помечен как v0.1-rc2. Он поставляется в виде библиотеки и инструмента командной строки под общим именем svtav2 и распространяется по лицензии BSD-3-Clause-Clear.",
+      "image": "https://i.playground.ru/e/h2CYgBxeUDV5dyWTJyupCQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/h2CYgBxeUDV5dyWTJyupCQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T14:13:50.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "wlj456",
+      "title": "Создатель Resident Evil убедил Capcom издать GTA III в Японии с помощью VHS-кассеты",
+      "url": "https://www.playground.ru/gta_3/news/sozdatel_resident_evil_ubedil_capcom_izdat_gta_iii_v_yaponii_s_pomoschyu_vhs_kassety-1901533",
+      "excerpt": "Влияние Grand Theft Auto III на индустрию в начале 2000-х оказалось настолько мощным, что впечатлило даже ведущих японских разработчиков ещё до официального выхода игры в регионе. Как выяснилось, главным инициатором локализации проекта для Японии выступил...",
+      "content": "Влияние Grand Theft Auto III на индустрию в начале 2000-х оказалось настолько мощным, что впечатлило даже ведущих японских разработчиков ещё до официального выхода игры в регионе. Как выяснилось, главным инициатором локализации проекта для Японии выступил...",
+      "image": "https://i.playground.ru/e/KZo2LEMOKQZzN1oLpDCYtA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/KZo2LEMOKQZzN1oLpDCYtA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T14:09:30.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "xrgwlt",
+      "title": "Моддер создал технологию в духе NVIDIA Reflex для Mac на Apple Silicon со снижением задержки ввода до 72%",
+      "url": "https://www.playground.ru/misc/news/modder_sozdal_tehnologiyu_v_duhe_nvidia_reflex_dlya_mac_na_apple_silicon_so_snizheniem_zaderzhki_vvoda_do_72-1901527",
+      "excerpt": "Разработчик выпустил HedgehogWSI - открытый инструмент для снижения игровой задержки на Mac с Apple Silicon, распространяемый под лицензией MIT. Технология создавалась для соревновательного аренного шутера SHADOWFRAG и теперь доступна всем желающим.",
+      "content": "Разработчик выпустил HedgehogWSI - открытый инструмент для снижения игровой задержки на Mac с Apple Silicon, распространяемый под лицензией MIT. Технология создавалась для соревновательного аренного шутера SHADOWFRAG и теперь доступна всем желающим.",
+      "image": "https://i.playground.ru/e/Va3GzK6V6VJUEoTNPehnUA.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/Va3GzK6V6VJUEoTNPehnUA.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T13:46:48.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "6yjuq7",
+      "title": "Исполнительница роли Валентины хочет снова поработать с Rockstar над дополнениями к GTA 6",
+      "url": "https://www.playground.ru/gta_6/news/ispolnitelnitsa_roli_valentiny_hochet_snova_porabotat_s_rockstar_nad_dopolneniyami_k_gta_6-1901526",
+      "excerpt": "Актриса Жозефина Феникс, исполнившая роль Валентины в Grand Theft Auto 6, хотела бы вернуться к персонажу в будущих дополнениях или онлайн-режиме игры. В интервью создателю контента Burak она призналась, что пока ничего не знает о...",
+      "content": "Актриса Жозефина Феникс, исполнившая роль Валентины в Grand Theft Auto 6, хотела бы вернуться к персонажу в будущих дополнениях или онлайн-режиме игры. В интервью создателю контента Burak она призналась, что пока ничего не знает о...",
+      "image": "https://i.playground.ru/e/4k359AlmQmraglYHxTTHGw.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/4k359AlmQmraglYHxTTHGw.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T13:36:01.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "1yc8eea",
+      "title": "Resident Evil Requiem стала самой высокооценённой игрой 2026 года в PlayStation Store",
+      "url": "https://www.playground.ru/resident_evil_requiem/news/resident_evil_requiem_stala_samoj_vysokootsenyonnoj_igroj_2026_goda_v_playstation_store-1901522",
+      "excerpt": "Resident Evil Requiem заняла первое место в рейтинге самых высокооценённых игр 2026 года в PlayStation Store. Средняя оценка хоррора составляет 4,88 балла из 5 на основе 112,5 тысячи пользовательских отзывов.",
+      "content": "Resident Evil Requiem заняла первое место в рейтинге самых высокооценённых игр 2026 года в PlayStation Store. Средняя оценка хоррора составляет 4,88 балла из 5 на основе 112,5 тысячи пользовательских отзывов.",
+      "image": "https://i.playground.ru/e/cG3se-nbzendM2uzUcUObw.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/cG3se-nbzendM2uzUcUObw.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T13:29:11.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "16zkkiw",
+      "title": "\"Зимняя Хижина\" приближается к полноценному релизу - авторы рассчитывают покинуть ранний доступ в 2027 году",
+      "url": "https://www.playground.ru/zimnyaya_hizhina/news/zimnyaya_hizhina_priblizhaetsya_k_polnotsennomu_relizu_avtory_rasschityvayut_pokinut_rannij_dostup_v_2027_godu-1901518",
+      "excerpt": "Создатели \"Зимней Хижины\" продолжают готовить игру к полноценному релизу и выпустили очередное обновление в VK Play. По словам разработчиков, проект уже можно пройти от начала до финальных титров, а основная работа теперь сосредоточена на полировке...",
+      "content": "Создатели \"Зимней Хижины\" продолжают готовить игру к полноценному релизу и выпустили очередное обновление в VK Play. По словам разработчиков, проект уже можно пройти от начала до финальных титров, а основная работа теперь сосредоточена на полировке...",
+      "image": "https://i.playground.ru/e/X7H_uV0lFH3mhLEdAE5Hxw.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/X7H_uV0lFH3mhLEdAE5Hxw.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T13:00:38.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "191kr02",
+      "title": "Исполнительница роли Мэнди в GTA 6 оценила популярные мемы с ее героиней и призналась, что ей сложно даются видеоигры",
+      "url": "https://www.playground.ru/gta_6/news/ispolnitelnitsa_roli_mendi_v_gta_6_otsenila_populyarnye_memy_s_ee_geroinej_i_priznalas_chto_ej_slozhno_dayutsya_videoigry-1901513",
+      "excerpt": "На канале IGN вышло видео, в котором Лекси Шоаиби - актриса, сыгравшая Мэнди в Grand Theft Auto VI, - реагирует на самые популярные мемы из соцсетей про свою героиню. Ролик получился живым и откровенным: Лекси...",
+      "content": "На канале IGN вышло видео, в котором Лекси Шоаиби - актриса, сыгравшая Мэнди в Grand Theft Auto VI, - реагирует на самые популярные мемы из соцсетей про свою героиню. Ролик получился живым и откровенным: Лекси...",
+      "image": "https://i.playground.ru/e/S8sWbfGbq5zI9YrgoPFumQ.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/S8sWbfGbq5zI9YrgoPFumQ.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T12:33:45.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "1u2o6po",
+      "title": "По данным СМИ, Marvel неоднократно переписывала сценарий \"Мстителей: Судный день\" во время съёмок",
+      "url": "https://www.playground.ru/misc/news/po_dannym_smi_marvel_neodnokratno_perepisyvala_stsenarij_mstitelej_sudnyj_den_vo_vremya_syomok-1901504",
+      "excerpt": "Работа над \"Мстителями: Судным днём\" сопровождалась постоянными изменениями сценария, переносами съёмок и длительными перерывами в производстве. По данным издания Vulture, Marvel приступила к съёмкам, не имея полностью готовой истории. Из-за этого актёры…",
+      "content": "Работа над \"Мстителями: Судным днём\" сопровождалась постоянными изменениями сценария, переносами съёмок и длительными перерывами в производстве. По данным издания Vulture, Marvel приступила к съёмкам, не имея полностью готовой истории. Из-за этого актёры нередко получали только...",
+      "image": "https://i.playground.ru/e/lIWb_tigFQxmXpHLQK2N6w.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/lIWb_tigFQxmXpHLQK2N6w.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T11:57:19.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
       "id": "gh-1502794241",
       "title": "peepums-de/dqm-dwm-recomp: Dragon Warrior Monsters (GBC) recompiled to run natively on Android and Windows, with HD Enhanced and HD-2D displays. Bring your own ROM.",
       "url": "https://github.com/peepums-de/dqm-dwm-recomp",
       "excerpt": "Dragon Warrior Monsters (GBC) recompiled to run natively on Android and Windows, with HD Enhanced and HD-2D displays. Bring your own ROM.",
       "image": "",
-      "publishedAt": "2026-12-20T15:09:25Z",
+      "publishedAt": "2026-12-20T15:34:47Z",
       "addedAt": "2026-12-20T15:12:37.468Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -1608,7 +2419,7 @@
       "title": "MSI’s Doctor Doom RTX 5070 hits the U.S. at $939.99 — just $10 more than the standard Ventus 2X OC, with a 12 cm Doom figure included",
       "url": "https://www.tomshardware.com/pc-components/gpus/msis-doctor-doom-rtx-5070-hits-the-u-s-at-usd939-99-just-usd10-more-than-the-standard-ventus-2x-oc-with-a-12-cm-doom-figure-included",
       "excerpt": "Newegg is now selling MSI's GeForce RTX 5070 12G Doctor Doom Edition OC graphics card for $939.99 . It features a Doctor Doom-themed design with a black shroud, green fan blades, and a matching metallic green backplate. A 12 cm Doctor Doom figure is included…",
-      "content": "Newegg is now selling MSI's GeForce RTX 5070 12G Doctor Doom Edition OC graphics card for $939.99 . It features a Doctor Doom-themed design with a black shroud, green fan blades, and a matching metallic green backplate. A 12 cm Doctor Doom figure is included.\n\n• Buy the GeForce RTX 5070 12G Doctor Doom Edition OC at Newegg\n\nMSI partnered with Marvel Studios to make the GeForce RTX 5070 12G Doctor Doom Edition OC to tie in with the recently launched Avengers: Doomsday movie. MSI launched the graphics card in Taiwan on December 16, two days before the blockbuster movie, but it has finally arrived in the U.S. market thanks to Newegg. MSI's tie-in graphics cards with films typically launch in select regions and in limited quantities, so the U.S. launch of the GeForce RTX 5070 12G Doctor Doom Edition OC is notable.\n\nUnder the black-and-green paint is a standard GeForce RTX 5070 , currently one of the best graphics cards . At the end of the day, you still get the GB205 Blackwell chip with 61,440 CUDA cores and 12GB of 28 Gbps GDDR7 memory on a 192-bit memory bus for 672 GB/s of memory bandwidth. The GeForce RTX 5070 delivers great gaming performance at 1080p (1920x1080) and 1440p (2560x1440) with some compromises in image quality.\n\nThe GeForce RTX 5070 12G Doctor Doom Edition OC matches every specification of MSI's value-focused GeForce RTX 5070 12G Ventus 2X OC. They share the same clock speeds, 250W power rating, single 16-pin power connector, and dimensions (9.3 x 5.0 x 2.0 inches). However, the Doctor Doom version is about a quarter-ounce lighter than the Ventus 2X OC.\n\nAs the \"OC\" in its name suggests, the GeForce RTX 5070 12G Doctor Doom Edition OC comes with a small factory overclock of 30 MHz. That is about 1% higher than Nvidia's reference specification, as is the case with the GeForce RTX 5070 12G Ventus 2X OC. Therefore, you can expect 1:1 performance.\n\nNewegg sells the GeForce RTX 5070 12G Ventus 2X OC for $929.99 , so the Doctor Doom paint, backplate, and the figure represent a $10 premium. For a special edition, the Doctor Doom bundle is surprisingly affordable. As a result, collectors pay almost nothing extra for the bundle.\n\nNewegg is pairing the GeForce RTX 5070 12G Doctor Doom Edition OC launch with its GPU Trade-In program . Buyers can enter their current graphics card on the website and get an estimated quote. The trade-in credit ranges from $15 to $2,500, and at the program's debut, Newegg's payouts were well below resale prices. Therefore, it is worth checking whether selling privately or using the program is better.\n\nWith no MSRP announced and no wider availability, $939.99 is the only U.S. price for now. MSI has not said how many units the U.S. gets or whether other U.S. retailers will have the graphics card in stock.\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+      "content": "Newegg is now selling MSI's GeForce RTX 5070 12G Doctor Doom Edition OC graphics card for $939.99 . It features a Doctor Doom-themed design with a black shroud, green fan blades, and a matching metallic green backplate. A 12 cm Doctor Doom figure is included.\n\n• Buy the GeForce RTX 5070 12G Doctor Doom Edition OC at Newegg\n\nMSI partnered with Marvel Studios to make the GeForce RTX 5070 12G Doctor Doom Edition OC to tie in with the recently launched Avengers: Doomsday movie. MSI launched the graphics card in Taiwan on December 16, two days before the blockbuster movie, but it has finally arrived in the U.S. market thanks to Newegg. MSI's tie-in graphics cards with films typically launch in select regions and in limited quantities, so the U.S. launch of the GeForce RTX 5070 12G Doctor Doom Edition OC is notable.\n\nUnder the black-and-green paint is a standard GeForce RTX 5070 , currently one of the best graphics cards . At the end of the day, you still get the GB205 Blackwell chip with 61,440 CUDA cores and 12GB of 28 Gbps GDDR7 memory on a 192-bit memory bus for 672 GB/s of memory bandwidth. The GeForce RTX 5070 delivers great gaming performance at 1080p (1920x1080) and 1440p (2560x1440) with some compromises in image quality.\n\nThe GeForce RTX 5070 12G Doctor Doom Edition OC matches every specification of MSI's value-focused GeForce RTX 5070 12G Ventus 2X OC. They share the same clock speeds, 250W power rating, single 16-pin power connector, and dimensions (9.3 x 5.0 x 2.0 inches). However, the Doctor Doom version is about a quarter-ounce lighter than the Ventus 2X OC.\n\nAs the \"OC\" in its name suggests, the GeForce RTX 5070 12G Doctor Doom Edition OC comes with a small factory overclock of 30 MHz. That is about 1% higher than Nvidia's reference specification, as is the case with the GeForce RTX 5070 12G Ventus 2X OC. Therefore, you can expect 1:1 performance.\n\nNewegg sells the GeForce RTX 5070 12G Ventus 2X OC for $929.99 , so the Doctor Doom paint, backplate, and the figure represent a $10 premium. For a special edition, the Doctor Doom bundle is surprisingly affordable. As a result, collectors pay almost nothing extra for the bundle.\n\nNewegg is pairing the GeForce RTX 5070 12G Doctor Doom Edition OC launch with its GPU Trade-In program . Buyers can enter their current graphics card on the website and get an estimated quote. The trade-in credit ranges from $15 to $2,500, and at the program's debut, Newegg's payouts were well below resale prices. Therefore, it is worth checking whether selling privately or using the program is better.\n\nWith no MSRP announced and no wider availability, $939.99 is the only U.S. price for now. MSI has not said how many units the U.S. gets or whether other U.S. retailers will have the graphics card in stock.\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in y our feeds.",
       "image": "https://cdn.mos.cms.futurecdn.net/egBbGLdeD4SJJXDsxVUyUG-1920-80.jpg",
       "images": [
         {
@@ -2482,8 +3293,8 @@
       "id": "1gh81gh",
       "title": "We Still Need to Memorise",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "excerpt": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 134 # Comments: 56",
-      "content": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt\n\nComments URL: https://news.ycombinator.com/item?id=50945257\n\nPoints: 134\n\n# Comments: 56",
+      "excerpt": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 154 # Comments: 63",
+      "content": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt\n\nComments URL: https://news.ycombinator.com/item?id=50945257\n\nPoints: 154\n\n# Comments: 63",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-18T00:31:00.000Z",
@@ -2985,7 +3796,7 @@
       "title": "Из-за российских ударов по Запорожью за сутки погибли четыре человека, еще 65 получили ранения",
       "url": "https://novayagazeta.eu/articles/2026/12/20/iz-za-rossiiskikh-udarov-po-zaporozhiu-za-sutki-pogibli-chetyre-cheloveka-eshche-65-poluchili-raneniia-news",
       "excerpt": "В результате российских обстрелов Запорожья за минувшие сутки погибли четыре человека, еще 65 получили ранения, среди них двое детей. Об этом сообщил президент Украины Владимир Зеленский. В городе повреждена электрическая подстанция, без света остались более…",
-      "content": "В результате российских обстрелов Запорожья за минувшие сутки погибли четыре человека, еще 65 получили ранения, среди них двое детей. Об этом сообщил президент Украины Владимир Зеленский. В городе повреждена электрическая подстанция, без света остались более 40 тысяч семей. Под российский удар также попал многоэтажный жилой дом.\nTelegram\nДнем ГСЧС сообщила , что российская армия вновь атаковала город утром. Погибли два человека, находившиеся в своей машине. Еще один человек ранен. Возник пожар на втором этаже учебного заведения, его уже потушили.\nTelegram\n🔵 Другие регионы. По словам Зеленского, российским атакам подверглись семь украинских регионов. Помимо жилых домов и энергетической инфраструктуры, под удары попали объекты железнодорожной инфраструктуры в Никополе и мобильной связи в Ровенской области.\n🔵 Удары за неделю. По данным президента, за последнюю неделю российские войска выпустили по Украине около 2200 ударных беспилотников, более тысячи авиабомб и 25 ракет.\n🔵 Поставки. Зеленский также заявил, что Киев продолжает переговоры с международными партнерами о дополнительных поставках средств противовоздушной обороны. По его словам, согласования американских пакетов помощи, которые позволили бы усилить защиту Украины от баллистических ракет, приходится ждать слишком долго.",
+      "content": "В результате российских обстрелов Запорожья за минувшие сутки погибли четыре человека, еще 65 получили ранения, среди них двое детей. Об этом сообщил президент Украины Владимир Зеленский. В городе повреждена электрическая подстанция, без света остались более 40 тысяч семей. Под российский удар также попал многоэтажный жилой дом.\nTelegram\nДнем ГСЧС сообщила , что российская армия вновь атаковала город утром. Погибли два человека, находившиеся в своей машине. Еще один человек ранен. Возник пожар на втором этаже учебного заведения, его уже потушили.\nTelegram\n🔵 Дневные атаки по Запорожью. Днем 20 декабря в течение двух часов армия РФ наносила комбинированные удары по городу. В результате погибли три человека. Еще восемь получили ранения.\nВ разных районах города разрушены два многоквартирных дома и два частных жилых дома. Взрывной волной повреждены расположенные рядом здания. В еще одном районе повреждены два торговых павильона, после чего произошло возгорание.\nTelegram\n🔵 Другие регионы. По словам Зеленского, российским атакам подверглись семь украинских регионов. Помимо жилых домов и энергетической инфраструктуры, под удары попали объекты железнодорожной инфраструктуры в Никополе и мобильной связи в Ровенской области.\n🔵 Удары за неделю. По данным президента, за последнюю неделю российские войска выпустили по Украине около 2200 ударных беспилотников, более тысячи авиабомб и 25 ракет.\n🔵 Поставки. Зеленский также заявил, что Киев продолжает переговоры с международными партнерами о дополнительных поставках средств противовоздушной обороны. По его словам, согласования американских пакетов помощи, которые позволили бы усилить защиту Украины от баллистических ракет, приходится ждать слишком долго.",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-20T09:56:33.000Z",
@@ -4351,12 +5162,12 @@
       "id": "11nia7u",
       "title": "ВСУ снова атаковали Крымский мост. Движение поездов остановлено",
       "url": "https://meduza.io/news/2026/12/20/vsu-snova-atakovali-krymskiy-most-dvizhenie-po-nemu-ostanovleno",
-      "excerpt": "ВСУ атаковали Крымский мост ракетами и беспилотниками, сообщил глава аннексированного Крыма Сергей Аксенов. По его данным, в сторону моста выпустили более 200 дронов и ракет. В Южной пригородной пассажирской компании ранее сообщили, что движение поездов по…",
-      "content": "ВСУ атаковали Крымский мост ракетами и беспилотниками, сообщил глава аннексированного Крыма Сергей Аксенов. \n\nПо его данным, в сторону моста выпустили более 200 дронов и ракет. \n\nВ Южной пригородной пассажирской компании ранее сообщили, что движение поездов по Крымскому мосту приостановлено. Об остановке движения по мосту сообщил и Аксенов. \n\nПоследствия атаки пока неизвестны. \n\nУкраинский телеграм-канал «Крымский ветер» утверждает, что под атаку также попала нефтебаза в Керчи. Подтверждения этой информации нет. \n\nПредыдущая атака по Крымскому мосту произошла в ночь на 18 декабря. Днем в тот же день движение по железнодорожной части моста было восстановлено. Вице-премьер РФ Марат Хуснуллин говорил, что критического ущерба мосту не нанесено. «Мы провели обследование, да, риски есть, но считаем, что мост будет функционировать», — заявил он.\n\nЕще одна атака на мост произошла в ноябре. В результате нее одна из двух арок моста — автомобильная — обрушилась. С тех пор автомобильное движение по мосту закрыто.\n\nЧитайте также\n\n• «Я сейчас не буду называть сроков». Путин — о восстановлении Крымского моста\n\n• Правительство России отказалось называть сроки восстановления Крымского моста. Но утверждает, что «строители работают полным ходом»\n\n• Как живется крымчанам после обрушения автомобильной части Крымского моста? «Света нет. Уехать возможности нет. Цены летят в космос» «Русская служба Би-би-си» поговорила с жителями полуострова",
-      "image": "https://meduza.io/imgly/share/1797747301/news/2026/12/20/vsu-snova-atakovali-krymskiy-most-dvizhenie-po-nemu-ostanovleno",
+      "excerpt": "ВСУ атаковали Крымский мост ракетами и беспилотниками, сообщил глава аннексированного Крыма Сергей Аксенов. Продолжение Генштаб ВСУ заявил, что железнодорожная часть Крымского моста непригодна для использования после нового удара По его данным, в сторону…",
+      "content": "ВСУ атаковали Крымский мост ракетами и беспилотниками, сообщил глава аннексированного Крыма Сергей Аксенов. \n\nПродолжение\n\n• Генштаб ВСУ заявил, что железнодорожная часть Крымского моста непригодна для использования после нового удара\n\nПо его данным, в сторону моста выпустили более 200 дронов и ракет. \n\nВ Южной пригородной пассажирской компании ранее сообщили, что движение поездов по Крымскому мосту приостановлено. Об остановке движения по мосту сообщил и Аксенов. \n\nПоследствия атаки пока неизвестны. \n\nУкраинский телеграм-канал «Крымский ветер» утверждает, что под атаку также попала нефтебаза в Керчи. Подтверждения этой информации нет. \n\nПредыдущая атака по Крымскому мосту произошла в ночь на 18 декабря. Днем в тот же день движение по железнодорожной части моста было восстановлено. Вице-премьер РФ Марат Хуснуллин говорил, что критического ущерба мосту не нанесено. «Мы провели обследование, да, риски есть, но считаем, что мост будет функционировать», — заявил он.\n\nЕще одна атака на мост произошла в ноябре. В результате нее одна из двух арок моста — автомобильная — обрушилась. С тех пор автомобильное движение по мосту закрыто.\n\nЧитайте также\n\n• «Я сейчас не буду называть сроков». Путин — о восстановлении Крымского моста\n\n• Правительство России отказалось называть сроки восстановления Крымского моста. Но утверждает, что «строители работают полным ходом»\n\n• Как живется крымчанам после обрушения автомобильной части Крымского моста? «Света нет. Уехать возможности нет. Цены летят в космос» «Русская служба Би-би-си» поговорила с жителями полуострова",
+      "image": "https://meduza.io/imgly/share/1797780819/news/2026/12/20/vsu-snova-atakovali-krymskiy-most-dvizhenie-po-nemu-ostanovleno",
       "images": [
         {
-          "url": "https://meduza.io/imgly/share/1797747301/news/2026/12/20/vsu-snova-atakovali-krymskiy-most-dvizhenie-po-nemu-ostanovleno",
+          "url": "https://meduza.io/imgly/share/1797780819/news/2026/12/20/vsu-snova-atakovali-krymskiy-most-dvizhenie-po-nemu-ostanovleno",
           "alt": ""
         }
       ],
@@ -6707,8 +7518,8 @@
       "id": "dwn8s6",
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "excerpt": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 877 # Comments: 399",
-      "content": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\n\nComments URL: https://news.ycombinator.com/item?id=50971112\n\nPoints: 877\n\n# Comments: 399",
+      "excerpt": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 888 # Comments: 404",
+      "content": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\n\nComments URL: https://news.ycombinator.com/item?id=50971112\n\nPoints: 888\n\n# Comments: 404",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T22:47:07.000Z",
@@ -6724,7 +7535,7 @@
       "url": "https://github.com/fthomys/the-found-expedition",
       "excerpt": "The Found Expedition: a static recompilation of Pitfall: The Lost Expedition (Xbox) for Windows, Linux and macOS",
       "image": "",
-      "publishedAt": "2026-12-20T15:08:42Z",
+      "publishedAt": "2026-12-20T16:03:42Z",
       "addedAt": "2026-12-19T23:27:43.780Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -8460,7 +9271,7 @@
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "excerpt": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we…",
-      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 1649\n\n# Comments: 496",
+      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 1667\n\n# Comments: 501",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T18:29:30.000Z",
@@ -9023,7 +9834,7 @@
       "url": "https://github.com/xmoezzz/CrySirror",
       "excerpt": "A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware.",
       "image": "",
-      "publishedAt": "2026-12-20T14:49:32Z",
+      "publishedAt": "2026-12-20T16:02:49Z",
       "addedAt": "2026-12-19T17:52:46.880Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -9036,7 +9847,7 @@
       "url": "https://github.com/vVKamiVv/New-Persona-3D",
       "excerpt": "Persona Q and Persona Q2 (3DS) on PC: recompiled with 3dsrecomp, run by Zakuro",
       "image": "",
-      "publishedAt": "2026-12-20T03:12:30Z",
+      "publishedAt": "2026-12-20T15:58:21Z",
       "addedAt": "2026-12-19T17:52:46.880Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -16473,7 +17284,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-20T15:11:17Z",
+      "publishedAt": "2026-12-20T16:03:24Z",
       "addedAt": "2026-12-19T01:14:13.906Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -23392,6 +24203,19 @@
       "addedAt": "2026-12-18T17:52:50.577Z"
     },
     {
+      "id": "gh-1462121218",
+      "title": "RodoLy/TraumaCenterSORecomp: Trauma Center Second Opinion Recompiled PC native",
+      "url": "https://github.com/RodoLy/TraumaCenterSORecomp",
+      "excerpt": "Trauma Center Second Opinion Recompiled PC native",
+      "image": "",
+      "publishedAt": "2026-12-20T16:04:32Z",
+      "addedAt": "2026-12-18T16:54:30.508Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1429985030",
       "title": "jammyfu/reverse-engineering-atlas: Find existing work before reversing your own: a cross-platform map of game decompilations, app reimplementations, firmware and analysis tools.",
       "url": "https://github.com/jammyfu/reverse-engineering-atlas",
@@ -23424,19 +24248,6 @@
       "excerpt": "Native PC, Mac, Linux and iPad/iPhone port of Metropolis Street Racer (Dreamcast) by static recompilation: races at 60 fps and beyond, up to 8x resolution, MSAA, SMAA, FSR 1.",
       "image": "",
       "publishedAt": "2026-12-18T17:41:33Z",
-      "addedAt": "2026-12-18T16:54:30.508Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1462121218",
-      "title": "RodoLy/TraumaCenterSORecomp: Trauma Center Second Opinion Recompiled PC native",
-      "url": "https://github.com/RodoLy/TraumaCenterSORecomp",
-      "excerpt": "Trauma Center Second Opinion Recompiled PC native",
-      "image": "",
-      "publishedAt": "2026-12-18T16:37:05Z",
       "addedAt": "2026-12-18T16:54:30.508Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -44317,7 +45128,7 @@
       "url": "https://github.com/fabiangreffrath/taradino",
       "excerpt": "SDL3 Port of Rise of the Triad",
       "image": "",
-      "publishedAt": "2026-12-20T13:20:47Z",
+      "publishedAt": "2026-12-20T15:16:01Z",
       "addedAt": "2026-12-17T15:45:17.001Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -56237,7 +57048,7 @@
       "url": "https://github.com/xfynx/prsche-disasm",
       "excerpt": "Reverse engineering and C/C++ source recovery of Need for Speed: Porsche Unleashed / Porsche 2000 (NFS5, PC 2000), with original-binary indexes, native differential tests and Rust port research.",
       "image": "",
-      "publishedAt": "2026-12-20T15:06:36Z",
+      "publishedAt": "2026-12-20T16:01:03Z",
       "addedAt": "2026-12-16T22:20:25.102Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -63029,26 +63840,6 @@
       "sourceId": "mit-ai",
       "source": "MIT Technology Review",
       "category": "ai",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "tcs5y8",
-      "title": "Playdate is getting a $30 price cut",
-      "url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
-      "excerpt": "Panic is doing something unusual in this era of price hikes : It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank, from $229 to $199 . The Playdate, after being…",
-      "content": "Panic is doing something unusual in this era of price hikes : It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank, from $229 to $199 . The Playdate, after being out of stock for months, is also available to buy again in the US with free shipping.\n\nThe new $199 price - which is actually a return to a previous price - is possible in part because of Teenage Engineering, which helped design the Playdate and is now handling manufacturing and shipping. Teenage Engineering will also be selling the Playdate through its online store and at a physical pop- …",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/vpavic_220415_5149_0080.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
-      "images": [
-        {
-          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/vpavic_220415_5149_0080.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
-          "alt": "A photo of the Playdate handheld."
-        }
-      ],
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "sourceId": "verge-ent",
-      "source": "The Verge Entertainment",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
@@ -83148,26 +83939,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "14imw95",
-      "title": "СМИ: Nintendo ужесточила правила публикации игр в eShop в рамках борьбы с низкокачественными «клонами»",
-      "url": "https://dtf.ru/gameindustry/5473483-nintendo-uzhestochila-pravila-publikatsii-igr-v-eshop",
-      "excerpt": "Нарушителям грозит наказание вплоть до блокировки аккаунтов разработчиков.",
-      "content": "Нарушителям грозит наказание вплоть до блокировки аккаунтов разработчиков.",
-      "image": "https://leonardo.osnova.io/89909ca8-62b9-549c-adfb-5977533682b2/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/89909ca8-62b9-549c-adfb-5977533682b2/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T18:04:44.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "6rn2fb",
       "title": "РФ засудила громадянина Естонії до 10 років у справі про найманство. Він стверджує, що на фронті не був",
       "url": "https://www.radiosvoboda.org/a/news-rf-zasudyla-hromadjanyna-estoniji-za-najmanstvo/33919729.html",
@@ -83185,46 +83956,6 @@
       "source": "Radio Svoboda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "1buy4ir",
-      "title": "Наследие «Рыцаря Аркхема», новый голос Бэтмена и нескорый релиз: инсайдер рассекретил подробности следующей Batman: Arkham от Rocksteady",
-      "url": "https://3dnews.ru/1152621/nasledie-ritsarya-arkhema-noviy-golos-betmena-i-neskoriy-reliz-insayder-rassekretil-podrobnosti-sleduyushchey-batman-arkham-ot-rocksteady",
-      "excerpt": "Разработчики из Rocksteady Studios не спешат делиться деталями следующего проекта после провального кооперативного боевика Suicide Squad: Kill the Justice League. Новая информация об игре поступила из неофициального источника.",
-      "content": "Разработчики из Rocksteady Studios не спешат делиться деталями следующего проекта после провального кооперативного боевика Suicide Squad: Kill the Justice League. Новая информация об игре поступила из неофициального источника.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/14/1152621/00.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/14/1152621/00.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T18:01:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "1q6x3qb",
-      "title": "Слух: Роджер Крейг Смит сыграет Бэтмена в новой Arkham",
-      "url": "https://stopgame.ru/newsdata/73892/sluh_rodzher_kreyg_smit_sygraet_betmena_v_novoy_arkham",
-      "excerpt": "Актёр Роджер Крейг Смит (Roger Craig Smith) исполнит роль Тёмного Рыцаря в следующей части Batman: Arkham. Об этом сообщил Zay — совладелец X-аккаунта LEGO Games News, ранее отметившийся верными инсайдами. Zay также упомянул, что игру разрабатывают на движке…",
-      "content": "Актёр Роджер Крейг Смит (Roger Craig Smith) исполнит роль Тёмного Рыцаря в следующей части Batman: Arkham. Об этом сообщил Zay — совладелец X-аккаунта LEGO Games News, ранее отметившийся верными инсайдами. Zay также упомянул, что игру разрабатывают на движке Unreal Engine 5.… […]",
-      "image": "https://images.stopgame.ru/news/2026/12/14/RdbSd-A.jpg",
-      "images": [
-        {
-          "url": "https://images.stopgame.ru/news/2026/12/14/RdbSd-A.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T18:00:19.000Z",
-      "sourceId": "stopgame",
-      "source": "StopGame",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
@@ -83326,30 +84057,6 @@
       "sourceId": "pcgamer",
       "source": "PC Gamer",
       "category": "pc",
-      "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "1c9zfl4",
-      "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-      "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
-      "excerpt": "Many Xbox users recently found themselves temporarily suspended from the console's online services after getting reported for a mildly profane Grand Theft Auto VI achievement posted to their public activity feeds. Now, Microsoft says it has issued a fix to a…",
-      "content": "Many Xbox users recently found themselves temporarily suspended from the console's online services after getting reported for a mildly profane Grand Theft Auto VI achievement posted to their public activity feeds. Now, Microsoft says it has issued a fix to a problem it says was causing these accounts to be \"incorrectly suspended.\"\n\nSlight GTA VI spoilers follow.\n\nThe snafu centers on a GTA VI achievement named \"T**s Ass Drug Money\" (asterisks in original achievement name), a reference to a line delivered by Boobie in Chapter 2 of the game. Players automatically receive this achievement upon completing Chapter 2, and most Xbox accounts note that occurrence by default with an automatic post to their public activity feeds (turning this behavior off requires diving into Xbox privacy settings ).\n\nRead full article\n\nComments",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6-1152x648.jpg",
-      "images": [
-        {
-          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6-1152x648.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6-500x500.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T17:55:56.000Z",
-      "sourceId": "ars-gaming",
-      "source": "Ars Technica Gaming",
-      "category": "games",
       "lang": "en",
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
@@ -83652,26 +84359,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "8air3i",
-      "title": "«Властелин колец: Охота на Голлума» получил первый тизер с Арагорном и Гэндальфом",
-      "url": "https://www.igromania.ru/news/170693/vlastelin-kolets-ohota-na-golluma-poluchil-pervyij-tizer-s-aragornom-i-gendalfom/",
-      "excerpt": "Фильм «Властелин колец: Охота на Голлума» получил первый тизер, показывающий знакомых и новых героев истории.",
-      "content": "Фильм «Властелин колец: Охота на Голлума» получил первый тизер, показывающий знакомых и новых героев истории.",
-      "image": "https://newcdn.igromania.ru//r/3389cce3cfedc3111c905db2f10b0d41/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/14/fb271acb-107d-4586-8e85-66710b873464.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/3389cce3cfedc3111c905db2f10b0d41/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/14/fb271acb-107d-4586-8e85-66710b873464.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T17:13:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "1vy25oj",
       "title": "Gemini Agent",
       "url": "https://gemini.google/overview/agent/",
@@ -83767,26 +84454,6 @@
       "source": "VGC",
       "category": "industry",
       "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "1hx5y7s",
-      "title": "Warner Bros. представила тизер-трейлер фильма «Властелин колец: Охота на Голлума»",
-      "url": "https://dtf.ru/cinema/5184801-tizer-filma-vlastelin-kolec-ohota-na-golluma",
-      "excerpt": "В ролике, помимо прочего, показали персонажей Ани Тейлор-Джой и Джейми Дорнана.",
-      "content": "В ролике, помимо прочего, показали персонажей Ани Тейлор-Джой и Джейми Дорнана.",
-      "image": "https://leonardo.osnova.io/9c40130f-6868-53b5-86df-2ba16b7d2a8a/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/9c40130f-6868-53b5-86df-2ba16b7d2a8a/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T17:05:27.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
@@ -83968,26 +84635,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "1b3lvjd",
-      "title": "15 минут геймплея из DLC Racers Paradise для Forza Horizon 6",
-      "url": "https://stopgame.ru/newsdata/73891/15_minut_geympleya_iz_dlc_racers_paradise_dlya_forza_horizon_6",
-      "excerpt": "Через месяц студия Playground Games выпустит первое дополнение для Forza Horizon 6 под названием Racers Paradise. В честь полноценного анонса DLC на The Game Awards 2026 разработчики подготовили […]",
-      "content": "Через месяц студия Playground Games выпустит первое дополнение для Forza Horizon 6 под названием Racers Paradise. В честь полноценного анонса DLC на The Game Awards 2026 разработчики подготовили […]",
-      "image": "https://images.stopgame.ru/news/2026/12/14/8E68kKCwd.jpg",
-      "images": [
-        {
-          "url": "https://images.stopgame.ru/news/2026/12/14/8E68kKCwd.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T16:51:10.000Z",
-      "sourceId": "stopgame",
-      "source": "StopGame",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "1eexaxv",
       "title": "Valve recruits Gabe Newell and explores Half-Life 2's \"unfinished third episode\" in book update",
       "url": "https://www.gamesradar.com/games/fps/valve-recruits-gabe-newell-and-explores-half-life-2s-unfinished-third-episode-in-an-update-to-a-book-that-was-out-of-print-for-over-20-years/",
@@ -84151,30 +84798,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "n92kp5",
-      "title": "Расширенное издание книги Half-Life 2: Raising the Bar с деталями третьего эпизода выйдет в июне 2027 года",
-      "url": "https://dtf.ru/read/5473365-perezdanie-knigi-half-life-2-raising-the-bar",
-      "excerpt": "Её собирались перевыпустить ещё в 2025-м.",
-      "content": "Её собирались перевыпустить ещё в 2025-м.",
-      "image": "https://leonardo.osnova.io/9d544176-1144-5b3e-96cd-75d15e10c942/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/9d544176-1144-5b3e-96cd-75d15e10c942/",
-          "alt": ""
-        },
-        {
-          "url": "https://leonardo.osnova.io/35e2f5af-3b12-57ab-bcb6-66db9343bef5/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T16:30:50.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "vlr2ln",
       "title": "A year after Doom modding drama spawned a shiny new fork, the source port that underpins tons of popular Doom mods has been archived",
       "url": "https://www.rockpapershotgun.com/a-year-after-doom-modding-drama-spawned-a-shiny-new-fork-the-source-port-that-underpins-tons-of-popular-doom-mods-has-been-archived",
@@ -84216,26 +84839,6 @@
       "source": "Push Square",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "hct70d",
-      "title": "Larian раскрыла, когда покажет геймплей Divinity — амбициозной RPG, которая «затмит Baldur’s Gate 3 буквально по всем фронтам»",
-      "url": "https://3dnews.ru/1152617/larian-raskrila-kogda-pokaget-geympley-divinity-ambitsioznoy-rpg-kotoraya-zatmit-baldurs-gate-3-bukvalno-po-vsem-frontam",
-      "excerpt": "В отличие от прошлогодней церемонии, прошедшая The Game Awards 2026 осталась без амбициозной фэнтезийной пошаговой ролевой игры Divinity от бельгийской Larian Studios (Baldur’s Gate 3), но долго следующего показа ждать не придётся.",
-      "content": "В отличие от прошлогодней церемонии, прошедшая The Game Awards 2026 осталась без амбициозной фэнтезийной пошаговой ролевой игры Divinity от бельгийской Larian Studios (Baldur’s Gate 3), но долго следующего показа ждать не придётся.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/14/1152617/00.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/14/1152617/00.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T16:29:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
@@ -84451,46 +85054,6 @@
       "sourceId": "novaya",
       "source": "Novaya Gazeta Europe",
       "category": "war",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "19dllqn",
-      "title": "Завтра Halo: Campaign Evolved пополнится режимом Firefight",
-      "url": "https://stopgame.ru/newsdata/73888/zavtra_halo_campaign_evolved_popolnitsya_rezhimom_firefight",
-      "excerpt": "Трейлер обновления.… […]",
-      "content": "Трейлер обновления.… […]",
-      "image": "https://images.stopgame.ru/news/2026/12/14/TVaxiCOz_.jpg",
-      "images": [
-        {
-          "url": "https://images.stopgame.ru/news/2026/12/14/TVaxiCOz_.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T16:12:47.000Z",
-      "sourceId": "stopgame",
-      "source": "StopGame",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "1ov8v66",
-      "title": "Голосование за лучшие игры 2026 года уже началось!",
-      "url": "https://stopgame.ru/newsdata/73890/golosovanie_za_luchshie_igry_2026_goda_uzhe_nachalos",
-      "excerpt": "Grand Theft Auto VI вынесла почти все награды на The Game Awards 2026 и наверняка ограбит ещё не одну игровую премию, в которой будет представлена. Повторится ли ситуация на голосовании от StopGame.ru? Всё зависит от вас, дорогие читатели!… […]",
-      "content": "Grand Theft Auto VI вынесла почти все награды на The Game Awards 2026 и наверняка ограбит ещё не одну игровую премию, в которой будет представлена. Повторится ли ситуация на голосовании от StopGame.ru? Всё зависит от вас, дорогие читатели!… […]",
-      "image": "https://images.stopgame.ru/news/2026/12/14/4NvvEXJnR.jpg",
-      "images": [
-        {
-          "url": "https://images.stopgame.ru/news/2026/12/14/4NvvEXJnR.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T16:05:22.000Z",
-      "sourceId": "stopgame",
-      "source": "StopGame",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
@@ -84764,26 +85327,6 @@
       "sourceId": "dw-ru",
       "source": "DW Russian",
       "category": "war",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "dqpk7i",
-      "title": "Mundfish приглашает на закрытое тестирование Atomic Heart: The CUBE",
-      "url": "https://stopgame.ru/newsdata/73889/mundfish_priglashaet_na_zakrytoe_testirovanie_atomic_heart_the_cube",
-      "excerpt": "На днях студия Munsfish приняла участие в церемонии The Game Awards 2026 и показала полноценный трейлер геймплея Atomic Heart: The CUBE. Вскоре после этого разработчики объявили, что готовят серию закрытых тестов, к которым могут присоединиться простые…",
-      "content": "На днях студия Munsfish приняла участие в церемонии The Game Awards 2026 и показала полноценный трейлер геймплея Atomic Heart: The CUBE. Вскоре после этого разработчики объявили, что готовят серию закрытых тестов, к которым могут присоединиться простые игроки.… […]",
-      "image": "https://images.stopgame.ru/news/2026/12/14/Lq20dEKp.jpg",
-      "images": [
-        {
-          "url": "https://images.stopgame.ru/news/2026/12/14/Lq20dEKp.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T15:39:16.000Z",
-      "sourceId": "stopgame",
-      "source": "StopGame",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
