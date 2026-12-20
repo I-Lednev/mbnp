@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T23:27:47.740Z",
-  "tookMs": 7661,
+  "generatedAt": "2026-12-19T23:59:56.219Z",
+  "tookMs": 11567,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,7 +24,7 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 377,
+    "ai": 378,
     "games": 600,
     "announces": 60,
     "mobile": 0,
@@ -33,17 +33,17 @@
     "software": 97,
     "science": 326,
     "entertainment": 600,
-    "ports": 258,
+    "ports": 259,
     "pc": 171,
     "consoles": 485,
-    "hardware": 180,
+    "hardware": 181,
     "industry": 82,
     "updates": 39,
     "aimods": 19,
-    "aisoft": 108,
-    "cars": 493,
+    "aisoft": 109,
+    "cars": 494,
     "war": 549,
-    "total": 4509
+    "total": 4514
   },
   "sourceCount": 89,
   "sources": [
@@ -721,6 +721,118 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1487449151",
+      "title": "thypirate/psx-recomp-skills: Agent Skills for recompiling PlayStation 1 games into native PC ports with PSXRecomp. Tested with Claude Code and Codex; open Agent Skills format. No game data.",
+      "url": "https://github.com/thypirate/psx-recomp-skills",
+      "excerpt": "Agent Skills for recompiling PlayStation 1 games into native PC ports with PSXRecomp. Tested with Claude Code and Codex; open Agent Skills format. No game data.",
+      "image": "",
+      "publishedAt": "2026-12-19T23:46:41Z",
+      "addedAt": "2026-12-19T23:59:48.527Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "cnstgk",
+      "title": "Пятилетняя GeForce RTX 3070 Ti собралась вернуться в Европу — в исполнении Gigabyte",
+      "url": "https://3dnews.ru/1152869",
+      "excerpt": "Вслед за появлением в продаже обновлённой Gainward GeForce RTX 3070 Ti в Китае аналогичная видеокарта обнаружилась в каталогах европейских продавцов. На этот раз речь идёт о Gigabyte GeForce RTX 3070 Ti Gaming OC 8G Rev. 2.0, которая, предположительно, тоже…",
+      "content": "Вслед за появлением в продаже обновлённой Gainward GeForce RTX 3070 Ti в Китае аналогичная видеокарта обнаружилась в каталогах европейских продавцов. На этот раз речь идёт о Gigabyte GeForce RTX 3070 Ti Gaming OC 8G Rev. 2.0, которая, предположительно, тоже оснащена графическим процессором GA102, изначально предназначавшимся для более производительной GeForce RTX 3080 Ti. Источник изображения: videocardz.com",
+      "image": "https://3dnews.ru/assets/external/illustrations/2026/12/19/1152869/3070TI-GA103.jpg",
+      "images": [
+        {
+          "url": "https://3dnews.ru/assets/external/illustrations/2026/12/19/1152869/3070TI-GA103.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T23:40:00.000Z",
+      "sourceId": "3dnews-hardware",
+      "source": "3DNews Железо",
+      "category": "hardware",
+      "lang": "ru",
+      "addedAt": "2026-12-19T23:59:44.652Z"
+    },
+    {
+      "id": "1kh8dws",
+      "title": "Zendaya Felt “Inherently Protective” Playing Mother Of Teens In ‘Dune: Part Three’: “It Wasn’t Hard At All”",
+      "url": "https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/",
+      "excerpt": "With a time jump in Dune: Part Three, Zendaya had to get in touch with her maternal side to reprise her role as Chani. The Golden Globe winner noted that it “wasn’t hard at all” playing a mother to teenage twin characters Ghanima (Ida Brooke) and Leto II…",
+      "content": "With a time jump in Dune: Part Three, Zendaya had to get in touch with her maternal side to reprise her role as Chani. The Golden Globe winner noted that it “wasn’t hard at all” playing a mother to teenage twin characters Ghanima (Ida Brooke) and Leto II (Nakoa-Wolf Momoa), despite being only 30 in […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/MCDDUPA_WB128_5ac81b.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/MCDDUPA_WB128_5ac81b.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/MCDDUPA_WB139_8c6a72.jpg?w=1024&h=1000",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T23:34:37.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:59:44.652Z"
+    },
+    {
+      "id": "e10e0s",
+      "title": "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090",
+      "url": "https://habr.com/ru/articles/1122532/",
+      "excerpt": "Считается, что локальным моделям нельзя давать большие задачи: контекст маленький, внимание рассеивается, поэтому работу надо резать на мелкие кусочки и скармливать по одному. Методологии Spec Driven Development этому только помогают: спека, план, список…",
+      "content": "Считается, что локальным моделям нельзя давать большие задачи: контекст маленький, внимание рассеивается, поэтому работу надо резать на мелкие кусочки и скармливать по одному. Методологии Spec Driven Development этому только помогают: спека, план, список задач, и всё это на каждую user story. А уж если отдать модели с домашней видеокарты целое приложение за один раз, то это вообще несерьёзно…\n\nЯ решил проверить, где находится этот предел: какого размера story ещё можно отдать локальной модели, а какую уже пора делить.\n\nTLDR: Qwen4 35B A3B на RTX 3090 собирает приложение на 120 критериев приёмки одной story, в трёх прогонах из трёх и каждый раз с первой попытки. Дробление на тех размерах, что я проверил, только замедляло работу. А «пределы», которые я по дороге находил, дважды оказывались ошибками в моих же тестах. Скрытые тесты помогают контролировать код, не вчитываясь в него, но одних тестов мало.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/2a/29/16/2a29167b824c247efa699ae73c61defb.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/2a/29/16/2a29167b824c247efa699ae73c61defb.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T23:30:09.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-19T23:59:44.652Z"
+    },
+    {
+      "id": "3fkg8c",
+      "title": "Мороз и запотевшие стекла: что проверить, если печка в машине не греет?",
+      "url": "https://www.zr.ru/content/news/990078-moroz-i-zapotevshie-stekla-chto/",
+      "excerpt": "Перечислены причины плохой работы автомобильного отопителя в мороз",
+      "content": "Перечислены причины плохой работы автомобильного отопителя в мороз",
+      "image": "https://www.zr.ru/_ah/img/SmGZaaNApOtzWLcjZERWDA",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/SmGZaaNApOtzWLcjZERWDA",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-19T23:30:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-19T23:59:44.652Z"
+    },
+    {
+      "id": "dwn8s6",
+      "title": "Don't Pay Claude API Rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "excerpt": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 182 # Comments: 63",
+      "content": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\n\nComments URL: https://news.ycombinator.com/item?id=50971112\n\nPoints: 182\n\n# Comments: 63",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-19T23:59:44.652Z"
+    },
     {
       "id": "gh-1503334969",
       "title": "fthomys/the-found-expedition: The Found Expedition: a static recompilation of Pitfall: The Lost Expedition (Xbox) for Windows, Linux and macOS",
@@ -1464,6 +1576,19 @@
       "addedAt": "2026-12-19T23:27:40.079Z"
     },
     {
+      "id": "gh-1410990118",
+      "title": "nsmbu-recomp/nsmbu-recomp: New Super Mario Bros. U: Native Port / Recompilation",
+      "url": "https://github.com/nsmbu-recomp/nsmbu-recomp",
+      "excerpt": "New Super Mario Bros. U: Native Port / Recompilation",
+      "image": "",
+      "publishedAt": "2026-12-19T23:56:50Z",
+      "addedAt": "2026-12-19T21:11:57.612Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1502426875",
       "title": "TheRealDimas/koelsch: KOELSCH is a standalone Windows x64 fork of VODKA, a standalone Xbox Series S / X Compability Layer. It adds console and handheld profiles, upscaling and frame generation, NVIDIA RTX and AMD Radeon tuning, HDR, keyboard and mouse controls, a game-copy library, mods, saves, and diagnostics. Supply your own game copy; no game files are included.",
       "url": "https://github.com/TheRealDimas/koelsch",
@@ -1496,19 +1621,6 @@
       "excerpt": "Static recompilation of TechnoMage",
       "image": "",
       "publishedAt": "2026-12-19T20:55:36Z",
-      "addedAt": "2026-12-19T21:11:57.612Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1410990118",
-      "title": "nsmbu-recomp/nsmbu-recomp: New Super Mario Bros. U: Native Port / Recompilation",
-      "url": "https://github.com/nsmbu-recomp/nsmbu-recomp",
-      "excerpt": "New Super Mario Bros. U: Native Port / Recompilation",
-      "image": "",
-      "publishedAt": "2026-12-19T20:42:03Z",
       "addedAt": "2026-12-19T21:11:57.612Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -2460,10 +2572,10 @@
     },
     {
       "id": "8k6oc1",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "excerpt": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we…",
-      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 896\n\n# Comments: 308",
+      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 935\n\n# Comments: 325",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T18:29:30.000Z",
@@ -2957,8 +3069,8 @@
       "id": "iouyib",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
-      "excerpt": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1531 # Comments: 390",
-      "content": "Article URL: https://github.com/the-shop/mitnc\n\nComments URL: https://news.ycombinator.com/item?id=50966598\n\nPoints: 1531\n\n# Comments: 390",
+      "excerpt": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1572 # Comments: 393",
+      "content": "Article URL: https://github.com/the-shop/mitnc\n\nComments URL: https://news.ycombinator.com/item?id=50966598\n\nPoints: 1572\n\n# Comments: 393",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T16:14:51.000Z",
@@ -2982,12 +3094,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1370873846",
-      "title": "yozander2009-stack/Metroid-Dread-Recomp: Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
-      "url": "https://github.com/yozander2009-stack/Metroid-Dread-Recomp",
-      "excerpt": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
+      "id": "gh-1421388779",
+      "title": "koaque/Metropolismania-PC: Metropolismania PC: a native PC port of Metropolismania (PS2) by static recompilation with PS2Recomp. Bring your own disc.",
+      "url": "https://github.com/koaque/Metropolismania-PC",
+      "excerpt": "Metropolismania PC: a native PC port of Metropolismania (PS2) by static recompilation with PS2Recomp. Bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-19T20:04:34Z",
+      "publishedAt": "2026-12-19T23:49:19Z",
       "addedAt": "2026-12-19T17:52:47.799Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -2995,12 +3107,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1421388779",
-      "title": "koaque/Metropolismania-PC: Metropolismania PC: a native PC port of Metropolismania (PS2) by static recompilation with PS2Recomp. Bring your own disc.",
-      "url": "https://github.com/koaque/Metropolismania-PC",
-      "excerpt": "Metropolismania PC: a native PC port of Metropolismania (PS2) by static recompilation with PS2Recomp. Bring your own disc.",
+      "id": "gh-1370873846",
+      "title": "yozander2009-stack/Metroid-Dread-Recomp: Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
+      "url": "https://github.com/yozander2009-stack/Metroid-Dread-Recomp",
+      "excerpt": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
       "image": "",
-      "publishedAt": "2026-12-19T17:47:42Z",
+      "publishedAt": "2026-12-19T20:04:34Z",
       "addedAt": "2026-12-19T17:52:47.799Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -10472,7 +10584,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-19T23:26:09Z",
+      "publishedAt": "2026-12-19T23:43:31Z",
       "addedAt": "2026-12-19T01:14:13.906Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -45677,7 +45789,7 @@
       "url": "https://github.com/starboard-nx/sm3dl-switch",
       "excerpt": "Unofficial native Nintendo Switch port of Super Mario 3D Land",
       "image": "",
-      "publishedAt": "2026-12-19T19:42:52Z",
+      "publishedAt": "2026-12-19T23:41:18Z",
       "addedAt": "2026-12-17T08:49:10.251Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -50236,7 +50348,7 @@
       "url": "https://github.com/xfynx/prsche-disasm",
       "excerpt": "Reverse engineering and C/C++ source recovery of Need for Speed: Porsche Unleashed / Porsche 2000 (NFS5, PC 2000), with original-binary indexes, native differential tests and Rust port research.",
       "image": "",
-      "publishedAt": "2026-12-19T23:26:38Z",
+      "publishedAt": "2026-12-19T23:50:16Z",
       "addedAt": "2026-12-16T22:20:25.102Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -50874,7 +50986,7 @@
       "url": "https://github.com/TheGh0stShip/RenegadeVita",
       "excerpt": "Native PS Vita and PSTV port of Command & Conquer: Renegade using the original EA/Westwood engine. Experimental campaign build • M13 and M01 completed on Vita • PC game files required.",
       "image": "",
-      "publishedAt": "2026-12-19T22:04:02Z",
+      "publishedAt": "2026-12-19T23:57:40Z",
       "addedAt": "2026-12-16T21:40:09.395Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -60928,26 +61040,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "kht9sq",
-      "title": "Fremantle Sells Jamie Oliver Shows Into Netherlands, Australia (EXCLUSIVE)",
-      "url": "https://variety.com/2026/tv/global/jamie-oliver-fremantle-sales-netherlands-australia-1236976419/",
-      "excerpt": "Fremantle has inked new sales deals with broadcasters in The Netherlands and Australia for its portfolio of Jamie Oliver shows as part of a new agreement with the Jamie Oliver Group. Dutch broadcaster Talpa has taken a multi-year output deal for Oliver’s…",
-      "content": "Fremantle has inked new sales deals with broadcasters in The Netherlands and Australia for its portfolio of Jamie Oliver shows as part of a new agreement with the Jamie Oliver Group. Dutch broadcaster Talpa has taken a multi-year output deal for Oliver’s shows, with its NET5 network acquiring first-run Jamie Oliver programming over the next […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Jamie-Oliver.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/Jamie-Oliver.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "xmmj2x",
       "title": "Taki Udon Confirms New SuperStation Memory Cards Are 'Shipping Now' and Offers Minor Updates on Other Projects",
       "url": "https://www.timeextension.com/news/2026/12/taki-udon-confirms-new-superstation-memory-cards-are-shipping-now-and-offers-minor-updates-on-other-projects",
@@ -64407,12 +64499,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1396842451",
-      "title": "ChupathingyCE/chupathingyce: Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
-      "url": "https://github.com/ChupathingyCE/chupathingyce",
-      "excerpt": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
+      "id": "gh-1406679524",
+      "title": "Pessegos/prince-of-persia-2-macintosh-native: Native reimplementation of the Macintosh version of Prince of Persia 2.",
+      "url": "https://github.com/Pessegos/prince-of-persia-2-macintosh-native",
+      "excerpt": "Native reimplementation of the Macintosh version of Prince of Persia 2.",
       "image": "",
-      "publishedAt": "2026-12-19T21:11:42Z",
+      "publishedAt": "2026-12-19T22:52:44Z",
       "addedAt": "2026-12-16T02:38:14.134Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -64420,12 +64512,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1406679524",
-      "title": "Pessegos/prince-of-persia-2-macintosh-native: Native reimplementation of the Macintosh version of Prince of Persia 2.",
-      "url": "https://github.com/Pessegos/prince-of-persia-2-macintosh-native",
-      "excerpt": "Native reimplementation of the Macintosh version of Prince of Persia 2.",
+      "id": "gh-1396842451",
+      "title": "ChupathingyCE/chupathingyce: Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
+      "url": "https://github.com/ChupathingyCE/chupathingyce",
+      "excerpt": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-19T20:10:04Z",
+      "publishedAt": "2026-12-19T21:11:42Z",
       "addedAt": "2026-12-16T02:38:14.134Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -73708,7 +73800,7 @@
       "url": "https://github.com/Cirno-Labs/opentouhou",
       "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
       "image": "",
-      "publishedAt": "2026-12-19T20:56:02Z",
+      "publishedAt": "2026-12-19T23:58:56Z",
       "addedAt": "2026-12-15T06:32:29.510Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
