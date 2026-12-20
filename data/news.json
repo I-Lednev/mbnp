@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T20:02:26.784Z",
-  "tookMs": 62180,
+  "generatedAt": "2026-12-20T22:46:49.288Z",
+  "tookMs": 6923,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 374,
+    "ai": 376,
     "games": 600,
     "announces": 59,
     "mobile": 0,
     "releases": 64,
     "rumors": 6,
-    "software": 95,
-    "science": 314,
+    "software": 97,
+    "science": 317,
     "entertainment": 600,
-    "ports": 281,
-    "pc": 156,
+    "ports": 288,
+    "pc": 160,
     "consoles": 469,
-    "hardware": 186,
+    "hardware": 187,
     "industry": 81,
     "updates": 38,
     "aimods": 20,
-    "aisoft": 108,
+    "aisoft": 109,
     "cars": 485,
-    "war": 553,
-    "total": 4489
+    "war": 556,
+    "total": 4512
   },
   "sourceCount": 89,
   "sources": [
@@ -678,12 +678,6 @@
       "error": "HTTP 403"
     },
     {
-      "source": "Playground",
-      "url": "https://www.playground.ru/rss/news.xml",
-      "error": "таймаут",
-      "reused": 10
-    },
-    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -710,12 +704,6 @@
       "error": "HTTP 429"
     },
     {
-      "source": "PlayStation Universe",
-      "url": "https://www.psu.com/feed/",
-      "error": "HTTP 403",
-      "reused": 10
-    },
-    {
       "source": "Kyiv Independent",
       "url": "https://kyivindependent.com/feed/",
       "error": "HTTP 404"
@@ -733,6 +721,1074 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1471476597",
+      "title": "SirL0LL0/Avventura1_C64_Recomp: Avventura 1 (fantasy) per C64 ricompilato come app nativa per Windows e Linux (C++17 + SDL3), con l'Espansione in stile C64. Richiede la propria copia .tap: nessun dato originale incluso.",
+      "url": "https://github.com/SirL0LL0/Avventura1_C64_Recomp",
+      "excerpt": "Avventura 1 (fantasy) per C64 ricompilato come app nativa per Windows e Linux (C++17 + SDL3), con l'Espansione in stile C64. Richiede la propria copia .tap: nessun dato originale incluso.",
+      "image": "",
+      "publishedAt": "2026-12-20T22:43:16Z",
+      "addedAt": "2026-12-20T22:46:46.400Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1453786236",
+      "title": "luisbraganca/ps2n: Converts PlayStation 2 games into native applications by ahead-of-time static recompilation, with PCSX2's core as the console.",
+      "url": "https://github.com/luisbraganca/ps2n",
+      "excerpt": "Converts PlayStation 2 games into native applications by ahead-of-time static recompilation, with PCSX2's core as the console.",
+      "image": "",
+      "publishedAt": "2026-12-20T22:35:14Z",
+      "addedAt": "2026-12-20T22:46:46.400Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1503723120",
+      "title": "akaboshi2234/London-Seirei-Tanteidan-Recompiled: Fan-made native port of London Seirei Tanteidan (PS1, Japan). Bring your own disc: it builds and runs on Windows and Linux, in English, Japanese and Portuguese (pt-BR in progress).",
+      "url": "https://github.com/akaboshi2234/London-Seirei-Tanteidan-Recompiled",
+      "excerpt": "Fan-made native port of London Seirei Tanteidan (PS1, Japan). Bring your own disc: it builds and runs on Windows and Linux, in English, Japanese and Portuguese (pt-BR in progress).",
+      "image": "",
+      "publishedAt": "2026-12-20T22:28:33Z",
+      "addedAt": "2026-12-20T22:46:46.400Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1465427486",
+      "title": "almost-drowned-rat/ZoneOfTheEnders-Recompiled: Static recompilation of Zone of the Enders (PS2, USA) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
+      "url": "https://github.com/almost-drowned-rat/ZoneOfTheEnders-Recompiled",
+      "excerpt": "Static recompilation of Zone of the Enders (PS2, USA) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
+      "image": "",
+      "publishedAt": "2026-12-20T22:43:18Z",
+      "addedAt": "2026-12-20T22:46:45.827Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1503749752",
+      "title": "guillaumemonet/nemac4-java: Nemac IV – Director's Cut (Amiga CD, ZenTek 1996) ported to native Java for Windows and Android, from the original CD, no emulation",
+      "url": "https://github.com/guillaumemonet/nemac4-java",
+      "excerpt": "Nemac IV – Director's Cut (Amiga CD, ZenTek 1996) ported to native Java for Windows and Android, from the original CD, no emulation",
+      "image": "",
+      "publishedAt": "2026-12-20T22:08:33Z",
+      "addedAt": "2026-12-20T22:46:45.265Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1438832484",
+      "title": "AsukaNeo/titanium-legion: Pre-alpha static recompilation of Steel Battalion (Xbox) for Windows. Not playable yet; bring your own copy.",
+      "url": "https://github.com/AsukaNeo/titanium-legion",
+      "excerpt": "Pre-alpha static recompilation of Steel Battalion (Xbox) for Windows. Not playable yet; bring your own copy.",
+      "image": "",
+      "publishedAt": "2026-12-20T21:41:23Z",
+      "addedAt": "2026-12-20T22:46:45.265Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1503813989",
+      "title": "Elc3r/portal2-64bit: Unofficial, non-commercial 64-bit port of Portal 2 for macOS. Runs natively on Apple Silicon (arm64) and Intel (x86_64). Build from source using your own Steam copy.",
+      "url": "https://github.com/Elc3r/portal2-64bit",
+      "excerpt": "Unofficial, non-commercial 64-bit port of Portal 2 for macOS. Runs natively on Apple Silicon (arm64) and Intel (x86_64). Build from source using your own Steam copy.",
+      "image": "",
+      "publishedAt": "2026-12-20T22:34:43Z",
+      "addedAt": "2026-12-20T22:46:45.264Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "182gdbj",
+      "title": "HandBrake update adds 11 new audio filters, Intel VP9 encoder",
+      "url": "https://www.omgubuntu.co.uk/2026/12/handbrake-1-12-update",
+      "excerpt": "HandBrake 1.12.0 is out, in time for any post-Christmas video transcoding tasks. This update to the open-source media conversion tool, the first since June 2026, adds 11 new audio filters, including a compressor, limiter, dialog enhancer and loudness…",
+      "content": "HandBrake 1.12.0 is out, in time for any post-Christmas video transcoding tasks. This update to the open-source media conversion tool, the first since June 2026, adds 11 new audio filters, including a compressor, limiter, dialog enhancer and loudness normaliser. It also ships a pair of new video filters: a BM3D denoiser and a deband filter. GPU encoders for NVIDIA Blackwell GPUs (10-bit h.264 NVENC) and Intel (QSV VP9) are provided in HandBrake 1.12.0, which also introduces experimental AMD VCN hardware decoding. Beyond that, v1.12 ships a lot of bug fixes and quality-of-life tweaks, including a few for Linux. A bug […]\n\nYou're reading HandBrake update adds 11 new audio filters, Intel VP9 encoder , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.",
+      "image": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2023/11/handbrake-logo-on-colourful-background.jpg?resize=406%2C232&ssl=1",
+      "images": [
+        {
+          "url": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2023/11/handbrake-logo-on-colourful-background.jpg?resize=406%2C232&ssl=1",
+          "alt": "HandBrake app logo on a colourful background"
+        }
+      ],
+      "publishedAt": "2026-12-20T22:38:21.000Z",
+      "sourceId": "omgubuntu",
+      "source": "OMG! Ubuntu",
+      "category": "software",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "i4jm0x",
+      "title": "‘Doomsday’ Success: Marvel Boss Gives Shoutout To Theater Workers As “Heroes Behind The Scenes,” Congrats ‘Dune 3’; Russo Brothers Thank Fans",
+      "url": "https://deadline.com/2026/12/doomsday-kevin-feige-russo-brothers-theater-workers-1237255355/",
+      "excerpt": "When you’re building to a milestone box office opening weekend, it takes a village. From crew, to studio executives to even every person working around the clock at every cinema on each continent. All of this wasn’t lost on Marvel Studios President and…",
+      "content": "When you’re building to a milestone box office opening weekend, it takes a village. From crew, to studio executives to even every person working around the clock at every cinema on each continent. All of this wasn’t lost on Marvel Studios President and Producer Kevin Feige and Avengers: Doomsday directors Joe and Anthony Russo as […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Feige-Doomsday-Russo.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/Feige-Doomsday-Russo.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T22:33:02.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "44zhr7",
+      "title": "‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon",
+      "url": "https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/",
+      "excerpt": "Bozoma Saint John is recovering after being airlifted for surgery following a three-story fall on her honeymoon with Keely Watson. On Sunday, the Real Housewives of Beverly Hills star and former Netflix CMO revealed that she “suffered devastating and severe…",
+      "content": "Bozoma Saint John is recovering after being airlifted for surgery following a three-story fall on her honeymoon with Keely Watson. On Sunday, the Real Housewives of Beverly Hills star and former Netflix CMO revealed that she “suffered devastating and severe injuries to my entire body,” sharing photos and video of her injuries from the hospital […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/04/NUP_210044_00534_Bozoma-e1797803285258.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/04/NUP_210044_00534_Bozoma-e1797803285258.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T22:21:39.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "56o907",
+      "title": "Датамайнер раскрыл возможные особенности GTA 6 Online: кроссплей, кооператив и премиальная валюта",
+      "url": "https://www.playground.ru/gta_6/news/datamajner_raskryl_vozmozhnye_osobennosti_gta_6_online_krossplej_kooperativ_i_premialnaya_valyuta-1901647",
+      "excerpt": "В файлах GTA 6 обнаружили возможные признаки кроссплея, премиальной валюты, подписочной системы и нескольких многопользовательских режимов. Информацией поделился датамайнер под ником Roro, который, как утверждается, изучил файлы версии игры для Xbox Series…",
+      "content": "В файлах GTA 6 обнаружили возможные признаки кроссплея, премиальной валюты, подписочной системы и нескольких многопользовательских режимов. Информацией поделился датамайнер под ником Roro, который, как утверждается, изучил файлы версии игры для Xbox Series X/S. Пока речь...",
+      "image": "https://i.playground.ru/e/J922uzLfx4aDVp7oGaF7Jg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/J922uzLfx4aDVp7oGaF7Jg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T22:19:03.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "1wue4lv",
+      "title": "Режиссёр \"Ведьмака 4\" подтвердил, что Леди Гага не станет исполнять песни в игре",
+      "url": "https://www.playground.ru/witcher_4/news/rezhissyor_vedmaka_4_podtverdil_chto_ledi_gaga_ne_stanet_ispolnyat_pesni_v_igre-1901646",
+      "excerpt": "Леди Гага не будет исполнять песни в \"Ведьмаке 4\". Об этом рассказал режиссёр игры Себастьян Калемба в интервью Bloomberg. При этом он заверил, что участие певицы не разочарует поклонников ни самой артистки, ни серии The...",
+      "content": "Леди Гага не будет исполнять песни в \"Ведьмаке 4\". Об этом рассказал режиссёр игры Себастьян Калемба в интервью Bloomberg. При этом он заверил, что участие певицы не разочарует поклонников ни самой артистки, ни серии The...",
+      "image": "https://i.playground.ru/e/D7sTHM_P5bDvxEkGg_LR-A.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/D7sTHM_P5bDvxEkGg_LR-A.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T22:15:03.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "veshr7",
+      "title": "‘RHOBH’ Star Bozoma Saint John Airlifted to Hospital After “Devastating’ Fall During Honeymoon",
+      "url": "https://www.hollywoodreporter.com/news/general-news/rhobh-bozoma-saint-john-injured-fall-honeymoon-hospital-1236781012/",
+      "excerpt": "\"Every doctor and nurse has said that it's a miracle I survived the fall at all,\" she said on social media.",
+      "content": "\"Every doctor and nurse has said that it's a miracle I survived the fall at all,\" she said on social media.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T22:14:41.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "ruy1kw",
+      "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+      "excerpt": "On a recent trip to CD Projekt HQ in Warsaw, PCG news writer Joshua Wolens asked Witcher 4 director Sebastian Kalemba about the people joining Ciri on her Witcher Path. The series has always offered a winning ensemble cast alongside previous protagonist…",
+      "content": "On a recent trip to CD Projekt HQ in Warsaw, PCG news writer Joshua Wolens asked Witcher 4 director Sebastian Kalemba about the people joining Ciri on her Witcher Path. The series has always offered a winning ensemble cast alongside previous protagonist Geralt, but he worked alone most of the time. How will Ciri do things differently?\n\n\"I don't know how to give you an answer to not spoil much. But there is definitely a promise behind the shot, for example, of Ciri and Zayin coping together,\" said Kalemba. \"There is some promise, but obviously the internal stake in this game for Ciri is something that she has to take care of by herself.\"\n\nFor context, Zayin is the new Griffin School Witcher played by actor Travis Fimmel⁠—he (Zayin, not Fimmel) and Ciri fight side-by-side in The Witcher 4's latest trailer . Kalemba didn't commit either way, but I took from this that we should expect a similar level of cast involvement to CDPR's prior games. In The Witcher 3, characters like Letho, Lambert, Yennefer, and Roche frequently dropped into Geralt's story for specific quests and plotlines, but you couldn't ring them up for help at any time like a Skyrim companion.\n\n\"Even Geralt, he has his companions, he has his friends, like Dandelion⁠—who's absolutely on the different spectrum of things,\" said Kalemba. \"Part of the Witcher universe in general is that in this grim, dark world, at the end of the day, there is some light and hope in the people that we are coping with. From from that angle, Andrzej Sapkowski⁠—keeping in mind even the the historical context⁠—the way he created this fantastic world was already super modern.\"\n\nKalemba argued that this is one of the core themes of The Witcher saga, and pointed out that even lone wolf Geralt \"wouldn't be the same person\" without Dandelion's friendship. \"I think the same thing comes with Ciri,\" said Kalemba. \"But she actually will have to learn it by herself fully, and understand what the friendship really means for her, because it's not copy-paste.\"\n\n2027 games : All the upcoming games\nBest PC games : Our all-time favorites\nFree PC games : Freebie fest\nBest FPS games : Finest gunplay\nBest RPGs : Grand adventures\nBest co-op games : Better together",
+      "image": "https://cdn.mos.cms.futurecdn.net/MyNbd39ZKV5QmnJLteJjwA-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/MyNbd39ZKV5QmnJLteJjwA-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T22:13:44.000Z",
+      "sourceId": "pcgamer",
+      "source": "PC Gamer",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "16rkf4",
+      "title": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones",
+      "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+      "excerpt": "Disney/Marvel Studio’s Avengers: Doomsday was bound to break records in its assembly of the Avengers, the Fantastic Four, the Thunderbolts and the X-Men in a multiverse war against Dr. Doom. Here’s what we currently have and note we’ll be updating and…",
+      "content": "Disney/Marvel Studio’s Avengers: Doomsday was bound to break records in its assembly of the Avengers, the Fantastic Four, the Thunderbolts and the X-Men in a multiverse war against Dr. Doom. Here’s what we currently have and note we’ll be updating and adjusting as it goes along. Box office records Domestic Biggest U.S./Canada Opening of All-Time […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD004.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD004.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T22:00:12.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "1gh4zlo",
+      "title": "Blind cave shrimp and other strange creatures are hiding underground in WA. How did they get there?",
+      "url": "https://phys.org/news/2026-12-cave-shrimp-strange-creatures-underground.html",
+      "excerpt": "If you venture deep into Australian caves, you can find strange creatures very few people ever get to see. You might encounter the ancient blind cave shrimp, Stygiocaris stylifera, or the blind cave eel Ophisternon candidum.",
+      "content": "If you venture deep into Australian caves, you can find strange creatures very few people ever get to see. You might encounter the ancient blind cave shrimp, Stygiocaris stylifera, or the blind cave eel Ophisternon candidum.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/blind-cave-shrimp-and.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/blind-cave-shrimp-and.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T22:00:06.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "t8yifs",
+      "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico",
+      "url": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html",
+      "excerpt": "An SMU-led research team has more than doubled the number of earthquakes detected in a seismically active zone north of Puerto Rico and the Virgin Islands by combining several existing machine learning tools. Many of the earthquakes were small. The results…",
+      "content": "An SMU-led research team has more than doubled the number of earthquakes detected in a seismically active zone north of Puerto Rico and the Virgin Islands by combining several existing machine learning tools. Many of the earthquakes were small. The results reveal a gap in deeper seismicity that suggests a possible tear in a tectonic plate beneath the region.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/puerto-rico-trench.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/puerto-rico-trench.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T22:00:02.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "1c409dv",
+      "title": "Bewitched's Endora Actress Also Starred In A Seminal Orson Welles Movie",
+      "url": "https://www.slashfilm.com/2349411/bewitched-endora-agnes-moorehead-star-orson-welles-movie-citizen-kane/",
+      "excerpt": "The actress who played the delightfully comic Endora on TV's Bewitched had a role in a classic Orson Welles film that couldn't have been more different.",
+      "content": "The actress who played the delightfully comic Endora on TV's Bewitched had a role in a classic Orson Welles film that couldn't have been more different.",
+      "image": "https://www.slashfilm.com/img/gallery/bewitcheds-endora-actress-also-starred-in-a-seminal-orson-welles-movie/l-intro-1797527189.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/bewitcheds-endora-actress-also-starred-in-a-seminal-orson-welles-movie/l-intro-1797527189.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/bewitcheds-endora-actress-also-starred-in-a-seminal-orson-welles-movie/intro-1797527189.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T22:00:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "ggbv2q",
+      "title": "Googlebook ‘Apps Lab’ adds Linux app support that’s even better than Chromebook",
+      "url": "https://9to5google.com/2026/12/20/googlebook-linux-apps-lab-feature/",
+      "excerpt": "In its latest update, Googlebook is adding back support for Linux GUI apps via a new “Apps Lab” feature that supports this added library of utilities in a way that’s even better than what ChromeOS offered. more…",
+      "content": "In its latest update, Googlebook is adding back support for Linux GUI apps via a new “Apps Lab” feature that supports this added library of utilities in a way that’s even better than what ChromeOS offered.\n\nmore…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Googlebook-Multiple-Apps-.jpg?quality=82&strip=all&w=1600",
+      "images": [
+        {
+          "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Googlebook-Multiple-Apps-.jpg?quality=82&strip=all&w=1600",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T21:55:00.000Z",
+      "sourceId": "9to5google",
+      "source": "9to5Google",
+      "category": "software",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "nxjy7k",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "excerpt": "\"If it replaces human creativity, then there's a problem.\"",
+      "content": "\"If it replaces human creativity, then there's a problem.\"",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T21:48:42.000Z",
+      "sourceId": "techcrunch-ai",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "acz5ot",
+      "title": "В OMEGA: The Dead Planet можно будет набить светящиеся татуировки - они станут элементом диегетического интерфейса",
+      "url": "https://www.playground.ru/omega_the_dead_planet/news/v_omega_the_dead_planet_mozhno_budet_nabit_svetyaschiesya_tatuirovki_oni_stanut_elementom_diegeticheskogo_interfejsa-1901643",
+      "excerpt": "FTR Game Studio раскрыла новые подробности о системе кастомизации в предстоящей OMEGA: The Dead Planet. Ранее разработчики подтвердили её наличие, упомянув, что новая игра переймёт от Project Werewulf возможность настроить размер груди главной героини…",
+      "content": "FTR Game Studio раскрыла новые подробности о системе кастомизации в предстоящей OMEGA: The Dead Planet. Ранее разработчики подтвердили её наличие, упомянув, что новая игра переймёт от Project Werewulf возможность настроить размер груди главной героини. Теперь...",
+      "image": "https://i.playground.ru/e/ntON-85Zf3VvWF1Ol3BXmQ.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/ntON-85Zf3VvWF1Ol3BXmQ.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T21:48:05.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "gigetg",
+      "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
+      "excerpt": "“Avengers: Doomsday” co-directors Joe and Anthony Russo may have helmed the film responsible for delivering the biggest domestic debut of all time, but according to some of the Marvel superhero epic’s stars, the two aren’t above behaving like any other…",
+      "content": "“Avengers: Doomsday” co-directors Joe and Anthony Russo may have helmed the film responsible for delivering the biggest domestic debut of all time, but according to some of the Marvel superhero epic’s stars, the two aren’t above behaving like any other non-famous siblings. In a recent interview with BBC Radio 1, Sebastian Stan, who plays the […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Marvel-Avengers-Doomsday.png",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/Marvel-Avengers-Doomsday.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T21:47:02.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "mri84f",
+      "title": "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”",
+      "url": "https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/",
+      "excerpt": "As Timothée Chalamet called for the government to take action implementing AI guardrails, members of Congress were listening. Following this weekend’s Saturday Night Live, Elizabeth Warren, Chuck Schumer and more United States senators expressed their…",
+      "content": "As Timothée Chalamet called for the government to take action implementing AI guardrails, members of Congress were listening. Following this weekend’s Saturday Night Live, Elizabeth Warren, Chuck Schumer and more United States senators expressed their agreement with the 4x Oscar nominees statement during goodnights that lawmakers need to “put some guardrails” on AI. Massachusetts Rep. […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Elizabeth-Warren-Chalamet-SNL-Chuck-Schumer-3-shot.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/Elizabeth-Warren-Chalamet-SNL-Chuck-Schumer-3-shot.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T21:39:37.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "17kp9eo",
+      "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+      "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+      "excerpt": "If you like strategy games, you're probably at least aware of Hooded Horse, the genre's midrange monarch. The publisher's put out oodles of well-received spins on strategy on Steam, many of which cost around $30-40: games like Corsair Cove, Manor Lords, and…",
+      "content": "If you like strategy games, you're probably at least aware of Hooded Horse, the genre's midrange monarch. The publisher's put out oodles of well-received spins on strategy on Steam, many of which cost around $30-40: games like Corsair Cove, Manor Lords, and Against the Storm. You might think that, for a company like that, publishers like Paradox are the Goliath to its David—but a senior exec has recently said that's not quite the case.\n\nIn an interview with Automaton Media during Tokyo Game Show 2026 , Hooded Horse CMO Abhishek Chaudhry said competition tends to be good in such a niche genre, since what it really needs is new blood.\n\n\"Even if there are publishers who might look like competitors from the outside, we’re actually working together indirectly,\" Chaudhry said. \"If their games do very well and bring new players into the genre, those people will then think, “Next, let’s check out some Hooded Horse games.” It’s a great example of the saying 'a rising tide lifts all boats.'\"\n\nIn the same interview, CCO James Gardiner echoed Chaudhry's sentiment. \"If someone plays a 4X game from another publisher, there’s a higher chance that Steam will recommend our Terra Invicta or Endless Legend 2 to that player … so no, we don't really see other companies as rivals.\"\n\nGardiner said there's a \"kind of interplay\" that allows growing interest in the genre to lead newbies down the endless rabbit hole. It starts as a casual dip into Crusader Kings 3 on a free weekend, and before you know it, 500 hours in a digital sandbox has convinced you that you alone have the skills to manage the utopic command economy we all deserve .\n\nAs Chaudhry also noted, it helps that once a strategy nut is won over, they're willing to invest quite a bit of both time and money for a particularly rewarding brain teaser engine. As a result, Hooded Horse doesn't feel pressured to back off those $40 price tags. \"The strategy games we publish tend to be very systems-heavy and offer a lot of playtime. Considering what they offer, I don’t think there’s a gap between the price and what players expect. I also think trust in us as a publisher is a big factor in our strong sales.\"\n\n2027 games : All the upcoming games\nBest PC games : Our all-time favorites\nFree PC games : Freebie fest\nBest FPS games : Finest gunplay\nBest RPGs : Grand adventures\nBest co-op games : Better together",
+      "image": "https://cdn.mos.cms.futurecdn.net/39RV38Swd4km7KFgto3EUE-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/39RV38Swd4km7KFgto3EUE-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T21:27:12.000Z",
+      "sourceId": "pcgamer",
+      "source": "PC Gamer",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "oehzup",
+      "title": "«Непригоден для перевозок». Что известно о последних атаках на Крымский мост?",
+      "url": "https://www.bbc.com/russian/articles/cm3rrd9d3n8qo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Силы обороны Украины в ночь на воскресенье вновь атаковали Крымский мост, соединяющий аннексированный Россией полуостров с Краснодарским краем. По утверждению Генштаба ВСУ, железнодорожная часть моста теперь «непригодна для перевозок». Минтранс России сообщил…",
+      "content": "Силы обороны Украины в ночь на воскресенье вновь атаковали Крымский мост, соединяющий аннексированный Россией полуостров с Краснодарским краем. По утверждению Генштаба ВСУ, железнодорожная часть моста теперь «непригодна для перевозок». Минтранс России сообщил о временной приостановке движения поездов. Рассказываем, что известно об атаках 20 декабря.",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T21:25:00.000Z",
+      "sourceId": "bbc-ru",
+      "source": "BBC Russian",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "f7otv9",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "excerpt": "The House could take up the bill on Monday.",
+      "content": "The House could take up the bill on Monday.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T21:05:06.000Z",
+      "sourceId": "techcrunch-ai",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "zxryfz",
+      "title": "Morgan Freeman's First TV Role Was In One Of The '70s Greatest Kids' Shows",
+      "url": "https://www.slashfilm.com/2349337/morgan-freeman-tv-role-70s-the-electric-company/",
+      "excerpt": "Before his career exploded, Morgan Freeman spent years starring in this '70s PBS kids edutainment series (a favorite among many Gen-Xers).",
+      "content": "Before his career exploded, Morgan Freeman spent years starring in this '70s PBS kids edutainment series (a favorite among many Gen-Xers).",
+      "image": "https://www.slashfilm.com/img/gallery/morgan-freemans-first-tv-role-was-in-one-of-the-70s-greatest-kids-shows/l-intro-1797524704.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/morgan-freemans-first-tv-role-was-in-one-of-the-70s-greatest-kids-shows/l-intro-1797524704.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/morgan-freemans-first-tv-role-was-in-one-of-the-70s-greatest-kids-shows/intro-1797524704.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T21:00:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "ewcnjv",
+      "title": "Is Avengers: Doomsday The First Marvel Movie To Get Doctor Doom Right?",
+      "url": "https://www.slashfilm.com/2351711/avengers-doomsday-first-marvel-movie-doctor-doom-right/",
+      "excerpt": "Avengers: Doomsday marks the latest attempt to bring one of Marvel Comics' best villains to the big screen. Does it finally get Doctor Doom right?",
+      "content": "Avengers: Doomsday marks the latest attempt to bring one of Marvel Comics' best villains to the big screen. Does it finally get Doctor Doom right?",
+      "image": "https://www.slashfilm.com/img/gallery/is-avengers-doomsday-the-first-marvel-movie-to-get-doctor-doom-right/l-intro-1797798400.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/is-avengers-doomsday-the-first-marvel-movie-to-get-doctor-doom-right/l-intro-1797798400.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/is-avengers-doomsday-the-first-marvel-movie-to-get-doctor-doom-right/intro-1797798400.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:57:03.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "vb7mq5",
+      "title": "Why ‘Marshals’ Star Brecken Merrill Says It Doesn’t Feel Like He’s Playing Tate Dutton Anymore: “I Just Play Myself”",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/marshals-brecken-merrill-doesnt-feel-playing-tate-dutton-1236780997/",
+      "excerpt": "The 18-year-old has been playing Luke Grimes' onscreen son since the first season of 'Yellowstone' in 2018.",
+      "content": "The 18-year-old has been playing Luke Grimes' onscreen son since the first season of 'Yellowstone' in 2018.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T20:56:58.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "1emsnyp",
+      "title": "U.S. Box Office Crossing $10B Within Next Two Days After Record Breaking $462M+ Weekend",
+      "url": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
+      "excerpt": "The U.S./Canada box office will hit $10 billion either today or tomorrow, the first time since 2019 to cross that threshold and the biggest domestic annual haul post Covid. All of this is thanks to Disney/Marvel Studio’s Avengers: Doomsday and Warner…",
+      "content": "The U.S./Canada box office will hit $10 billion either today or tomorrow, the first time since 2019 to cross that threshold and the biggest domestic annual haul post Covid. All of this is thanks to Disney/Marvel Studio’s Avengers: Doomsday and Warner Bros/Legendary’s Dune: Part Three driving a record-breaking $462.2M North American frame for all titles […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Doomsday-Dune-3_bf34d0.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/Doomsday-Dune-3_bf34d0.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/Rentrak-Race-to-10-Billion-Wide.png?w=1024&h=1000",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:47:16.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "t0z8aw",
+      "title": "Jennifer Aniston Wraps Olivia Wilde’s ‘Naughty’, Teases “Wild & Wacky Christmas Ride”",
+      "url": "https://deadline.com/2026/12/jennifer-aniston-wraps-olivia-wilde-naughty-1237255325/",
+      "excerpt": "Christmas came early for Olivia Wilde’s upcoming holiday movie Naughty, which is celebrating a different kind of wrapping. On Sunday, Jennifer Aniston revealed that she’d wrapped filming on the Universal Pictures/LuckyChap film directed by Wilde, which is…",
+      "content": "Christmas came early for Olivia Wilde’s upcoming holiday movie Naughty, which is celebrating a different kind of wrapping. On Sunday, Jennifer Aniston revealed that she’d wrapped filming on the Universal Pictures/LuckyChap film directed by Wilde, which is scheduled to premiere Nov. 5, 2027. “That’s a wrap on NAUGHTY,” wrote Aniston on Instagram. “I can’t wait […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Naughty-Wrap.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/Naughty-Wrap.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:42:48.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "orsytl",
+      "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+      "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+      "excerpt": "When Pearl Abyss's whimsical open-world game DokeV first appeared, PC Gamer articles were throwing around the phrase \"GTA: Babies,\" and honestly, that appraisal seems to be holding up pretty well so far. A new trailer just dropped to show off some fresh…",
+      "content": "When Pearl Abyss's whimsical open-world game DokeV first appeared, PC Gamer articles were throwing around the phrase \"GTA: Babies,\" and honestly, that appraisal seems to be holding up pretty well so far. A new trailer just dropped to show off some fresh footage and confirm the game is still alive and on track for a 2028 release date—the first sign of real activity we've seen from the project in years.\n\nAs the trailer explains, the game takes place in a world where there are spirits, dokebi, which can only be seen by children. Somehow that escalates into said children roaming unsupervised with magical firearms, fighting animated traffic cones and giant bears in a GTA-style open world with skateboards and minigames. It looked pretty neat when it first surfaced and still does, perhaps moreso now that Crimson Desert has proven such a popular pillar of K-content .\n\nThe highlight of the new trailer, aside from that release window, is the wealth of minigames that were shown off. Baseball, whack-a-mole, bowling, darts, arcade basketball, soccer, and billiards were just a few of the side activities given a spotlight, and while they seemingly have nothing to do with the titular creatures, they seem to signal that Crimson Desert's staggering variety was not a one-off.\n\nBeyond that it's not exactly clear what sort of game DokeV will be—\"open-world action-adventure\" leaves a lot to the imagination—but it certainly stands out from the pack (and from Pearl Abyss's past games) with its garish colors and rail-grinding. Contrary to the trailer's claim that \"grown-ups have lost their curiosity,\" I am decently interested to see where DokeV goes, if only because more Pokémon-inspired alternatives on PC are always welcome in my book.\n\n2027 games : All the upcoming games\nBest PC games : Our all-time favorites\nFree PC games : Freebie fest\nBest FPS games : Finest gunplay\nBest RPGs : Grand adventures\nBest co-op games : Better together",
+      "image": "https://cdn.mos.cms.futurecdn.net/Bz7gG8oyZmS4gMcAf5CTTF-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/Bz7gG8oyZmS4gMcAf5CTTF-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:41:10.000Z",
+      "sourceId": "pcgamer",
+      "source": "PC Gamer",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "gcmzc2",
+      "title": "Olivia Rodrigo’s ‘You Seem Pretty Sad for a Girl So in Love’ Becomes Longest-Running No. 1 Album of 2026",
+      "url": "https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/",
+      "excerpt": "Olivia Rodrigo returns to No. 1 on the Billboard 200 as “You Seem Pretty Sad for a Girl So in Love” spends a sixth week atop the chart. The pop singer’s third album, which was released in June, rises from No. 3 to the chart summit with 80,000 equivalent album…",
+      "content": "Olivia Rodrigo returns to No. 1 on the Billboard 200 as “You Seem Pretty Sad for a Girl So in Love” spends a sixth week atop the chart. The pop singer’s third album, which was released in June, rises from No. 3 to the chart summit with 80,000 equivalent album units. With its sixth week […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GF2_0338.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/GF2_0338.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:36:33.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "16hvpbf",
+      "title": "На фронті 76 зіткнень, найгарячіше на Костянтинівському та Покровському напрямках",
+      "url": "https://www.ukrinform.ua/rubric-ato/4197318-na-fronti-76-zitknen-najgaracise-na-kostantinivskomu-ta-pokrovskomu-napramkah.html",
+      "excerpt": "На фронті 76 бойових зіткнень, найбільше на Покровському напрямку, де ворог втратив понад 30 окупантів.",
+      "content": "На фронті 76 бойових зіткнень, найбільше на Покровському напрямку, де ворог втратив понад 30 окупантів.",
+      "image": "https://static.ukrinform.com/photos/2026_01/thumb_files/630_360_1769429478-948.jpg",
+      "images": [
+        {
+          "url": "https://static.ukrinform.com/photos/2026_01/thumb_files/630_360_1769429478-948.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:31:54.000Z",
+      "sourceId": "ukrinform",
+      "source": "Ukrinform",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "qdvh89",
+      "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+      "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
+      "excerpt": "Every year, astronomers use observatories in space to discover hundreds of exoplanets—planets outside our solar system. But on Dec. 2, 2026, something special happened.",
+      "content": "Every year, astronomers use observatories in space to discover hundreds of exoplanets—planets outside our solar system. But on Dec. 2, 2026, something special happened.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/thousands-of-new-poten.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/thousands-of-new-poten.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:30:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "9rh7yd",
+      "title": "Память дорожает — Windows 11 худеет: Microsoft обещает новую волну оптимизаций ОС уже в январе",
+      "url": "https://3dnews.ru/1152891/pamyat-dorogaet-windows-11-hudeet-microsoft-obeshchaet-novuyu-volnu-optimizatsiy-os-uge-v-yanvare",
+      "excerpt": "Microsoft подтвердила, что работа по снижению потребления оперативной памяти в Windows 11 продолжится и в 2027 году. В планах у компании — целая серия соответствующих обновлений, первое из которых станет доступно участникам программы Windows Insider в январе…",
+      "content": "Microsoft подтвердила, что работа по снижению потребления оперативной памяти в Windows 11 продолжится и в 2027 году. В планах у компании — целая серия соответствующих обновлений, первое из которых станет доступно участникам программы Windows Insider в январе. По словам куратора программы Маркуса Эша (Marcus Ash), оптимизации затронут оболочку ОС, в которую входят меню «Пуск», «Поиск», панель задач, «Центр уведомлений» и меню быстрых настроек.",
+      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/20/1152891/win_11_26h2.jpg",
+      "images": [
+        {
+          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/20/1152891/win_11_26h2.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:30:00.000Z",
+      "sourceId": "3dnews-games",
+      "source": "3DNews Игры",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "v6llmc",
+      "title": "Энтузиасты учатся маскировать нейрослоп под обычные игры",
+      "url": "https://www.playground.ru/misc/news/entuziasty_uchatsya_maskirovat_nejroslop_pod_obychnye_igry-1901632",
+      "excerpt": "После волны однотипных 10-секундных демо в социальных сетях создатели игр на базе ИИ сменили стратегию: теперь главная задача сводится к тому, чтобы скрыть сам факт использования нейросетей и не выдать перед игроками типичный нейрослоп. Наглядным...",
+      "content": "После волны однотипных 10-секундных демо в социальных сетях создатели игр на базе ИИ сменили стратегию: теперь главная задача сводится к тому, чтобы скрыть сам факт использования нейросетей и не выдать перед игроками типичный нейрослоп. Наглядным...",
+      "image": "https://i.playground.ru/e/Ku3beBlrQvqeB7oVZ82LUA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/Ku3beBlrQvqeB7oVZ82LUA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:23:07.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "uphajp",
+      "title": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
+      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
+      "excerpt": "Marvel is once again flexing its box office dominance. “Avengers: Doomsday” has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas. Those are truly dizzying ticket sales. Demand…",
+      "content": "Marvel is once again flexing its box office dominance. “Avengers: Doomsday” has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas. Those are truly dizzying ticket sales. Demand for “Avengers: Doomsday,” the 39th installment in the Marvel Cinematic Universe, hit the stratosphere because most […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_0c52dc.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_0c52dc.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:22:12.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "1tgflmt",
+      "title": "Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-no-ai-dune-3-doesnt-judge-filmmakers-1236780988/",
+      "excerpt": "\"As long as it is a tool, an extension of human creativity, that’s OK. But if it replaces human creativity, then there’s a problem,\" the filmmaker said.",
+      "content": "\"As long as it is a tool, an extension of human creativity, that’s OK. But if it replaces human creativity, then there’s a problem,\" the filmmaker said.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T20:18:16.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "xarjm",
+      "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is ‘100% Correct’",
+      "url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/",
+      "excerpt": "Elizabeth Warren and Chuck Schumer are just a few of the politicians who have taken to social media in praise of Timothée Chalamet’s seemingly impromptu plea against artificial intelligence as he closed out his hosting duties on the final “Saturday Night…",
+      "content": "Elizabeth Warren and Chuck Schumer are just a few of the politicians who have taken to social media in praise of Timothée Chalamet’s seemingly impromptu plea against artificial intelligence as he closed out his hosting duties on the final “Saturday Night Live” episode of the year. “Hey, I want to say one thing,” Chalamet said […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2309344349.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2309344349.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:17:19.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "1jb9908",
+      "title": "Разработчик выпустил нативный ПК-порт PS2-версии Shrek SuperSlam с сетевым режимом",
+      "url": "https://www.playground.ru/shrek_superslam/news/razrabotchik_vypustil_nativnyj_pk_port_ps2_versii_shrek_superslam_s_setevym_rezhimom-1901631",
+      "excerpt": "На площадке GitHub появилась версия 0.1.1 проекта ShrekSuperSlamRecomp от энтузиаста под ником unbalanced69, ранее отметившегося статической рекомпиляцией отмененного файтинга Thrill Kill для PlayStation. Инициатива переносит американское издание DreamWorks…",
+      "content": "На площадке GitHub появилась версия 0.1.1 проекта ShrekSuperSlamRecomp от энтузиаста под ником unbalanced69, ранее отметившегося статической рекомпиляцией отмененного файтинга Thrill Kill для PlayStation. Инициатива переносит американское издание DreamWorks Shrek SuperSlam с идентификатором SLUS-21197 для PlayStation...",
+      "image": "https://i.playground.ru/e/e4CXaVAaJwdzdBxK3Qm8IQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/e4CXaVAaJwdzdBxK3Qm8IQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:06:42.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "x9ynoe",
+      "title": "Канада выделит Украине 3,15 млрд долларов на бюджет в 2027 году",
+      "url": "https://www.dw.com/ru/%D0%BA%D0%B0%D0%BD%D0%B0%D0%B4%D0%B0-%D0%B2%D1%8B%D0%B4%D0%B5%D0%BB%D0%B8%D1%82-%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B5-3-15-%D0%BC%D0%BB%D1%80%D0%B4-%D0%B4%D0%BE%D0%BB%D0%BB%D0%B0%D1%80%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82-%D0%B2-2027-%D0%B3%D0%BE%D0%B4%D1%83/a-80268509?maca=rus-rss-ru-all-1126-rdf",
+      "excerpt": "Президент Украины Владимир Зеленский поблагодарил за финансовую поддержку Киева премьер-министра Марка Карни, правительство и народ Канады. В Киеве также ждут новые транши финансовой помощи от ЕС.",
+      "content": "Президент Украины Владимир Зеленский поблагодарил за финансовую поддержку Киева премьер-министра Марка Карни, правительство и народ Канады. В Киеве также ждут новые транши финансовой помощи от ЕС.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T20:06:00.000Z",
+      "sourceId": "dw-ru",
+      "source": "DW Russian",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "17t7f6z",
+      "title": "Kevin Feige has mapped out Marvel Studios through 2042",
+      "url": "https://www.avclub.com/kevin-feige-plans-marvel-studios-avengers-secret-wars-doomsday",
+      "excerpt": "This weekend, audiences worldwide are stumbling out of their Infinity Vision screenings of Avengers: Doomsday in a fugue state, driven by overwhelming enthusiasm for (or apprehension about) next year’s Avengers: Secret Wars . Years of film and TV viewing to…",
+      "content": "This weekend, audiences worldwide are stumbling out of their Infinity Vision screenings of Avengers: Doomsday in a fugue state, driven by overwhelming enthusiasm for (or apprehension about) next year’s Avengers: Secret Wars . Years of film and TV viewing to keep up with the Marvel Cinematic Universe have finally paid off—especially for Marvel Studios and its parent company, Disney, which are enjoying their latest worldwide box office coup despite iffy reviews for the new superhero crossover. Yet Marvel fans and casual viewers, beleaguered by years of keeping score on films and pesky Disney+ shows, can soon take comfort: Marvel’s post- Secret Wars slate, reportedly mapped out to 2042, will reflect a reset for the franchise.\n\nThis is all according to Marvel honcho Kevin Feige, who discussed future plans for the MCU in a recent Wall Street Journal feature. The Capped One touched on several topics, including retirement (“I can’t imagine,” he says), the decision not to recast Avengers 5 ‘s original villain, Kang The Conqueror , after considering it, and the view that a franchise reset after Secret Wars is the best way forward for both him and Disney executives. “The interconnectivity of our movies is our gift and our curse,” he told the paper. “It’s what makes people go ‘Oh, do I have to do too much homework?’ It’s also by far what gets people the most excited.” Yet years of interconnectivity, or at least the illusion of it, have put off younger audiences who might otherwise help finance Marvel Studios’ ambitions to extend into the middle of this century, which The Journal writes has brought Feige to an unexpected crossroads. “It never occurred to me that we could get to the point where we’re managing a reset of a universe,” he admits.\n\nAs for what a new MCU, unburdened by continuity—not to mention the Sony Spider-Man and Fox X-Men continuities folded into its bloated Multiverse Saga—might look like, Feige is keeping mum. (He also didn’t address Marvel’s jigsaw approach to screenwriting, which some critics have taken issue with, but one thing at a time.) For now, this “no homework” MCU boasts Shawn Levy’s Ghost Rider, starring Ryan Gosling; a third Black Panther film with director Ryan Coogler (though whether the sequel will fully reflect a reset remains to be seen); and an X-Men reboot starring Christopher Abbott and Inde Navarrette. (Also probably another Spider-Man movie; that seems like a layup.) First up, however, is Secret Wars , still expected to hit theaters on December 17, 2027, even though production won’t begin until January of next year.",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/11/25/feige-header.jpg",
+      "images": [
+        {
+          "url": "https://www.avclub.com/wp-content/uploads/2026/11/25/feige-header.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/11/25094908/feige-lead.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:05:58.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "6p3zpd",
+      "title": "Scream Star Neve Campbell Almost Played An Iconic Video Game Character",
+      "url": "https://www.slashfilm.com/2349252/scream-neve-campbell-lara-croft-tomb-raider/",
+      "excerpt": "Scream star Neve Campbell once turned down the chance to play the film version of one of the most iconic video game characters of all time.",
+      "content": "Scream star Neve Campbell once turned down the chance to play the film version of one of the most iconic video game characters of all time.",
+      "image": "https://www.slashfilm.com/img/gallery/scream-star-neve-campbell-almost-played-an-iconic-video-game-character/l-intro-1797522684.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/scream-star-neve-campbell-almost-played-an-iconic-video-game-character/l-intro-1797522684.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/scream-star-neve-campbell-almost-played-an-iconic-video-game-character/intro-1797522684.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:00:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "1ogkx2y",
+      "title": "XGIMI built a laser engraver with a projector inside",
+      "url": "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027",
+      "excerpt": "A company that makes home theater projectors is trying its hand at MOPA and diode lasers. Sounds weird? Not really. XGIMI is an expert at crafting light sources and says it will expand from projecting home entertainment to projecting creativity. The company…",
+      "content": "A company that makes home theater projectors is trying its hand at MOPA and diode lasers. Sounds weird? Not really. XGIMI is an expert at crafting light sources and says it will expand from projecting home entertainment to projecting creativity. The company had noticed customers were using its projectors to help with image positioning and would use pencils to trace images onto project surfaces before setting out to cut or engrave them.\n\nThe new MakeZen laser , a dual 60W MOPA and 60W diode laser, solves the positioning problem. Instead of relying on vague red dots or a faint red framing rectangle, this laser has a built-in projector to give a clear image of your project on the material before you hit send.\n\nThe galvo laser will feature a roomy 305 x 305 mm work area inside a large safety enclosure, making this a Class 1 laser that doesn’t require additional safety goggles. Its 60W MOPA can etch, carve, and color-engrave metals. Since MOPA lasers are primarily tuned to work with metals and plastic, dual-laser machines are often paired with a less powerful diode to handle organic materials like paper, wood, or leather. MakeZen is doubling down with a 60W diode, which should be able to easily slice rather thick chunks of wood.\n\nThe machine will have a “full-area” autofocus to adjust the focal distance across irregularly shaped materials or jobs with multiple workpieces that are not the same size and height. This could be a game changer, as many lasers need to lock in on a single focal distance.\n\nXGIMI said in a press release that the company will manufacture its own light sources, using its decade of expertise in optical engineering. Its manufacturing facility can cover the entire optical production process, from ultra-precision mold cutting and lens forming to optical coating, nanometer-level inspection, and optical engine assembly.\n\nXGIMI teased a Kickstarter campaign for a MakeZen “Titan Noir Series” laser, though further details on prices and availability have yet to be revealed.\n\nMakeZen will debut at CES 2027 in Las Vegas to showcase XGIMI’s optical engineering expertise to visitors and give demonstrations. We'll be there at the show to cover the demos.\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/Bn2JAPonX5iH3Brbss7gjS-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/Bn2JAPonX5iH3Brbss7gjS-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T20:00:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "wkthvh",
+      "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+      "excerpt": "On a recent trip to CD Projekt HQ in Warsaw, PCG news writer Joshua Wolens spoke to The Witcher 4 game director Sebastian Kalemba about the upcoming game. We all want to know more about the School of the Lynx, the new (or at least new to us) Witcher order…",
+      "content": "On a recent trip to CD Projekt HQ in Warsaw, PCG news writer Joshua Wolens spoke to The Witcher 4 game director Sebastian Kalemba about the upcoming game. We all want to know more about the School of the Lynx, the new (or at least new to us) Witcher order Ciri is somehow associated with now. Kalemba first no-selled Josh by telling him, \"You'll find out in the game,\" but had a bit more to offer when our intrepid interviewer pointed out that it would be weird for Ciri to have a school all to herself. Here's what Kalemba had to say:\n\nThe leg shot Kalemba mentions comes just 16 seconds into The Witcher 4's latest trailer from The Game Awards 2026. Blink and you'll miss it, but yep, the medallion appears to be cinched to Ciri's belt and resting on her leg. \"Kelpie,\" by the way, was Ciri's horse in the books⁠. Unclear if this is the OG or Ciri just likes the name, as with Geralt and Roach.\n\nAt 1:06 of the trailer, you can see the amulet on Ciri at the same spot, seemingly earlier in her adventure⁠—her outfit resembles her default appearance in The Witcher 3. It's similarly visible in the same location at 1:50 onwards as Ciri fights various monsters. The bit Kalemba mentions about Ciri holding the medallion and looking over at a scene of worship? That comes at 1:25 in the trailer. Kalemba was likely referring to the original meaning of a scapegoat as a burnt offering.\n\nShe finds a Lynx medallion (hers? Someone else's?) in the snow at the end of the trailer before it cuts to Geralt giving Ciri a Lynx medallion, seemingly in the past again. Big Dog G-Man notably does not appear to be wearing a Witcher medallion himself, Wolf, Lynx, or otherwise.\n\nFrom my direct experience with the games and short stories, plus more general knowledge of the novels (I could never make it past Geralt and Triss moping at each other in Kaer Morhen in Blood of Elves), I don't recall a Witcher universe-specific significance to wearing a Witcher Medallion somewhere other than the neck. Even Ciri's old arch-nemesis, Leo Bonhart, is almost always depicted wearing his trophy medallions from dead Witchers normal-style. One more wrinkle: In The Witcher 4's first full trailer at The Game Awards 2024, Ciri has the medallion around her neck. Go figure.\n\nThe only significance I can intuitively think of is that Ciri wants to maintain a physical distance between herself and the medallion—out of some disdain, distrust, or other emotional distance—while still benefitting from its practical, magic-detecting effects. Examining it in the presence of a pagan ritual, for example. But then, why would that be the case if she received the amulet from Geralt? Is he the founder of the Lynx school, or did he take the amulet from them? Do they represent some sort of threat to Ciri, Geralt, and their extended community? There is precedent in the games for more villainous or unseemly Witcher schools like the Cats and Vipers.\n\nWhen Josh asked if Geralt was adopting a Vesemir-like role in this game⁠—bearing in mind that Vesemir died in The Witcher 3⁠—Kalemba only answered, \"Kind of.\" I swear to god, man. Let my dude retire to play Gwent with one of two sorceress girlfriends in wine country in peace.\n\n2027 games : All the upcoming games\nBest PC games : Our all-time favorites\nFree PC games : Freebie fest\nBest FPS games : Finest gunplay\nBest RPGs : Grand adventures\nBest co-op games : Better together",
+      "image": "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/7JFjdDdWKQ3kNeFTvinjYU-1920-80.png",
+          "alt": "Witcher 4 trailer shot showing Lynx School medallion hanging from Ciri"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/FuC4rHey46dhLBngWiAd9V-1920-80.png",
+          "alt": "Witcher 4 trailer shot showing Ciri holding Lynx School medallion with ritual in background."
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T19:59:36.000Z",
+      "sourceId": "pcgamer",
+      "source": "PC Gamer",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "1gn8kzw",
+      "title": "Теперь играбельно: GTA VI получила поддержку генерации кадров на PS5 и PS5 Pro - новый мод позволяет достичь 120 FPS",
+      "url": "https://www.playground.ru/gta_6/news/teper_igrabelno_gta_vi_poluchila_podderzhku_generatsii_kadrov_na_ps5_i_ps5_pro_novyj_mod_pozvolyaet_dostich_120_fps-1901629",
+      "excerpt": "Разработчики Sword и bsk193 выпустили FrameGen NextGeneration (FGNG) 1.0 - бесплатную модификацию с открытым исходным кодом, добавляющую поддержку генерации кадров в Grand Theft Auto VI. Проект пришёл на смену ранее выпущенному моду ps5-mvfg и поддерживает...",
+      "content": "Разработчики Sword и bsk193 выпустили FrameGen NextGeneration (FGNG) 1.0 - бесплатную модификацию с открытым исходным кодом, добавляющую поддержку генерации кадров в Grand Theft Auto VI. Проект пришёл на смену ранее выпущенному моду ps5-mvfg и поддерживает...",
+      "image": "https://i.playground.ru/e/l8y7-CEXbwIWU-Pc787M8w.webp",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/l8y7-CEXbwIWU-Pc787M8w.webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T19:53:16.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "1gy65bf",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "excerpt": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 186 # Comments: 51",
+      "content": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\n\nComments URL: https://news.ycombinator.com/item?id=50980867\n\nPoints: 186\n\n# Comments: 51",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-20T19:52:05.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "xt3rpe",
+      "title": "Сборщики игровых ПК стоимостью до $1000 начали устанавливать всего 8 ГБ ОЗУ и видеокарты с 4 ГБ памяти",
+      "url": "https://www.playground.ru/misc/news/sborschiki_igrovyh_pk_stoimostyu_do_1000_nachali_ustanavlivat_vsego_8_gb_ozu_i_videokarty_s_4_gb_pamyati-1901621",
+      "excerpt": "Современные компьютеры не только дорожают, но и значительно теряют в производительности из-за сокращения объёма оперативной памяти и видеопамяти.",
+      "content": "Современные компьютеры не только дорожают, но и значительно теряют в производительности из-за сокращения объёма оперативной памяти и видеопамяти.",
+      "image": "https://i.playground.ru/e/lMc3pK_LsfUibe4wsDOZtQ.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/lMc3pK_LsfUibe4wsDOZtQ.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T19:39:26.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "174j2bb",
+      "title": "Denis Villeneuve isn't interested in adapting any more Dune books, thank you very much",
+      "url": "https://www.avclub.com/denis-villeneuve-dune-franchise-future-children-of-dune-dune-part-three",
+      "excerpt": "As the director faces a possible box office shutout in China because his latest film reminds people that the Dalai Lama exists , Denis Villeneuve is distancing himself from any future films set on Frank Herbert’s Arrakis. In a new interview with Entertainment…",
+      "content": "As the director faces a possible box office shutout in China because his latest film reminds people that the Dalai Lama exists , Denis Villeneuve is distancing himself from any future films set on Frank Herbert’s Arrakis. In a new interview with Entertainment Weekly , the topic of more Dune film adaptations after Dune: Part Three was shut down almost as quickly as it was broached. It seems that while the director will miss working with his Dune cast and, perhaps most of all, working in the desert (“it’s an environment where I feel at home,” he says), Villeneuve isn’t interested in discussing future Dune adaptations, not even to speculate on who should take the franchise reins next. \n\nWhen asked whether there was a filmmaker whose vision he’d most like to see follow his work on Dune , Villeneuve said—delicately, as though he were speaking of some abruptly ended romance—”I cannot think about that.” Instead of  diplomatically suggesting peers like Christopher Nolan or Alfonso Cuarón, or even throwing something out there along the lines of “how about that Luca Guadagnino; wouldn’t that be weird ,” Villeneuve simply said that his “dream” was to tell the story of Paul Atreides (played by Timothée Chalamet ), which he has now accomplished. “Right now, the old enterprise was to make three movies, to adapt Dune and Dune Messiah to the screen and to see the full arc of Paul Atreides’ journey. And yes, there are other fantastic books, but that’s not for me.”\n\nShould Dune: Part Three hit financially despite its various box office challenges , Legendary Entertainment also holds the film rights to a mess of Herbert’s works , including Dune Messiah ‘s follow-up, Children Of Dune , along with God Emperor Of Dune , Heretics Of Dune , and Frank Herbert’s last book in the series—though not the last book in the series, an important distinction for some readers— Chapterhouse: Dune . Yet no matter how appealing (or unappealing) turning those stories into films may be to audiences, Villeneuve is happy to move on to his next project   with Dune star Robert Pattinson , Bond 26, which he says will give him the creative freedom he enjoys as one of Hollywood’s biggest directors. “I was never good at directing commercials, you know?” he told EW .",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/11/27/villeneuve-header.jpg",
+      "images": [
+        {
+          "url": "https://www.avclub.com/wp-content/uploads/2026/11/27/villeneuve-header.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/11/27123221/villeneuve-lead.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T17:41:17.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "1yrkukh",
+      "title": "Michael Stuhlbarg joins Longlegs 2 cast",
+      "url": "https://www.avclub.com/michael-stuhlbarg-longlegs-2-nicolas-cage-osgood-perkins",
+      "excerpt": "As the idea of a follow-up to Osgood Perkins’ quite good 2024 horror film Longlegs continues to tickle our brains with its possibilities (given how ambiguously that film ends), Deadline reports that underappreciated character actor Michael Stuhlbarg ( Bones…",
+      "content": "As the idea of a follow-up to Osgood Perkins’ quite good 2024 horror film Longlegs continues to tickle our brains with its possibilities (given how ambiguously that film ends), Deadline reports that underappreciated character actor Michael Stuhlbarg ( Bones And All , A Serious Man ) will join Sterling K. Brown on the project in an undisclosed role. Ol’ Longlegs himself, Nicolas Cage, is also returning for the follow-up (somehow), as Perkins continues prepping the probably-not-a-sequel for its 2028 release, courtesy of new distributor Paramount. Neon has since relinquished distribution of the Satanic serial killer franchise due to the project’s reportedly larger budget and scope. \n\nGiven how tightly Neon and Perkins kept details about the original Longlegs under wraps, with the film’s vague, sinister marketing largely responsible for its impressive $128 million worldwide take in 2024, it’s unlikely we’ll get any indication of where Cage’s freak-out killer is headed next until we’re sitting in a darkened theater watching him do whatever it is he does in the next film. (Perhaps Stuhlbarg is playing “Longlegs, Too;” we just can’t say.) As we’ve previously speculated, Longlegs could push into prequel territory to accommodate Cage’s return. After all, Longlegs ‘ star Maika Monroe has said her Lee Harker character will not return for this follow-up, leaving the film’s timeline up in the air—in fact, Monroe said Harker will not be “in this one,” which is maddeningly open to interpretation.\n\nWhen Longlegs 2 (or whatever it ends up being called) was first announced, The Hollywood Reporter described the project as a story “set in the Longlegs universe,” a description as vague as anything associated with Longlegs has ever been. The only thing we can say with certainty, as T.Rex begins playing saucily in the background, is that Longlegs 2 is still set to release on January 14, 2028.",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/20/stuhlbarg-header.jpg",
+      "images": [
+        {
+          "url": "https://www.avclub.com/wp-content/uploads/2026/12/20/stuhlbarg-header.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/20103511/stuhlbarg-lead.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:44:03.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "s8chub",
+      "title": "Tell that dog to put some pants on!",
+      "url": "https://www.avclub.com/wiki-wormhole-society-for-indecency-to-naked-animals-buck-henry-alan-abel",
+      "excerpt": "We explore some of Wikipedia’s oddities in our 7,281,536-part monthly series, Wiki Wormhole . This week’s entry: Society For Indecency To Naked Animals What it’s about: A group of conservative moralists who started a crusade to get those dirty, dirty animals…",
+      "content": "We explore some of Wikipedia’s oddities in our 7,281,536-part monthly series, Wiki Wormhole .\n\nThis week’s entry: Society For Indecency To Naked Animals\n\nWhat it’s about: A group of conservative moralists who started a crusade to get those dirty, dirty animals to cover themselves up in the name of decency. The group was, in fact, a satirical prank played by filmmaker Alan Abel and accomplice Buck Henry. Henry, an improv-trained comedian with “an intense deadpan sincerity,” appeared as SINA president G. Cliffort Prout, Jr. on talk shows and public appearances. Abel wrote the group’s material and occasionally appeared as its vice-president.\n\nBiggest controversy: SINA was formed to spoof controversy, satirizing moral panics with slogans like, “a nude horse is a rude horse.” They also took the joke as far as manufacturing controversy within their own ranks, staging an internal fight over how large an animal had to be to require clothing. The group received media coverage and managed to keep a straight face from 1959 to 1962, until Henry was interviewed by Walter Cronkite, and CBS staffers recognized him out of character. Cronkite was furious, and Abel later reported getting a heated phone call from the legendary newsman. “I’d never heard him that angry on TV—not about Hitler, Saddam Hussein, or Fidel Castro.”\n\n(Screenshot: Marley & Me)\n\nStrangest fact: Some people, who were not in on the joke , attempted to support SINA in complete earnest, including those who “attempted to contribute a great deal of money to the organization.” Unlike virtually anyone who accepts donations in the 21st century, Abel and Henry returned the money, as while they were perpetrating a hoax, they weren’t interested in perpetrating fraud. (That didn’t stop them from floating the cover story that Prout was independently wealthy and had no need for donations.)\n\nThing we were happiest to learn: Things worked out in the long run for Buck Henry . A year after SINA was revealed to be a hoax, he co-wrote and acted in The Troublemaker , and got hired as a writer on That Was The Week That Was . Those two jobs began a legendary career in TV and film—Henry co-created Get Smart with Mel Brooks, wrote 13 more films, including The Graduate , Catch-22 , and Heaven Can Wait , and had a long career as a character actor, and was the first five-time host of Saturday Night Live , memorably playing the straight man to John Belushi’s samurai.\n\nThing we were unhappiest to learn: SINA overstayed their welcome. CBS News uncovering the hoax didn’t stop Abel from continuing to flog the joke, even putting out a mock-serious comedy album in 1964, two years after the hoax had been exposed and Henry had left the project. \n\nBest link to elsewhere on Wikipedia: Alan Abel had a long and interesting career as a prankster before and after SINA. A few years before, he had posed as a golf pro who convinced a bunch of Westinghouse executives to learn ballet to improve their game. After SINA, he ran a presidential campaign for a fictional housewife named Yetta Bronstein, who ran on the slogan, “Vote for Yetta and things will get betta.” Abel also hired an actor to pose as Deep Throat and hold a press conference at the height of the Watergate scandal. He also publicly staged his own death from a heart attack in 1980—it was the first time The New York Times ever had to retract an obituary.\n\nFurther down the wormhole: For those of you who aren’t scandalized by animal nudity and want to read more, Wikipedia has a “nakedness and clothing” category, which starts at the very beginning— prehistory of nakedness and clothing . The page includes the theory that humans are the only animals to wear clothes because of our relative hairlessness, which is rare among mammals, apart from a few aquatic animals, some pigs, and elephants . (Yes, the links went from animal nudity to nudity and then back to animals.) Wikipedia being Wikipedia, there is of course a list of individual elephants, including Gold Dust , an elephant who never forgets… to kill! (allegedly). We’ll take a quick look at elephant murder and some other short subjects in the new year.",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/18/MixCollage-17-Dec-2026-07-45-PM-8975.jpg",
+      "images": [
+        {
+          "url": "https://www.avclub.com/wp-content/uploads/2026/12/18/MixCollage-17-Dec-2026-07-45-PM-8975.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/17204639/MixCollage-17-Dec-2026-07-45-PM-2139.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/17204607/MixCollage-17-Dec-2026-07-44-PM-6745.jpg",
+          "alt": "(Screenshot: Marley & Me)"
+        }
+      ],
+      "publishedAt": "2026-12-20T15:00:26.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "19v6i15",
+      "title": "Timothée Chalamet uses his SNL platform to push for AI \"guardrails\"",
+      "url": "https://www.avclub.com/timothee-chalamet-snl-ai-guardrails-dune-part-three-denis-villeneuve",
+      "excerpt": "While Dune: Part Three star Timothée Chalamet will be the first to admit he’s no expert on the subject, he felt compelled by the crazy things he’s been hearing about AI to use his platform on last night’s Saturday Night Live to advocate for tech regulations…",
+      "content": "While Dune: Part Three star Timothée Chalamet will be the first to admit he’s no expert on the subject, he felt compelled by the crazy things he’s been hearing about AI to use his platform on last night’s Saturday Night Live to advocate for tech regulations. After a packed Christmas episode featuring musical guest Charli XCX and a gaggle of guest appearances, including Chalamet’s Dune co-stars Anya Taylor-Joy and Jason Momoa, as well as returning SNL vets Tina Fey and Pete Davidson, Chalamet called for “guardrails” on the technology during the traditional goodnight segment. ( Per The Hollywood Reporter . ) “I wanna say one thing. I’m not trying to dampen the mood, but this is a big platform,” he said. “I’m no expert on this subject. I got no moral high ground, but the people that are experts on this artificial intelligence stuff, they’re saying we need guardrails.”\n\nAs of this week, the Republican majority in the 119th Congress, which has been in power since January 2025 and will conclude on January 3, 2027 (not that we’re keeping track or anything), has accomplished little on the AI front. However, as the new Democrat-majority 120th Congress ramps up in the new year, the House Democratic Commission On AI And The Innovation Economy caucus announced an AI Bill Of Rights, which is expected to receive a floor vote after the 120th Congress is sworn in next month. The bill outlines a “broad policy approach” that will “drive the legislative agenda as it relates to AI policy,” according to an official release issued on December 16.\n\nChalamet reiterated that he’s no expert on the matter, yet he continued undaunted as the SNL crew hung back during his farewell (his Dune co-stars and his musical guest stood by him). “Those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying, because we don’t all want to f–king die. So please put some guardrails. Happy holidays, good night!” The actor was hosting the comedy sketch show to promote the release of Dune: Part Three , which director Denis Villeneuve says did not use gen-AI in its production. Villeneuve recently took a softer stance on the technology than his star, telling The Los Angeles Times that “there’s no good or bad or anything” in the context of filmmaking, so long as what is being used to create is “an extension of human creativity.” “If it replaces human creativity, then there’s a problem,” he said.\n\n“For me as a filmmaker, the thing I will remember is not watching a movie, it’s making a movie,” Villeneuve said. “It’s the idea of the process. And that’s why during that process, I know that I need to improve as a filmmaker and as a human. I reach my limits, and I need to push those limits. If I’m in front of a computer with a prompt and write something, there’s nothing there. There’s no learning, there’s no knowledge, there’s no experience of life. It’s just a regurgitation of things that have been done before.”",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/20/chalamet-header.jpg",
+      "images": [
+        {
+          "url": "https://www.avclub.com/wp-content/uploads/2026/12/20/chalamet-header.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/20090941/chalamet-lead.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T14:25:35.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
+    {
+      "id": "10dzhi9",
+      "title": "What's on TV this week: Emily In Paris ends, and The Other Bennet Sister returns for the holidays",
+      "url": "https://www.avclub.com/what-to-watch-on-tv-december-20-26",
+      "excerpt": "Welcome to What’s On, our weekly roundup of notable shows. Here is what’s happening on TV from Sunday, December 20 to Saturday, December 26. All times are Eastern. The Further Mis-Adventures of Cliff Booth (Netflix, Wednesday, movie premiere) This Once Upon A…",
+      "content": "Welcome to What’s On, our weekly roundup of notable shows. Here is what’s happening on TV from Sunday, December 20 to Saturday, December 26. All times are Eastern.\n\nThe Further Mis-Adventures of Cliff Booth (Netflix, Wednesday, movie premiere) This Once Upon A Time… In Hollywood spinoff follows up with Brad Pitt’s sometime stuntman eight years after he and his buddy Rick Dalton stopped the Manson family from killing Sharon Tate and friends. Aged out of stunt-double life, Cliff’s been busy working odd jobs (projectionist, porn star), the most intriguing of which is as an off-the-books Hollywood fixer handling blackmail, murder, extortion, and other activities the studios would rather keep out of the papers. But when talent agent Karen Crosby (Elizabeth Debicki) and TV star Charlie Peter (Scott Caan) hire him, Cliff is pulled into a sticky web of dark secrets and dangerous gangsters. Quentin Tarantino again penned the script, with David Fincher now in the director’s chair. You can read The A.V. Club ’s review here .\n\nEmily In Paris (Netflix, Thursday, season six premiere) It’s time to say “au revoir” to Emily Cooper (Lily Collins), her romantic rendezvous, and her many insane hats as the Darren Star–created rom-com comes to a close. As with last season’s Italian detour, we temporarily part with the City Of Light for other Euro hotspots— Greek islands, Monaco racetracks—as Emily navigates emotional reunions with Gabriel (Lucas Bravo), professional shake-ups at Agence Grateau and existential concerns over whether old Paree is really where her future lies. Longtime cast members Philippine Leroy-Beaulieu, Ashley Park, Bruno Gouery, and Samuel Arnold all return for les grands adieux .\n\nThe Other Bennet Sister: Becoming Mrs Hayward (BritBox, Friday, holiday special) One of the unexpected delights of 2026 TV was The Other Bennet Sister , BBC One’s sweet and clever retelling of Jane Austen’s famed Pride And Prejudice from the perspective of overlooked middle daughter Mary Bennet (played by an excellent Ella Bruccoleri). Now the powers that be are expanding further beyond that Austenian source material for this three-part Christmas special, catching up with newlyweds Mary and Tom Hayward (Dónal Finn) as they settle into married life—until their wedded bliss is interrupted by an unexpected visitor from Mary’s past. \n\nAlso arriving\n\nClub Kid (PVOD, Tuesday, movie premiere)\n\nThe Cat In The Hat (PVOD, Tuesday, movie premiere)\n\nChristmas Eve At St. Peter’s Basilica (NBC, Thursday, 11:30 p.m., standalone special)\n\nHarry Potter And The Philosopher’s Stone (HBO and HBO Max, Friday, 3 a.m., series premiere)\n\nDisney Parks Magical Christmas Day Parade (ABC, Friday, 10 a.m., standalone special)\n\nNFL Christmas Day (Netflix, Friday, 1 p.m., sports special)\n\nSpa Weekend (Peacock, Friday, movie premiere)\n\nFamily Film & TV Awards (CBS, Saturday, 8 p.m., standalone special)\n\nAnimal Oddballs (Nat Geo, Saturday, docuseries premiere)\n\nAlso leaving\n\nSecret Service (MGM+, Sunday, 8 p.m., limited series finale)\n\nThe Gilded Age (HBO and HBO Max, Sunday, 9 p.m., season four finale)\n\nThe Institute (MGM+, Sunday, 9 p.m., season two finale)\n\nOobah: Scams For A Better Tomorrow (HBO and HBO Max, Sunday, 11 p.m., season one finale)\n\nNocturne (Apple TV, Wednesday, season one finale)\n\nTimberlake (Apple TV, Wednesday, docuseries finale)\n\nSmall Town Trouble: Texas (Bravo, Wednesday, 9:15 p.m., season one finale)\n\n12 12 12 (Apple TV, Wednesday, season one finale)\n\nThe Assassin (AMC+, Thursday, season two finale)\n\nMy Favorite Murder (HBO and HBO Max, Thursday, 9 p.m., docuseries finale)",
+      "image": "https://www.avclub.com/wp-content/uploads/2026/12/18/MixCollage-18-Dec-2026-04-54-PM-1052.jpg",
+      "images": [
+        {
+          "url": "https://www.avclub.com/wp-content/uploads/2026/12/18/MixCollage-18-Dec-2026-04-54-PM-1052.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/18175538/Emily_in_Paris_n_S6_00_30_03_03R.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T12:00:46.000Z",
+      "sourceId": "avclub",
+      "source": "The A.V. Club",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-20T22:46:42.365Z"
+    },
     {
       "id": "gh-1504773248",
       "title": "ibuhs/Halo4iOS: Halo 4 (Xbox 360) statically recompiled to native ARM64 for iOS, rendered directly with Metal. Unfinished: the campaign runs at about 30 FPS on a Mac; not played on an iPhone.",
@@ -982,8 +2038,8 @@
       "id": "1rc2lpf",
       "title": "3FS: High Performance Distributed Filesystem",
       "url": "https://github.com/deepseek-ai/3fs",
-      "excerpt": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 112 # Comments: 29",
-      "content": "Article URL: https://github.com/deepseek-ai/3fs\n\nComments URL: https://news.ycombinator.com/item?id=50979897\n\nPoints: 112\n\n# Comments: 29",
+      "excerpt": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 215 # Comments: 45",
+      "content": "Article URL: https://github.com/deepseek-ai/3fs\n\nComments URL: https://news.ycombinator.com/item?id=50979897\n\nPoints: 215\n\n# Comments: 45",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-20T18:22:56.000Z",
@@ -1046,12 +2102,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1504675572",
-      "title": "fungalspores/silent-hill-downpour-android: Silent Hill: Downpour (Xbox 360) native static recompilation port for Android — ReXGlue SDK, Vulkan, Turnip drivers, dynamic resolution, achievements. Telegram: https://t.me/FSpores",
-      "url": "https://github.com/fungalspores/silent-hill-downpour-android",
-      "excerpt": "Silent Hill: Downpour (Xbox 360) native static recompilation port for Android — ReXGlue SDK, Vulkan, Turnip drivers, dynamic resolution, achievements. Telegram: https://t.me/FSpores",
+      "id": "gh-1503688395",
+      "title": "caos-obliquo/tboi-recomp: The Binding of Isaac: Repentance+ — natively recompiled for Android arm64. Bring your own Steam copy.",
+      "url": "https://github.com/caos-obliquo/tboi-recomp",
+      "excerpt": "The Binding of Isaac: Repentance+ — natively recompiled for Android arm64. Bring your own Steam copy.",
       "image": "",
-      "publishedAt": "2026-12-20T18:39:25Z",
+      "publishedAt": "2026-12-20T22:21:21Z",
       "addedAt": "2026-12-20T19:33:35.813Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -1059,12 +2115,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1503688395",
-      "title": "caos-obliquo/tboi-recomp: The Binding of Isaac: Repentance+ — natively recompiled for Android arm64. Bring your own Steam copy.",
-      "url": "https://github.com/caos-obliquo/tboi-recomp",
-      "excerpt": "The Binding of Isaac: Repentance+ — natively recompiled for Android arm64. Bring your own Steam copy.",
+      "id": "gh-1504675572",
+      "title": "fungalspores/silent-hill-downpour-android: Silent Hill: Downpour (Xbox 360) native static recompilation port for Android — ReXGlue SDK, Vulkan, Turnip drivers, dynamic resolution, achievements. Telegram: https://t.me/FSpores",
+      "url": "https://github.com/fungalspores/silent-hill-downpour-android",
+      "excerpt": "Silent Hill: Downpour (Xbox 360) native static recompilation port for Android — ReXGlue SDK, Vulkan, Turnip drivers, dynamic resolution, achievements. Telegram: https://t.me/FSpores",
       "image": "",
-      "publishedAt": "2026-12-20T18:39:24Z",
+      "publishedAt": "2026-12-20T18:39:25Z",
       "addedAt": "2026-12-20T19:33:35.813Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -2788,7 +3844,7 @@
       "url": "https://github.com/kirklandsig/halo2-decompiled",
       "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-20T19:32:53Z",
+      "publishedAt": "2026-12-20T22:23:44Z",
       "addedAt": "2026-12-20T16:05:42.329Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -3691,7 +4747,7 @@
     },
     {
       "id": "179zxq0",
-      "title": "Dang, League of Legends players sure do love ARAM Mayehm",
+      "title": "Dang, League of Legends players sure do love ARAM Mayhem",
       "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
       "excerpt": "Earlier this year, I finally caved and allowed myself to be dragged into League of Legends by my friends. They mercifully only threw me to the smaller wolves of regular ol' ARAM, sparing me the absolute brain overload that would've been a freshly born MOBA…",
       "content": "Earlier this year, I finally caved and allowed myself to be dragged into League of Legends by my friends. They mercifully only threw me to the smaller wolves of regular ol' ARAM, sparing me the absolute brain overload that would've been a freshly born MOBA player unleashed upon ARAM Mayhem's item vomit.\n\nThough that mode might not have been the friendliest choice for me, it's proven to be the most popular for League players at large by quite the margin according to third party stat site YearIn.LoL .\n\nIt's got a whole bunch of year-in-review numbers to crunch—which patch was the most played, how much time people spent playing League overall (484,378.9 years, for the record), and which game mode saw the most plays all round. ARAM Mayhem outranks every other game mode in League by a shocking amount when you look at the global numbers. A whopping 496,576,047 ARAM Mayhem games were played—regular-degular ARAM came in at just under 10% of that at 48,546,913, while Summoner's Rift saw 84,326,988 games played.\n\nAs for which regions are mad for Mayhem, it looks like it's highly favoured over in Japan, Korea, and North America. The distribution evens out quite surprisingly when you look at Western Europe, with Ranked Solo/Duo being the more popular mode by just a little bit—71,283,510 games versus ARAM Mayhem's 68,606,550 in the region.\n\nIt doesn't surprise me to see just how popular ARAM Mayhem is, even as someone who was only briefly exposed to the game. It's the one mode I consistently hear my pals roping each other into when we're hanging out in a Discord call, and was also the mode they consistently lamented they weren't playing whenever they engaged in slightly-less-chaotic-ARAM with me tagging along. I get it guys, and I'm sorry to do that to you.\n\nSome other interesting stats the website throws at you includes the most and least played champs (that'll be Caitlyn and RekSai respectively) and the fact that there were 138,434,513,552 pings pinged across the year. It will come as a surprise to nobody that the top three pings were the \"On my way\" ping, the \"Target\" ping, and… well, the question-mark \"Missing\" ping. I saw that one a lot when I was playing. Once again, sorry.\n\nYou can also view your individual stats on the site, if you fancy that.",
@@ -5302,8 +6358,8 @@
       "id": "1gh81gh",
       "title": "We Still Need to Memorise",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "excerpt": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 247 # Comments: 91",
-      "content": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt\n\nComments URL: https://news.ycombinator.com/item?id=50945257\n\nPoints: 247\n\n# Comments: 91",
+      "excerpt": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 285 # Comments: 106",
+      "content": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt\n\nComments URL: https://news.ycombinator.com/item?id=50945257\n\nPoints: 285\n\n# Comments: 106",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-18T00:31:00.000Z",
@@ -8736,7 +9792,7 @@
       "url": "https://github.com/EtherAura/xenogears-pc",
       "excerpt": "Native Xenogears port from matching C. Android, FreeBSD, Linux, and Windows releases.",
       "image": "",
-      "publishedAt": "2026-12-20T18:23:07Z",
+      "publishedAt": "2026-12-20T22:00:01Z",
       "addedAt": "2026-12-20T02:19:24.006Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -10286,7 +11342,7 @@
       "url": "https://github.com/TheRealDimas/koelsch",
       "excerpt": "KOELSCH is a standalone Windows x64 fork of VODKA, a standalone Xbox Series S / X Compability Layer. It adds console and handheld profiles, upscaling and frame generation, NVIDIA RTX and AMD Radeon tuning, HDR, keyboard and mouse controls, a game-copy library, mods, saves, and diagnostics. Supply your own game copy; no game files are included.",
       "image": "",
-      "publishedAt": "2026-12-20T01:58:33Z",
+      "publishedAt": "2026-12-20T22:40:37Z",
       "addedAt": "2026-12-19T21:11:57.612Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -11280,7 +12336,7 @@
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "excerpt": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we…",
-      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 1758\n\n# Comments: 521",
+      "content": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\n\nComments URL: https://news.ycombinator.com/item?id=50968353\n\nPoints: 1796\n\n# Comments: 536",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-19T18:29:30.000Z",
@@ -12393,7 +13449,7 @@
       "url": "https://github.com/artemnikonov/hpengine",
       "excerpt": "Unofficial, open-source engine port of the Harry Potter PC games: Philosopher's / Sorcerer's Stone (2001), Chamber of Secrets (2002) and Prisoner of Azkaban (2004). Native on macOS, Windows and Linux. Requires your own game files. Fan project, not affiliated with Warner Bros. or EA.",
       "image": "",
-      "publishedAt": "2026-12-19T16:24:44Z",
+      "publishedAt": "2026-12-20T20:48:04Z",
       "addedAt": "2026-12-19T16:56:08.372Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -19293,7 +20349,7 @@
       "url": "https://github.com/Indie-Modding-Games/dw-engine",
       "excerpt": "dw engine",
       "image": "",
-      "publishedAt": "2026-12-20T19:54:27Z",
+      "publishedAt": "2026-12-20T22:28:10Z",
       "addedAt": "2026-12-19T01:14:13.906Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -19306,7 +20362,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-20T19:19:33Z",
+      "publishedAt": "2026-12-20T20:45:49Z",
       "addedAt": "2026-12-19T01:14:13.906Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -32277,7 +33333,7 @@
     },
     {
       "id": "14n7jf2",
-      "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+      "title": "GitLab Demonstrates Governed Agentic Engineering across the Software Development Lifecycle",
       "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/",
       "excerpt": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
       "content": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance.\n\nBy Craig Risi",
@@ -41899,7 +42955,7 @@
       "url": "https://github.com/PolygonBearRuminate/quake-4-enhanced-engine",
       "excerpt": "Quake 4 Enhanced Engine is an open-source source port built on a modernized id Tech 4 codebase that adds Vulkan and OpenGL renderers, widescreen support, and high-refresh compatibility for Quake 4. Retro gamers and modders use it to run the shooter natively on modern operating systems and handhelds with upgraded visuals.",
       "image": "",
-      "publishedAt": "2026-12-20T18:39:24Z",
+      "publishedAt": "2026-12-20T22:33:40Z",
       "addedAt": "2026-12-17T20:31:17.528Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -54548,7 +55604,7 @@
       "url": "https://github.com/Yharnam-Hunters/Paleblood",
       "excerpt": "A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The game doesn't run on it yet; 21 functions verified. No game files included.",
       "image": "",
-      "publishedAt": "2026-12-20T19:58:30Z",
+      "publishedAt": "2026-12-20T22:11:56Z",
       "addedAt": "2026-12-17T08:49:09.671Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -54569,12 +55625,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1477433608",
-      "title": "kuzituri/kaido3-recomp: Native PC port of KAIDO -Touge no Densetsu- (Tokyo Xtreme Racer: Drift 2, SLPM_660.22): C++/SDL3 SDL_GPU reimplementation, checked against a PS2Recomp-based oracle. Bring your own game.",
-      "url": "https://github.com/kuzituri/kaido3-recomp",
-      "excerpt": "Native PC port of KAIDO -Touge no Densetsu- (Tokyo Xtreme Racer: Drift 2, SLPM_660.22): C++/SDL3 SDL_GPU reimplementation, checked against a PS2Recomp-based oracle. Bring your own game.",
+      "id": "gh-1441934743",
+      "title": "Lucas-blip-png/dkb-pc-recomp: Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
+      "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp",
+      "excerpt": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
       "image": "",
-      "publishedAt": "2026-12-18T19:51:34Z",
+      "publishedAt": "2026-12-20T21:50:16Z",
       "addedAt": "2026-12-17T08:49:08.943Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -54582,12 +55638,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1441934743",
-      "title": "Lucas-blip-png/dkb-pc-recomp: Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
-      "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp",
-      "excerpt": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
+      "id": "gh-1477433608",
+      "title": "kuzituri/kaido3-recomp: Native PC port of KAIDO -Touge no Densetsu- (Tokyo Xtreme Racer: Drift 2, SLPM_660.22): C++/SDL3 SDL_GPU reimplementation, checked against a PS2Recomp-based oracle. Bring your own game.",
+      "url": "https://github.com/kuzituri/kaido3-recomp",
+      "excerpt": "Native PC port of KAIDO -Touge no Densetsu- (Tokyo Xtreme Racer: Drift 2, SLPM_660.22): C++/SDL3 SDL_GPU reimplementation, checked against a PS2Recomp-based oracle. Bring your own game.",
       "image": "",
-      "publishedAt": "2026-12-17T16:15:16Z",
+      "publishedAt": "2026-12-18T19:51:34Z",
       "addedAt": "2026-12-17T08:49:08.943Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -59081,7 +60137,7 @@
       "url": "https://github.com/xfynx/prsche-disasm",
       "excerpt": "Reverse engineering and C/C++ source recovery of Need for Speed: Porsche Unleashed / Porsche 2000 (NFS5, PC 2000), with original-binary indexes, native differential tests and Rust port research.",
       "image": "",
-      "publishedAt": "2026-12-20T19:47:03Z",
+      "publishedAt": "2026-12-20T22:21:09Z",
       "addedAt": "2026-12-16T22:20:25.102Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -59719,7 +60775,7 @@
       "url": "https://github.com/TheGh0stShip/RenegadeVita",
       "excerpt": "Native PS Vita and PSTV port of Command & Conquer: Renegade using the original EA/Westwood engine. Experimental campaign build • M13 and M01 completed on Vita • PC game files required.",
       "image": "",
-      "publishedAt": "2026-12-20T19:55:49Z",
+      "publishedAt": "2026-12-20T22:27:59Z",
       "addedAt": "2026-12-16T21:40:09.395Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -59892,21 +60948,6 @@
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
     {
-      "id": "trs99p",
-      "title": "Netflix Greenlights Adaptation of Ana Huang’s Romance Novel ‘Twisted Love’",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-ana-huang-twisted-love-adaptation-1236778670/",
-      "excerpt": "The book is the first in the author's 'Twisted' series, a favorite in the world of BookTok.",
-      "content": "The book is the first in the author's 'Twisted' series, a favorite in the world of BookTok.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T21:26:34.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
       "id": "14rr4dg",
       "title": "ИИ-пузырь лопнул: контракт на Polymarket закрыли",
       "url": "https://habr.com/ru/companies/bothub/articles/1121002/",
@@ -60003,21 +61044,6 @@
       "sourceId": "9to5google",
       "source": "9to5Google",
       "category": "software",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "19o6ioy",
-      "title": "Warner Bros. Sued by Michael Crichton Estate Over ‘ER’ Profits",
-      "url": "https://www.hollywoodreporter.com/business/business-news/warner-bros-sued-michael-crichton-estate-er-profits-lawsuit-1236778706/",
-      "excerpt": "The estate frames the lawsuit as a game-changer for creators with profit-sharing rights, alleging a broader pattern of accounting violations.",
-      "content": "The estate frames the lawsuit as a game-changer for creators with profit-sharing rights, alleging a broader pattern of accounting violations.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T21:11:04.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
@@ -60121,26 +61147,6 @@
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
     {
-      "id": "wap87e",
-      "title": "‘Possible Love’ Star Jeon Do-yeon to Receive Desert Palm Achievement Award at Palm Springs Film Awards (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/awards/jeon-do-yeon-desert-palm-actress-award-possible-love-1236976960/",
-      "excerpt": "Jeon Do-yeon, the star of Lee Chang-dong’s “Possible Love,” will receive the Desert Palm Achievement Award (Actress) at the Palm Springs International Film Awards. Directed by Lee Chang-dong, the Netflix South Korean drama follows two married couples who…",
-      "content": "Jeon Do-yeon, the star of Lee Chang-dong’s “Possible Love,” will receive the Desert Palm Achievement Award (Actress) at the Palm Springs International Film Awards. Directed by Lee Chang-dong, the Netflix South Korean drama follows two married couples who cross paths while making a documentary, forcing them to confront their different lives and hidden desires. Since […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/jeon-do-yeon.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/jeon-do-yeon.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T21:00:00.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
       "id": "1w0dzk3",
       "title": "Bungie Veteran Hired As Narrative Lead By New 'Halo Studio' Methodical Games",
       "url": "https://www.purexbox.com/news/2026/12/bungie-veteran-hired-as-narrative-lead-by-new-halo-studio-methodical-games",
@@ -60161,30 +61167,6 @@
       "sourceId": "purexbox",
       "source": "Pure Xbox",
       "category": "consoles",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "are4ap",
-      "title": "Google relents on forcing A.I. search into schools",
-      "url": "https://www.avclub.com/google-ai-search-schools",
-      "excerpt": "In a victory for learning, Google has relented on forcing students to use A.I. search in schools. The New York Times reports today that Google has backtracked on its position from a month ago and agreed to create a version of search without artificial…",
-      "content": "In a victory for learning, Google has relented on forcing students to use A.I. search in schools. The New York Times reports today that Google has backtracked on its position from a month ago and agreed to create a version of search without artificial intelligence to be used by students and their parents. Now, you may be reasonably asking, “What do you mean ‘new’ version? Didn’t Google have search without A.I. for two decades?” The tech company claims that the artificial intelligence is now too “deeply integrated” to be removed from the existing search . This fact is what caused the dispute in the first place; last month, Google said that schools that chose to entirely restrict A.I. would lose access to Google Search. \n\nWhile this is a fairly significant reversal of policy, you do not have to hand it to them. The move is part of a billion-dollar settlement with the FTC, which focused on the company allegedly misleading customers and collecting information from children without parental consent. The move also comes after some sustained backlash from parents and teachers, which Google acknowledged in a statement today. “We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over A.I. products for students,” a blog post reads. “Today, based on their feedback, and following an agreement with the Federal Trade Commission (FTC), we’re giving schools and families more control.” Let this be a lesson: Complaining about the constant encroachment of A.I. into otherwise perfectly fine products is not totally useless.",
-      "image": "https://img.pastemagazine.com/wp-content/avuploads/2024/08/05185314/google-feature.jpg",
-      "images": [
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2024/08/05185314/google-feature.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2024/08/05185455/google-lead.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:55:46.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
@@ -60229,21 +61211,6 @@
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
     {
-      "id": "b6ea9q",
-      "title": "Pixar Honored as PETA’s 2026 Company of the Year After ‘Hoppers,’ ‘Toy Story 5’ (Exclusive)",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/pixar-named-peta-2026-company-of-the-year-hoppers-toy-story-1236778607/",
-      "excerpt": "\"Pixar has shown millions of young viewers that every animal is someone,\" notes the nonprofit.",
-      "content": "\"Pixar has shown millions of young viewers that every animal is someone,\" notes the nonprofit.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T20:49:36.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
       "id": "1tmg9bu",
       "title": "Генштаб повідомив про 93 боєзіткнення на фронті від початку доби, на 4 напрямках наступальних дій РФ не було",
       "url": "https://www.radiosvoboda.org/a/news-henshtab-front/33922276.html",
@@ -60275,21 +61242,6 @@
       "sourceId": "techcrunch-ai",
       "source": "TechCrunch AI",
       "category": "ai",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "9vhuch",
-      "title": "Jimmy Kimmel Extends ABC Deal for One Year — With Budget Cuts",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/jimmy-kimmel-live-extends-abc-deal-with-budget-cuts-1236778701/",
-      "excerpt": "The arrangement with Disney will include no new summer episodes and other cost-cutting measures for 'Jimmy Kimmel Live!'",
-      "content": "The arrangement with Disney will include no new summer episodes and other cost-cutting measures for 'Jimmy Kimmel Live!'",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T20:48:41.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
@@ -60365,26 +61317,6 @@
       "sourceId": "wired-ai",
       "source": "WIRED AI",
       "category": "ai",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "1ya5duk",
-      "title": "‘Behemoth!’: Read The Screenplay For Tony Gilroy’s Homage To Movie Scores And The Power Of Music And Memory",
-      "url": "https://deadline.com/2026/12/behemoth-script-read-the-screenplay-tony-gilroy-1237249735/",
-      "excerpt": "Deadline’s Read the Screenplay series spotlighting the scripts behind awards season’s most talked-about films continues with Behemoth!, the latest from Oscar-nominated Michael Clayton, Rogue One: A Star Wars Story and Andor writer-director Tony Gilroy. Pedro…",
-      "content": "Deadline’s Read the Screenplay series spotlighting the scripts behind awards season’s most talked-about films continues with Behemoth!, the latest from Oscar-nominated Michael Clayton, Rogue One: A Star Wars Story and Andor writer-director Tony Gilroy. Pedro Pascal, Alexa Swinton, Olivia Wilde, Will Arnett and Eva Victor star in the Searchlight Pictures drama, which hit theaters December […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Behemoth.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Behemoth.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:45:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
@@ -60519,26 +61451,6 @@
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
     {
-      "id": "1uehcmi",
-      "title": "Google To Pay $1 Billion To Settle FTC Claims Of Violation of Children’s Privacy Law",
-      "url": "https://deadline.com/2026/12/google-ftc-settlement-child-privacy-1237252530/",
-      "excerpt": "Google has agreed to pay $1 billion to settle Federal Trade Commission claims that it violated a children’s privacy law, the agency said on Wednesday. The FTC alleged that Google “deceptively and unfairly” integrated Gemini chatbot features into Google Search…",
-      "content": "Google has agreed to pay $1 billion to settle Federal Trade Commission claims that it violated a children’s privacy law, the agency said on Wednesday. The FTC alleged that Google “deceptively and unfairly” integrated Gemini chatbot features into Google Search for children without parents’ ability to turn off the AI feature. The agency cited a […]",
-      "image": "https://deadline.com/wp-content/uploads/2025/05/google-brand-mark-update-logo.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2025/05/google-brand-mark-update-logo.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:39:43.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
       "id": "a833hl",
       "title": "Muse arrives on Meta AI glasses in the US",
       "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
@@ -60614,21 +61526,6 @@
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
     {
-      "id": "o6twtv",
-      "title": "Universal TV Alternative Studio Head Toby Gorman Departing in 2027",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/toby-gorman-leaving-universal-tv-alternative-studio-1236778686/",
-      "excerpt": "He has led the unscripted studio for the past seven years.",
-      "content": "He has led the unscripted studio for the past seven years.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T20:31:50.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
       "id": "14thvrg",
       "title": "К созданию новой Halo подключился один из ключевых авторов оригинальной серии",
       "url": "https://www.playground.ru/halo_combat_evolved/news/k_sozdaniyu_novoj_halo_podklyuchilsya_odin_iz_klyuchevyh_avtorov_originalnoj_serii-1900362",
@@ -60689,26 +61586,6 @@
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
     {
-      "id": "14husvd",
-      "title": "Jimmy Kimmel Finally Strikes New Deal With Disney",
-      "url": "https://deadline.com/2026/12/jimmy-kimmel-new-deal-disney-abc-1237252563/",
-      "excerpt": "After a drawn-out process, Jimmy Kimmel has struck a new deal with Disney-owned ABC that will keep his eponymous late-night show on the air for another year. Deadline has confirmed that Kimmel has struck a one-year deal that keeps Jimmy Kimmel Live! on air…",
-      "content": "After a drawn-out process, Jimmy Kimmel has struck a new deal with Disney-owned ABC that will keep his eponymous late-night show on the air for another year. Deadline has confirmed that Kimmel has struck a one-year deal that keeps Jimmy Kimmel Live! on air through May 2028, at least. Kimmel just informed his staff. The […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/05/jimmy-kimmel-disney-upfront.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/05/jimmy-kimmel-disney-upfront.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:30:09.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
       "id": "1b9skdp",
       "title": "From cattle dung to industrial chemicals? A cobalt catalyst could help bridge the gap",
       "url": "https://phys.org/news/2026-12-cattle-dung-industrial-chemicals-cobalt.html",
@@ -60749,46 +61626,6 @@
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
     {
-      "id": "2qq0jp",
-      "title": "Jimmy Kimmel Renewed on ABC Through 2028, but Summer Hosts Cut",
-      "url": "https://variety.com/2026/tv/news/jimmy-kimmel-renewed-disney-abc-2028-summer-hosts-1236977112/",
-      "excerpt": "Jimmy Kimmel will stay at ABC for at least another season. The Disney-owned network will keep “Jimmy Kimmel Live” on the air through at least the end of the 2027-2028 season, according to a person familiar with the matter, extending the comic’s one-year deal…",
-      "content": "Jimmy Kimmel will stay at ABC for at least another season. The Disney-owned network will keep “Jimmy Kimmel Live” on the air through at least the end of the 2027-2028 season, according to a person familiar with the matter, extending the comic’s one-year deal. Still, there will be some cost cuts. ABC will not keep […]",
-      "image": "https://variety.com/wp-content/uploads/2026/06/2244092166-e1780592206393.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/06/2244092166-e1780592206393.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:28:29.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "110qm52",
-      "title": "Universal Television Alternative Studio President Toby Gorman Departs After Seven Years",
-      "url": "https://variety.com/2026/tv/news/universal-tv-alternative-studio-president-toby-gorman-leaves-1236977105/",
-      "excerpt": "Toby Gorman is out as head of Universal Television Alternative Studio after more than seven years at the company, Variety has confirmed. There’s no word yet on if he’ll be replaced, or who will run the division after his exit early next year. According to…",
-      "content": "Toby Gorman is out as head of Universal Television Alternative Studio after more than seven years at the company, Variety has confirmed. There’s no word yet on if he’ll be replaced, or who will run the division after his exit early next year. According to insiders, NBCUniversal is evaluating the transition right now. Under Gorman’s […]",
-      "image": "https://variety.com/wp-content/uploads/2023/04/Toby_Gorman_3_2022_Maarten-de-Boer-Universal-Studio-Group-copy-e1797452073827.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2023/04/Toby_Gorman_3_2022_Maarten-de-Boer-Universal-Studio-Group-copy-e1797452073827.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:27:26.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
       "id": "fnu97j",
       "title": "Marathon is getting a free 'Starter Edition' in early 2027",
       "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
@@ -60813,98 +61650,6 @@
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
     {
-      "id": "1kp1tgz",
-      "title": "Isa Briones, Chris Perfetti, Susannah Flood & Tré Scott Set For Broadway’s ‘Gloria’",
-      "url": "https://deadline.com/2026/12/broadway-gloria-isa-briones-susannah-flood-chris-perfetti-1237252521/",
-      "excerpt": "Gloria, Branden Jacobs-Jenkins’ Pulitzer Prize-finalist play making its Broadway premiere this spring, will star Isa Briones (HBO’s The Pitt, Broadway’s Just in Time), Susannah Flood (Broadway’s Liberation), Chris Perfetti (Abbott Elementary) and Tré Scott…",
-      "content": "Gloria, Branden Jacobs-Jenkins’ Pulitzer Prize-finalist play making its Broadway premiere this spring, will star Isa Briones (HBO’s The Pitt, Broadway’s Just in Time), Susannah Flood (Broadway’s Liberation), Chris Perfetti (Abbott Elementary) and Tré Scott (A.C.T.’s Sweat). Gloria will begin previews for a limited 13-week engagement on March 17, 2027 at Broadway’s Hayes Theater, with an […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/gloria-1-e1797452569633.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/gloria-1-e1797452569633.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:25:38.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "18w2s27",
-      "title": "‘Kikuyu Land’ Wins Outstanding Documentary Feature And Audience Award At Anchorage Film Festival",
-      "url": "https://deadline.com/2026/12/2026-anchorage-film-festival-awards-1237252534/",
-      "excerpt": "The Anchorage International Film Festival has announced its jury and audience award winners after wrapping the 26th edition of the cinematic spectacle in Alaska’s biggest city. Kikuyu Land, directed by Andrew H. Brown and Bea Wangondu, claimed two prizes…",
-      "content": "The Anchorage International Film Festival has announced its jury and audience award winners after wrapping the 26th edition of the cinematic spectacle in Alaska’s biggest city. Kikuyu Land, directed by Andrew H. Brown and Bea Wangondu, claimed two prizes – both the Outstanding Documentary Feature Award and the Audience Award for Best Documentary Feature. The […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/09/KL_Mungai-surveying-land_2.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/09/KL_Mungai-surveying-land_2.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Anchorage-Film-Festival-logo.png?h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/02/Kikuyu-Land.png?h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:22:42.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "1tqk9o5",
-      "title": "Watching Netflix’s next heavyweight literary adaptation put a new spin on an old TV staple",
-      "url": "https://www.avclub.com/unaccustomed-earth-netflix-preview-freida-pinto-jhumpa-lahiri",
-      "excerpt": "It’s a cold, crisp January morning in New York City, but on the set of Netflix’s Unaccustomed Earth the vibe is warm and surprisingly autumnal. A canopy of red-orange trees surrounds the expansive two-story abode occupying one of the soundstages at Kaufman…",
-      "content": "It’s a cold, crisp January morning in New York City, but on the set of Netflix’s Unaccustomed Earth the vibe is warm and surprisingly autumnal. A canopy of red-orange trees surrounds the expansive two-story abode occupying one of the soundstages at Kaufman Astoria Studios, where the cast and crew are in the throes of filming a finale that takes place during an emotional, eventful Thanksgiving dinner. In the well-lit, homey kitchen, a tempting feast is laid out with all the traditional trimmings: green beans, turkey, and pumpkin pie. But a few South Asian-inspired dishes stand out, like carrot koshimbir, bhindi masala, and cranberry biryani, emblematic of the cultural crossover at the show’s beating heart. \n\nLoosely inspired by Jhumpa Lahiri’s short-story collection of the same name, Unaccustomed Earth centers on Parul Chaudhary (Freida Pinto) and Ruma Mukherjee (Sarayu Blue), best friends and members of a tight-knit Indian American community in Cambridge, MA. The show, which premieres Thursday, December 17, tells a slow-burn, sentimental tale of Parul and Ruma’s intertwining lives and loves. It begins with Parul going back to Cambridge after five years in Mumbai to seek breast cancer treatment; upon returning, she and her family—husband Jai (Indraneil Sengupta) and teenage son Kaushik (Adi Roy)—temporarily move in with Ruma’s family. The homecoming stirs up all sorts of feelings for Parul, including the romantic ones she harbors for her ex-boyfriend (and Ruma’s younger brother), Amit (Siddharth). So you can see how things are primed to explode over the meal being set up at Kaufman Astoria. \n\nUnaccustomed Earth ‘s storylines are fairly conventional: complicated marriages leading to adultery, grown-up siblings struggling to deal with a parent’s death, a woman’s sensitive chemotherapy journey. But they’re granted a renewed freshness because of who those storylines are about. It’s rare enough for a U.S. streamer to back a show this intently focused on South Asians; those that are have largely been comedies: Never Have I Ever , Deli Boys , and The Pradeeps Of Pittsburgh . But a thoughtful drama reflecting the realities of second- and third-generation Indian Americans, with attention being paid to verisimilitude in front of and behind the camera, is practically unheard of. In recent years, On set, showrunner Madhuri Shekar tells The A.V. Club this was her intention for Unaccustomed Earth : to “break open” Lahiri’s epic ’70s period piece to craft a contemporary series exploring the evolving nature of assimilation. \n\nThrough its intergenerational POVs, the show addresses societal pressure to be the “model minority” and a feeling of belonging to two different countries and cultures at the same time. A wealthy and elegant Bengali American, Parul is almost always decked in earthy, jewel-toned churidars with a dupatta wrapped around her neck—whether she’s at the hospital, cooking a meal, or sneaking off with her lover for a rendezvous. Emmy-nominated costume designer Arjun Bhasin says he wanted to pay respect to the character’s heritage and avoid dressing Pinto in “the flashy Bollywood outfits.” He opted for simple, chic traditional fits, some of which he acquired in India, shopping for both streetwear and clothes from noted designers like Anita Dongre. \n\nBack on set, the actors unravel the scandalous secrets brewing over Unaccustomed Earth ’s eight episodes: Though Amit has rekindled his affair with Parul, he’s also newly engaged to medical student Nina (Parveen Kaur). They have everything to lose, but Parul and Amit can’t stay away from each other. Neither can Kaushik and Ruma’s daughter, Hema (Iyla Sundarsingh McKaig), whose burgeoning attraction isn’t helped by the fact that they’re living under the same roof. Getting a firsthand look at the house the two families share, it’s easy to see how Roy and Sundarsingh McKaig could easily fall into the mindset of two kids getting increasingly comfortable with one another. The rooms are filled with objects that make them feel cozy, lived-in, and, most importantly, authentically tailored to the characters who live there: Throw pillows, blankets, and huge curtains made from Indian fabrics that Ruma could’ve purchased on trips to India, idols of Hindu gods, and Indian coffee table books and artwork all over the  house. And, again, all that food, plus masala dabbas brimming with spices (or a facsimile thereof) and Tupperware standing by for any   leftovers that might be collected once everyone’s tempers have settled. \n\nThanksgiving dinners going haywire are a TV staple , but Shekar envisioned these characters sitting around this dinner table on this specific day, which helped her weave their individual stories together in a way the book doesn’t, building up to an explosive finale with the entire ensemble. The actors are rehearsing for a scene in which an already stressed Ruma braces to host dinner over a year after her mom died. Her dad, Pranab (Jayant Kriplani), brings his new beau to meet the family, so the camera focuses on Blue as she figures out how much to dial up the tension with each take, landing between highly awkward and politely pleasant, before the dinner eventually erupts into chaos. In an added flourish, the story ties back to the cranberry biryani, a unique fusion recipe that ties into Ruma and Parul’s backstory. It’s a symbol of how Unaccustomed Earth uses its cultural touchstones: With genuine grace and consideration, adding value to its characters and immersive world.\n\nSaloni Gajjar is The A.V. Club ‘s TV critic. Look for her review of Unaccustomed Earth on Thursday, December 17—the same day the show arrives on Netflix.",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/16/MixCollage-16-Dec-2026-02-06-PM-5895.jpg",
-      "images": [
-        {
-          "url": "https://www.avclub.com/wp-content/uploads/2026/12/16/MixCollage-16-Dec-2026-02-06-PM-5895.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/16151833/Unaccustomed_Earth_n_S1_E8_00_33_38_23r.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:20:51.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "1yoevvd",
-      "title": "Michael Jackson Estate Upbraids Paris Jackson’s $600M Trust Request, “Vitriol & Personal Attacks”",
-      "url": "https://deadline.com/2026/12/paris-jackson-estate-feud-latest-1237252490/",
-      "excerpt": "Unlike Russia and Ukraine, there is no Christmas armistice this year between Paris Jackson and the estate of her late father. In fact, in response to the offspring’s big-bucks petition to the probate court for preliminary distribution, the lucrative Michael…",
-      "content": "Unlike Russia and Ukraine, there is no Christmas armistice this year between Paris Jackson and the estate of her late father. In fact, in response to the offspring’s big-bucks petition to the probate court for preliminary distribution, the lucrative Michael Jackson Estate is taking the “Happiest Day of My Life” singer to task for her […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/05/JAckson.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/05/JAckson.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:20:35.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
       "id": "1frflbr",
       "title": "Хидэо Кодзима обещает необычное сочетание хоррора и комедии в OD - игра перешла в новую фазу разработки",
       "url": "https://www.playground.ru/od/news/hideo_kodzima_obeschaet_neobychnoe_sochetanie_horrora_i_komedii_v_od_igra_pereshla_v_novuyu_fazu_razrabotki-1900360",
@@ -60922,26 +61667,6 @@
       "source": "Playground",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "10r2272",
-      "title": "CAA Promotes 29 To Agents Or Executives",
-      "url": "https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/",
-      "excerpt": "CAA on Wednesday said that hit has promoted a total of 29 staffers to agent or executive status, moves that cross the divisions of Property Sales, Music, Production, Comedy Touring, CAA Brand Consulting, Motion Picture Marketing, Television Scripted, Books…",
-      "content": "CAA on Wednesday said that hit has promoted a total of 29 staffers to agent or executive status, moves that cross the divisions of Property Sales, Music, Production, Comedy Touring, CAA Brand Consulting, Motion Picture Marketing, Television Scripted, Books, Motion Pictures, CAA Community & Impact, Talent, Creators, Data Insights, Basketball, Baseball, Television Business Affairs and […]",
-      "image": "https://deadline.com/wp-content/uploads/2023/10/CAA-Logo.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2023/10/CAA-Logo.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:15:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
     {
@@ -60965,36 +61690,6 @@
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
     {
-      "id": "cpfukm",
-      "title": "Doechii’s Team on Gotye’s Lawsuit: It’s Not Our Fault",
-      "url": "https://www.hollywoodreporter.com/music/music-industry-news/doechii-gotye-anxiety-lawsuit-somebody-that-i-used-to-know-1236778576/",
-      "excerpt": "The rapper’s management says that they weren’t aware of clearance issues for “Somebody That I Used to Know” on “Anxiety,” and placed the blame on licensing agency DMG and Capitol Records, which says it’s “working” on the issue.",
-      "content": "The rapper’s management says that they weren’t aware of clearance issues for “Somebody That I Used to Know” on “Anxiety,” and placed the blame on licensing agency DMG and Capitol Records, which says it’s “working” on the issue.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T20:10:31.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "1yxklri",
-      "title": "‘The Gilded Age’ Stars Morgan Spector and Carrie Coon Discuss Their Difficult Road Back Together Heading Into Finale",
-      "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-morgan-spector-carrie-coon-george-bertha-s4-1236778660/",
-      "excerpt": "The actors who play George and Bertha, respectively, on the hit HBO series unpack that ending to the penultimate episode of season four. \"I do think it took both of them kind of losing everything,\" says Spector.",
-      "content": "The actors who play George and Bertha, respectively, on the hit HBO series unpack that ending to the penultimate episode of season four. \"I do think it took both of them kind of losing everything,\" says Spector.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-16T20:06:13.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
       "id": "v5bflg",
       "title": "List of all Nintendo Switch 2 games with a game-key card release",
       "url": "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/",
@@ -61015,74 +61710,6 @@
       "sourceId": "nintendoeverything",
       "source": "Nintendo Everything",
       "category": "consoles",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "4tks1s",
-      "title": "Google Will Pay $1 Billion To Settle With FTC In Children’s Privacy Suit",
-      "url": "https://deadline.com/2026/12/google-record-ftc-settlement-childrens-privacy-gemini-1237252514/",
-      "excerpt": "Google has agreed to pay $1 billion to settle a Federal Trade Commission complaint that it made its Gemini AI chatbot and search capability the default for child users without their parents’ consent. The settlement is a record amount for a violation of the…",
-      "content": "Google has agreed to pay $1 billion to settle a Federal Trade Commission complaint that it made its Gemini AI chatbot and search capability the default for child users without their parents’ consent. The settlement is a record amount for a violation of the Children’s Online Privacy Protection Act, the FTC said. COPPA was passed […]",
-      "image": "https://deadline.com/wp-content/uploads/2024/08/Google-Gemini.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2024/08/Google-Gemini.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:02:33.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "1bqkw3k",
-      "title": "‘I’m Still Here’ Star Selton Mello to Direct ‘El Tiempo de las Cosas,’ Starring Alongside ‘Puan’ Co-Director Maria Alché (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/global/im-still-here-selton-mello-tiempo-de-las-cosas-maria-alche-1236976573/",
-      "excerpt": "Brazilian household name Selton Mello, who starred in Walter Salles’s Oscar-winning “I’m Still Here,” is set to direct his fourth feature film, “El Tiempo de las Cosas” (“The Time of Things”). The film will be entirely shot in Buenos Aires and see Mello share…",
-      "content": "Brazilian household name Selton Mello, who starred in Walter Salles’s Oscar-winning “I’m Still Here,” is set to direct his fourth feature film, “El Tiempo de las Cosas” (“The Time of Things”). The film will be entirely shot in Buenos Aires and see Mello share the screen with Argentinian actor-director Maria Alché (“Puan,” “The Holy Girl”). […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/VARIETY-SIZING-44.png",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/VARIETY-SIZING-44.png",
-          "alt": ""
-        },
-        {
-          "url": "https://variety.com/wp-content/uploads/2025/05/Im-Still-Here-Credit-Alile-Dara-Onawale-Globoplay2-2.jpg?w=1000&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/VARIETY-SIZING-45.png?w=1000&h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:02:13.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "12ffhpp",
-      "title": "Universal Television Alternative Studio President Toby Gorman Exiting",
-      "url": "https://deadline.com/2026/12/universal-television-alternative-studio-toby-gorman-exit-1237252527/",
-      "excerpt": "EXCLUSIVE: Toby Gorman is leaving NBCUniversal after a seven-year stint. Gorman, who is President of Universal Television Alternative Studio, is leaving the company in the first quarter of 2027. He joined in 2019 from Magical Elves. Gorman, a Brit, was behind…",
-      "content": "EXCLUSIVE: Toby Gorman is leaving NBCUniversal after a seven-year stint. Gorman, who is President of Universal Television Alternative Studio, is leaving the company in the first quarter of 2027. He joined in 2019 from Magical Elves. Gorman, a Brit, was behind UTAS’ expansion with series such as Hollywood Game Night, The Wall, Destination X, That’s […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Toby_Gorman__2022_Maarten-de-Boer-Universal-Studio-Group2.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Toby_Gorman__2022_Maarten-de-Boer-Universal-Studio-Group2.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T20:02:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
@@ -61128,30 +61755,6 @@
       "source": "Playground",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-16T21:40:06.475Z"
-    },
-    {
-      "id": "ly8xum",
-      "title": "Adam Scott is Star Wars' latest wise-cracking droid",
-      "url": "https://www.avclub.com/adam-scott-star-wars-starfighter-ratchet",
-      "excerpt": "You didn’t think there would be a Shawn Levy-directed Star Wars movie without a wise-cracking droid sidekick, did you? The first trailer for Starfighter was full of Ryan Gosling making jokes about how the kid is not his son and zipping around in various…",
-      "content": "You didn’t think there would be a Shawn Levy-directed Star Wars movie without a wise-cracking droid sidekick, did you? The first trailer for Starfighter was full of Ryan Gosling making jokes about how the kid is not his son and zipping around in various starcruisers. Thankfully, nothing in that footage was quite “they fly now” level, but this is a Disney Star War , and those have shown an affinity for placing the voice of Phoebe Waller-Bridge or Alan Tudyk in the body of a droid and having them retcon the origins of the Millennium Falcon. For Starfighter , this honor will go to Adam Scott.\n\nAccording to Entertainment Weekly , Scott will give voice to RT-CH8, who is lovingly referred to as Ratchet. “Ratchet is a former mining droid,” Levy explains to EW . “He is the long-suffering partner to Kade Auberon. His existence and circuitry are put constantly at risk by Kade and the adventures and problems he seems to land in often.” Scott describes Ratchet and Gosling’s Kade Auberon as “partners in crime,” explaining, “Kade Auberon is someone who has figured out a certain way of operating in the galaxy. And Ratchet is the guy behind him who could call B.S. on one thing or another if he wants to. He has the ability to because he knows this guy possibly better than anyone else.”\n\nLevy goes on to compare their relationship to that of Han Solo and Chewbacca, but maintains that his Star Wars is going to be new and different from the previous installments. He describes RT-CH8 as “compelling to watch and in no way reminiscent of antecedents” and says that there is “a Swiss Army knife utility to RT-CH8’s engineering that we think is surprising and ripe for audience delight.” “Ripe for audience delight” is certainly a string of words that sounds a bit marketing department-approved (not to mention awkward) but we suppose we’ll give him the benefit of the doubt until we can see Star Wars: Starfighter ourselves in May.",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/16/MixCollage-16-Dec-2026-02-57-PM-2044.jpg",
-      "images": [
-        {
-          "url": "https://www.avclub.com/wp-content/uploads/2026/12/16/MixCollage-16-Dec-2026-02-57-PM-2044.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/16145759/MixCollage-16-Dec-2026-02-56-PM-473.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T19:59:46.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-16T21:40:06.475Z"
     },
     {
@@ -65634,6 +66237,19 @@
       "lang": "en"
     },
     {
+      "id": "gh-1488843472",
+      "title": "NostalgiaRealm/KAO-the-Kangaroo: Browser port of KAO the Kangaroo (Titus/X-Ray Interactive, 2000): since 2.0 the original kao.exe and rdx6f.dll recompiled from x86 to WebAssembly, on a DirectX 6 host with a WebGL2 renderer. The 1.x Three.js port stays at kao/classic/. Includes the decompile and the original game files. Developed through AI-assisted reverse engineering with Claude.",
+      "url": "https://github.com/NostalgiaRealm/KAO-the-Kangaroo",
+      "excerpt": "Browser port of KAO the Kangaroo (Titus/X-Ray Interactive, 2000): since 2.0 the original kao.exe and rdx6f.dll recompiled from x86 to WebAssembly, on a DirectX 6 host with a WebGL2 renderer. The 1.x Three.js port stays at kao/classic/. Includes the decompile and the original game files. Developed through AI-assisted reverse engineering with Claude.",
+      "image": "",
+      "publishedAt": "2026-12-20T21:10:26Z",
+      "addedAt": "2026-12-16T14:13:29.052Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1430294447",
       "title": "TheBozos/TMB_Recomp: Twisted Metal: Black (USA, SCUS-97101) as a native PC port: static recompilation with PS2Recomp (no game data)",
       "url": "https://github.com/TheBozos/TMB_Recomp",
@@ -65666,19 +66282,6 @@
       "excerpt": "Dante's Inferno — Native Android ARM64 Port (ReXGlue Static Recompilation, Vulkan/Turnip, ADPF, OpenSL ES, Etched Sigil HUD — Launcher Only, No Game Assets)",
       "image": "",
       "publishedAt": "2026-12-16T13:00:46Z",
-      "addedAt": "2026-12-16T14:13:29.052Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1488843472",
-      "title": "NostalgiaRealm/KAO-the-Kangaroo: Browser port of KAO the Kangaroo (Titus/X-Ray Interactive, 2000): since 2.0 the original kao.exe and rdx6f.dll recompiled from x86 to WebAssembly, on a DirectX 6 host with a WebGL2 renderer. The 1.x Three.js port stays at kao/classic/. Includes the decompile and the original game files. Developed through AI-assisted reverse engineering with Claude.",
-      "url": "https://github.com/NostalgiaRealm/KAO-the-Kangaroo",
-      "excerpt": "Browser port of KAO the Kangaroo (Titus/X-Ray Interactive, 2000): since 2.0 the original kao.exe and rdx6f.dll recompiled from x86 to WebAssembly, on a DirectX 6 host with a WebGL2 renderer. The 1.x Three.js port stays at kao/classic/. Includes the decompile and the original game files. Developed through AI-assisted reverse engineering with Claude.",
-      "image": "",
-      "publishedAt": "2026-12-16T12:34:57Z",
       "addedAt": "2026-12-16T14:13:29.052Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -67437,14 +68040,14 @@
     },
     {
       "id": "r1ckla",
-      "title": "Война в Украине: Генштаб ВСУ заявляет, что новые удары по Крымскому мосту сделали его полностью нефункциональным",
+      "title": "Война в Украине: Россия продолжает удары по Запорожью — за сутки пятеро погибших; движение поездов по Крымскому мосту закрыто после атак ВСУ",
       "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
       "excerpt": "Последние новости, комментарии и видео о войне России против Украины.",
       "content": "Последние новости, комментарии и видео о войне России против Украины.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aedf/live/40dbce40-fc7b-11f1-83aa-1be806eb3ef7.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb15/live/fe9b4ab0-fcbb-11f1-857b-116d6e26972c.jpg",
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aedf/live/40dbce40-fc7b-11f1-83aa-1be806eb3ef7.jpg",
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb15/live/fe9b4ab0-fcbb-11f1-857b-116d6e26972c.jpg",
           "alt": ""
         }
       ],
@@ -71005,7 +71608,7 @@
     },
     {
       "id": "150f36n",
-      "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
+      "title": "Article: Building Privacy-Aware MCP Servers: an Engineering Runbook",
       "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/",
       "excerpt": "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-boundary controls, audit logging, and…",
       "content": "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-boundary controls, audit logging, and canary tests in CI. A synthetic customer-support example and reference implementation demonstrate how these measures reduce data exposure.\n\nBy Adwait Arun Sathe, Saurabh Yergattikar",
@@ -72054,7 +72657,7 @@
       "url": "https://github.com/Pessegos/prince-of-persia-2-macintosh-native",
       "excerpt": "Native reimplementation of the Macintosh version of Prince of Persia 2.",
       "image": "",
-      "publishedAt": "2026-12-20T19:26:27Z",
+      "publishedAt": "2026-12-20T22:38:08Z",
       "addedAt": "2026-12-16T02:38:14.134Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -72067,7 +72670,7 @@
       "url": "https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure",
       "excerpt": "Browser and desktop port of Bear in the Big Blue House: Bear's Sense of Adventure (1999). The original Windows game and Smacker decoder recompiled from x86 to WebAssembly.",
       "image": "",
-      "publishedAt": "2026-12-20T18:29:00Z",
+      "publishedAt": "2026-12-20T21:10:07Z",
       "addedAt": "2026-12-16T02:38:14.134Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -81345,12 +81948,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1496868891",
-      "title": "Audrey-cn/srwog-md-android: SRW OG: The Moon Dwellers — PS4 x86-64 to Android ARM64 AOT Static Recompilation, Turnip Vulkan & Direct Touch Port (BYOG Research)",
-      "url": "https://github.com/Audrey-cn/srwog-md-android",
-      "excerpt": "SRW OG: The Moon Dwellers — PS4 x86-64 to Android ARM64 AOT Static Recompilation, Turnip Vulkan & Direct Touch Port (BYOG Research)",
+      "id": "gh-1437156672",
+      "title": "Cirno-Labs/opentouhou: Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
+      "url": "https://github.com/Cirno-Labs/opentouhou",
+      "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
       "image": "",
-      "publishedAt": "2026-12-20T19:39:38Z",
+      "publishedAt": "2026-12-20T22:38:08Z",
       "addedAt": "2026-12-15T06:32:29.510Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -81358,12 +81961,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1437156672",
-      "title": "Cirno-Labs/opentouhou: Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
-      "url": "https://github.com/Cirno-Labs/opentouhou",
-      "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
+      "id": "gh-1496868891",
+      "title": "Audrey-cn/srwog-md-android: SRW OG: The Moon Dwellers — PS4 x86-64 to Android ARM64 AOT Static Recompilation, Turnip Vulkan & Direct Touch Port (BYOG Research)",
+      "url": "https://github.com/Audrey-cn/srwog-md-android",
+      "excerpt": "SRW OG: The Moon Dwellers — PS4 x86-64 to Android ARM64 AOT Static Recompilation, Turnip Vulkan & Direct Touch Port (BYOG Research)",
       "image": "",
-      "publishedAt": "2026-12-20T09:03:08Z",
+      "publishedAt": "2026-12-20T19:39:38Z",
       "addedAt": "2026-12-15T06:32:29.510Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -82885,26 +83488,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "i6hi0q",
-      "title": "Леди Гага рассказала о работе над «Ведьмаком 4»: творческая свобода и уважение к фанатам серии",
-      "url": "https://www.igromania.ru/news/170696/ledi-gaga-rasskazala-o-rabote-nad-vedmakom-4-tvorcheskaya-svoboda-i-uvazhenie-k-fanatam-serii/",
-      "excerpt": "Портал IGN пообщался с Леди Гагой об игре «Ведьмак 4».Известная певица и актриса поделилась впечатлениями от работы над проектом и своими мыслями по поводу самой серии The Witcher.",
-      "content": "Портал IGN пообщался с Леди Гагой об игре «Ведьмак 4».Известная певица и актриса поделилась впечатлениями от работы над проектом и своими мыслями по поводу самой серии The Witcher.",
-      "image": "https://newcdn.igromania.ru//r/cf1202b9a75b49462648a5ebc511dcda/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/44b3fc68-dc9c-4747-8bce-12ae7748b138.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/cf1202b9a75b49462648a5ebc511dcda/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/44b3fc68-dc9c-4747-8bce-12ae7748b138.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-15T02:47:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "aj3zov",
       "title": "Мерц - Лаврову: В Украине вы воюете не с нацистами, и мы не нацисты",
       "url": "https://www.dw.com/ru/%D0%BC%D0%B5%D1%80%D1%86-%D0%BB%D0%B0%D0%B2%D1%80%D0%BE%D0%B2%D1%83-%D0%B2-%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B5-%D0%B2%D1%8B-%D0%B2%D0%BE%D1%8E%D0%B5%D1%82%D0%B5-%D0%BD%D0%B5-%D1%81-%D0%BD%D0%B0%D1%86%D0%B8%D1%81%D1%82%D0%B0%D0%BC%D0%B8-%D0%B8-%D0%BC%D1%8B-%D0%BD%D0%B5-%D0%BD%D0%B0%D1%86%D0%B8%D1%81%D1%82%D1%8B/a-80225525?maca=rus-rss-ru-all-1126-rdf",
@@ -83316,26 +83899,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "1pytkkm",
-      "title": "Космическая стратегия DROPNAUTS вышла в релиз",
-      "url": "https://www.playground.ru/dropnauts/news/kosmicheskaya_strategiya_dropnauts_vyshla_v_reliz-1899653",
-      "excerpt": "Студия KAL Foundry выпустила DROPNAUTS. Игра вышла в полноценный релиз на PC, без стадии раннего доступа.",
-      "content": "Студия KAL Foundry выпустила DROPNAUTS. Игра вышла в полноценный релиз на PC, без стадии раннего доступа.",
-      "image": "https://i.playground.ru/e/Vj8_AErfl1y9cCtS1NknQg.jpeg",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/Vj8_AErfl1y9cCtS1NknQg.jpeg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-15T00:49:01.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "h7dy91",
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
@@ -83550,26 +84113,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "1cskdhq",
-      "title": "Стартовала демоверсия пиксельного экшена Hack Fate",
-      "url": "https://www.playground.ru/misc/news/startovala_demoversiya_pikselnogo_ekshena_hack_fate-1899639",
-      "excerpt": "Авторы Hack Fate выпустили демоверсию динамичного пиксельного экшена. В ней доступны два героя, переключение между мирами и бои, в которых одна ошибка может стать решающей.",
-      "content": "Авторы Hack Fate выпустили демоверсию динамичного пиксельного экшена. В ней доступны два героя, переключение между мирами и бои, в которых одна ошибка может стать решающей.",
-      "image": "https://i.playground.ru/e/raoNmEqyI9nIqnTwSnav0A.jpeg",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/raoNmEqyI9nIqnTwSnav0A.jpeg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T23:53:10.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "1ce1phi",
       "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
       "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
@@ -83582,26 +84125,6 @@
       "source": "Simon Willison",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "1nwkb4q",
-      "title": "В Oku показали исследование японских пейзажей и создание стихов",
-      "url": "https://www.playground.ru/oku/news/v_oku_pokazali_issledovanie_yaponskih_pejzazhej_i_sozdanie_stihov-1899637",
-      "excerpt": "В новом обзоре геймплея приключенческой игры Oku показали исследование японских пейзажей, создание стихов, восстановление забытых путей и встречи с другими путешественниками.",
-      "content": "В новом обзоре геймплея приключенческой игры Oku показали исследование японских пейзажей, создание стихов, восстановление забытых путей и встречи с другими путешественниками.",
-      "image": "https://i.playground.ru/e/zjV0janIc2y6sdoyQlbtig.jpeg",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/zjV0janIc2y6sdoyQlbtig.jpeg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T23:51:41.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
@@ -83642,26 +84165,6 @@
       "source": "MacRumors",
       "category": "software",
       "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "xteyb9",
-      "title": "OpenAI представила Skydive: ИИ управляет компьютером до 26 раз быстрее прежней технологии",
-      "url": "https://www.playground.ru/misc/news/openai_predstavila_skydive_ii_upravlyaet_kompyuterom_do_26_raz_bystree_prezhnej_tehnologii-1899635",
-      "excerpt": "OpenAI представила Skydive - новую функцию ChatGPT, позволяющую управлять компьютером с помощью голосовых и текстовых команд. По заявлению компании, система реагирует на изменения на экране в 17 раз быстрее стандартного режима прежнего инструмента управления…",
-      "content": "OpenAI представила Skydive - новую функцию ChatGPT, позволяющую управлять компьютером с помощью голосовых и текстовых команд. По заявлению компании, система реагирует на изменения на экране в 17 раз быстрее стандартного режима прежнего инструмента управления компьютером...",
-      "image": "https://i.playground.ru/e/oCW2G8arvq7oV-GnwRVzzg.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/oCW2G8arvq7oV-GnwRVzzg.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T23:32:00.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
@@ -84164,26 +84667,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "107z48s",
-      "title": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
-      "url": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
-      "excerpt": "Oscar-nominated actor, noted Bayonetta enjoyer and global pop star Lady Gaga is set to portray what appears to be a central villain in The Witcher 4 . I doubt many people saw that coming at all, but the unexpected collaboration might not be as random as it…",
-      "content": "Oscar-nominated actor, noted Bayonetta enjoyer and global pop star Lady Gaga is set to portray what appears to be a central villain in The Witcher 4 . I doubt many people saw that coming at all, but the unexpected collaboration might not be as random as it first looks. Turns out, apparently, the mother of monsters is already familiar with the dark fantasy universe.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T20:45:50.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
-      "lang": "en",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "l37q6e",
       "title": "Perplexity raises at $35B valuation with participation from Nvidia",
       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
@@ -84359,26 +84842,6 @@
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
     {
-      "id": "mph588",
-      "title": "СМИ: Гор Вербински снимет новую версию фильма «Святой»",
-      "url": "https://dtf.ru/cinema/5473700-gor-verbinski-snimet-remake-svyatoy",
-      "excerpt": "Сценаристом выступит Патрик Эйсон, известный по «Добыче».",
-      "content": "Сценаристом выступит Патрик Эйсон, известный по «Добыче».",
-      "image": "https://leonardo.osnova.io/d1bab0b9-ec87-5dbf-8e5d-b5006079532b/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/d1bab0b9-ec87-5dbf-8e5d-b5006079532b/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T20:00:12.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
       "id": "esvfml",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
@@ -84484,26 +84947,6 @@
       "sourceId": "habr-ai",
       "source": "Habr AI",
       "category": "ai",
-      "lang": "ru",
-      "addedAt": "2026-12-15T05:36:54.818Z"
-    },
-    {
-      "id": "1uf1v1x",
-      "title": "«Чуть инфаркт не хватил»: Valve анонсировала возвращение книги про разработку Half-Life 2 с новой информацией о незаконченном третьем эпизоде",
-      "url": "https://3dnews.ru/1152631/chut-infarkt-ne-hvatil-valve-anonsirovala-vozvrashchenie-knigi-pro-razrabotku-halflife-2-s-novoy-informatsiey-o-nezakonchennom-tretem-epizode",
-      "excerpt": "Американская студия Valve не спешит раскрывать детали секретной игры под кодовым названием hlx (предполагаемая Half-Life 3), зато готовится поделиться подробностями незаконченного третьего эпизода Half-Life 2.",
-      "content": "Американская студия Valve не спешит раскрывать детали секретной игры под кодовым названием hlx (предполагаемая Half-Life 3), зато готовится поделиться подробностями незаконченного третьего эпизода Half-Life 2.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/14/1152631/00.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/14/1152631/00.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-14T19:47:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-15T05:36:54.818Z"
     },
