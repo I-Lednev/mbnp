@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T18:52:44.286Z",
-  "tookMs": 33587,
+  "generatedAt": "2026-12-21T19:56:42.642Z",
+  "tookMs": 7201,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 410,
+    "ai": 415,
     "games": 600,
     "announces": 62,
     "mobile": 0,
-    "releases": 68,
+    "releases": 72,
     "rumors": 7,
-    "software": 104,
-    "science": 349,
+    "software": 105,
+    "science": 358,
     "entertainment": 600,
-    "ports": 300,
-    "pc": 174,
-    "consoles": 517,
-    "hardware": 201,
+    "ports": 304,
+    "pc": 175,
+    "consoles": 520,
+    "hardware": 205,
     "industry": 86,
     "updates": 44,
-    "aimods": 22,
-    "aisoft": 116,
-    "cars": 538,
-    "war": 589,
-    "total": 4787
+    "aimods": 23,
+    "aisoft": 120,
+    "cars": 542,
+    "war": 592,
+    "total": 4830
   },
   "sourceCount": 89,
   "sources": [
@@ -678,12 +678,6 @@
       "error": "HTTP 403"
     },
     {
-      "source": "Playground",
-      "url": "https://www.playground.ru/rss/news.xml",
-      "error": "UND_ERR_CONNECT_TIMEOUT",
-      "reused": 10
-    },
-    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -721,6 +715,1394 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1438473999",
+      "title": "Broly1/freekstyle-native-port: Unofficial native Linux port of Freekstyle (PS2) in Rust + Vulkan. No game data included; bring your own disc.",
+      "url": "https://github.com/Broly1/freekstyle-native-port",
+      "excerpt": "Unofficial native Linux port of Freekstyle (PS2) in Rust + Vulkan. No game data included; bring your own disc.",
+      "image": "",
+      "publishedAt": "2026-12-21T19:55:29Z",
+      "addedAt": "2026-12-21T19:56:39.098Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1468159487",
+      "title": "ElKiro1311/smrpg-recompiled: SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
+      "url": "https://github.com/ElKiro1311/smrpg-recompiled",
+      "excerpt": "SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
+      "image": "",
+      "publishedAt": "2026-12-21T19:52:24Z",
+      "addedAt": "2026-12-21T19:56:38.196Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1506109049",
+      "title": "ellandydev-coder/stfbw-ps3-port: An unofficial native PlayStation 3 port of South Park: The Fractured But Whole, based on static recompilation of the Nintendo Switch version.",
+      "url": "https://github.com/ellandydev-coder/stfbw-ps3-port",
+      "excerpt": "An unofficial native PlayStation 3 port of South Park: The Fractured But Whole, based on static recompilation of the Nintendo Switch version.",
+      "image": "",
+      "publishedAt": "2026-12-21T19:44:16Z",
+      "addedAt": "2026-12-21T19:56:38.196Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1434222699",
+      "title": "bbelgg/rs-rearmed: Native Apple Silicon port of Rocksmith 2014, recompiled from your own copy of the game. Mac and Learn & Play editions, offline, no game files included.",
+      "url": "https://github.com/bbelgg/rs-rearmed",
+      "excerpt": "Native Apple Silicon port of Rocksmith 2014, recompiled from your own copy of the game. Mac and Learn & Play editions, offline, no game files included.",
+      "image": "",
+      "publishedAt": "2026-12-21T19:20:52Z",
+      "addedAt": "2026-12-21T19:56:38.196Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "16wqje4",
+      "title": "Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks",
+      "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
+      "excerpt": "iOS 27.3.1 and iPadOS 27.3.1 fix a vulnerability that Apple says may have been used in a sophisticated attack against targeted individuals on versions of iOS before iOS 27.3. Apple's security support document says the updates address a MobileBackup flaw that…",
+      "content": "iOS 27.3.1 and iPadOS 27.3.1 fix a vulnerability that Apple says may have been used in a sophisticated attack against targeted individuals on versions of iOS before iOS 27.3.\n\nApple's security support document says the updates address a MobileBackup flaw that allowed a maliciously crafted SQLite database to lead to arbitrary code execution. The problem was fixed by restricting the folders where SQLite databases are processed during a backup.\n\nOpenAI and The Citizen Lab are credited with finding and reporting the vulnerability to Apple.\n\nThe updates also fix two other issues: there was a bug that could allow an attacker in a privileged network position to intercept network traffic, and a WebKit flaw that could let websites see a user's IP address even with Private Relay turned on.\n\nApple fixed the Private Relay bug back in iOS 26.6.1, but it was inadvertently reintroduced in iOS 27.3. Last week's \"hotd0g\" zero-day vulnerability is not included in Apple's list of fixes.\n\nThough the attack appears to have been limited to select targets, it's still a good idea to update to the new software as soon as possible.\n\nApple also released macOS Golden Gate 27.3.1, visionOS 27.3.1, watchOS 27.3.1, tvOS 27.3.1, HomeView Software 27.3.1, and HomePod Software 27.3.1, along with several updates for older iPhones, iPads, Macs, and Apple Watches. Related Roundups: iOS 27 , iPadOS 27\n\nRelated Forum: iOS 27\n\nThis article, \" Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks \" first appeared on MacRumors.com\n\nDiscuss this article in our forums",
+      "image": "https://images.macrumors.com/article-new/2026/03/apple-lock-security-bug-vulnerability-fix-privacy.jpg",
+      "images": [
+        {
+          "url": "https://images.macrumors.com/article-new/2026/03/apple-lock-security-bug-vulnerability-fix-privacy.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:55:07.000Z",
+      "sourceId": "macrumors",
+      "source": "MacRumors",
+      "category": "software",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "hny6f4",
+      "title": "Scientists develop machine-learning technique to align the mirrors of future large telescopes",
+      "url": "https://phys.org/news/2026-12-scientists-machine-technique-align-mirrors.html",
+      "excerpt": "A team from the Instituto de Astrofísica de Canarias (IAC) has developed a machine learning technique capable of rapidly estimating how the different mirrors of a distributed-aperture telescope are misaligned. The work, carried out at the Laboratorio para la…",
+      "content": "A team from the Instituto de Astrofísica de Canarias (IAC) has developed a machine learning technique capable of rapidly estimating how the different mirrors of a distributed-aperture telescope are misaligned. The work, carried out at the Laboratorio para la Innovación en Optomecánica (LIOM) and applied to the SELF (Small ExoLife Finder) telescope, represents a further step toward systems capable of coordinating multiple mirrors so that they operate together as a single large aperture.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-iac-develops-a-mac.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-iac-develops-a-mac.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:50:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1onxf2u",
+      "title": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
+      "url": "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/",
+      "excerpt": "Skydance chief legal officer Makan Delrahim, after helping to lead Paramount Global through its massive takeover of Warner Bros. Discovery, has outlined the members of the leadership team for the recently merged company. Delrahim, in a Dec. 18 memo to staff…",
+      "content": "Skydance chief legal officer Makan Delrahim, after helping to lead Paramount Global through its massive takeover of Warner Bros. Discovery, has outlined the members of the leadership team for the recently merged company. Delrahim, in a Dec. 18 memo to staff, shared the new structure for the legal organization at Skydance (read it below). He […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Makan-Delrahim.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/Makan-Delrahim.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:48:05.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1vxi7rh",
+      "title": "[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?",
+      "url": "https://habr.com/ru/companies/otus/articles/1121466/",
+      "excerpt": "Когда ИИ-агенты пишут большую часть кода, привычный процесс разработки начинает меняться: ручное ревью становится узким местом, а границы между специализациями постепенно стираются. На примере Gradient Labs расскажем, как инициатива инженеров привела к…",
+      "content": "Когда ИИ-агенты пишут большую часть кода, привычный процесс разработки начинает меняться: ручное ревью становится узким местом, а границы между специализациями постепенно стираются. На примере Gradient Labs расскажем, как инициатива инженеров привела к автоматизации целых этапов разработки, какие риски команда готова на себя брать и что остаётся в зоне ответственности разработчика, когда написание кода делегировано ИИ.\n\nИзучить опыт команды",
+      "image": "https://habrastorage.org/extt/f7/4d/25/f74d2585c3941200d56d0ddfb3929569.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/f7/4d/25/f74d2585c3941200d56d0ddfb3929569.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:45:17.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1177ct9",
+      "title": "Frankie Valli’s Cause of Death Revealed",
+      "url": "https://variety.com/2026/music/news/frankie-valli-cause-of-death-1236981648/",
+      "excerpt": "Singer Frankie Valli died Sunday of pneumonia due to respiratory failure, a representative confirmed to People on Monday. Valli was 92. Valli’s death was announced on Sunday evening on his Instagram account. “It is with profound sadness and immeasurable love…",
+      "content": "Singer Frankie Valli died Sunday of pneumonia due to respiratory failure, a representative confirmed to People on Monday. Valli was 92. Valli’s death was announced on Sunday evening on his Instagram account. “It is with profound sadness and immeasurable love that The Valli Family and The Four Seasons Organization announce the passing of Frankie Valli. […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-154435795-e1797875594200.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-154435795-e1797875594200.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:43:16.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "vimb5l",
+      "title": "Країни НАТО розгортають засоби протидії дронам у Румунії на тлі збільшення атак у Чорному морі - Reuters",
+      "url": "https://www.ukrinform.ua/rubric-world/4197656-kraini-nato-rozgortaut-zasobi-protidii-dronam-u-rumunii-na-tli-zbilsenna-atak-u-cornomu-mori-reuters.html",
+      "excerpt": "Минулого тижня союзники по НАТО розгорнули в Румунії засоби протидії безпілотникам після серії атак дронів на торговельні судна в її територіальних водах у Чорному морі та поблизу них.",
+      "content": "Минулого тижня союзники по НАТО розгорнули в Румунії засоби протидії безпілотникам після серії атак дронів на торговельні судна в її територіальних водах у Чорному морі та поблизу них.",
+      "image": "https://static.ukrinform.com/photos/2016_04/thumb_files/630_360_1459722866-6982.jpg",
+      "images": [
+        {
+          "url": "https://static.ukrinform.com/photos/2016_04/thumb_files/630_360_1459722866-6982.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:41:00.000Z",
+      "sourceId": "ukrinform",
+      "source": "Ukrinform",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1r72bmb",
+      "title": "Glenn Leopold, Writer on ‘The Smurfs’ and Scooby-Doo Shows, Dies at 78",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/glenn-leopold-dead-smurfs-scooby-doo-hanna-barbera-prowler-1236781503/",
+      "excerpt": "The three-time Emmy nominee also played guitar in the 1970s folk-road band Gunhill Road and co-wrote the cult slasher film ‘The Prowler.’",
+      "content": "The three-time Emmy nominee also played guitar in the 1970s folk-road band Gunhill Road and co-wrote the cult slasher film ‘The Prowler.’",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T19:40:22.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1s8ucfu",
+      "title": "Exploring the way methane sinks in Kyoto forests",
+      "url": "https://phys.org/news/2026-12-exploring-methane-kyoto-forests.html",
+      "excerpt": "From their canopies to their soil, forests have been working overtime to keep pollution and the climate under control.",
+      "content": "From their canopies to their soil, forests have been working overtime to keep pollution and the climate under control.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-way-methane-sinks.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-way-methane-sinks.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:40:06.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "16nldzp",
+      "title": "Beyond space: Equation-solving metamaterials enter the time domain",
+      "url": "https://phys.org/news/2026-12-space-equation-metamaterials-domain.html",
+      "excerpt": "A pulse of electromagnetic waves, trapped between a mirror and a material that changes in space and time, can solve a mathematical equation simply by bouncing back and forth. This is the idea behind a study that researchers at the University of Sannio, the…",
+      "content": "A pulse of electromagnetic waves, trapped between a mirror and a material that changes in space and time, can solve a mathematical equation simply by bouncing back and forth. This is the idea behind a study that researchers at the University of Sannio, the University of L'Aquila and the University of Pennsylvania published in Advanced Photonics. The space-time modulation of the material becomes a programmable part of the calculation: changing how it varies in space and time changes the equation being solved, while keeping the setup the same.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/beyond-space-equation.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/beyond-space-equation.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:40:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "qsz8gu",
+      "title": "Stellantis Had Big Plans For CES. Then It Abruptly Pulled Out",
+      "url": "https://insideevs.com/news/819634/stellantis-pulls-out-of-ces/",
+      "excerpt": "Stellantis CEO Antonio Filosa was supposed to give the keynote speech. New product announcements were planned. Then the crisis hit.",
+      "content": "Stellantis CEO Antonio Filosa was supposed to give the keynote speech. New product announcements were planned. Then the crisis hit.",
+      "image": "https://cdn.motor1.com/images/mgl/mMYM9e/s3/2027-jeep-recon-moab-first-drive.jpg",
+      "images": [
+        {
+          "url": "https://cdn.motor1.com/images/mgl/mMYM9e/s3/2027-jeep-recon-moab-first-drive.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:37:32.000Z",
+      "sourceId": "insideevs",
+      "source": "InsideEVs",
+      "category": "cars",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "lbcreh",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "excerpt": "Article URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 107 # Comments: 22",
+      "content": "Article URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\n\nComments URL: https://news.ycombinator.com/item?id=50995718\n\nPoints: 107\n\n# Comments: 22",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T19:36:02.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "atozda",
+      "title": "Китай возобновил поставки в США критически важного для производства чипов галлия",
+      "url": "https://3dnews.ru/1152923/kitay-vozobnovil-postavki-v-ssha-kriticheski-vagnogo-dlya-proizvodstva-chipov-galliya",
+      "excerpt": "Китай в ноябре 2026 года впервые с июня 2023 года экспортировал галлий в США. Объем поставок составил 505 кг, а совокупный экспорт этого металла из КНР за месяц вырос почти в девять раз. Галлий относится к числу важнейших материалов для производства…",
+      "content": "Китай в ноябре 2026 года впервые с июня 2023 года экспортировал галлий в США. Объем поставок составил 505 кг, а совокупный экспорт этого металла из КНР за месяц вырос почти в девять раз. Галлий относится к числу важнейших материалов для производства полупроводников. Источник изображения: Freepik",
+      "image": "https://3dnews.ru/assets/external/illustrations/2026/12/21/1152923/Silicon_Wafer_800x600.jpg",
+      "images": [
+        {
+          "url": "https://3dnews.ru/assets/external/illustrations/2026/12/21/1152923/Silicon_Wafer_800x600.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:36:00.000Z",
+      "sourceId": "3dnews-hardware",
+      "source": "3DNews Железо",
+      "category": "hardware",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "183lqm3",
+      "title": "Доктор Дум захватил GeForce RTX 5070 — MSI выпустила видеокарту с коллекционной фигуркой за $940",
+      "url": "https://3dnews.ru/1152922/doktor-dum-zahvatil-geforce-rtx-5070-msi-vipustila-videokartu-s-kollektsionnoy-figurkoy-za-940",
+      "excerpt": "Компания MSI выпустила видеокарту GeForce RTX 5070 в специальном исполнении 12G Doctor Doom Edition OC, приуроченном к выходу фильма «Мстители: Судный день» от киностудии Marvel Studios. Как пишет издание VideoCardz, новинка уже появилась в ассортименте…",
+      "content": "Компания MSI выпустила видеокарту GeForce RTX 5070 в специальном исполнении 12G Doctor Doom Edition OC, приуроченном к выходу фильма «Мстители: Судный день» от киностудии Marvel Studios. Как пишет издание VideoCardz, новинка уже появилась в ассортименте крупного американского ритейлера Newegg по цене $939,99 и отпускается с ограничением не более одной штуки в одни руки. Источник изображений: VideoCardz / MSI",
+      "image": "https://3dnews.ru/assets/external/illustrations/2026/12/21/1152922/1212d.jpg",
+      "images": [
+        {
+          "url": "https://3dnews.ru/assets/external/illustrations/2026/12/21/1152922/1212d.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:35:00.000Z",
+      "sourceId": "3dnews-hardware",
+      "source": "3DNews Железо",
+      "category": "hardware",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "jwz68g",
+      "title": "John Cena's Live-Action Looney Tunes Movie Is Officially Paramount+'s Biggest Streaming Hit",
+      "url": "https://www.slashfilm.com/2353102/john-cena-looney-tunes-movie-coyote-vs-acme-streaming-paramount-plus/",
+      "excerpt": "John Cena stars in this live-action Looney Tunes movie that is a big hit on Paramount+, but it's the titular cartoon that makes it soar.",
+      "content": "John Cena stars in this live-action Looney Tunes movie that is a big hit on Paramount+, but it's the titular cartoon that makes it soar.",
+      "image": "https://www.slashfilm.com/img/gallery/john-cenas-live-action-looney-tunes-movie-is-officially-paramount-s-biggest-streaming-hit/l-intro-1797881539.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/john-cenas-live-action-looney-tunes-movie-is-officially-paramount-s-biggest-streaming-hit/l-intro-1797881539.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/john-cenas-live-action-looney-tunes-movie-is-officially-paramount-s-biggest-streaming-hit/intro-1797881539.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:33:51.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "677gf5",
+      "title": "Геймеры всё больше любят старые игры — на новинки пришлось лишь 10 % игрового времени в Steam",
+      "url": "https://3dnews.ru/1152921/geymeri-vsyo-bolshe-lyubyat-starie-igri-na-novinki-prishlos-lish-10-igrovogo-vremeni-v-steam",
+      "excerpt": "Компания Valve опубликовала ежегодную статистику Steam Replay 2026, согласно которой на игры, выпущенные в 2026 году, пришлось всего 10 % общего игрового времени пользователей Steam. При этом, по сообщению Eurogamer, почти половину времени игроки провели в…",
+      "content": "Компания Valve опубликовала ежегодную статистику Steam Replay 2026, согласно которой на игры, выпущенные в 2026 году, пришлось всего 10 % общего игрового времени пользователей Steam. При этом, по сообщению Eurogamer, почти половину времени игроки провели в проектах, вышедших не менее восьми лет назад.",
+      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/21/1152921/6554.jpg",
+      "images": [
+        {
+          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/21/1152921/6554.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:31:00.000Z",
+      "sourceId": "3dnews-games",
+      "source": "3DNews Игры",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "n6n9kt",
+      "title": "Saturday AM: Battle Manga adds PS5 version, launches in 2027",
+      "url": "https://www.gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027",
+      "excerpt": "Two-versus-two tag-team fighting game Saturday AM: Battle Manga will launch for PlayStation 5 and PC … Source",
+      "content": "Two-versus-two tag-team fighting game Saturday AM: Battle Manga will launch for PlayStation 5 and PC …\n\nSource",
+      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Saturday-AM-PS5_12-21-26.jpg",
+      "images": [
+        {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Saturday-AM-PS5_12-21-26.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:30:08.000Z",
+      "sourceId": "gematsu",
+      "source": "Gematsu",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "g50nmg",
+      "title": "Tiny laser system on a chip delivers extreme precision with potential for broad tuning",
+      "url": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
+      "excerpt": "Ultrastable laser light is essential for applications ranging from high-precision measurements to advanced sensing. A research group led by Chalmers University of Technology in Sweden has now developed a laser system that combines exceptional precision and…",
+      "content": "Ultrastable laser light is essential for applications ranging from high-precision measurements to advanced sensing. A research group led by Chalmers University of Technology in Sweden has now developed a laser system that combines exceptional precision and great flexibility, all on a small chip. This discovery could pave the way for moving advanced laser technology out of the laboratory and into applications such as future self-driving cars, space communication systems and portable measuring instruments.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-laser-system-on-a.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-laser-system-on-a.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:30:04.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "4oc9s7",
+      "title": "Benin's 12 native palms have 246 uses. First‑ever inventory shows some face threat of extinction",
+      "url": "https://phys.org/news/2026-12-benin-native-palms-firstever-threat.html",
+      "excerpt": "Palm trees are an important part of West Africa's landscapes and people's lives. They're consumed as food and beverages by people and animals. They're also used in health care and medicine and in construction. Palm trees have spiritual and cultural importance…",
+      "content": "Palm trees are an important part of West Africa's landscapes and people's lives. They're consumed as food and beverages by people and animals. They're also used in health care and medicine and in construction. Palm trees have spiritual and cultural importance too.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/benins-12-native-palms-2.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/benins-12-native-palms-2.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:30:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "7pvrkh",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "excerpt": "Pricing will remain the same for both models.",
+      "content": "Pricing will remain the same for both models.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T19:30:00.000Z",
+      "sourceId": "techcrunch-ai",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1vn8o6n",
+      "title": "Nissan Wants More Performance Models, But It Won't Rush Things",
+      "url": "https://www.motor1.com/news/819608/nissan-planning-more-nismo-models/",
+      "excerpt": "Nissan's plan to double its Nismo lineup is taking longer than expected, but the automaker isn't giving up.",
+      "content": "Nissan's plan to double its Nismo lineup is taking longer than expected, but the automaker isn't giving up.",
+      "image": "https://cdn.motor1.com/images/mgl/lEGxMl/s3/2027-nissan-z-nismo-manual.jpg",
+      "images": [
+        {
+          "url": "https://cdn.motor1.com/images/mgl/lEGxMl/s3/2027-nissan-z-nismo-manual.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:30:00.000Z",
+      "sourceId": "motor1",
+      "source": "Motor1",
+      "category": "cars",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1ozxxh5",
+      "title": "Президент: Ми додаємо захисту Запоріжжю та регіону",
+      "url": "https://www.pravda.com.ua/news/2026/12/21/8068802/",
+      "excerpt": "Президент України Володимир Зеленський повідомив, що в Запоріжжі та області посилять захист, зокрема проти \"шахедів\" та штурмів на ділянках фронту. Джерело : звернення Зеленського 21 грудня Пряма мова : \"Говорив сьогодні і з Головнокомандувачем Збройних Сил…",
+      "content": "Президент України Володимир Зеленський повідомив, що в Запоріжжі та області посилять захист, зокрема проти \"шахедів\" та штурмів на ділянках фронту.\n\nДжерело : звернення Зеленського 21 грудня\n\nПряма мова : \"Говорив сьогодні і з Головнокомандувачем Збройних Сил України Михайлом Драпатим.\n\nМи додаємо захисту Запоріжжю та регіону, і це стосується передусім захисту проти \"шахедів\" і проти штурмів на ділянках фронту в області.\n\nТакож більше сил вже залучили для відновлення в місті. В Запоріжжі більше половини багатоквартирних будинків пошкоджені російськими ударами. Додаємо ремонтних бригад\".\n\nДеталі : Окремо Зеленський повідомив, що дав доручення, щоб було більше регулярної комунікації від місцевої влади, від усіх служб про те, які кроки здійснюються, про те, що додається на підтримку людям.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/b/981661/1bd801ffa677e9364d80f03ee527b562.jpeg",
+      "images": [
+        {
+          "url": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/b/981661/1bd801ffa677e9364d80f03ee527b562.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:29:00.000Z",
+      "sourceId": "pravda",
+      "source": "Ukrainska Pravda",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "q4e3eo",
+      "title": "К открытию памятника советскому генсеку: как Путин проиграл Брежневу",
+      "url": "https://www.dw.com/ru/%D0%BA-%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B8%D1%8E-%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA%D0%B0-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%BC%D1%83-%D0%B3%D0%B5%D0%BD%D1%81%D0%B5%D0%BA%D1%83-%D0%BA%D0%B0%D0%BA-%D0%BF%D1%83%D1%82%D0%B8%D0%BD-%D0%BF%D1%80%D0%BE%D0%B8%D0%B3%D1%80%D0%B0%D0%BB-%D0%B1%D1%80%D0%B5%D0%B6%D0%BD%D0%B5%D0%B2%D1%83/a-80273011?maca=rus-rss-ru-all-1126-rdf",
+      "excerpt": "Удостоенный памятника в Курске \"дорогой Леонид Ильич\" неожиданно для Константина Эггерта выигрывает в сравнении с российским диктатором.",
+      "content": "Удостоенный памятника в Курске \"дорогой Леонид Ильич\" неожиданно для Константина Эггерта выигрывает в сравнении с российским диктатором.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T19:29:00.000Z",
+      "sourceId": "dw-ru",
+      "source": "DW Russian",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "w9c9fu",
+      "title": "Epic Games запретила обучать ИИ на своих играх, хотя сама вовсю использует нейросети",
+      "url": "https://3dnews.ru/1152920/epic-games-zapretila-obuchat-ii-na-svoih-igrah-hotya-sama-vovsyu-ispolzuet-neyroseti",
+      "excerpt": "Epic Games начала рассылать пользователям уведомления об изменении условий использования своих продуктов. Обновленная редакция соглашения вступит в силу 21 января 2027 года. Одним из наиболее обсуждаемых положений стал запрет на использование программного…",
+      "content": "Epic Games начала рассылать пользователям уведомления об изменении условий использования своих продуктов. Обновленная редакция соглашения вступит в силу 21 января 2027 года. Одним из наиболее обсуждаемых положений стал запрет на использование программного кода и игрового контента компании для обучения генеративного искусственного интеллекта.",
+      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/21/1152920/Epic_Games_Store_800x600.jpg",
+      "images": [
+        {
+          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/21/1152920/Epic_Games_Store_800x600.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:28:00.000Z",
+      "sourceId": "3dnews-games",
+      "source": "3DNews Игры",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "16qpxdc",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "excerpt": "An AI conjecture machine unsettled biologists: Anthropic released over 250 AI-generated scientific hypotheses last week, sparking fierce debate. Some dismissed them as trivial; others found the sheer volume of credible ideas deeply unnerving. The real fight…",
+      "content": "• An AI conjecture machine unsettled biologists: Anthropic released over 250 AI-generated scientific hypotheses last week, sparking fierce debate. Some dismissed them as trivial; others found the sheer volume of credible ideas deeply unnerving.\n\n• The real fight is over who controls science: Anthropic is now paying scientists up to $120,000 to test Claude's ideas. It's a bargain that is dividing biologists: Fight for dwindling government dollars to test your own ideas, or take Anthropic’s money to do the pipetting for Claude?\n\n• Trust is eroding fast: Researchers allege Claude may be mining their private conversations for scientific leads. Several labs are abandoning Anthropic's tools entirely, fearing their own ideas are being quietly harvested.\n\n\" data-chronoton-post-id=\"1154381\" data-chronoton-expand-collapse=\"1\" data-chronoton-analytics-enabled=\"1\">\n\nThis story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here .\n\nLast Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.”\n\nThey were all any biologist could talk about last week. To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X.\n\nBut to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer number of credible ideas was unsettling. “It’s like somebody walked into your house and is walking around finding stuff that you haven’t found before, and pointing out all these problems,” he told me.\n\nHe felt a mixture of awe and anxiety about his own relevance: “You’re like, okay, well—great that these problems are being pointed out. But can I still live here? Is this still my house or or am I going to get pushed out?”\n\nAnthropic’s decision to flood the zone clearly struck a nerve with biologists, who have been hearing for months from AI boosters— including the company’s CEO, Dario Amodei—that the progress seen in mathematics this year is now coming for their field too. Some biologists are skeptical, pointing to a hurdle they face that mathematicians don’t: Math results can be proved, on paper, but breakthroughs in life sciences usually require years of experimentation with cells, tissues, or living organisms . To know whether Claude is exceptionally good at generating scientific ideas, in other words, someone has to do the experiments.\n\nWhat’s generating the most division among biologists is not a dispute over whether Claude’s ideas are good, but the fact Anthropic is now paying scientists to test them and, in doing so, may increasingly dominate how science is done. The company is offering a bargain that biologists are now debating: Fight for dwindling government dollars to test your own ideas, or take Anthropic’s money to do the pipetting for Claude?\n\nCentral to that bargain will be the number of scientists who think Claude’s nearly 300 leads are worth pursuing. Michael Eisen, a professor of genetics at UC Berkeley, wrote on X that Anthropic has essentially created “an automated way to generate top notch graduate student thesis proposals,” which he described as “legitimately cool.” Others have compared them to the sorts of questions a first-year postdoc might bring. They are, in other words, sharp questions. (Though it’s also worth noting how much whittling down the human scientists at Anthropic did: Claude generated 2.3 million leads and presented 60,000 to human scientists, who showed only 690 to a team of experts.)\n\nTo test them, scientists outside Anthropic can now apply for grants of up to $120,000 (the company plans to give away one grant per conjecture and spend up to $100 million on the program). Labs can design and run their own experiments, and Anthropic says it won’t dictate what they publish. But biologists have bristled at one provision in particular: Anthropic asks its recipients to publish results within six months.\n\n“It’s definitely too short,” Tom Ellis, a genomics researcher at Imperial College London, told me.\n\n“I’d guess that 90% of their conjectures won’t be testable in six months with $100K,” he says, simply because most of them are based on “finding weird stuff” in organisms that labs don’t commonly study: “No way our microbial lab could suddenly do a project on hummingbird immunology, for example.”\n\nOn top of the $120,000, Anthropic is offering $100,000 in credits for Claude. But the release of the conjectures has made some biologists less inclined to use Claude, for fear that their work might become fodder for its discoveries.\n\nOne researcher at Berkeley noticed similarities between one of the conjectures and what he had been talking about with the chatbot and alleged that Anthropic had allowed Claude to steal from his conversations (an Anthropic researcher denied this). A biologist at MIT suggested that Anthropic might be trying to find novel scientific insights by scouring messages the system flags for potential biosafety risk. A biologist at Seoul National University, among others , wrote on LinkedIn that he’s moving his lab away from Anthropic entirely because he no longer trusts that the company isn’t stealing his ideas. (Anthropic did not immediately respond to my requests for comment.)\n\nHere’s how the biologists most skeptical of Anthropic see it: The company is benefiting from open access to scientific data to build increasingly smart models, but then shutting the door behind it, using the smartest models for its own discoveries and making scientists pay to use less capable ones. (The allegations of snooping, coupled with the hubris of Silicon Valley types talking about “solving biology,” have only hardened that animosity.)\n\nBut Kukushkin at NYU is reluctant to cast Anthropic as the villain when many scientists feel that academia itself is broken. “It’s not like the system that we have is functioning incredibly,” he says. Biologists often cater to the research interests of a select few prestigious for-profit journals. Government funding for science has plummeted under the Trump administration.\n\nAnthropic and other AI companies are stepping into the void. Anthropic’s proffered arrangement—an agreement to test Claude’s ideas in what one post called a Y Combinator for science—isn’t Kukushkin’s dream vision of discovery. But increasingly, he told me, “I just don’t think that we have any leverage.”\n\n“What do we have to offer from that world to the frontier labs?” he told me. “I guess just our hands.”",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T19:26:41.000Z",
+      "sourceId": "mit-ai",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1xm0zb4",
+      "title": "PlayStation 5 превратили в игровой ПК — на консоли запустили Windows 11 с поддержкой DirectX 12 Ultimate и DualSense",
+      "url": "https://3dnews.ru/1152919/playstation-5-prevratili-v-igrovoy-pk-na-konsoli-zapustili-windows-11-s-poddergkoy-directx-12-ultimate-i-dualsense",
+      "excerpt": "Владельцы PlayStation 5 получили потенциальную возможность использовать игровую консоль в качестве второго компьютера под управлением Windows 11. Этого добился энтузиаст mr-Native, выпустивший загрузчик PSWloader с поддержкой оригинальной PS5, PS5 Slim и PS5…",
+      "content": "Владельцы PlayStation 5 получили потенциальную возможность использовать игровую консоль в качестве второго компьютера под управлением Windows 11. Этого добился энтузиаст mr-Native, выпустивший загрузчик PSWloader с поддержкой оригинальной PS5, PS5 Slim и PS5 Pro. Windows работает непосредственно на оборудовании консоли, а не в среде совместимости.",
+      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/21/1152919/53536.jpg",
+      "images": [
+        {
+          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/21/1152919/53536.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:25:00.000Z",
+      "sourceId": "3dnews-games",
+      "source": "3DNews Игры",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "fq7190",
+      "title": "New radio survey reveals distant parts of the universe never seen before",
+      "url": "https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html",
+      "excerpt": "Astronomers have revealed previously unseen details of the distant universe, thanks to pioneering technology producing radio images 20 times sharper than before. An international team of scientists, led by Durham University, has released more than 4,000…",
+      "content": "Astronomers have revealed previously unseen details of the distant universe, thanks to pioneering technology producing radio images 20 times sharper than before. An international team of scientists, led by Durham University, has released more than 4,000 high-resolution images, allowing researchers to explore distant galaxies, supermassive black holes and other cosmic objects in unprecedented detail. The findings are published in Monthly Notices of the Royal Astronomical Society.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-collection-of-radio.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-collection-of-radio.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:20:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "epbuy9",
+      "title": "The 11 Buzziest Reality Shows Premiering in 2027",
+      "url": "https://www.hollywoodreporter.com/lists/most-anticipated-reality-tv-shows-2027/",
+      "excerpt": "From the return of new favorites to long-running series, these are the most anticipated unscripted shows debuting in the New Year.",
+      "content": "From the return of new favorites to long-running series, these are the most anticipated unscripted shows debuting in the New Year.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T19:15:00.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "ed32nn",
+      "title": "Авторы Stronghold 4 подтвердили полную русскую озвучку и показали 9 крупных улучшений игры",
+      "url": "https://www.playground.ru/stronghold_4/news/avtory_stronghold_4_podtverdili_polnuyu_russkuyu_ozvuchku_i_pokazali_9_krupnyh_uluchshenij_igry-1901937",
+      "excerpt": "Студия Firefly Studios представила масштабный отчет о разработке стратегии Stronghold 4 и подтвердила появление полной русской озвучки. Изначально аудиолокализация планировалась лишь на 3 языках - английском, немецком и польском. Теперь же список расширили…",
+      "content": "Студия Firefly Studios представила масштабный отчет о разработке стратегии Stronghold 4 и подтвердила появление полной русской озвучки. Изначально аудиолокализация планировалась лишь на 3 языках - английском, немецком и польском. Теперь же список расширили, добавив французский...",
+      "image": "https://i.playground.ru/e/POGtUhl7cqIZIfU3WQOpHQ.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/POGtUhl7cqIZIfU3WQOpHQ.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:12:18.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1pzi964",
+      "title": "Demonic Mahjong Is Epic’s Next Free Holiday Game For 2026",
+      "url": "https://steamdeckhq.com/news/demonic-mahjong-epics-next-free-holiday-game-2026/",
+      "excerpt": "Demonic Mahjong is the next free game to redeem from the Epic Games Store for the next 24 hours, and it looks solid on the Steam Deck.",
+      "content": "Demonic Mahjong is the next free game to redeem from the Epic Games Store for the next 24 hours, and it looks solid on the Steam Deck.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T19:11:04.000Z",
+      "sourceId": "steamdeckhq",
+      "source": "SteamDeckHQ",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "fy1cqe",
+      "title": "Сегмент электрокаров расширяется в России: самые дешевые модели",
+      "url": "https://www.zr.ru/content/news/990261-ehlektromobil-za-3-mln-gde-za/",
+      "excerpt": "Топ-8 доступных электромобилей в России",
+      "content": "Топ-8 доступных электромобилей в России",
+      "image": "https://www.zr.ru/_ah/img/6Y5p2p9JXxjflpp7e8hMzw",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/6Y5p2p9JXxjflpp7e8hMzw",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:10:55.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "a1icwk",
+      "title": "‘Dungeon Crawler Carl’ To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi & Plans TV Universe Expansion",
+      "url": "https://deadline.com/2026/12/dungeon-crawler-carl-franchise-movie-taika-waititi-tv-shows-1237255842/",
+      "excerpt": "Peacock’s anticipated series Dungeon Crawler Carl, executive produced by Seth MacFarlane, will not be the only screen adaptation of Matt Dinniman’s books at NBCUniversal. Recognizing the books’ huge popularity, the company has set out to build a franchise…",
+      "content": "Peacock’s anticipated series Dungeon Crawler Carl, executive produced by Seth MacFarlane, will not be the only screen adaptation of Matt Dinniman’s books at NBCUniversal. Recognizing the books’ huge popularity, the company has set out to build a franchise around Carl and Donut’s story across film and TV. Both areas of the company are overseen by […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Taika-Waititi.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/Taika-Waititi.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:10:29.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1qzh2sd",
+      "title": "When an RNA-building enzyme works in reverse, it can skew experiments",
+      "url": "https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html",
+      "excerpt": "RNA plays diverse roles in living organisms, from carrying genetic information to regulating gene expression and catalyzing chemical reactions. The ability to synthesize and modify RNA has become increasingly important in biological research and…",
+      "content": "RNA plays diverse roles in living organisms, from carrying genetic information to regulating gene expression and catalyzing chemical reactions. The ability to synthesize and modify RNA has become increasingly important in biological research and biotechnology. Among the molecular tools used for this purpose is T4 RNA ligase 1 (Rnl1), an enzyme derived from a virus that infects bacteria. Widely used to join RNA molecules together, the enzyme can also do the opposite: break them apart.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/when-an-rna-building-e.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/when-an-rna-building-e.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:10:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1t123jx",
+      "title": "Для Batman: Arkham Knight вышел мод, позволяющий управлять Бэткрылом, летать над Готэмом и сражаться с врагами",
+      "url": "https://www.playground.ru/batman_arkham_knight/news/dlya_batman_arkham_knight_vyshel_mod_pozvolyayuschij_upravlyat_betkrylom_letat_nad_gotemom_i_srazhatsya_s_vragami-1901934",
+      "excerpt": "Моддер под ником excinus выпустил для Batman: Arkham Knight модификацию Playable Batwing, которая добавляет возможность полноценно управлять Бэткрылом (Batwing). Теперь Бэтмен может не только передвигаться по Готэму на Бэтмобиле, но и свободно летать над…",
+      "content": "Моддер под ником excinus выпустил для Batman: Arkham Knight модификацию Playable Batwing, которая добавляет возможность полноценно управлять Бэткрылом (Batwing). Теперь Бэтмен может не только передвигаться по Готэму на Бэтмобиле, но и свободно летать над городом...",
+      "image": "https://i.playground.ru/e/BvZsPmh1lPdPYRigJbfwyQ.webp",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/BvZsPmh1lPdPYRigJbfwyQ.webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:05:27.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1oy8lct",
+      "title": "Jackie Tohn To Host 2027 Writers Guild Awards West Coast Ceremony",
+      "url": "https://deadline.com/2026/12/jackie-tohn-host-writers-guild-awards-los-angeles-ceremony-1237255865/",
+      "excerpt": "The Writers Guild of America West has tapped Nobody Wants This actress Jackie Tohn to host its 2027 awards ceremony in Los Angeles. The event will take place at the Ray Dolby Ballroom on Saturday, February 13. The ceremony will also stream live starting at 2…",
+      "content": "The Writers Guild of America West has tapped Nobody Wants This actress Jackie Tohn to host its 2027 awards ceremony in Los Angeles. The event will take place at the Ray Dolby Ballroom on Saturday, February 13. The ceremony will also stream live starting at 2 p.m. PT on the WGAW’s YouTube Channel (@writersguildwest). “I’m […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-21T110223.437.png",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-21T110223.437.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:04:45.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "dlt57e",
+      "title": "‘Titanique’ Live Capture Movie in the Works From Universal, Bleecker Street and LD Entertainment",
+      "url": "https://variety.com/2026/film/news/titanique-musical-live-capture-movie-universal-1236981538/",
+      "excerpt": "“Titanique” is coming to the big screen. The musical’s live capture rights have been acquired by Universal Pictures Content Group, Bleecker Street’s Crosswalk and LD Entertainment. Crosswalk and LD Entertainment will release the film in North America, and…",
+      "content": "“Titanique” is coming to the big screen. The musical’s live capture rights have been acquired by Universal Pictures Content Group, Bleecker Street’s Crosswalk and LD Entertainment. Crosswalk and LD Entertainment will release the film in North America, and UPCG will handle the majority of international rights. The musical will be filmed in front of live […]",
+      "image": "https://variety.com/wp-content/uploads/2025/12/1-Marla-Mindelle-in-the-Off-Broadway-production-of-TITANIQUE-c-Chad-David-Kraus-493.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2025/12/1-Marla-Mindelle-in-the-Off-Broadway-production-of-TITANIQUE-c-Chad-David-Kraus-493.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:03:15.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "kvdn75",
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "excerpt": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "content": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T19:02:59.000Z",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "ni6h4g",
+      "title": "Dungeon Crawler Carl Movie In The Works From One Of Marvel's Most Divisive Directors",
+      "url": "https://www.slashfilm.com/2352997/dungeon-crawler-carl-movie-marvel-director-taika-waititi/",
+      "excerpt": "Dungeon Crawler Carl is now being turned into a movie, but a Peacock TV series is still in the works. Let's break down what's going on with the adaptation.",
+      "content": "Dungeon Crawler Carl is now being turned into a movie, but a Peacock TV series is still in the works. Let's break down what's going on with the adaptation.",
+      "image": "https://www.slashfilm.com/img/gallery/dungeon-crawler-carl-movie-in-the-works-from-one-of-marvels-most-divisive-directors/l-intro-1797880135.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/dungeon-crawler-carl-movie-in-the-works-from-one-of-marvels-most-divisive-directors/l-intro-1797880135.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/dungeon-crawler-carl-movie-in-the-works-from-one-of-marvels-most-divisive-directors/intro-1797880135.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:01:42.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1uft0s4",
+      "title": "‘Dungeon Crawler Carl’ Movie in the Works From Taika Waititi, Universal to Join Peacock Series",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/dungeon-crawler-carl-movie-taika-waititi-universal-series-1236781440/",
+      "excerpt": "The studio is developing a feature in tandem with the television project from Seth MacFarlane that adapts Matt Dinniman's books.",
+      "content": "The studio is developing a feature in tandem with the television project from Seth MacFarlane that adapts Matt Dinniman's books.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T19:00:54.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1k4tb3w",
+      "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
+      "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
+      "excerpt": "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update , the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future. Read more",
+      "content": "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update , the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future.\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:00:20.000Z",
+      "sourceId": "eurogamer",
+      "source": "Eurogamer",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "p8yj6u",
+      "title": "Air pollution linked to faster biological aging in women",
+      "url": "https://phys.org/news/2026-12-air-pollution-linked-faster-biological.html",
+      "excerpt": "Women living downwind of a coal-fired power plant in Farakka, eastern India, show signs of faster biological aging than men. One possible explanation is that women experience greater exposure to air pollution, both outdoors and while cooking indoors…",
+      "content": "Women living downwind of a coal-fired power plant in Farakka, eastern India, show signs of faster biological aging than men. One possible explanation is that women experience greater exposure to air pollution, both outdoors and while cooking indoors, according to a study by Swedish and Indian researchers.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/coal-fired-power-plant-1.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/coal-fired-power-plant-1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:00:09.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "19z8sv3",
+      "title": "Horseshoe crab with both male and female traits carried eggs and embryos in various stages of development",
+      "url": "https://phys.org/news/2026-12-horseshoe-crab-male-female-traits.html",
+      "excerpt": "American horseshoe crabs normally have either male or female traits, with differences most notably in their claspers but also in the external genital openings, called gonopores. Female horseshoe crabs also usually have shells scratched up by males clinging to…",
+      "content": "American horseshoe crabs normally have either male or female traits, with differences most notably in their claspers but also in the external genital openings, called gonopores. Female horseshoe crabs also usually have shells scratched up by males clinging to them with their claspers.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/horseshoe-crab-with-bo.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/horseshoe-crab-with-bo.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:00:04.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1wiodo",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "excerpt": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before…",
+      "content": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release.\n\nAnthropic co-founder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use of Claude for AI research,\" starting with blocking research on pretraining (which is the earliest stage of developing large language models). He s …",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "images": [
+        {
+          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "alt": "Collage of an illuminated robot’s finger."
+        }
+      ],
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "sourceId": "verge-ai",
+      "source": "The Verge AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "u7ai0p",
+      "title": "Skydance Reorganizes Legal Department, Puts AI Adoption on Agenda",
+      "url": "https://www.hollywoodreporter.com/business/business-news/skydance-reorganizes-legal-department-ai-adoption-agenda-1236781442/",
+      "excerpt": "The reshuffle brings together Paramount and Warner Bros. Discovery executives, with new positions overseeing AI transformation and utilization of the technology across the production pipeline.",
+      "content": "The reshuffle brings together Paramount and Warner Bros. Discovery executives, with new positions overseeing AI transformation and utilization of the technology across the production pipeline.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "fw1imv",
+      "title": "Guide: All PS Plus Games Available Now",
+      "url": "https://www.pushsquare.com/guides/all-ps-plus-games-available-now",
+      "excerpt": "Every PS Plus game, updated in one place. We’re tracking every PS Plus game available now, so you always know exactly what’s included in your tier of Sony’s subscription service. This page lists all current PS Plus Essential , PS Plus Extra , and PS Plus…",
+      "content": "Every PS Plus game, updated in one place.\n\nWe’re tracking every PS Plus game available now, so you always know exactly what’s included in your tier of Sony’s subscription service.\n\nThis page lists all current PS Plus Essential , PS Plus Extra , and PS Plus Premium games across PS5 and PS4 , alongside upcoming additions and confirmed expiry dates – so you never miss out.\n\nRead the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/6ff77b2ddb12e/small.jpg",
+      "images": [
+        {
+          "url": "https://images.pushsquare.com/6ff77b2ddb12e/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.pushsquare.com/6ff77b2ddb12e/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "sourceId": "pushsquare",
+      "source": "Push Square",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1vxi409",
+      "title": "A year full of AI, layoffs, and closures hasn't snuffed out the fire at the heart of PC gaming",
+      "url": "https://www.gamesradar.com/games/a-year-full-of-ai-layoffs-and-closures-hasnt-snuffed-out-the-fire-at-the-heart-of-pc-gaming/",
+      "excerpt": "The last few weeks of my gaming time have been completely devoted to GTA 6 , a game that is not on PC. But the entire time I've been playing it I've been thinking about PCs. Every time I feel the frame rate dip, every time I wait for it to load when swapping…",
+      "content": "The last few weeks of my gaming time have been completely devoted to GTA 6 , a game that is not on PC. But the entire time I've been playing it I've been thinking about PCs. Every time I feel the frame rate dip, every time I wait for it to load when swapping characters, every time I wish I had a mod to let me sleep anywhere, I remember how spoiled I am by my PC.\n\nI blame 2026 for this.\n\nEven though the wounds of the past few years haven't healed – hardware prices continue to rise , generative AI continues to invade platforms like Steam , and layoffs and studio closures continue to ravage developers across the industry – the spirit of PC gaming still forges on.\n\nWhile there aren't a lot of signs that things are going to improve anytime soon, I've found some hope in many games and communities this year that remind me why I fell in love with PC gaming in the first place.\n\nHandmade\n\nYear in Review 2026\n\nGamesRadar+ presents Year in Review: The Best of 2026 , our coverage of all the unforgettable games, movies, TV, and hardware released during the last 12 months. Be sure to check in throughout December for new lists, interviews, features, and retrospectives as we guide you through the best the past year had to offer.\n\nThe fervor over Dressmaker was contagious, even though I haven't touched it yet. It was a joy to watch people lose their minds at a game that encourages you to get your hands dirty and master the intricacies of sewing together outfits. In a time where I've been forced to become a lie detector for generative AI, well, everything , Dressmaker is a game that celebrates the beauty of creating something of your own, flaws and all.\n\nIt's no surprise to me that a modding scene quickly cropped up around it. One of its most popular mods is a full-on Halloween-themed expansion that proudly states it wasn't made with AI. Nexus Mods – where the most mods live these days – recently introduced a policy where creators need to disclose whether they used AI. While I wish it took a harder stance against it, especially in a scene that feels fundamentally antithetical to it, I'm at least happy to see some acknowledgment that the distinction matters to PC gamers.\n\nI've spent several months playing through Dark Souls 2 using Yui's new Seamless Co-op mod this year, and it's been fun to watch her work out the kinks with every new update. When my friends and I started playing it, we had to stand there and take turns resting at bonfires, but a recent update now lets us do it simultaneously – a small but important fix that only someone who loves and plays the game themselves would prioritize over the other dozen little things that can go wrong. And the end result is being able to experience an old game in a fresh way without having to buy a full-priced remake or DLC.\n\nI'm not always the kind of person who wants to learn the ins and outs of a game like Dressmaker or what it takes to make a mod, but I get to reap the rewards of those who do, whether it's admiring people's ridiculous attention to detail or their ambitions to take it upon themselves to provide something the developers didn't, reinvigorating games regardless of their age. There's nothing more PC gaming than that, if you ask me.\n\nBetter together\n\nThe last thing I expected to find myself returning to this year was World of Warcraft. Even though I've dabbled in the MMO with every new expansion release, I haven't seriously played it since I was a teenager. WoW is where I learned WASD controls and what a graphics card does.\n\nI was skeptical about WoW: Forever , Blizzard's throwback MMO that's part remake and part reimagining, until I realized that for all the nostalgia it trades on, it wasn't the thing that kept me coming back. It was the social interactions, the crowds of people in the starting zones, the spontaneous group invites, and the players who stuck around until everyone had collected their last boar tusk that made me eager to log in.\n\nWoW: Forever isn't just a recreation of the first year of WoW, it's a version of the MMO specifically designed to promote the kinds of warm social experiences that drew me to PC gaming in the first place. It's encouraging to see a genre return to its roots, especially as games like Meccha Chameleon , Enshrouded , and Palworld shot up the Steam most played charts for similar reasons this year.\n\nGames like these also happen to be fairly easy on your PC when it comes to running them on aging hardware, which is likely another major factor in their success. When you're running around as featureless bathroom sign people, the graphics don't matter. If there's a throughline in the biggest PC hits of the last few years, it's games that aren't chasing minimum requirements that could cost you thousands of dollars.\n\nOne step at a time\n\nThese are the games I'm thinking about as the year comes to a close and I'm sitting here holding a PS5 controller playing GTA 6. It's just as excellent as everyone says it is, particularly in the ways Rockstar built a gigantic world that manages to feel so small at times.\n\nBut I want it in the hands of PC players; I want to see people inspired to mod out whatever they're annoyed with and mod in whatever they're obsessed with; I want someone to knock the graphical details down so more people can try it.\n\nThis year has shown that the heart of PC gaming still beats even after the devastating blows the games industry has taken and continues to take. The loss of studios like BioWare are going to sting for years to come and the avalanche of AI slop will probably continue to threaten the visibility and success of games made by humans. But seeing what PC games and gamers were capable of this year has given me hope that we'll find a way to endure it all until things finally start to turn around.\n\nThere are several PC-only games in our best games of 2026 , which counts down to the GamesRadar+ GOTY 2026.",
+      "image": "https://cdn.mos.cms.futurecdn.net/hPfRfh3gwaUZJyBqvG87f-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/hPfRfh3gwaUZJyBqvG87f-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/F7jZ3pXwoJ62psfMEwjvVX-1920-80.jpg",
+          "alt": "In cozy, crafting simulation game Dressmaker, a menu shows various details that can be sewn onto a dress on a mannequin, which has a strawberry pattern, short p"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/aCvPmeGAeuchjBNYC8S5Gi-1920-80.jpg",
+          "alt": "GamesRadar+ Best of 2026 featured image"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/YyBMYznpnd9UXAU6eNcySP-1920-80.jpg",
+          "alt": "World of Warcraft: Forever"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/272UBf6XWdQYfQZVFeCpxn-1920-80.jpg",
+          "alt": "Jason sips orange juice in the sun in GTA 6"
+        }
+      ],
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "sourceId": "gamesradar",
+      "source": "GamesRadar+",
+      "category": "aimods",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "uwr0cf",
+      "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
+      "excerpt": "This feels like the games industry in a nutshell. Destiny: Rising was announced in October 2024 , and launched a little under a year later, in August 2025. In December 2025 it was nominated for Best Mobile Game at the 2025 Game Awards, and now a year after…",
+      "content": "This feels like the games industry in a nutshell. Destiny: Rising was announced in October 2024 , and launched a little under a year later, in August 2025. In December 2025 it was nominated for Best Mobile Game at the 2025 Game Awards, and now a year after that, it's being shut down.\n\nWord of the shutdown came via an in-game message, which was shared on Reddit . \"Today, we regret to announce that Destiny: Rising will officially cease operations on February 21, 2027 at 23:00 (PST, UTC-8),\" it states. \"At the start of this journey, we set out alongside all of you Lightbearers from the Old City Library, traversing Haven, Jiangshi Metro, and the Red Sea Rift—venturing together through laughter, sorrow, and glory.\"\n\n\"In-game top-ups\" and new user registrations were disabled on December 20, and the game has been removed from Apple and Google storefronts. It will continue to tick along until February 21, 2027, at which point all relevant plugs will be pulled, and \"game operations will officially cease.\"\n\nWe generally don't cover mobile games here at PC Gamer, but Destiny: Rising is notable for a couple reasons. First and foremost, it's Destiny, albeit without Bungie: As PC Gamer Destiny-liker Phil Savage noted when the game was announced in 2024, it was more or less entirely a NetEase joint, and far-enough removed from the narrative of the core game that its impact was minimal, so Destiny players on PC and console didn't have to worry about missing out.\n\nBut I'm also struck by the seeming speed of Destiny: Rising's reversal of fortunes. It was well-received by critics and players, went big on Twitch, and topped the App Store and Google Play charts. Market analyst firm AppMagic (via Pocket Gamer ) estimated that Destiny: Rising pulled in $2 million in \"gross player spending\" in less than a week, and it was nominated for best mobile game at The Game Awards in 2025, although it lost to Umamusume: Pretty Derby.\n\nThat's a strong debut by any measure, and yet here we are just a year later, seeing it consigned to the trash heap. It makes me think back a few years to the wise words of PC Gamer's Morgan Park: Live service keeps killing modestly successful multiplayer games , and it doesn't have to be this way.\n\nKwizly poll: How many games did you finish this year?\n\n2027 games : All the upcoming games\nBest PC games : Our all-time favorites\nFree PC games : Freebie fest\nBest FPS games : Finest gunplay\nBest RPGs : Grand adventures\nBest co-op games : Better together",
+      "image": "https://cdn.mos.cms.futurecdn.net/XB7J2RrfYJaiqKM3nj5Zz9-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/XB7J2RrfYJaiqKM3nj5Zz9-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:59:40.000Z",
+      "sourceId": "pcgamer",
+      "source": "PC Gamer",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "k485l3",
+      "title": "Вдохновением для HUNGER стали советский фильм \"Ватерлоо\" и вспышка ярости коллеги на плейтесте",
+      "url": "https://www.playground.ru/hunger/news/vdohnoveniem_dlya_hunger_stali_sovetskij_film_vaterloo_i_vspyshka_yarosti_kollegi_na_plejteste-1901932",
+      "excerpt": "Геймдиректор, генеральный директор и соучредитель независимой студии Good Fun Corp Макс Ри в свежем интервью автору канала Your Boy Blinn раскрыл неожиданные культурные корни экстракшен-RPG HUNGER и объяснил, почему команда отказалась от современной военной…",
+      "content": "Геймдиректор, генеральный директор и соучредитель независимой студии Good Fun Corp Макс Ри в свежем интервью автору канала Your Boy Blinn раскрыл неожиданные культурные корни экстракшен-RPG HUNGER и объяснил, почему команда отказалась от современной военной эстетики...",
+      "image": "https://i.playground.ru/e/df9i7010ZwPwk2MAvBUKWQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/df9i7010ZwPwk2MAvBUKWQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:59:31.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1wkzw9u",
+      "title": "Создатель HUNGER раскритиковал вайпы в Escape from Tarkov и раскрыл план удержания игроков",
+      "url": "https://www.playground.ru/hunger/news/sozdatel_hunger_raskritikoval_vajpy_v_escape_from_tarkov_i_raskryl_plan_uderzhaniya_igrokov-1901930",
+      "excerpt": "Геймдиректор, генеральный директор и соучредитель независимой студии Good Fun Corp Макс Ри в свежем интервью автору канала Your Boy Blinn объяснил, почему ролевой экстракшен-шутер HUNGER принципиально отказался от принудительных сбросов прогресса. По словам…",
+      "content": "Геймдиректор, генеральный директор и соучредитель независимой студии Good Fun Corp Макс Ри в свежем интервью автору канала Your Boy Blinn объяснил, почему ролевой экстракшен-шутер HUNGER принципиально отказался от принудительных сбросов прогресса. По словам разработчика, он...",
+      "image": "https://i.playground.ru/e/9S7C_ZGNPkFJLYxm-QHdgQ.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/9S7C_ZGNPkFJLYxm-QHdgQ.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:55:32.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "2dn652",
+      "title": "В Code Vein 2: Mask of Idris показали персонажа Лив Воду",
+      "url": "https://www.playground.ru/code_vein_2/news/v_code_vein_2_mask_of_idris_pokazali_personazha_liv_vodu-1901929",
+      "excerpt": "Разработчики представили Лив Воду - персонажа дополнения Code Vein 2: Mask of Idris. Ролик знакомит с героиней и затрагивает выборы, способные изменить будущее.",
+      "content": "Разработчики представили Лив Воду - персонажа дополнения Code Vein 2: Mask of Idris. Ролик знакомит с героиней и затрагивает выборы, способные изменить будущее.",
+      "image": "https://i.playground.ru/e/OcyzAAZZygQGNqM45NBKUA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/OcyzAAZZygQGNqM45NBKUA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:54:52.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1j65khl",
+      "title": "Объявлена дата выхода Steel Bounty в раннем доступе",
+      "url": "https://www.playground.ru/steel_bounty/news/obyavlena_data_vyhoda_steel_bounty_v_rannem_dostupe-1901928",
+      "excerpt": "Создатели Steel Bounty представили геймплей симулятора мехов от первого лица, настройку персонажа и дату выхода в раннем доступе.",
+      "content": "Создатели Steel Bounty представили геймплей симулятора мехов от первого лица, настройку персонажа и дату выхода в раннем доступе.",
+      "image": "https://i.playground.ru/e/UWNVRSOH8oFI1ERvh1zkYQ.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/UWNVRSOH8oFI1ERvh1zkYQ.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:54:35.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "lo0b8u",
+      "title": "Анонсирована космическая песочница Wide Dark",
+      "url": "https://www.playground.ru/wide_dark/news/anonsirovana_kosmicheskaya_pesochnitsa_wide_dark-1901927",
+      "excerpt": "Создатели представили одиночную космическую песочницу Wide Dark. Ролик знакомит с огромной процедурно сгенерированной вселенной, исследованием космоса и свободой выбора собственного пути.",
+      "content": "Создатели представили одиночную космическую песочницу Wide Dark. Ролик знакомит с огромной процедурно сгенерированной вселенной, исследованием космоса и свободой выбора собственного пути.",
+      "image": "https://i.playground.ru/e/4wlrRmcWx4wHXAmzaRPoNw.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/4wlrRmcWx4wHXAmzaRPoNw.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:54:15.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "13cobj2",
+      "title": "Стала известна дата выхода Stars of Icarus",
+      "url": "https://www.playground.ru/stars_of_icarus/news/stala_izvestna_data_vyhoda_stars_of_icarus-1901926",
+      "excerpt": "Авторы Guns of Icarus представили дату выхода многопользовательского космического боевика Stars of Icarus. Игрокам предстоит командовать фрегатами, пилотировать истребители и обслуживать корабельные орудия.",
+      "content": "Авторы Guns of Icarus представили дату выхода многопользовательского космического боевика Stars of Icarus. Игрокам предстоит командовать фрегатами, пилотировать истребители и обслуживать корабельные орудия.",
+      "image": "https://i.playground.ru/e/dH95lrtvOnVRBI3H-SnZVA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/dH95lrtvOnVRBI3H-SnZVA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:54:02.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "w0mp28",
+      "title": "В ReStory показали ремонт электроники и управление мастерской",
+      "url": "https://www.playground.ru/restory_chill_electronic_repairs/news/v_restory_pokazali_remont_elektroniki_i_upravlenie_masterskoj-1901924",
+      "excerpt": "Авторы симулятора управления мастерской ReStory показали ремонт электроники, обустройство рабочего пространства, общение с клиентами и поиск запчастей.",
+      "content": "Авторы симулятора управления мастерской ReStory показали ремонт электроники, обустройство рабочего пространства, общение с клиентами и поиск запчастей.",
+      "image": "https://i.playground.ru/e/q617_PoDlkkn60-9AI6OhA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/q617_PoDlkkn60-9AI6OhA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:53:22.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "vjdmm3",
+      "title": "‘Titanique’: Universal, Bleecker Street & LD Entertainment Acquire Screen Rights To Celine Dion-Soundtracked Musical Starring Melissa Barrera",
+      "url": "https://deadline.com/2026/12/titanique-universal-deal-celine-dion-melissa-barrera-1237255849/",
+      "excerpt": "Universal Pictures Content Group, Bleecker Street’s Crosswalk and LD Entertainment have respectively acquired the majority of international and North American rights to the upcoming live capture of the Tony-nominated stage musical Titanique. Produced by World…",
+      "content": "Universal Pictures Content Group, Bleecker Street’s Crosswalk and LD Entertainment have respectively acquired the majority of international and North American rights to the upcoming live capture of the Tony-nominated stage musical Titanique. Produced by World of Wonder and Eva Price for MEP, the film will be directed by Brett Sullivan, with stage direction by Tye […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/04/10_2667_Constantine-Rousouli-and-Melissa-Barrera-in-TITANIQUE-credit-Evan-Zimmerman-for-MurphyMade-e1786219270185.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/04/10_2667_Constantine-Rousouli-and-Melissa-Barrera-in-TITANIQUE-credit-Evan-Zimmerman-for-MurphyMade-e1786219270185.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:52:40.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "170hwmz",
+      "title": "Avengers: Doomsday Directors And Marvel's Kevin Feige React To Opening Weekend",
+      "url": "https://www.slashfilm.com/2352971/avengers-doomsday-directors-marvel-kevin-feige-opening-weekend-reaction/",
+      "excerpt": "Marvel Studios head honcho Kevin Feige and Avengers: Doomsday directors Joe and Anthony Russo have reacted to the film's record-breaking opening weekend.",
+      "content": "Marvel Studios head honcho Kevin Feige and Avengers: Doomsday directors Joe and Anthony Russo have reacted to the film's record-breaking opening weekend.",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-directors-and-marvels-kevin-feige-react-to-opening-weekend/l-intro-1797879029.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-directors-and-marvels-kevin-feige-react-to-opening-weekend/l-intro-1797879029.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-directors-and-marvels-kevin-feige-react-to-opening-weekend/intro-1797879029.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:52:32.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1ndk66k",
+      "title": "Как приручить LLM-дракона. Часть 2: из чего складывается корпоративный счет за ИИ и кто сколько тратит",
+      "url": "https://habr.com/ru/companies/hstx/articles/1123272/",
+      "excerpt": "Это вторая часть цикла о корпоративном AI-шлюзе. В первой части я разобрал, почему классические балансировщики не рассчитаны на работу с LLM и как устроена архитектура шлюза. Теперь о деньгах: из чего складывается счет компании за ИИ, почему в нем не видно…",
+      "content": "Это вторая часть цикла о корпоративном AI-шлюзе. В первой части я разобрал, почему классические балансировщики не рассчитаны на работу с LLM и как устроена архитектура шлюза. Теперь о деньгах: из чего складывается счет компании за ИИ, почему в нем не видно расходов отдельных команд и как понять, кто и сколько тратит.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/3f/5a/d1/3f5ad19f87d57ad78d42a959026fb759.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/3f/5a/d1/3f5ad19f87d57ad78d42a959026fb759.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:50:49.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "kz78ad",
+      "title": "Появились первые кадры хоррора «Джейсон» — следующего фильма франшизы «Пятница, 13-е»",
+      "url": "https://dtf.ru/cinema/5488369-pervye-kadry-filma-dzhejson-iz-franshizy-pyatnitsa-13-e",
+      "excerpt": "Авторы ленты собираются обойтись без компьютерной графики.",
+      "content": "Авторы ленты собираются обойтись без компьютерной графики.",
+      "image": "https://leonardo.osnova.io/0265ac3a-2796-5095-af69-84f2ea999464/",
+      "images": [
+        {
+          "url": "https://leonardo.osnova.io/0265ac3a-2796-5095-af69-84f2ea999464/",
+          "alt": ""
+        },
+        {
+          "url": "https://leonardo.osnova.io/9e05886a-1459-500b-8c14-09e1b79fce7d/",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:45:02.000Z",
+      "sourceId": "dtf",
+      "source": "DTF",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "zsfz36",
+      "title": "Для Fallout: New Vegas вышел мод, добавляющий динамическую разрушаемость окружения и укрытий",
+      "url": "https://www.playground.ru/fallout_new_vegas/news/dlya_fallout_new_vegas_vyshel_mod_dobavlyayuschij_dinamicheskuyu_razrushaemost_okruzheniya_i_ukrytij-1901922",
+      "excerpt": "Моддер под ником Momus Digital выпустил модификацию NV Destruction - Breakable Cover для Fallout: New Vegas, которая добавляет в игру динамическую разрушаемость окружения. Теперь игроки могут пробивать отверстия в стенах, разрушать укрытия и обрушивать…",
+      "content": "Моддер под ником Momus Digital выпустил модификацию NV Destruction - Breakable Cover для Fallout: New Vegas, которая добавляет в игру динамическую разрушаемость окружения. Теперь игроки могут пробивать отверстия в стенах, разрушать укрытия и обрушивать баррикады.",
+      "image": "https://i.playground.ru/e/OCUGmzfzc6IOeiorTlIxBw.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/OCUGmzfzc6IOeiorTlIxBw.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:43:15.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "153dtyz",
+      "title": "Claude sabotaged latest Strata 0.2.35 release",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "excerpt": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235 Comments URL: https://news.ycombinator.com/item?id=50994725 Points: 179 # Comments: 28",
+      "content": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235\n\nComments URL: https://news.ycombinator.com/item?id=50994725\n\nPoints: 179\n\n# Comments: 28",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T18:40:23.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1novn9k",
+      "title": "Horse F20: передний силовой модуль, превращающий электромобили в гибриды",
+      "url": "https://www.kolesa.ru/news/horse-f20-perednii-silovoi-modul-prevrashhaiushhii-elektromobili-v-gibridy",
+      "excerpt": "Компания Horse Powertrain продолжает своё наступление на OEM-сектор автомобильных силовых установок. Представлен компактный гибридный 800-вольтовый силовой модуль Horse F20, которым можно заменить передний электромотор на электромобилях и таким образом…",
+      "content": "Компания Horse Powertrain продолжает своё наступление на OEM-сектор автомобильных силовых установок. Представлен компактный гибридный 800-вольтовый силовой модуль Horse F20, которым можно заменить передний электромотор на электромобилях и таким образом превратить их в гибриды.\n\nВесной 2025 года Horse Powertrain анонсировала семейство компактных гибридных силовых установок для применения в машинах, изначально спроектированных как электромобили. Предполагается, что автопроизводители, которые переоценили рыночный потенциал электромобилей, могут относительно быстро и недорого переделать их в гибриды любого типа — безрозеточные или розеточные, последовательного или параллельного типа. Силовой модуль Horse F20 — один из членов этого семейства.\n\nНапомним, что Horse Powertrain — это оформленное в 2024 году совместное предприятие французской Renault Group (ей принадлежат 45%), холдинга Geely (45%) и нефтехимической компании Aramco из Саудовской Аравии (10%). Horse Powertrain занимается разработкой и производством двигателей внутреннего сгорания (бензиновых, дизельных, спиртовых, газовых), коробок передач и гибридных силовых установок.\n\nСиловой модуль Horse F20 предназначен для установки на переднюю ось, на что указывает буква F (front) в индексе. В модуль входят 2,0-литровый 4-цилиндровый бензиновый турбомотор (252 л.с., 400 Нм), гибридная коробка передач (одно- либо четырёхступенчатая), рассчитанный на 800 В блок силовой электроники и два электромотора — P1 и P3. Электромотор P1 пиковой мощностью 165 кВт (224 л.с.) соединён с коленвалом ДВС и работает в основном как генератор. Электромотор P3 — тяговый, он связан с выходным валом коробки передач и может отсоединяться от него через сцепление. Максимальная отдача электромотора P3 — 230 кВт (313 л.с.) и 310 Нм. Максимальная совокупная отдача всего модуля Horse F20 — 185 кВт (252 л.с.) и 400 Нм.\n\nУ силового модуля Horse F20 будут также варианты с одним электромотором P2 и атмосферным бензиновым двигателем, но характеристики этих вариантов пока не раскрыты. Производство силового модуля Horse F20 с наддувным бензиновым двигателем должно начаться в 2028 году, но пока неизвестно, на каких именно автомобилях мы его увидим.\n\nРанее в этом году компания Horse Powertrain представила гибридный силовой модуль Horse D20 Methanol с ДВС, работающем на метаноле; непотопляемый 2,0-литровый бензиновый турбомотор Horse B20 для внедорожников и наддувные бензиновые двигатели Horse W30 (V6) и Horse W40 (V8). Последние будут использоваться на будущих моделях Lotus, но не только на них.",
+      "image": "https://kolesa-uploads.ru/-/674689ae-a2ac-489c-8886-169d8a027ad8/0-0.jpg",
+      "images": [
+        {
+          "url": "https://kolesa-uploads.ru/-/674689ae-a2ac-489c-8886-169d8a027ad8/0-0.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://kolesa-uploads.ru/r/880x/6866d0f0-7408-4c80-9df2-991be8d91000/1-2.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://kolesa-uploads.ru/r/880x/1c1afc60-dc27-4c8c-86d6-c6aa3bb582b7/1-1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:10:28.000Z",
+      "sourceId": "kolesa",
+      "source": "Kolesa.ru",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1nnrj9q",
+      "title": "Состоялся релиз мобильных версий ReStory",
+      "url": "https://stopgame.ru/newsdata/73972/sostoyalsya_reliz_mobilnyh_versiy_restory",
+      "excerpt": "Студия Mandragora при поддержке издателя tinyBuild объявила о релизе мобильных версий своего уютного симулятора ремонта техники ReStory: Chill Electronics Repairs.… […]",
+      "content": "Студия Mandragora при поддержке издателя tinyBuild объявила о релизе мобильных версий своего уютного симулятора ремонта техники ReStory: Chill Electronics Repairs.… […]",
+      "image": "https://images.stopgame.ru/news/2026/12/21/bwzulNJ.jpg",
+      "images": [
+        {
+          "url": "https://images.stopgame.ru/news/2026/12/21/bwzulNJ.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T18:07:10.000Z",
+      "sourceId": "stopgame",
+      "source": "StopGame",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "dusag1",
+      "title": "Ask HN: So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "excerpt": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things…",
+      "content": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users. So the question is: why is nothing else changing at all? In the wild, we mostly see things ported to Rust, and vibe coded games that really aren't that great. In the meantime, none of the products I use have changed at all. At best, there is a \"ask AI\" button that's been added, at worst, it's the same buggy app I've been using for years. I kind of get why my banking apps are still horrible, banks are very cautious because security is critical. But everything else? I can't come up with any big tech company product that has been significantly improved in the last year. I can think of a few reasons for that: 1. Maybe companies have a lot in the pipes and we're not yet seeing what new stuff is going to come out. 2. Legacy compatibility is slowing everything down as in: \"we'd like to change the app, but this requires migrating the DB, and we're too scared to do that\". Or maybe I'm just blind to new features. But mostly I think the main reason is: 3. Why should anyone change a product that works? And I think that kind of changes the paradigm about how I think about products. Coding was never the bottleneck. Aversion to change and lack of good ideas are. That begs the question: Is everything THAT solved that we actually don't want to make things that are already stable any better? Or are we stuck in local minima and too stupid to figure the way out? What does everybody think?\n\nComments URL: https://news.ycombinator.com/item?id=50993690\n\nPoints: 198\n\n# Comments: 198",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T17:27:26.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "5myb22",
+      "title": "Will Wright's next simulation will use AI to mine content from your memories",
+      "url": "https://arstechnica.com/gaming/2026/11/will-wrights-next-simulation-will-use-ai-to-mine-content-from-your-memories/",
+      "excerpt": "The computer gaming world hasn't heard much from Will Wright ( SimCity , The Sims ) since the underwhelming release of Spore in 2008 and Wright's subsequent departure from Maxis owner EA . Now, well over 15 years later, Wright is starting to promote his next…",
+      "content": "The computer gaming world hasn't heard much from Will Wright ( SimCity , The Sims ) since the underwhelming release of Spore in 2008 and Wright's subsequent departure from Maxis owner EA . Now, well over 15 years later, Wright is starting to promote his next digital simulation, which will use generative AI technology to craft a game-like experience from players' memories.\n\nMyMems , which is slated to release next year, differentiates itself from Wright's previous projects by \"turn[ing] the simulation inward,\" as Wright's Gallium Studios and partner Artificial Agency put it in a press release this morning . The game will mine memories provided by the player to create digital people that can then form teams to solve puzzles in the game world.\n\n“If my Grandmother ended up in a Grand Slam match against Serena Williams, who would win?\" Wright says by way of example in the release. \"If I had to build a bridge across a short chasm, which three people from my life would I choose to help me?\"\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Moonlit-walk-1152x648.png",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Moonlit-walk-1152x648.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Moonlit-walk-500x500.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-18T18:10:33.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "162kurg",
+      "title": "Grand Theft Auto VI: The Ars Technica review",
+      "url": "https://arstechnica.com/gaming/2026/11/grand-theft-auto-vi-the-ars-technica-review/",
+      "excerpt": "Just a minute ago, I was shooting my way out of a cocaine deal gone wrong, darting behind furniture for cover. Now I’m sitting on the floor of my home, working through the instructions to construct an Ikea-style coffee table with my partner. A tiny heart with…",
+      "content": "Just a minute ago, I was shooting my way out of a cocaine deal gone wrong, darting behind furniture for cover. Now I’m sitting on the floor of my home, working through the instructions to construct an Ikea-style coffee table with my partner. A tiny heart with a plus sign pops up, showing that our relationship is stronger for this quotidian domestic effort.\n\nThis is the contrast at the heart of Grand Theft Auto VI , a game that seems to revel in both action movie bombast and the mundanities of everyday life for an up-and-coming young criminal couple.\n\nThe reimagined and expanded Vice City is still the grand, crude, satirical criminal playground you’d expect after 25 years of 3D Grand Theft Auto games. And that world is as full, detailed, technically impressive, and polished as you would expect after this latest installment received a reported billion-dollar budget and roughly a decade of development work involving thousands of Rockstar staffers.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Grand-Theft-Auto-VI_20261102162743-1152x648-1794953901.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Grand-Theft-Auto-VI_20261102162743-1152x648-1794953901.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Grand-Theft-Auto-VI_20261102162743-500x500-1794950239.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-18T11:00:27.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1h3brbw",
+      "title": "Release: Advent NEON®",
+      "url": "https://www.gog.com/en/news/release_advent_neon_r",
+      "excerpt": "Advent NEON® : Fast Fluid Freedom Take to Neopolis as Neon, punching your way through all manner of robot to get your creator's body back. Shred through enemies at lightspeed with attack chaining and dashing so tight it'll make you think other games are…",
+      "content": "Advent NEON® : Fast Fluid Freedom\n\nTake to Neopolis as Neon, punching your way through all manner of robot to get your creator's body back. Shred through enemies at lightspeed with attack chaining and dashing so tight it'll make you think other games are running in slow motion. Transform into an engine of destruction at 100% power, and show the world what you can really do!\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "1bontj5",
+      "title": "Release: Songs of Rats",
+      "url": "https://www.gog.com/en/news/release_songs_of_rats",
+      "excerpt": "Songs of Rats is a dark indie RPG inspired by choose-your-own-adventure books We are rats circling the ruins of great civilizations. All we have are our songs and the dream that they will not fade away too soon. Create your hero, enter the ever-changing maze…",
+      "content": "Songs of Rats is a dark indie RPG inspired by choose-your-own-adventure books\n\nWe are rats circling the ruins of great civilizations. All we have are our songs and the dream that they will not fade away too soon. Create your hero, enter the ever-changing maze, fight for survival, and uncover hidden mysteries.\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "17zp71s",
+      "title": "Release: Locomoto",
+      "url": "https://www.gog.com/en/news/release_locomoto",
+      "excerpt": "Locomoto is a simulation adventure virtuallife game – and it's now available on GOG! This is Locomoto! Step into the Conductor’s Boots. Create your own character and express your style with a range of charming outfits. Be the train conductor you want to be…",
+      "content": "Locomoto is a simulation adventure virtuallife game – and it's now available on GOG!\n\nThis is Locomoto! Step into the Conductor’s Boots. Create your own character and express your style with a range of charming outfits. Be the train conductor you want to be! Build the train of your dreams, customize everything from wagon types to paint colors, and design a cozy, personalized interior your passengers will love.\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
+    {
+      "id": "d23qhz",
+      "title": "Release: Squirreled Away",
+      "url": "https://www.gog.com/en/news/release_squirreled_away",
+      "excerpt": "Squirreled Away : Live the Whimsical Life of a Squirrel Welcome to Squirreled Away. Imagine the carefree life of a squirrel, leaping through the branches without a worry in the world – wouldn't that be delightful? Let your imagination run free in a park…",
+      "content": "Squirreled Away : Live the Whimsical Life of a Squirrel\n\nWelcome to Squirreled Away. Imagine the carefree life of a squirrel, leaping through the branches without a worry in the world – wouldn't that be delightful? Let your imagination run free in a park playground waiting to be explored. Climb the highest treetops, craft the perfect hideaway, and get Squirreled Away.\n\nNow on GOG!",
+      "image": "",
+      "images": [],
+      "publishedAt": null,
+      "sourceId": "gog-news",
+      "source": "GOG",
+      "category": "releases",
+      "lang": "en",
+      "addedAt": "2026-12-21T19:56:35.441Z"
+    },
     {
       "id": "gh-1436241514",
       "title": "almost-drowned-rat/THPS2X-Recompiled: Static recompilation of Tony Hawk's Pro Skater 2X (Xbox, USA) to native PC code with a Vulkan renderer",
@@ -879,7 +2261,7 @@
           "alt": ""
         }
       ],
-      "publishedAt": "2026-12-21T18:43:58.000Z",
+      "publishedAt": "2026-12-21T18:43:52.000Z",
       "sourceId": "macrumors",
       "source": "MacRumors",
       "category": "software",
@@ -963,14 +2345,14 @@
     },
     {
       "id": "1w1ujze",
-      "title": "Basalt на RTX 5060 Ti: полный замер после ваших комментариев",
+      "title": "Basalt против llama.cpp и Magnitude на RTX 5060 Ti: сравнение на Qwen4 и Gemma 4 после ваших комментариев",
       "url": "https://habr.com/ru/articles/1123270/",
       "excerpt": "В комментариях мне постоянно писали, что Basalt — лучший движок для RTX 50, а я его толком не сравнил. Я прогнал через него почти шесть тысяч настоящих запросов нашего сайта объявлений на двух моделях, Qwen4 и Gemma 4. В статье — моя ошибка в первом замере…",
       "content": "В комментариях мне постоянно писали, что Basalt — лучший движок для RTX 50, а я его толком не сравнил. Я прогнал через него почти шесть тысяч настоящих запросов нашего сайта объявлений на двух моделях, Qwen4 и Gemma 4. В статье — моя ошибка в первом замере, скорость, память и точность Basalt на RTX 5060 Ti 16 ГБ рядом с llama.cpp и Magnitude и проблема со схемой ответа.\n\nЧитать далее",
-      "image": "https://habrastorage.org/extt/2c/5f/20/2c5f20c7d19175fe2ae01de938427f25.jpg",
+      "image": "https://habrastorage.org/extt/61/67/a4/6167a422b5f418bb9a3d6e34c7361a35.jpg",
       "images": [
         {
-          "url": "https://habrastorage.org/extt/2c/5f/20/2c5f20c7d19175fe2ae01de938427f25.jpg",
+          "url": "https://habrastorage.org/extt/61/67/a4/6167a422b5f418bb9a3d6e34c7361a35.jpg",
           "alt": ""
         }
       ],
@@ -2479,10 +3861,10 @@
     },
     {
       "id": "1chopih",
-      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "excerpt": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
-      "content": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "excerpt": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "content": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-21T17:00:00.000Z",
@@ -2944,7 +4326,7 @@
     },
     {
       "id": "da65f2",
-      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
       "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
       "excerpt": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
       "content": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
@@ -3809,8 +5191,8 @@
       "id": "130rb7w",
       "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
       "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "excerpt": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 159 # Comments: 54",
-      "content": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\n\nComments URL: https://news.ycombinator.com/item?id=50992330\n\nPoints: 159\n\n# Comments: 54",
+      "excerpt": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 185 # Comments: 62",
+      "content": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\n\nComments URL: https://news.ycombinator.com/item?id=50992330\n\nPoints: 185\n\n# Comments: 62",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-21T15:50:02.000Z",
@@ -6556,8 +7938,8 @@
       "id": "k332u0",
       "title": "I am not afraid for the future of mathematics",
       "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-      "excerpt": "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 121 # Comments: 102",
-      "content": "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/\n\nComments URL: https://news.ycombinator.com/item?id=50989626\n\nPoints: 121\n\n# Comments: 102",
+      "excerpt": "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 133 # Comments: 111",
+      "content": "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/\n\nComments URL: https://news.ycombinator.com/item?id=50989626\n\nPoints: 133\n\n# Comments: 111",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-21T12:25:03.000Z",
@@ -11812,7 +13194,7 @@
       "url": "https://github.com/joaodvalexandre/wushi-recomp",
       "excerpt": "Wu Shi Recomp (wushi-recomp): Mortal Kombat: Shaolin Monks native Windows PC port via PS2 static recompilation",
       "image": "",
-      "publishedAt": "2026-12-21T18:47:50Z",
+      "publishedAt": "2026-12-21T19:45:06Z",
       "addedAt": "2026-12-20T23:27:22.512Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -12605,18 +13987,18 @@
       "title": "Память дорожает — Windows 11 худеет: Microsoft обещает новую волну оптимизаций ОС уже в январе",
       "url": "https://3dnews.ru/1152891/pamyat-dorogaet-windows-11-hudeet-microsoft-obeshchaet-novuyu-volnu-optimizatsiy-os-uge-v-yanvare",
       "excerpt": "Microsoft подтвердила, что работа по снижению потребления оперативной памяти в Windows 11 продолжится и в 2027 году. В планах у компании — целая серия соответствующих обновлений, первое из которых станет доступно участникам программы Windows Insider в январе…",
-      "content": "Microsoft подтвердила, что работа по снижению потребления оперативной памяти в Windows 11 продолжится и в 2027 году. В планах у компании — целая серия соответствующих обновлений, первое из которых станет доступно участникам программы Windows Insider в январе. По словам куратора программы Маркуса Эша (Marcus Ash), оптимизации затронут оболочку ОС, в которую входят меню «Пуск», «Поиск», панель задач, «Центр уведомлений» и меню быстрых настроек.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/20/1152891/win_11_26h2.jpg",
+      "content": "Microsoft подтвердила, что работа по снижению потребления оперативной памяти в Windows 11 продолжится и в 2027 году. В планах у компании — целая серия соответствующих обновлений, первое из которых станет доступно участникам программы Windows Insider в январе. По словам куратора программы Маркуса Эша (Marcus Ash), оптимизации затронут оболочку ОС, в которую входят меню «Пуск», «Поиск», панель задач, «Центр уведомлений» и меню быстрых настроек. Источник изображения: Microsoft",
+      "image": "https://3dnews.ru/assets/external/illustrations/2026/12/20/1152891/win_11_26h2.jpg",
       "images": [
         {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/20/1152891/win_11_26h2.jpg",
+          "url": "https://3dnews.ru/assets/external/illustrations/2026/12/20/1152891/win_11_26h2.jpg",
           "alt": ""
         }
       ],
       "publishedAt": "2026-12-20T20:30:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
+      "sourceId": "3dnews-hardware",
+      "source": "3DNews Железо",
+      "category": "hardware",
       "lang": "ru",
       "addedAt": "2026-12-20T22:46:42.365Z"
     },
@@ -15064,7 +16446,7 @@
       "url": "https://github.com/kirklandsig/halo2-decompiled",
       "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-21T08:50:28Z",
+      "publishedAt": "2026-12-21T19:50:43Z",
       "addedAt": "2026-12-20T16:05:42.329Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -19032,21 +20414,21 @@
     },
     {
       "id": "kdds7b",
-      "title": "Gamesblender № 807: дух RDR 2 в The Witcher 4, превью Atomic Heart: The Cube и релиз Nvidia Reflex 2",
+      "title": "Новая статья: Gamesblender № 807: дух RDR 2 в The Witcher 4, превью Atomic Heart: The Cube и релиз Nvidia Reflex 2",
       "url": "https://3dnews.ru/1152878/gamesblender-807-duh-rdr-2-v-the-witcher-4-prevyu-atomic-heart-the-cube-i-reliz-nvidia-reflex-2",
       "excerpt": "Добро пожаловать в новый выпуск GamesBlender! Четвертый «Ведьмак» собрал более двух миллионов вишлистов, а разработчики рассказали о влиянии Red Dead Redemption 2 на открытый мир игры. Atomic Heart получила сетевое ответвление The Cube с экспедициями на…",
       "content": "Добро пожаловать в новый выпуск GamesBlender! Четвертый «Ведьмак» собрал более двух миллионов вишлистов, а разработчики рассказали о влиянии Red Dead Redemption 2 на открытый мир игры. Atomic Heart получила сетевое ответвление The Cube с экспедициями на гигантском Кубе, а Nvidia выпустила Reflex 2 для снижения задержек. Также обсудим объединение Electronic Arts и Savvy Games, дату выхода Squadron 42 и другие новости игровой индустрии",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/20/1152878/gb807.jpeg",
+      "image": "https://3dnews.ru/assets/external/illustrations/2026/12/20/1152878/sm.gb807.800.jpeg",
       "images": [
         {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/20/1152878/gb807.jpeg",
+          "url": "https://3dnews.ru/assets/external/illustrations/2026/12/20/1152878/sm.gb807.800.jpeg",
           "alt": ""
         }
       ],
       "publishedAt": "2026-12-20T07:32:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
+      "sourceId": "3dnews-hardware",
+      "source": "3DNews Железо",
+      "category": "hardware",
       "lang": "ru",
       "addedAt": "2026-12-20T08:42:35.866Z"
     },
@@ -21708,7 +23090,7 @@
       "url": "https://github.com/thypirate/psx-recomp-skills",
       "excerpt": "Agent Skills for recompiling PlayStation 1 games into native PC ports with PSXRecomp. Tested with Claude Code and Codex; open Agent Skills format. No game data.",
       "image": "",
-      "publishedAt": "2026-12-19T23:46:41Z",
+      "publishedAt": "2026-12-21T19:56:15Z",
       "addedAt": "2026-12-19T23:59:48.527Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -34257,7 +35639,7 @@
       "url": "https://github.com/Thaolia/FZeroGX-nx",
       "excerpt": "Native Nintendo Switch port of F-Zero GX (libnx + deko3d), built from the fzero-gx-decomp sources compiled for AArch64. No emulation and no game data: assets load at run time from your own disc. Includes a launcher, a GX→deko3d renderer, Dolphin-compatible memory cards and porting tools.",
       "image": "",
-      "publishedAt": "2026-12-21T18:50:06Z",
+      "publishedAt": "2026-12-21T19:48:04Z",
       "addedAt": "2026-12-18T21:04:55.553Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -59380,6 +60762,19 @@
       "addedAt": "2026-12-17T16:29:31.274Z"
     },
     {
+      "id": "gh-1462171463",
+      "title": "Elroy1995/starfox-assault-recomp: Static recompilation of Star Fox: Assault (GameCube, USA) to native Windows and Linux / Steam Deck. Bring your own disc image.",
+      "url": "https://github.com/Elroy1995/starfox-assault-recomp",
+      "excerpt": "Static recompilation of Star Fox: Assault (GameCube, USA) to native Windows and Linux / Steam Deck. Bring your own disc image.",
+      "image": "",
+      "publishedAt": "2026-12-21T19:52:16Z",
+      "addedAt": "2026-12-17T15:45:17.421Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1408585862",
       "title": "TGP482/Xbox360XEXRecomp: A tool for statically recompiling original Xbox 360 games into native executables.",
       "url": "https://github.com/TGP482/Xbox360XEXRecomp",
@@ -59419,19 +60814,6 @@
       "lang": "en"
     },
     {
-      "id": "gh-1462171463",
-      "title": "Elroy1995/starfox-assault-recomp: Static recompilation of Star Fox: Assault (GameCube, USA) to native Windows and Linux / Steam Deck. Bring your own disc image.",
-      "url": "https://github.com/Elroy1995/starfox-assault-recomp",
-      "excerpt": "Static recompilation of Star Fox: Assault (GameCube, USA) to native Windows and Linux / Steam Deck. Bring your own disc image.",
-      "image": "",
-      "publishedAt": "2026-12-17T14:34:48Z",
-      "addedAt": "2026-12-17T15:45:17.421Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
       "id": "gh-430596020",
       "title": "fabiangreffrath/taradino: SDL3 Port of Rise of the Triad",
       "url": "https://github.com/fabiangreffrath/taradino",
@@ -59450,7 +60832,7 @@
       "url": "https://github.com/djdron/river_raid",
       "excerpt": "River Raid (Atari 800, 1982) investigation and C++ port for Windows, Linux and macOS: logic and sound match the original 1:1. Bring your own ROM.",
       "image": "",
-      "publishedAt": "2026-12-21T18:31:48Z",
+      "publishedAt": "2026-12-21T19:45:16Z",
       "addedAt": "2026-12-17T15:45:16.510Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -60192,30 +61574,6 @@
       "addedAt": "2026-12-17T15:45:13.602Z"
     },
     {
-      "id": "1ddeypz",
-      "title": "“Netflix Tax” Was “Never Government Proposal” For Funding BBC, Culture Minister Says",
-      "url": "https://deadline.com/2026/12/netflix-tax-never-government-policy-bbc-culture-minister-1237253091/",
-      "excerpt": "The so-called “Netflix tax” was “never” a government proposal for BBC funding, according to the UK minister responsible for culture. Despite recent reports that the “Netflix tax” was the government’s preferred option, Ian Murray described this idea to…",
-      "content": "The so-called “Netflix tax” was “never” a government proposal for BBC funding, according to the UK minister responsible for culture. Despite recent reports that the “Netflix tax” was the government’s preferred option, Ian Murray described this idea to Deadline as “speculation upon speculation that ended up in the press.” A report that extending the £180 […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2017857220.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2017857220.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Oasis-Dont-Look-Back-In-Anger-UK-Premiere-Special-Access-ARIAS-2023-Arrivals-TITLEReform-Ready-to-RuleEP-NUMBER-1000.jpg?w=1000&h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-17T15:11:49.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-17T15:45:13.602Z"
-    },
-    {
       "id": "1qhvp9c",
       "title": "Stranger Than Heaven Prologue Demo Is Now Available For PS5, Save Data Transfers To Full Game",
       "url": "https://www.psu.com/news/stranger-than-heaven-prologue-demo-is-now-available-for-ps5-save-data-transfers-to-full-game/",
@@ -60617,61 +61975,6 @@
       "addedAt": "2026-12-17T15:45:13.602Z"
     },
     {
-      "id": "p2naf1",
-      "title": "Julia Wolf Talks Obsession, Fandom, and Staying Independent: ‘I Was Rejected by Everyone. Now I’ll Never Go Back’",
-      "url": "https://variety.com/2026/music/news/julia-wolf-obsession-independent-1236977628/",
-      "excerpt": "Julia Wolf isn’t your average witch. The Long Island native, who hired an Etsy witch ahead of her tour and admits to “dabbling” in the practice herself, credits her success to two things: manifestation and fans. She saw the evidence in October at New York’s…",
-      "content": "Julia Wolf isn’t your average witch. The Long Island native, who hired an Etsy witch ahead of her tour and admits to “dabbling” in the practice herself, credits her success to two things: manifestation and fans. She saw the evidence in October at New York’s Irving Plaza, where she played two sold out shows on […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Julia-Wolf-lamb-Press-Photo-1-Adam-Powell-e1797477498172.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/Julia-Wolf-lamb-Press-Photo-1-Adam-Powell-e1797477498172.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-17T15:45:13.602Z"
-    },
-    {
-      "id": "1u0i81s",
-      "title": "Telemundo Hits Ratings Marker For First Time Ever",
-      "url": "https://deadline.com/2026/12/telemundo-ratings-2026-1237252929/",
-      "excerpt": "The World Cup was a huge success in the U.S. and its ratings bonanza helped Spanish-language broadcaster Telemundo break ratings records. The NBCUniversal-owned network finished 2026 as the number one Spanish-language network in total day ratings for the…",
-      "content": "The World Cup was a huge success in the U.S. and its ratings bonanza helped Spanish-language broadcaster Telemundo break ratings records. The NBCUniversal-owned network finished 2026 as the number one Spanish-language network in total day ratings for the first time ever. Per Nielsen data through December 6, Telemundo was number one in both total day, […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2286275690.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2286275690.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-17T15:45:13.602Z"
-    },
-    {
-      "id": "s1dbdf",
-      "title": "\"Мельница\" отметит юбилей \"Ангелофрении\" на ВДНХ",
-      "url": "https://www.intermedia.ru/news/408781",
-      "excerpt": "Большой концерт группы \"Мельница\" состоится в Зеленом театре ВДНХ 4 июня 2027 года. Коллектив отметит юбилей своего альбома \"Ангелофрения\".-...",
-      "content": "Большой концерт группы \"Мельница\" состоится в Зеленом театре ВДНХ 4 июня 2027 года. Коллектив отметит юбилей своего альбома \"Ангелофрения\".-...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
-      "addedAt": "2026-12-17T15:45:13.602Z"
-    },
-    {
       "id": "9dkju3",
       "title": "GTA 6 Is Already the PS5's Best-Selling Game in USA",
       "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa",
@@ -60816,26 +62119,6 @@
       "addedAt": "2026-12-17T15:45:13.602Z"
     },
     {
-      "id": "3z5gsp",
-      "title": "‘The Traitors’ Drops Season 5 Trailer, Unveils Celebrity Contestants",
-      "url": "https://deadline.com/2026/12/the-traitors-drops-season-5-trailer-unveils-celebrity-contestants-1237253112/",
-      "excerpt": "Peacock is ready for The Traitors, and has released the official trailer for Season 5 of the Emmy Award-winning reality competition series. The streamer promises that the upcoming season “raises the stakes as the celebrity contestants compete for the largest…",
-      "content": "Peacock is ready for The Traitors, and has released the official trailer for Season 5 of the Emmy Award-winning reality competition series. The streamer promises that the upcoming season “raises the stakes as the celebrity contestants compete for the largest prize pot in the show’s history with up to $300,000 on the line.” Watch the […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/PKTV-000137291-000335742.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/PKTV-000137291-000335742.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-17T14:57:35.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-17T15:45:13.602Z"
-    },
-    {
       "id": "y5zyzs",
       "title": "Climate loss and damage fund approves 'historic' first payments",
       "url": "https://phys.org/news/2026-12-climate-loss-fund-historic-payments.html",
@@ -60976,26 +62259,6 @@
       "addedAt": "2026-12-17T15:45:13.602Z"
     },
     {
-      "id": "5yl95b",
-      "title": "GTA VI had the biggest game launch in US history",
-      "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-      "excerpt": "We already knew that Grand Theft Auto VI had a very good launch day , and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana , GTA VI had the biggest video game launch in US…",
-      "content": "We already knew that Grand Theft Auto VI had a very good launch day , and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana , GTA VI had the biggest video game launch in US history in terms of dollar sales, and it's already the best-selling game to date on both the PS5 and Xbox Series X / S. It was, naturally, also the best-selling game in November.\n\nOf course, GTA VI wasn't the only major game to launch last month, and Nintendo's remake of The Legend of Zelda: Ocarina of Time was the second-best-selling game in the US in November. According to Mat Piscatella , seni …",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "images": [
-        {
-          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "alt": "Graphic collage of Jason from Grand Theft Auto VI."
-        }
-      ],
-      "publishedAt": "2026-12-17T14:54:28.000Z",
-      "sourceId": "verge-ent",
-      "source": "The Verge Entertainment",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-17T15:45:13.602Z"
-    },
-    {
       "id": "ia7uhx",
       "title": "Частина Херсонської громади залишилася без світла",
       "url": "https://www.ukrinform.ua/rubric-regions/4196409-castina-hersonskoi-gromadi-zalisilasa-bez-svitla.html",
@@ -61109,26 +62372,6 @@
       "addedAt": "2026-12-17T15:45:13.602Z"
     },
     {
-      "id": "1buwnuq",
-      "title": "Federal Film Incentive Advocates Look To 2027 As Legislation Stalls In A Lame-Duck Congress",
-      "url": "https://deadline.com/2026/12/film-incentive-congress-trump-1237252461/",
-      "excerpt": "As advocates start to focus on 2027 for passage of a lucrative federal film incentive, the road ahead is not as clear-cut, with the prospect of a protracted slog through congressional committees, potential negotiations on terms and the lack of an immediate…",
-      "content": "As advocates start to focus on 2027 for passage of a lucrative federal film incentive, the road ahead is not as clear-cut, with the prospect of a protracted slog through congressional committees, potential negotiations on terms and the lack of an immediate deadline. Not everyone is completely shutting the door on passage in the waning […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2309219999.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2309219999.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-17T14:45:08.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-17T15:45:13.602Z"
-    },
-    {
       "id": "1iebicm",
       "title": "Japanese Charts: Professor Layton Steams Its Way To The Gold Medal",
       "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-professor-layton-steams-its-way-to-the-gold-medal",
@@ -61170,21 +62413,6 @@
       "source": "Ukrinform",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-17T15:45:13.602Z"
-    },
-    {
-      "id": "yth9gi",
-      "title": "Группа «КняZz» подвела итог своей 15-летней истории «Человеком-загадкой»",
-      "url": "https://www.intermedia.ru/news/408856",
-      "excerpt": "Группа «КняZz» представила новый альбом «Человек-загадка» 17 декабря 2026 года. Релиз осуществил лейбл «KG Звук». В сборник вошли все главные...",
-      "content": "Группа «КняZz» представила новый альбом «Человек-загадка» 17 декабря 2026 года. Релиз осуществил лейбл «KG Звук». В сборник вошли все главные...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-17T14:44:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
       "addedAt": "2026-12-17T15:45:13.602Z"
     },
     {
@@ -61442,21 +62670,6 @@
       "addedAt": "2026-12-17T15:45:13.602Z"
     },
     {
-      "id": "c7wonu",
-      "title": "‘Harry Potter’: A Reporter’s Diary From an Epic Set Visit (That Had Journalists Visibly Emotional)",
-      "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-set-visit-hbo-tv-series-1236778143/",
-      "excerpt": "A tour of the Leavesden lot, where a team of 4,000 has built a walk-in wizarding world, reveals a level of detail the cameras will likely never capture.",
-      "content": "A tour of the Leavesden lot, where a team of 4,000 has built a walk-in wizarding world, reveals a level of detail the cameras will likely never capture.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-17T14:30:43.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-17T15:45:13.602Z"
-    },
-    {
       "id": "1relj9b",
       "title": "Stranger Than Heaven Prologue Demo is Out Now on PS5 and Xbox Series X/S",
       "url": "https://gamingbolt.com/stranger-than-heaven-prologue-demo-is-out-now-on-ps5-and-xbox-series-x-s",
@@ -61487,21 +62700,6 @@
       "addedAt": "2026-12-17T15:45:13.602Z"
     },
     {
-      "id": "1doxtby",
-      "title": "He Wrote ‘Artificial.’ He Thinks We’re Already Doomed.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-features/simon-rich-interview-artificial-1236777324/",
-      "excerpt": "When comedy writer Simon Rich first sounded the alarm about an AI apocalypse, everyone thought he was nuts. Now that the world is listening, he’s worried it may be too late.",
-      "content": "When comedy writer Simon Rich first sounded the alarm about an AI apocalypse, everyone thought he was nuts. Now that the world is listening, he’s worried it may be too late.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-17T14:30:00.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-17T15:45:13.602Z"
-    },
-    {
       "id": "jgvylo",
       "title": "Stranger Than Heaven Demo Punches onto PS5, Progress Carries to Next Month's Full Release",
       "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heaven-demo-punches-onto-ps5-progress-carries-to-next-months-full-release",
@@ -61526,21 +62724,6 @@
       "addedAt": "2026-12-17T15:45:13.602Z"
     },
     {
-      "id": "z3gv5h",
-      "title": "Юрий Лоза назвал цену своего новогоднего корпоратива",
-      "url": "https://www.intermedia.ru/news/408857",
-      "excerpt": "Юрий Лоза рассказал, сколько стоит его выступление в новогоднюю ночь. Его гонорар за выступление на корпоративе колеблется от 1,5 до 3...",
-      "content": "Юрий Лоза рассказал, сколько стоит его выступление в новогоднюю ночь. Его гонорар за выступление на корпоративе колеблется от 1,5 до 3...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-17T14:29:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
-      "addedAt": "2026-12-17T15:45:13.602Z"
-    },
-    {
       "id": "u3znll",
       "title": "Почему сжатие LLM не всегда ускоряет инференс и что с этим делать",
       "url": "https://habr.com/ru/companies/ru_mts/articles/1121490/",
@@ -61558,21 +62741,6 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-17T15:45:13.602Z"
-    },
-    {
-      "id": "4w4vl",
-      "title": "Jimmy Kimmel Thanks Trump for His Show Renewal: “Without You, I Would Be at Home Enjoying My Life”",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/jimmy-kimmel-thanks-trump-abc-show-renewal-1236779248/",
-      "excerpt": "ABC renewed 'Jimmy Kimmel Live!' through next season, though budget cuts, including the elimination of summer episodes, could change the feel of it.",
-      "content": "ABC renewed 'Jimmy Kimmel Live!' through next season, though budget cuts, including the elimination of summer episodes, could change the feel of it.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-17T14:25:29.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-17T15:45:13.602Z"
     },
     {
@@ -61613,26 +62781,6 @@
       "source": "Ukrinform",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-17T15:45:13.602Z"
-    },
-    {
-      "id": "vubyit",
-      "title": "TikTok Hit With Record $2.2 Billion EU Fine Over Addictive Features, Vows to Appeal",
-      "url": "https://variety.com/2026/digital/global/tiktok-record-2-2-billion-eu-fine-addictive-features-1236977859/",
-      "excerpt": "TikTok has been hit with a record €1.91 billion ($2.2 billion) fine by the European Commission and ordered to scrap some of its key features, including infinite scrolling. The fine is the largest handed down to date under the EU’s Digital Services Act (DSA)…",
-      "content": "TikTok has been hit with a record €1.91 billion ($2.2 billion) fine by the European Commission and ordered to scrap some of its key features, including infinite scrolling. The fine is the largest handed down to date under the EU’s Digital Services Act (DSA), which regulates major online platforms. The Commission found that the Chinese-owned […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/signification-logo-tik-tok-1.webp",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/signification-logo-tik-tok-1.webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-17T14:23:46.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-17T15:45:13.602Z"
     },
     {
@@ -69778,7 +70926,7 @@
       "url": "https://github.com/xfynx/prsche-disasm",
       "excerpt": "Reverse engineering and C/C++ source recovery of Need for Speed: Porsche Unleashed / Porsche 2000 (NFS5, PC 2000), with original-binary indexes, native differential tests and Rust port research.",
       "image": "",
-      "publishedAt": "2026-12-21T07:52:39Z",
+      "publishedAt": "2026-12-21T19:52:44Z",
       "addedAt": "2026-12-16T22:20:25.102Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -70243,6 +71391,19 @@
       "lang": "en"
     },
     {
+      "id": "gh-1422644262",
+      "title": "rauwman/geometry-wars-retro-evolved-2-online: Geometry Wars: Retro Evolved 2 with a native Vulkan renderer and a native Steam Deck build (also Windows and Linux): global leaderboard, replays and player cards. Based on saulob's PC port.",
+      "url": "https://github.com/rauwman/geometry-wars-retro-evolved-2-online",
+      "excerpt": "Geometry Wars: Retro Evolved 2 with a native Vulkan renderer and a native Steam Deck build (also Windows and Linux): global leaderboard, replays and player cards. Based on saulob's PC port.",
+      "image": "",
+      "publishedAt": "2026-12-21T19:25:24Z",
+      "addedAt": "2026-12-16T21:40:09.395Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1417252543",
       "title": "tmcleroy/cps2recomp: CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
       "url": "https://github.com/tmcleroy/cps2recomp",
@@ -70275,19 +71436,6 @@
       "excerpt": "Native PS Vita and PSTV port of Command & Conquer: Renegade using the original EA/Westwood engine. Experimental campaign build • M13 and M01 completed on Vita • PC game files required.",
       "image": "",
       "publishedAt": "2026-12-21T06:59:56Z",
-      "addedAt": "2026-12-16T21:40:09.395Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1422644262",
-      "title": "rauwman/geometry-wars-retro-evolved-2-online: Geometry Wars: Retro Evolved 2 with a native Vulkan renderer and a native Steam Deck build (also Windows and Linux): global leaderboard, replays and player cards. Based on saulob's PC port.",
-      "url": "https://github.com/rauwman/geometry-wars-retro-evolved-2-online",
-      "excerpt": "Geometry Wars: Retro Evolved 2 with a native Vulkan renderer and a native Steam Deck build (also Windows and Linux): global leaderboard, replays and player cards. Based on saulob's PC port.",
-      "image": "",
-      "publishedAt": "2026-12-19T21:56:04Z",
       "addedAt": "2026-12-16T21:40:09.395Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -77497,7 +78645,7 @@
       "url": "https://github.com/Qilin1066/MarioKartDD--QilinRecomp",
       "excerpt": "Native PC, Mac, Linux and iPad/iPhone port of Mario Kart: Double Dash!! (GameCube) by static recompilation: any aspect ratio, high frame rates, FSR, texture packs.",
       "image": "",
-      "publishedAt": "2026-12-19T15:55:22Z",
+      "publishedAt": "2026-12-21T19:53:38Z",
       "addedAt": "2026-12-16T12:52:15.080Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -77536,7 +78684,7 @@
       "url": "https://github.com/0xd34db8/LF2-decomp",
       "excerpt": "A true 1:1 C++20 source decompliation and modernization of the original Little Fighter 2 (lf2.exe, version 1.9c / 2.0a, x86-32 MSVC++).",
       "image": "",
-      "publishedAt": "2026-12-21T18:41:40Z",
+      "publishedAt": "2026-12-21T18:59:40Z",
       "addedAt": "2026-12-16T12:52:14.424Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -80472,26 +81620,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "1t7hfjg",
-      "title": "Создатели «Ведьмака 4» рассказали о короле Ковира Танкреде Тиссене",
-      "url": "https://www.igromania.ru/news/170746/sozdateli-vedmaka-4-rasskazali-o-korole-kovira-tankrede-tissene/",
-      "excerpt": "Разработчики «Ведьмак 4» рассказали о короле Ковира Танкреде Тиссене, роль которого исполнил звезда «Гарри Поттера» Мэттью Льюис. «Танкред был ещё молод, когда убили его отца и он стал королём Ковира.",
-      "content": "Разработчики «Ведьмак 4» рассказали о короле Ковира Танкреде Тиссене, роль которого исполнил звезда «Гарри Поттера» Мэттью Льюис. «Танкред был ещё молод, когда убили его отца и он стал королём Ковира.",
-      "image": "https://newcdn.igromania.ru//r/062402ddd39ab2dc222bb2fb15d6360e/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/16/72d50dc0-2c30-4cc8-a3eb-452874984638.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/062402ddd39ab2dc222bb2fb15d6360e/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/16/72d50dc0-2c30-4cc8-a3eb-452874984638.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T09:44:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "1w21p",
       "title": "Why have sanctions failed to make Iran and Russia back down?",
       "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
@@ -80504,26 +81632,6 @@
       "source": "Al Jazeera",
       "category": "war",
       "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "19fuvbt",
-      "title": "Grand Theft Auto 6 стала лидером по числу номинаций на ещё одной игровой премии",
-      "url": "https://www.igromania.ru/news/170745/grand-theft-auto-6-stala-liderom-po-chislu-nominatsij-na-eschyo-odnoj-igrovoj-premii/",
-      "excerpt": "Организаторы New York Game Awards объявили номинантов премии 2027 года. Лидером по количеству упоминаний оказалась (тдррррр — это барабанная дробь) Grand Theft Auto VI!",
-      "content": "Организаторы New York Game Awards объявили номинантов премии 2027 года. Лидером по количеству упоминаний оказалась (тдррррр — это барабанная дробь) Grand Theft Auto VI!",
-      "image": "https://newcdn.igromania.ru//r/853ce2e1f3e0877226cb410c9afeb432/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/16/1cde1cb2-b77a-4b3f-870e-7f261fc92f89.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/853ce2e1f3e0877226cb410c9afeb432/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/16/1cde1cb2-b77a-4b3f-870e-7f261fc92f89.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T09:42:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
@@ -80543,26 +81651,6 @@
       "sourceId": "physorg",
       "source": "Phys.org",
       "category": "science",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "pr1v2r",
-      "title": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
-      "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
-      "excerpt": "As Nintendo teased last week , Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is now live. The downloadable content, which arrives as part of the 1.2.0 update, is available to add to your game right now. As promised in previous updates, this new…",
-      "content": "As Nintendo teased last week , Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is now live. The downloadable content, which arrives as part of the 1.2.0 update, is available to add to your game right now. As promised in previous updates, this new bit of the Expansion Pass allows you to recruit Aurora, Smyrnos, and Jurah into your teams and make use of them in battle. But there's a pretty big catch.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T09:39:40.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
       "lang": "en",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
@@ -80769,26 +81857,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "fty5uk",
-      "title": "«Они немного мистер и миссис Смит»: Кира Беркли и Трэвис Фиммел о динамике Цири и Зейна в «Ведьмаке 4»",
-      "url": "https://dtf.ru/games/5476357-kira-berkli-i-travis-fimmel-o-tsiri-i-zayne-v-vedmake-4",
-      "excerpt": "Между персонажами есть взаимное уважение, но и нотка недоверия.",
-      "content": "Между персонажами есть взаимное уважение, но и нотка недоверия.",
-      "image": "https://leonardo.osnova.io/9189578f-39ca-5d0a-9795-1a48ce704ac7/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/9189578f-39ca-5d0a-9795-1a48ce704ac7/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T09:21:26.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "1wrr46a",
       "title": "MARSHALL пополнил ассортимент деталей трансмиссии для спецтехники",
       "url": "https://5koleso.ru/avtopark/novosti-komtransa/marshall-popolnil-assortiment-detalej-transmissii-dlya-specztehniki/",
@@ -80900,26 +81968,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "1vk67un",
-      "title": "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil",
-      "url": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
-      "excerpt": "The reveal of Armored Core Prisoner's Vigil at The Game Awards 2026 last Friday was one of the show's biggest surprises. We'd suspected FromSoftware to be making an announcement, but we didn't expect that to be a new Armored Core game. Read more",
-      "content": "The reveal of Armored Core Prisoner's Vigil at The Game Awards 2026 last Friday was one of the show's biggest surprises. We'd suspected FromSoftware to be making an announcement, but we didn't expect that to be a new Armored Core game.\n\nRead more",
-      "image": "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T09:08:20.000Z",
-      "sourceId": "eurogamer",
-      "source": "Eurogamer",
-      "category": "games",
-      "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "1czv9wl",
       "title": "ОПГ по всему миру открыли охоту на GPU-серверы и ИИ-чипы — грузы крадут прямо во время доставки",
       "url": "https://3dnews.ru/1152710",
@@ -80977,46 +82025,6 @@
       "source": "InsideEVs",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "z3qhml",
-      "title": "«Ведьмак 4» обошла все остальные презентации TGA 2026 по просмотрам, вишлистам и упоминаниям — аналитики",
-      "url": "https://www.igromania.ru/news/170744/vedmak-4-oboshyol-vse-ostalnyie-prezentatsii-the-game-awards-2026-po-prosmotram-vishlistam-i-upominaniyam-analitiki/",
-      "excerpt": "Самой популярной игрой по итогам The Game Awards 2026 стала «Ведьмак 4», заявили аналитики GameDiscoverCo.",
-      "content": "Самой популярной игрой по итогам The Game Awards 2026 стала «Ведьмак 4», заявили аналитики GameDiscoverCo.",
-      "image": "https://newcdn.igromania.ru//r/e9fdca990599bfd3c3fa5a1d8439f951/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/16/5f9a2920-41de-4d66-9893-c6939a4256ef.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/e9fdca990599bfd3c3fa5a1d8439f951/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/16/5f9a2920-41de-4d66-9893-c6939a4256ef.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T09:02:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "11w6kje",
-      "title": "«Словно вы играете с читами» — создатели Total War: Warhammer 40,000 показали геймплей за Эльдар",
-      "url": "https://www.igromania.ru/news/170743/slovno-vyi-igraete-s-chitami-sozdateli-total-war-warhammer-40000-pokazali-gejmplej-za-eldar/",
-      "excerpt": "Creative Assembly провела очередной стрим по Total War: Warhammer 40,000, где показала геймплей за Эльдар. Это наш первый взгляд на фракцию в игре.",
-      "content": "Creative Assembly провела очередной стрим по Total War: Warhammer 40,000, где показала геймплей за Эльдар. Это наш первый взгляд на фракцию в игре.",
-      "image": "https://newcdn.igromania.ru//r/d0d028038ac6e6f2de90cae965e1268a/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/16/4dcf1c16-5d02-41ed-9bad-76db362f090f.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/d0d028038ac6e6f2de90cae965e1268a/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/16/4dcf1c16-5d02-41ed-9bad-76db362f090f.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T09:02:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
@@ -81170,26 +82178,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "o16r11",
-      "title": "Netflix выпустит документальный сериал про Джонни Деппа",
-      "url": "https://dtf.ru/cinema/5476376-dokumentalnyy-serial-netflix-o-dzhonni-deppe",
-      "excerpt": "Он выйдет уже в 2027 году.",
-      "content": "Он выйдет уже в 2027 году.",
-      "image": "https://leonardo.osnova.io/fcf1028a-cdd7-5f29-80ec-c84a54b196f8/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/fcf1028a-cdd7-5f29-80ec-c84a54b196f8/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T08:18:08.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "368q7h",
       "title": "Минцифры предложило ввести плату за зарубежный трафик сверх лимита в 50 ГБ",
       "url": "https://novayagazeta.eu/articles/2026/12/16/mintsifry-predlozhilo-vvesti-platu-za-zarubezhnyi-trafik-sverkh-limita-v-50-gb-news",
@@ -81230,46 +82218,6 @@
       "sourceId": "meduza",
       "source": "Meduza",
       "category": "war",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "qb5kn4",
-      "title": "«Выглядят роскошно»: первый геймплей за эльдаров в Total War: Warhammer 40,000 порадовал фанатов",
-      "url": "https://3dnews.ru/1152709/viglyadyat-roskoshno-perviy-geympley-za-eldarov-v-total-war-warhammer-40000-poradoval-fanatov",
-      "excerpt": "Разработчики из британской студии Creative Assembly (принадлежит Sega) под конец года решили порадовать фанатов новой демонстрацией своей галактической стратегии в антураже мрачного будущего Total War: Warhammer 40,000.",
-      "content": "Разработчики из британской студии Creative Assembly (принадлежит Sega) под конец года решили порадовать фанатов новой демонстрацией своей галактической стратегии в антураже мрачного будущего Total War: Warhammer 40,000.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/16/1152709/00.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/16/1152709/00.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T08:13:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "nliaps",
-      "title": "Страница с итогами 2026 года в Steam уже доступна",
-      "url": "https://stopgame.ru/newsdata/73914/stranica_s_itogami_2026_goda_v_steam_uzhe_dostupna",
-      "excerpt": "Готовы узнать, сколько времени вы провели в своей любимой (или постыдной) игре в 2026-м? Valve открыла доступ к странице с персональными итогами года в Steam, где собрана разного рода занимательная статистика. В зачёт шло всё игровое время с 1 января по 14…",
-      "content": "Готовы узнать, сколько времени вы провели в своей любимой (или постыдной) игре в 2026-м? Valve открыла доступ к странице с персональными итогами года в Steam, где собрана разного рода занимательная статистика. В зачёт шло всё игровое время с 1 января по 14 декабря.… […]",
-      "image": "https://images.stopgame.ru/news/2026/12/16/OMjG3YC.jpg",
-      "images": [
-        {
-          "url": "https://images.stopgame.ru/news/2026/12/16/OMjG3YC.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T08:12:53.000Z",
-      "sourceId": "stopgame",
-      "source": "StopGame",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
@@ -81425,42 +82373,6 @@
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
     {
-      "id": "1ta25ld",
-      "title": "Аналитики: «Ведьмак 4» возглавил топ показов на The Game Awards 2026",
-      "url": "https://dtf.ru/gameindustry/5476266-vedmak-4-tog-pokazov-the-game-awards",
-      "excerpt": "Особо популярными также стали ремейки.",
-      "content": "Особо популярными также стали ремейки.",
-      "image": "https://leonardo.osnova.io/5d12c43f-2d4f-5be8-996f-9734fcd229bd/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/5d12c43f-2d4f-5be8-996f-9734fcd229bd/",
-          "alt": ""
-        },
-        {
-          "url": "https://leonardo.osnova.io/0c67a06d-5866-508b-9330-78fc661e5c01/",
-          "alt": ""
-        },
-        {
-          "url": "https://leonardo.osnova.io/5239ade1-38c1-5270-8a1f-87fb4e51f662/",
-          "alt": ""
-        },
-        {
-          "url": "https://leonardo.osnova.io/a8165140-b85f-51b6-ad4a-d9721a9811fe/",
-          "alt": ""
-        },
-        {
-          "url": "https://leonardo.osnova.io/24f86a11-d866-5b8f-95fd-6b1bc00bac4e/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T07:39:01.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
       "id": "119k0e4",
       "title": "Iron Saga VS for PS5 launches December 18",
       "url": "https://www.gematsu.com/2026/12/iron-saga-vs-for-ps5-launches-december-18",
@@ -81492,26 +82404,6 @@
       "sourceId": "novaya",
       "source": "Novaya Gazeta Europe",
       "category": "war",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "10ve6sy",
-      "title": "Тираж Pragmata перешагнул за 3 миллиона единиц",
-      "url": "https://stopgame.ru/newsdata/73913/tirazh_pragmata_pereshagnul_za_3_milliona_edinic",
-      "excerpt": "Научно-фантастический экшен Pragmata продолжает хорошо продаваться. В Capcom рассказали, что тираж игры превысил 3 миллиона копий. Напомним, с момента релиза прошло 8 месяцев. В последний раз об успехах Pragmata […]",
-      "content": "Научно-фантастический экшен Pragmata продолжает хорошо продаваться. В Capcom рассказали, что тираж игры превысил 3 миллиона копий. Напомним, с момента релиза прошло 8 месяцев. В последний раз об успехах Pragmata […]",
-      "image": "https://images.stopgame.ru/news/2026/12/16/a2o9sV8S.jpg",
-      "images": [
-        {
-          "url": "https://images.stopgame.ru/news/2026/12/16/a2o9sV8S.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T07:06:27.000Z",
-      "sourceId": "stopgame",
-      "source": "StopGame",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
@@ -81627,94 +82519,6 @@
       "sourceId": "zr",
       "source": "За рулём",
       "category": "cars",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "qn26ub",
-      "title": "Exodus добавили в список желаемого миллион раз — в награду авторы показали синематик",
-      "url": "https://dtf.ru/games/5476151-exodus-dostig-milliona-vishlistov",
-      "excerpt": "Демо скачали больше 650 тысяч раз.",
-      "content": "Демо скачали больше 650 тысяч раз.",
-      "image": "https://leonardo.osnova.io/84ca10f9-d8eb-51b0-99c8-87fe977821bd/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/84ca10f9-d8eb-51b0-99c8-87fe977821bd/",
-          "alt": ""
-        },
-        {
-          "url": "https://leonardo.osnova.io/4d51d0d7-4597-515f-9b6f-1fff72fe914a/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T06:43:50.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "15up7vg",
-      "title": "Продажи Pragmata превысили три миллиона копий",
-      "url": "https://dtf.ru/gameindustry/5476153-prodazhi-pragmata-ot-capcom",
-      "excerpt": "С релиза прошло восемь месяцев.",
-      "content": "С релиза прошло восемь месяцев.",
-      "image": "https://leonardo.osnova.io/bcb33730-f9a5-5772-bb9c-b81cdf4c0710/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/bcb33730-f9a5-5772-bb9c-b81cdf4c0710/",
-          "alt": ""
-        },
-        {
-          "url": "https://leonardo.osnova.io/2b010db0-b919-5366-a1a8-75fef299f49f/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T06:34:03.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "1xa5fg8",
-      "title": "Valve запустила итоги Steam с персональной статистикой игроков за 2026 год и напомнила про зимнюю распродажу",
-      "url": "https://3dnews.ru/1152705/valve-zapustila-itogi-steam-s-personalnoy-statistikoy-igrokov-za-2026-god-i-napomnila-pro-zimnyuyu-rasprodagu",
-      "excerpt": "Год приближается к концу, и в середине декабря компания Valve традиционно предложила пользователям своего сервиса цифровой дистрибуции Steam оглянуться на последние 12 месяцев своей игровой жизни.",
-      "content": "Год приближается к концу, и в середине декабря компания Valve традиционно предложила пользователям своего сервиса цифровой дистрибуции Steam оглянуться на последние 12 месяцев своей игровой жизни.",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/16/1152705/00.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/16/1152705/00.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T06:22:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-16T12:52:09.325Z"
-    },
-    {
-      "id": "16oo2lm",
-      "title": "Valve запустила страницу с персональным итогами 2026 года в Steam",
-      "url": "https://dtf.ru/games/5476083-valve-zapustila-stranitsu-s-itogami-polzovateley-v-steam",
-      "excerpt": "Общей статистикой магазина поделятся 29 декабря.",
-      "content": "Общей статистикой магазина поделятся 29 декабря.",
-      "image": "https://leonardo.osnova.io/5ab4cd53-eeb4-58a1-aaab-44743da2957a/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/5ab4cd53-eeb4-58a1-aaab-44743da2957a/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-16T06:09:12.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-16T12:52:09.325Z"
     },
@@ -90895,12 +91699,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1496164429",
-      "title": "eendor/bookworm-adventures-android-recomp: Android/ARM64 static recompilation of Bookworm Adventures 1 & Vol. 2 (Rust runtime, Capstone lifting, C backend). Full tree except >100MB files, game packs and signing key; APKs in Releases.",
-      "url": "https://github.com/eendor/bookworm-adventures-android-recomp",
-      "excerpt": "Android/ARM64 static recompilation of Bookworm Adventures 1 & Vol. 2 (Rust runtime, Capstone lifting, C backend). Full tree except >100MB files, game packs and signing key; APKs in Releases.",
+      "id": "gh-1437112336",
+      "title": "undecuple/project-pyrrhus: Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+      "url": "https://github.com/undecuple/project-pyrrhus",
+      "excerpt": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
       "image": "",
-      "publishedAt": "2026-12-15T05:53:33Z",
+      "publishedAt": "2026-12-21T18:29:13Z",
       "addedAt": "2026-12-15T05:36:57.686Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -90908,12 +91712,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1437112336",
-      "title": "undecuple/project-pyrrhus: Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-      "url": "https://github.com/undecuple/project-pyrrhus",
-      "excerpt": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+      "id": "gh-1496164429",
+      "title": "eendor/bookworm-adventures-android-recomp: Android/ARM64 static recompilation of Bookworm Adventures 1 & Vol. 2 (Rust runtime, Capstone lifting, C backend). Full tree except >100MB files, game packs and signing key; APKs in Releases.",
+      "url": "https://github.com/eendor/bookworm-adventures-android-recomp",
+      "excerpt": "Android/ARM64 static recompilation of Bookworm Adventures 1 & Vol. 2 (Rust runtime, Capstone lifting, C backend). Full tree except >100MB files, game packs and signing key; APKs in Releases.",
       "image": "",
-      "publishedAt": "2026-12-15T04:44:50Z",
+      "publishedAt": "2026-12-15T05:53:33Z",
       "addedAt": "2026-12-15T05:36:57.686Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
