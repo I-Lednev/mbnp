@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T01:50:04.602Z",
-  "tookMs": 7642,
+  "generatedAt": "2026-12-24T01:53:22.120Z",
+  "tookMs": 9255,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 394,
+    "ai": 398,
     "games": 600,
     "announces": 41,
     "mobile": 0,
     "releases": 62,
     "rumors": 11,
     "software": 79,
-    "science": 376,
+    "science": 377,
     "entertainment": 600,
-    "ports": 323,
+    "ports": 326,
     "pc": 156,
     "consoles": 469,
     "hardware": 203,
     "industry": 49,
     "updates": 33,
     "aimods": 18,
-    "aisoft": 128,
+    "aisoft": 130,
     "cars": 521,
     "war": 600,
-    "total": 4663
+    "total": 4673
   },
   "sourceCount": 89,
   "sources": [
@@ -693,9 +693,15 @@
       "error": "HTTP 404"
     },
     {
+      "source": "Nature",
+      "url": "https://www.nature.com/nature.rss",
+      "error": "ответ не похож на RSS/Atom",
+      "reused": 10
+    },
+    {
       "source": "r/emulation",
       "url": "https://www.reddit.com/r/emulation/new/.rss",
-      "error": "HTTP 404"
+      "error": "HTTP 429"
     },
     {
       "source": "80.lv",
@@ -715,6 +721,188 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1495574682",
+      "title": "ibuhs/Xenith: One iPhone library for your own games: 74 native Xbox 360 ports recompiled to ARM64 with Metal, Nintendo Switch games, built-in Xbox 360, PS2, GameCube, Wii and Wii U emulators, and Xbox Cloud Gaming and PlayStation Remote Play.",
+      "url": "https://github.com/ibuhs/Xenith",
+      "excerpt": "One iPhone library for your own games: 74 native Xbox 360 ports recompiled to ARM64 with Metal, Nintendo Switch games, built-in Xbox 360, PS2, GameCube, Wii and Wii U emulators, and Xbox Cloud Gaming and PlayStation Remote Play.",
+      "image": "",
+      "publishedAt": "2026-12-24T01:42:06Z",
+      "addedAt": "2026-12-24T01:53:16.882Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1391066948",
+      "title": "ArthurReboulSalze/RetroRecomp: Static recompiler for 33 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
+      "url": "https://github.com/ArthurReboulSalze/RetroRecomp",
+      "excerpt": "Static recompiler for 33 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
+      "image": "",
+      "publishedAt": "2026-12-24T01:39:54Z",
+      "addedAt": "2026-12-24T01:53:16.882Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1380918033",
+      "title": "xfynx/prsche-disasm: Reverse engineering and C/C++ source recovery of Need for Speed: Porsche Unleashed / Porsche 2000 (NFS5, PC 2000), with original-binary indexes, native differential tests and Rust port research.",
+      "url": "https://github.com/xfynx/prsche-disasm",
+      "excerpt": "Reverse engineering and C/C++ source recovery of Need for Speed: Porsche Unleashed / Porsche 2000 (NFS5, PC 2000), with original-binary indexes, native differential tests and Rust port research.",
+      "image": "",
+      "publishedAt": "2026-12-24T01:21:51Z",
+      "addedAt": "2026-12-24T01:53:16.470Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "hy7m8s",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "excerpt": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in the US , is a huge technical achievement, but also one filled…",
+      "content": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in the US , is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it with little human input, despite no evidence to …",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "images": [
+        {
+          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "alt": "A screenshot from GTA 6 depicting a couple standing in an empty farm amid burning wreckage."
+        }
+      ],
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "sourceId": "verge-ent",
+      "source": "The Verge Entertainment",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-24T01:53:12.865Z"
+    },
+    {
+      "id": "1o2cnmu",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "excerpt": "You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and different models? An eval checks that. It runs your task and compares the results to what you…",
+      "content": "You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and different models? An eval checks that. It runs your task and compares the results to what you expect.\n\nIn this walkthrough, you'll pick a task from your own work, or use our example, and decide what a good result looks like. You'll use GitHub Copilot Evals to turn those expectations into an eval. Then you'll build the skill, run the eval to see what needs fixing, and use GitHub Copilot Evals to help fix it. You'll also compare how your skill performs with different models to see which one works best with it.\n\nGitHub Copilot Evals lets you create, run, and review evals by chatting with Copilot. The GitHub Copilot Evals Canvas gives you another way to do the same things: draft and save evals, run them, and read the results.\n\nEvaluate a skill you already use\n\nUse this guide to evaluate an existing skill. Even if you use it every day, it's worth writing down the job the skill does (or at least the job you think it does), what a good result looks like, and your success criteria.\nThose become an eval that shows whether the skill really does all of that, and does it consistently.\n\nBefore you begin\n\n• Install the tools: Follow the GitHub Copilot Evals getting started guide for the VS Code extension, VS Code Agents, Visual Studio, the GitHub Copilot app, or Copilot CLI. Pick your tool on that page.\n\n• Open your project: Open and trust a local project folder. You'll save the skill and eval there.\n\n• If you're evaluating an existing skill, open the project folder that has its files. If the skill is only installed in your Copilot settings, you can copy its folder into your project.\n\n• GitHub Copilot app only: start a session attached to that folder rather than a standalone chat. If the Canvas asks you to choose a project folder, choose the same one. If your chat is attached to a different folder, start a new session in the right one.\n\n• Know the costs: Running an eval uses your Copilot AI credits. So do graders that ask an AI model to judge the result, such as whether a summary is clear. By default, nothing runs without your approval, so you can review the tools, permissions, and costs first.\n\n1. Define your task\n\nPick a recurring task\n\nThink about a task you do regularly, especially one where you repeat instructions or make corrections, such as preparing your weekly update, summarizing meeting notes into action items, or reviewing a pull request description. Use one you already have in mind, ask Copilot to find one in your past sessions, or choose a task handled by a skill you already use.\n\nIf you want Copilot to find a task in your past sessions, ask:\n\nLook through my recent Copilot sessions. Which tasks do I ask for most\noften, and what do I keep repeating or correcting each time? Suggest two or\nthree and show me the sessions each one is based on.\n\nPick one job whose result you can judge yourself. If Copilot doesn't find a task you want to use, pick one yourself or use the meeting-notes example below.\n\nWrite down the job and success criteria\n\nBefore building anything, get clear on what the job is and what a good result looks like. Copilot can draft this for you.\n\nGive Copilot real examples to work from. Paste the prompt you usually use, or name your skill, plus two or three real inputs, including one where you had to correct the result. If Copilot found your task in past sessions, it can use those instead.\n\nAsk Copilot , and type your task on the first line:\n\nFor this task, write a job description based on the examples I've shared or\nhow I've done it before. Include:\n\n- Job to be done: when I need it, what Copilot should do, and why it\nhelps me\n- What I'll provide: the inputs, files, or context it needs\n- What I want back: the result\n- Success criteria: what the result must include, get right, and avoid, and\nwhat's only nice to have\n- Missing or unclear information: what to do instead of guessing\n\nAlso pick two or three real inputs from those examples or my past sessions,\nincluding one where I had to correct the result.\n\nRead the job description Copilot writes and fix anything that's wrong. You know what a good result looks like. Make each criterion specific enough that you could look at a result and tell whether it passes. For example, \"Fits in five bullets or fewer\" gives you a clear way to check \"Keep it short.\" For an existing skill, start with what you need from the result. If the criteria only repeat the skill's instructions, you might miss something the skill leaves out.\n\nExample: A skill that turns meeting notes into action items\nIf you are using this example as your task, paste it into the chat instead of the prompt above, along with notes from a recent meeting or two. If you don't have any notes handy, you can ask Copilot to write two short sample meeting notes.\n\nThe task I picked: Turn meeting notes into action items. Keep this job\ndescription for the next steps. Don't do the task or build anything yet.\n\n- Job to be done: After a meeting, turn my notes into a list of action items\nso nothing gets dropped.\n- What I'll provide: My raw meeting notes.\n- What I want back: A bulleted list of action items.\n- Success criteria:\n- Lists every task someone agreed to do.\n- Gives each item an owner, and a due date when the notes mention one.\n- Leaves out discussion that isn't a task.\n- Nice to have: groups items by owner.\n- Missing or unclear information: If a task has no owner, mark it \"Owner\nneeded\" instead of guessing.\n\nAlso suggest two or three test inputs, including notes where one task\nhas no owner.\n\nFrom this, Copilot might suggest using notes from a planning meeting and notes where one task has no owner. A grader could be \"Every action item names an owner or says Owner needed.\"\n\n2. Build the eval\n\nCreate an eval with Copilot\n\nAn eval in GitHub Copilot Evals tests a skill, so it needs a skill to point at. That's why you start with an empty skill: a SKILL.md with only a name and a short description. Then you write the eval, so you know what the skill has to get right before you write its instructions.\n\nIf you're starting a new skill, in the same chat, ask Copilot:\n\nCreate an empty skill with the right name for this task. Don't add any\ninstructions yet.\n\nThen, in the same chat, ask Copilot:\n\nUse GitHub Copilot Evals to create an eval for a skill that handles this\ntask, based on the job description we wrote.\n\nIf you picked a skill you already use, ask Copilot this instead:\n\nUse GitHub Copilot Evals to create an eval for my skill, based on the job\ndescription we wrote.\n\nCopilot will usually suggest a few test cases and ask which ones the eval should cover. Pick the ones that match your real work. Copilot then creates the eval and saves it in your project. It has two main parts:\n\n• Stimuli: your test cases. Each stimulus is one of your sample inputs paired with a request.\n\n• Graders: rules listed under each stimulus that decide whether a result meets your criteria.\n\nReview the eval before you run it\n\nReview the eval Copilot wrote, including its stimuli and graders. Ask Copilot to explain anything you're not sure about, and to change anything that doesn't match your criteria. Check that:\n\n• The test cases look like your real work.\n\n• Missing an essential requirement causes a grader to fail.\n\n• A correct answer still passes if it's worded differently or includes an extra detail from the input.\n\n• A grader records whether Copilot used your skill. Keep the skill's name out of the test requests so Copilot has to pick it up on its own, as it would in your normal work.\n\nIf you started with an empty skill, you can ask Copilot:\n\nRun the eval now.\n\nThis shows what Copilot can already handle on its own, and what the skill needs to help it with.\n\n3. Build the skill to pass the eval\n\nYou have a skill and an eval. If you're starting from an empty skill, ask Copilot:\n\nNow write the skill and run the eval.\n\nIf you picked a skill you already use, ask Copilot this instead:\n\nRun the eval on my skill.\n\nReview the results\n\nCopilot runs the eval once and shows you the results. You can read the results in the Canvas. Ask Copilot to open it if it isn't already open. You can also ask Copilot to walk through the results in chat.\n\nMake sure the model answered each test case, then read its answers alongside the graders. A passing grader can miss a weak answer.\n\nFix what fails\n\nIf any graders fail, or the eval couldn't run, figure out why before making changes. A failure can mean the skill needs work. It can also mean the eval needs fixing: a grader is too strict, unclear, or wrong, a test case doesn't match your real work, or something in the eval kept it from running. Ask Copilot:\n\nReview the results with me. For each failure, tell me whether the skill or\nthe eval needs to change.\n\nFor each failure, decide what needs to change. Only change a grader or test case when it doesn't match your success criteria or your real work. Then ask Copilot:\n\nMake one focused improvement based on the review, to the skill, or to the\neval if it couldn't run or doesn't match my success criteria. Then run the\neval again.\n\nLook at the edit and the new results. In the Canvas, you can compare this run with your first run side by side to see what improved. Keep the change if it helps, or ask Copilot to undo it. Then repeat the prompt to fix the next failure until the eval passes. If you're OK with letting Copilot iterate on its own, add \"Keep going until the eval passes\" to the prompt.\n\nCheck that it passes consistently\n\nWhen the eval passes, check that Copilot hasn't weakened the graders or copied details from your test cases into the skill. Either can make a weak skill look better.\n\nAI output can vary, so one passing run is limited evidence. Ask Copilot:\n\nRun the eval three more times to check that the skill passes consistently.\n\nIf any run fails, go back to Fix what fails .\n\nBonus: Compare models\n\nYour skill might work well with one model and miss requirements with another. An eval lets you see how the models you use handle this task, how long they take, and how much they cost.\n\nPick three models you can use. You'll find them in your Copilot tool's model picker. Ask Copilot , and fill in their names:\n\nRun the eval with each of these models:\n\nCompare how they did. For each model, show which graders passed, whether it\nloaded the skill, how long each test case took, how many tokens it used, and\nwhat it cost.\n\nKeep the test cases, skill, graders, and other settings the same across models so you're only comparing the model.\n\nWhen you compare the results, look at the items below. The eval records all of them, but Copilot might not show every one in its summary. If something is missing, ask Copilot for it.\n\n• Getting it right: See which graders passed and read the outputs. For each model, check whether it loaded the skill. A model can give a good answer without loading it.\n\n• Speed: See how long each test case took.\n\n• Token use: Tokens are the pieces of text a model reads and writes. Compare how many tokens each run used. Fewer tokens for a result of the same quality is better.\n\n• Cost: Compare AI credit use. Models charge different rates, so similar token counts can still cost different amounts. See Models and pricing for GitHub Copilot for current rates.\n\nOne run per model isn't enough to decide. Run the eval a few more times with each model before you pick one, especially when two models look close.\n\nIf you want the skill to work better with a particular model, ask Copilot to improve the skill using that model's results . Then run the eval again with every model you want the skill to work with. A change that helps one model can hurt another, so check that each fix holds up across all of them.\n\nCongratulations!\n\nYou defined what good looks like, turned it into an eval, and used the results to build or improve your skill through eval-driven development. You also have an ",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T17:31:44.000Z",
+      "sourceId": "githubblog",
+      "source": "GitHub Blog",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-24T01:53:12.865Z"
+    },
+    {
+      "id": "1ftq4tb",
+      "title": "The Solution to AI Slop Code May Be Formal Verification",
+      "url": "https://spectrum.ieee.org/formal-verification-code",
+      "excerpt": "Step aside, vibe coding —software has entered its “ vericoding ” era. As generative AI tools produce code faster, software developers struggle to keep up with reviewing the deluge of AI-generated code . AI models are also swiftly exposing hidden code…",
+      "content": "Step aside, vibe coding —software has entered its “ vericoding ” era.\n\nAs generative AI tools produce code faster, software developers struggle to keep up with reviewing the deluge of AI-generated code . AI models are also swiftly exposing hidden code vulnerabilities , while hackers increasingly exploit AI to create and circulate vibecoded cyberattacks . The need to prove software accuracy and security has never been more vital.\n\nThis is where formal verification comes in. It entails writing a mathematical proof of code to make sure it’s correct and safe. While formal verification has been around for decades and is widely deployed for hardware design , the technique has gained mainstream attention in the software realm only in the past few years—and that’s all down to AI.\n\n“It’s great that it happens in my lifetime,” says Leonardo de Moura , a scientist at Amazon Web Services (AWS) and creator and chief architect of the Lean coding language and proof assistant. “Formal verification was too expensive in the past with humans trying to do it, and AI makes it much cheaper.”\n\nWhile formally verifying software could result in more secure code with fewer bugs, the method isn’t quite foolproof. Challenges remain with precisely specifying the code’s requirements, scaling up the formal verification capabilities, and making the process speedy.\n\nThe proof is in the code\n\nDespite automation foundations already in place—from specification languages and proof generators to proof assistants—formal verification has often been deemed too time-consuming to be considered practical. “You had to use methods that were either automatic but not scalable or only worked on small things,” says Clark Barrett , a professor of computer science at Stanford University . “If you wanted to do scalable formal methods, it required this army of experts working for years.”\n\nAI has changed that. “Now we have these AI systems that are able to write math proofs effectively,” says Swarat Chaudhuri , a professor of computer science at the University of Texas at Austin and a research scientist at Google DeepMind . “There is this opportunity to take these math reasoning capabilities of AI models to the real world and do these proofs of correctness and security of code that for the longest time we thought were too difficult.”\n\nLast month, Chaudhuri and the team at Google DeepMind launched AlphaProof Code , an agentic framework for formal verification. An AI agent drafts specifications of code, which Chaudhuri explains as “mathematical definitions of what a system should do.” A human reviews each specification to ensure it accurately reflects what correctness and security mean for the system. A team of prover agents then proves that the code satisfies vetted specifications, with Lean checking that proofs are correct.\n\nThe researchers used AlphaProof Code to formally verify the Signal protocol , which safeguards conversations in messaging apps like Signal and WhatsApp . The process took four weeks, producing around 6 million lines of proof. To test that AlphaProof Code can catch bugs, the researchers reintroduced two previously found and fixed vulnerabilities, and the agentic framework generated proof that the code was insecure.\n\nA vocabulary for provable code\n\nStartup &Truth , which publicly launched in October , aims to take formal verification further, developing what it calls a “universal verification machine” that can read code in any language and mathematically prove its correctness, safety, and security. The machine builds on Lean, which serves as its proof checker.\n\n“Lean itself is a primitive checker. It only understands primitive mathematics,” says Barrett, who is also a cofounder and co-CEO of &Truth. “You need to build the semantics, the program logic—essentially the ability to convert code into mathematics and be able to state properties about that code.”\n\nThis vocabulary for provable code underpins &Truth’s machine. “Our engine is universal enough that we can add new languages as plug-ins,” Barrett says. The team has started verifying open-source projects written in the C programming language and will move on to other languages and enterprise code as they progress.\n\nGoogle DeepMind and &Truth form a wave of organizations bringing formal software verification to the forefront. In October, for instance, Anthropic collaborated with verification startup Theorem to demonstrate that its Claude large language model proved certain security properties at the assembly code level across more than 100 open-source software libraries. This year’s recently concluded NeurIPS , one of the largest AI research conferences, held a workshop dedicated to AI for verifiable coding .\n\nSpecs say it all\n\nAI-driven formal verification offers some significant benefits. For one, it can address trust issues around AI coding.\n\n“Formal verification is one of the few tools that gives mathematical guarantees instead of empirical confidence,” says Dawn Song , a professor in computer science at the University of California, Berkeley . “When we verify AI-generated code, we stop trusting the model’s claims and start trusting the specification and the proof checker instead. That’s a huge improvement because those are small, stable, and auditable, unlike a large, opaque model.”\n\nIn cybersecurity, formal verification alters the attacker-defender dynamics, supporting defenders more than attackers. While bug finding aids both sides, with an attacker needing just one bug, a proof can rule out a whole class of bugs, Song notes, helping only defenders.\n\nThe technique also holds the potential to change how the world builds software. “Having mathematical models for software will increase. Humans will focus more on specifying what they want. AI will build the code and prove it correctly with respect to the specifications,” de Moura says.\n\nIn AlphaProof Code, AI agents help users write a specification, then autonomously prove that the implementation meets it. Every proof is checked by Lean to verify the agents’ work. Pushmeet Kohli and Swarat Chaudhuri\n\nFar from foolproof\n\nYet shifting from coding to specifying can be a drawback. “Writing a complete, faithful specification can be as hard as writing the code because it forces us to say precisely what we want,” says Song. “Many of the properties we care about most, such as honesty, alignment with human intent, or robustness to new situations, don’t yet have precise formal definitions.”\n\nBarrett echoes the sentiment, citing as an example a self-driving car with a specification to stop when its camera sees a pedestrian. “I don’t know how to write down in formal language what a pedestrian is—that’s very difficult. There are certain kinds of properties that are less amenable to formalization,” he says.\n\nScaling can also be a challenge, especially for teams with sprawling codebases. For instance, the Vero benchmark, whose accompanying paper was presented at this year’s NeurIPS conference, evaluated AI agents that wrote both code and proofs for 43 multi-module repositories curated from real-world projects. The strongest agent solved 27 of the 43, but 10 instances remain unsolved by any agent.\n\n“Keeping code, specifications, and proofs consistent across a whole repository is still hard,” says Song. “Proofs also break when code changes, which is painful for teams that ship weekly. AI should cut this cost a lot, but keeping proofs current across large, evolving codebases is still unsolved.”\n\nLimitations aside, formal verification could be here to stay, and proponents remain optimistic about its future. “We envision a world where we are an invisible but critical infrastructure layer,” says &Truth cofounder and co-CEO Chris Hsu . “Just as you might take for granted the way you can browse the internet on your mobile phone, that future where provably secure, independently checkable software is taken for granted is now possible.”\n\nFor Chaudhuri, formal verification is just the first step in a much grander challenge. “Formal methods rely on the fact that code follows certain rules of execution, and therefore math reasoning can be useful,” he says. “It’s this challenge of reimagining the world’s software in a way that is safe and secure.”",
+      "image": "https://spectrum.ieee.org/media-library/a-map-of-countless-plotted-and-connected-points-resembling-a-sky-of-stars.jpg?id=68941510&width=980",
+      "images": [
+        {
+          "url": "https://spectrum.ieee.org/media-library/a-map-of-countless-plotted-and-connected-points-resembling-a-sky-of-stars.jpg?id=68941510&width=980",
+          "alt": ""
+        },
+        {
+          "url": "https://spectrum.ieee.org/media-library/a-map-of-countless-plotted-and-connected-points-resembling-a-sky-of-stars.jpg?id=68941510&width=1245&height=700&coordinates=0%2C120%2C0%2C120",
+          "alt": ""
+        },
+        {
+          "url": "https://spectrum.ieee.org/media-library/flowchart-of-an-agentic-framework-for-formally-verifying-code-with-several-review-stages-throughout-the-process.jpg?id=68941514&width=980",
+          "alt": "Flowchart of an agentic framework for formally verifying code, with several review stages throughout the process."
+        }
+      ],
+      "publishedAt": "2026-12-16T16:00:02.000Z",
+      "sourceId": "ieee-ai",
+      "source": "IEEE Spectrum AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-24T01:53:12.865Z"
+    },
+    {
+      "id": "lusm1j",
+      "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+      "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/",
+      "excerpt": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions…",
+      "content": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions, and support TypeScript and Rust implementations.\n\nBy Leela Kumili",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T14:56:00.000Z",
+      "sourceId": "infoq-ai",
+      "source": "InfoQ AI/ML",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-24T01:53:12.865Z"
+    },
+    {
+      "id": "1gqswud",
+      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "excerpt": "Imagine spinning pizza dough around with your hands: Whirl too fast, and dough will splatter across the walls. The same is thought to be true of most asteroids. “If you spin them fast, they just disappear,” said Dmitrii Vavilov, an astronomer at the…",
+      "content": "Imagine spinning pizza dough around with your hands: Whirl too fast, and dough will splatter across the walls. The same is thought to be true of most asteroids. “If you spin them fast, they just disappear,” said Dmitrii Vavilov, an astronomer at the University of Washington. But new discoveries are upending this assumption in a big way. Astronomers recently spotted dozens of asteroids spinning…\n\nSource",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
+      "images": [
+        {
+          "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-16T14:55:43.000Z",
+      "sourceId": "quanta",
+      "source": "Quanta Magazine",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-24T01:53:12.865Z"
+    },
+    {
+      "id": "1wzhq7x",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "excerpt": "Bots now outnumber humans online — For the first time, bots account for roughly three in five web requests, according to Cloudflare's annual internet review. Increasingly, those bots aren't just search crawlers — AI training scrapers have almost overtaken…",
+      "content": "• Bots now outnumber humans online — For the first time, bots account for roughly three in five web requests, according to Cloudflare's annual internet review. Increasingly, those bots aren't just search crawlers — AI training scrapers have almost overtaken them.\n\n• The real world still pulls people away from screens — A solar eclipse cut internet traffic by nearly half in Iceland, while a US midterm election nearly doubled news site visits overnight. The physical world, it turns out, can still compete with the digital one.\n\n• The web is getting bigger but less diverse — Starlink now ranks among the top five providers in 114 countries, expanding access to remote areas. But just 90 networks carry half of all internet traffic, meaning a single outage can knock out vast swaths of the web at once.\n\n\" data-chronoton-post-id=\"1153039\" data-chronoton-expand-collapse=\"1\" data-chronoton-analytics-enabled=\"1\">\n\nThe internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.\n\nThat’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history. Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage point to survey who’s looking at what online. “By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar .\n\nThe primacy of the internet’s bot army is just one of the review’s findings about how the web is changing. Read on to find out which viral trends really did go global, and what one thing actually got people to stop browsing for a few minutes.\n\nSend in the bots\n\nCloudflare first revealed over the summer that, according to its own bot detection algorithm, about three in five HTTP requests were coming from bots rather than humans.\n\nThe largest identifiable subset of those bots actually came from Google, which still operates a search engine somewhere underneath all those AI features, and uses search crawlers to index websites as it has done for decades. But its share of traffic (among web crawlers that identify themselves) fell from 37% in January to 26% in November, as bot traffic from OpenAI and Apple shot up. Cloudflare says that when it grouped the bots by their purpose, a striking trend emerged: Search crawlers have almost been overtaken by bots trawling the web for data to train AI models.\n\nHuman traffic also increased, so it’s not as if people are being replaced by bots online. And in fact, as the use of AI agents increases, it’s possible that a lot of that bot traffic is being conducted on behalf of a human anyway. Instead of one person going to five websites when booking a holiday, it’ll be a thousand bots scouring the web for cheap hotels. “Bots are not just bad or good, but increasingly people are wanting them to act on behalf of humans, for things that humans would do,” says Ohlsen.\n\nMore and more of those agents are operated by Anthropic: Claude overtook ChatGPT in September, and has accounted for an average of 50% of AI agent requests in the last quarter of the year so far.\n\nThe real world still matters\n\nTo judge from web traffic, the biggest story in the world this year was the never-ending soap opera that is the US government. Cloudflare tried to identify 2026’s biggest news moments by tracking how the volume of human HTTP requests to news websites worldwide against the same time slot varied from week to week, looking for the biggest spikes.\n\nIt found that on November 4, as early results showed the Democrats taking back both the House and the Senate in the previous day’s election, traffic to news sites almost doubled—rising 94.7% above normal. Six of the other nine biggest moments were tied to the war in Iran. The conflict’s progression was reflected in people’s web visits: At first they turned to Al Jazeera and FlightRadar in search of information on travel disruption, then to sites that tracked the price of oil and gold, and then finally to travel sites like Booking.com as flights resumed.\n\nConversely, there was a rare lull in internet traffic on August 12, when a solar eclipse crossed much of Europe, with the line of totality passing through Iceland, Spain, and Portugal. Internet traffic dropped by 29% in Portugal, 36% in Spain, and 47% in Iceland. “That’s just purely from people going outside and looking — hopefully not directly at the sun — but not at their devices,” says Ohlsen.\n\nCultural moments also shaped web traffic—Cloudflare was able to track the midnight release of Grand Theft Auto VI as it moved eclipse-like across time zones, causing spikes in visits to PlayStation’s download servers. And a fad for asking ChatGPT to “create a caricature of me and my job based on everything you know about me” trended in 210 locations around the world.\n\nThe internet is still being reshaped\n\nEven decades into its life, the internet is still being reshaped—and not necessarily in a good way. On the plus side, Cloudflare’s data shows web access pushing into new areas, as better infrastructure and more competition arrive in remote islands or places where the state previously had a monopoly. Elon Musk’s Starlink is now one of the five largest web providers in 114 countries and territories, up from 84 at the start of 2026.\n\nBut while that has democratized access, the diversity of the web has taken a hit. Cloudflare found that of the tens of thousands of networks on the internet, only around 90 carry half of all connection requests, because platforms like Amazon Web Services are gobbling up more market share. That could have some positive impacts in terms of coordination and the ease of rolling out security upgrades—Cloudflare’s data shows that a significant and growing portion of web traffic is now protected by post-quantum encryption standards. But as we’ve seen recently, it also means that a problem at one of these providers—or indeed an issue with Cloudflare itself—can take out vast chunks of the web at once.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "sourceId": "mit-ai",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-24T01:53:12.865Z"
+    },
+    {
+      "id": "s95wz0",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "excerpt": "",
+      "content": "",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "sourceId": "hf-blog",
+      "source": "Hugging Face",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-24T01:53:12.865Z"
+    },
+    {
+      "id": "1d52dni",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "excerpt": "",
+      "content": "",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "sourceId": "hf-blog",
+      "source": "Hugging Face",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-24T01:53:12.865Z"
+    },
     {
       "id": "gh-1494508607",
       "title": "VRamses/oracle-recompiled: Source and tooling to recompile The Legend of Zelda: Oracle of Ages and Oracle of Seasons for New 3DS / New 2DS XL. Bring your own ROM; no game data here.",
@@ -12976,7 +13164,7 @@
       "url": "https://github.com/ChupathingyCE/chupathingyce",
       "excerpt": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-24T01:49:52Z",
+      "publishedAt": "2026-12-24T01:49:59Z",
       "addedAt": "2026-12-23T09:04:23.024Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -51696,7 +51884,7 @@
       "url": "https://github.com/kirklandsig/halo2-decompiled",
       "excerpt": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-24T01:44:20Z",
+      "publishedAt": "2026-12-24T01:50:30Z",
       "addedAt": "2026-12-20T16:05:42.329Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -60751,7 +60939,7 @@
       "url": "https://github.com/xmoezzz/CrySirror",
       "excerpt": "A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware.",
       "image": "",
-      "publishedAt": "2026-12-24T01:12:40Z",
+      "publishedAt": "2026-12-24T01:50:20Z",
       "addedAt": "2026-12-19T17:52:46.880Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -61515,30 +61703,6 @@
         }
       ],
       "publishedAt": "2026-12-19T16:30:00.000Z",
-      "sourceId": "slashfilm",
-      "source": "SlashFilm",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-19T16:56:04.374Z"
-    },
-    {
-      "id": "a8cckv",
-      "title": "Avengers: Doomsday's Official CinemaScore Grade Is A Disappointment For Marvel",
-      "url": "https://www.slashfilm.com/2351400/avengers-doomsday-cinemascore-grade-marvel/",
-      "excerpt": "Avengers: Doomsday has landed the worst CinemaScore for an Avengers movie to date, and one of the worst grades in the MCU overall.",
-      "content": "Avengers: Doomsday has landed the worst CinemaScore for an Avengers movie to date, and one of the worst grades in the MCU overall.",
-      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-official-cinemascore-grade-is-a-disappointment-for-marvel/l-intro-1797697290.jpg",
-      "images": [
-        {
-          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-official-cinemascore-grade-is-a-disappointment-for-marvel/l-intro-1797697290.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-official-cinemascore-grade-is-a-disappointment-for-marvel/intro-1797697290.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-19T16:25:21.000Z",
       "sourceId": "slashfilm",
       "source": "SlashFilm",
       "category": "entertainment",
@@ -67269,7 +67433,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-24T01:45:18Z",
+      "publishedAt": "2026-12-24T01:51:03Z",
       "addedAt": "2026-12-19T01:14:13.906Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
