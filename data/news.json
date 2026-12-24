@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T08:43:43.623Z",
-  "tookMs": 15118,
+  "generatedAt": "2026-12-24T08:45:20.280Z",
+  "tookMs": 7235,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -40,10 +40,10 @@
     "industry": 49,
     "updates": 32,
     "aimods": 19,
-    "aisoft": 124,
-    "cars": 529,
+    "aisoft": 125,
+    "cars": 530,
     "war": 600,
-    "total": 4661
+    "total": 4663
   },
   "sourceCount": 89,
   "sources": [
@@ -710,12 +710,104 @@
   ],
   "items": [
     {
+      "id": "e35be0",
+      "title": "Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "excerpt": "In this era of AI, people are creating more than ever, which is awesome. The catch is that so much of it starts to feel the same, with the same patterns and \"AI tells\" we can all spot from a mile away. That is why I felt refreshed when I recently entered a…",
+      "content": "In this era of AI, people are creating more than ever, which is awesome. The catch is that so much of it starts to feel the same, with the same patterns and \"AI tells\" we can all spot from a mile away. That is why I felt refreshed when I recently entered a space that oozed authentic creativity: an algorave.\n\nIt was one of the most inspiring live events I've ever been to. At an algorave, artists write code live to make music and visuals, projecting their screens so you can watch every change happen in real time. Most of the time, we think of code as a way to ship a product or build an app. Watching it turn a room into a dance floor reminded me just how much breadth and depth there is to what you can actually do with code.\n\nOne of the performers that night was Char Stiles, a computational artist, software developer, and educator.\n\nCassidy Williams and I sat down with Char on the GitHub Podcast . We talked about creative coding, how she uses AI, and what it means to keep learning without limiting yourself to one thing.\n\nHere are a few things from our conversation that stuck with me.\n\nYou can be more than one thing\n\nWhen Char joined us, Cassidy didn't want to introduce her in a \"limiting way,\" because every time someone tries to put her in a box, she's already climbing out of it. That's the best way to describe Char.\n\nChar didn't plan to be a programmer. She started undergrad on a different path before switching to computer science, and she quickly saw that code could be just as expressive as any other medium.\n\nThat's how she found shader programming. Shaders let you write code that colors every pixel on a screen at the same time, so they're both an engineering problem and a canvas. For Char, they were the place where the artist and the developer could be the same person. She started to live code visuals, and then she started to live code music too.\n\nWhat I love about Char's story is that she never felt like she had to choose. She didn't stop being an artist to become a developer, or stop being a developer to become a musician. Each new interest made the others richer.\n\nIt's an important thing to explore right now. I talk to many people who want to switch careers or learn something new, and AI makes them feel overwhelmed. They think they need to pick one lane and get it right. Char shows another way: follow what pulls you in, and let it add to who you already are.\n\nPay attention to what makes you laugh and what makes you afraid\n\nChar shared two questions she gives people who are looking for direction:\n\n• What inexplicably makes you laugh?\n\n• What inexplicably makes you afraid?\n\nThe first question is about noticing what you find interesting or funny, even when you cannot explain why. The second is about paying attention to the things that make you uncomfortable and asking what is behind that feeling.\n\nFor Char, she was at first afraid of having people watch her screen while she coded. She was already a programmer when she got into live coding, and that fear was part of what drew her to it.\n\nNow she performs with her code projected for a whole audience.\n\nI love this because it is a personal reflection. Your answers do not have to look like anyone else's. They can give you a place to start exploring when you are not sure what comes next.\n\nUse AI for its strengths\n\nRemember what I said about AI-made things starting to feel the same? Char has a name for it: the \"well-documented homogenization effects of LLMs.\"\n\nA model is very good at predicting the most typical next thing. Sometimes typical is exactly what you need. But when you're making art, it might not be what you're looking for.\n\nThat doesn't mean Char avoids AI altogether. She's happy to use it for work and for standard tasks, like connecting MIDI to a browser. There aren't many creative ways to do that. But she writes the code behind her music and visuals herself. That's where she wants to explore her own ideas.\n\nAn example of live-coded music in Strudel , a tool Char uses to perform.\n\nI love this distinction. Using AI doesn't have to be all or nothing. You can use it where it helps and still make space for the parts you want to create yourself.\n\nStart before you're an expert\n\nBefore we recorded, I watched one of Char's talks about a quantum computing project she'd recently taken an interest in. A friend had asked if she was interested in exploring quantum computing. Char said, \"I didn't even know I would be, and I am.\"\n\nShe told us she has \"like 1 percent of the knowledge\" of the quantum specialists she talks to. But she didn't wait until she knew more to start asking questions. She had access to a quantum computer and began by asking what it might be good at.\n\nThat question led her to explore a connection between a graph-search problem and vocoder math. Vocoders use the qualities of one sound to change another. Char wondered if she could take the frequencies from a recording, like a forest or a computer fan, and use them to create a tuning system for music.\n\nThe quantum specialists she spoke with told her current hardware wouldn't make the approach more efficient yet. The idea wasn't a finished solution, but exploring it helped her understand both the possibility and the limits.\n\nI like how Char approaches learning. She doesn't pretend to be an expert. Instead, she follows a question, talks to people who know more, and sees where it takes her.\n\nStart exploring\n\nIf you want to try creative coding, Char recommended Strudel , which she uses to write music, and Hydra , which lets you create live visuals. She also recommended The Book of Shaders , where you can learn shader programming through examples you can experiment with.\n\nAnd if you're in Brooklyn, you can find people to experiment with at Hex House , the community and artist studio space Char co-directs. It has studios, an event space, and a maker shop. The night before we recorded, it hosted an event called \"Fail Humanoid,\" a celebration of robots and technology failing. Char is also working on ways to value the labor that keeps the space going. As Cassidy put it, it's \"open source in real life.\"\n\nCassidy shared Inbox Zero , and I shared sherpa-onnx , which I've been exploring while building an offline tool that reads to me and lets me ask questions with a local model.\n\nThe thing I keep coming back to from this conversation is how wide open code really is. You can use it to ship a product, sure, but you can also use it to make music, build live visuals, or chase a question about quantum computing. You do not have to be one kind of developer. What you learn in one area can show up somewhere completely different, so give yourself the space to follow it.\n\nWant more conversations like this? Subscribe to the GitHub Podcast for more stories from people making interesting things.\n\nThe GitHub Blog .",
+      "image": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg",
+      "images": [
+        {
+          "url": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg",
+          "alt": "From algoraves to quantum computing: creative coding with Char Stiles"
+        },
+        {
+          "url": "https://blog.github.com/media/blog/podcast-from-algoraves-to-quantum-computing/strudel-example.png",
+          "alt": "Live-coded drum and synth pattern running in the Strudel REPL with a cyan and pink piano roll visualizer below the code"
+        }
+      ],
+      "publishedAt": "2026-12-09T18:29:37.000Z",
+      "sourceId": "githubblog",
+      "source": "GitHub Blog",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-24T08:45:13.045Z"
+    },
+    {
+      "id": "mjk9ld",
+      "title": "Курьеров на электровелосипедах уберут с российских тротуаров",
+      "url": "https://www.gazeta.ru/auto/2026/12/09/long-23987467.shtml",
+      "excerpt": "В ПДД внесены поправки, которые уже с начала весны запретят курьерам на электровелосипедах выезжать на тротуары, где они представляют опасность для пешеходов. В Госдуме признали, что из-за курьеров в пешеходных зонах создавалась социальная напряженность…",
+      "content": "В ПДД внесены поправки, которые уже с начала весны запретят курьерам на электровелосипедах выезжать на тротуары, где они представляют опасность для пешеходов. В Госдуме признали, что из-за курьеров в пешеходных зонах создавалась социальная напряженность. Обращал внимание на эту проблему и президент России Владимир Путин. Подробности — в материале \"Газеты.Ru\".",
+      "image": "https://img.gazeta.ru/files3/79/23988079/RIA_9095030-pic905-895x505-10183.jpg",
+      "images": [
+        {
+          "url": "https://img.gazeta.ru/files3/79/23988079/RIA_9095030-pic905-895x505-10183.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-09T13:22:51.000Z",
+      "sourceId": "gazeta-auto",
+      "source": "Газета.Ru Авто",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-24T08:45:13.045Z"
+    },
+    {
+      "id": "1n6w7sy",
+      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+      "excerpt": "It's once again that special time of year when we give you a chance to do well by doing good. That's right—it's the 2026 edition of our annual Charity Drive. Every year since 2007 , we've encouraged readers to give to Penny Arcade's Child's Play charity…",
+      "content": "It's once again that special time of year when we give you a chance to do well by doing good. That's right—it's the 2026 edition of our annual Charity Drive.\n\nEvery year since 2007 , we've encouraged readers to give to Penny Arcade's Child's Play charity , which provides toys and games to kids being treated in hospitals around the world. In recent years, we've added the Electronic Frontier Foundation to our charity push, aiding in their efforts to defend Internet freedom. This year, as always, we're providing some extra incentive for those donations by offering donors a chance to win pieces of our big pile of vendor-provided swag. We can't keep it, and we don't want it clogging up our offices, so it's now yours to win.\n\nThis year's swag pile is full of high-value geek goodies. We have dozens of prizes valued at nearly $4,000 total , including gaming hardware and collectibles, apparel, and more. In 2025, Ars readers raised over $42,000 for charity , contributing to a total haul of nearly $600,000 since 2007. We want to raise even more this year, and we can do it if readers dig deep.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-500x500.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-04T12:00:10.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-24T08:45:13.045Z"
+    },
+    {
+      "id": "1us7rli",
+      "title": "Valve says it might have to raise the price of supply-limited Steam Machines",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-says-it-might-have-to-raise-the-price-of-supply-limited-steam-machines/",
+      "excerpt": "When the Steam Machine first started shipping in June , Valve said it was producing fewer units at a higher price than initially planned because it couldn't secure supplies of scarce RAM and storage components at a reasonable cost. Now, as the last of the…",
+      "content": "When the Steam Machine first started shipping in June , Valve said it was producing fewer units at a higher price than initially planned because it couldn't secure supplies of scarce RAM and storage components at a reasonable cost. Now, as the last of the initial batch of Steam Machine reservations are finally being fulfilled, Valve says those supply and cost issues will continue into the foreseeable future and may even require a price change.\n\n\"We are continuing to build more Steam Machine units, but memory and storage costs continue to increase at unprecedented levels,\" Valve wrote in a blog post on Thursday . \"As a result we don't yet know the number we are able to make, and at what price we'll be able to offer them. The 2TB model in particular will be especially constrained.\"\n\nIf Valve does have to raise the price of the Steam Machine, it will be in good company. All three major console manufacturers instituted historically atypical price increases in 2025 , with additional price hikes happening this year.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/sm1-1152x648.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/sm1-1152x648.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/sm1-500x500.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-20T16:11:21.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-24T08:45:13.045Z"
+    },
+    {
       "id": "gh-1477145383",
       "title": "scarletnx/xspe: Universal meta-recompiler entirely in Common Lisp",
       "url": "https://github.com/scarletnx/xspe",
       "excerpt": "Universal meta-recompiler entirely in Common Lisp",
       "image": "",
-      "publishedAt": "2026-12-24T08:42:23Z",
+      "publishedAt": "2026-12-24T08:45:05Z",
       "addedAt": "2026-12-24T08:43:31.975Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -2736,8 +2828,8 @@
       "id": "1ejwzcg",
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "url": "https://devin.ai/blog/neon-vs-opus",
-      "excerpt": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 306 # Comments: 107",
-      "content": "Article URL: https://devin.ai/blog/neon-vs-opus\n\nComments URL: https://news.ycombinator.com/item?id=51030851\n\nPoints: 306\n\n# Comments: 107",
+      "excerpt": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 310 # Comments: 109",
+      "content": "Article URL: https://devin.ai/blog/neon-vs-opus\n\nComments URL: https://news.ycombinator.com/item?id=51030851\n\nPoints: 310\n\n# Comments: 109",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-23T23:51:07.000Z",
@@ -4195,8 +4287,8 @@
       "id": "f8qp1m",
       "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
       "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "excerpt": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 170 # Comments: 42",
-      "content": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html\n\nComments URL: https://news.ycombinator.com/item?id=51028154\n\nPoints: 170\n\n# Comments: 42",
+      "excerpt": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 170 # Comments: 43",
+      "content": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html\n\nComments URL: https://news.ycombinator.com/item?id=51028154\n\nPoints: 170\n\n# Comments: 43",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-23T20:02:11.000Z",
@@ -4210,8 +4302,8 @@
       "id": "6evoq8",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 161 # Comments: 78",
-      "content": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes\n\nComments URL: https://news.ycombinator.com/item?id=51028083\n\nPoints: 161\n\n# Comments: 78",
+      "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 162 # Comments: 78",
+      "content": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes\n\nComments URL: https://news.ycombinator.com/item?id=51028083\n\nPoints: 162\n\n# Comments: 78",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-23T19:56:25.000Z",
@@ -4513,8 +4605,8 @@
       "id": "z7y9q",
       "title": "We are entering the software singularity",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "excerpt": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html Comments URL: https://news.ycombinator.com/item?id=50999769 Points: 668 # Comments: 948",
-      "content": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html\n\nComments URL: https://news.ycombinator.com/item?id=50999769\n\nPoints: 668\n\n# Comments: 948",
+      "excerpt": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html Comments URL: https://news.ycombinator.com/item?id=50999769 Points: 676 # Comments: 964",
+      "content": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html\n\nComments URL: https://news.ycombinator.com/item?id=50999769\n\nPoints: 676\n\n# Comments: 964",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-22T00:22:44.000Z",
@@ -6790,8 +6882,8 @@
       "id": "87clb4",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 427 # Comments: 194",
-      "content": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/\n\nComments URL: https://news.ycombinator.com/item?id=51026332\n\nPoints: 427\n\n# Comments: 194",
+      "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 428 # Comments: 195",
+      "content": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/\n\nComments URL: https://news.ycombinator.com/item?id=51026332\n\nPoints: 428\n\n# Comments: 195",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-23T17:46:50.000Z",
@@ -81898,26 +81990,6 @@
       "addedAt": "2026-12-18T11:15:08.416Z"
     },
     {
-      "id": "tzfqig",
-      "title": "NetherRealm раскроет детали Injustice 3 в январе",
-      "url": "https://stopgame.ru/newsdata/73955/netherrealm_raskroet_detali_injustice_3_v_yanvare",
-      "excerpt": "INCOMING MESSAGE: The Resistance needs you. Transmissions resume…January 2027. #INJ3 pic.twitter.com/9ytdDMuQCb… […]",
-      "content": "INCOMING MESSAGE: The Resistance needs you. Transmissions resume…January 2027. #INJ3 pic.twitter.com/9ytdDMuQCb… […]",
-      "image": "https://images.stopgame.ru/news/2026/12/18/mIzVYxtD1.jpg",
-      "images": [
-        {
-          "url": "https://images.stopgame.ru/news/2026/12/18/mIzVYxtD1.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-18T08:29:02.000Z",
-      "sourceId": "stopgame",
-      "source": "StopGame",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-18T11:15:08.416Z"
-    },
-    {
       "id": "czpqky",
       "title": "У Міненерго повідомили про знеструмлення у семи областях України. РФ заявила про атаку на ТЕЦ і електропідстанцію",
       "url": "https://www.radiosvoboda.org/a/news-znestrumlennya-ataka-rf-enerhetyka/33923315.html",
@@ -82021,26 +82093,6 @@
       "source": "Simon Willison",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-12-18T11:15:08.416Z"
-    },
-    {
-      "id": "1978w37",
-      "title": "«Дела у PS5 идут очень хорошо»: Гендиректор Sony заявил, что не спешит с выпуском PlayStation 6",
-      "url": "https://3dnews.ru/1152803/dela-u-ps5-idut-ochen-horosho-gendirektor-sony-zayavil-chto-ne-speshit-s-vipuskom-playstation-6",
-      "excerpt": "Несмотря на недавнее повышение цен, PlayStation 5 по-прежнему демонстрирует хорошие продажи, заявил гендиректор Sony Хироки Тотоки (Hiroki Totoki). В связи с этим он не видит «необходимости форсировать смену поколений».",
-      "content": "Несмотря на недавнее повышение цен, PlayStation 5 по-прежнему демонстрирует хорошие продажи, заявил гендиректор Sony Хироки Тотоки (Hiroki Totoki). В связи с этим он не видит «необходимости форсировать смену поколений».",
-      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/18/1152803/ps5.jpg",
-      "images": [
-        {
-          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2026/12/18/1152803/ps5.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-18T08:02:00.000Z",
-      "sourceId": "3dnews-games",
-      "source": "3DNews Игры",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-18T11:15:08.416Z"
     },
     {
