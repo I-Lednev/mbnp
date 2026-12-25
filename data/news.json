@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T16:30:26.395Z",
-  "tookMs": 62755,
+  "generatedAt": "2026-12-25T16:32:37.131Z",
+  "tookMs": 7723,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -30,20 +30,20 @@
     "mobile": 0,
     "releases": 52,
     "rumors": 8,
-    "software": 73,
+    "software": 74,
     "science": 304,
     "entertainment": 600,
-    "ports": 325,
+    "ports": 324,
     "pc": 137,
-    "consoles": 405,
+    "consoles": 419,
     "hardware": 197,
-    "industry": 34,
+    "industry": 35,
     "updates": 24,
     "aimods": 15,
     "aisoft": 121,
-    "cars": 495,
+    "cars": 496,
     "war": 600,
-    "total": 4376
+    "total": 4392
   },
   "sourceCount": 89,
   "sources": [
@@ -678,12 +678,6 @@
       "error": "HTTP 403"
     },
     {
-      "source": "Playground",
-      "url": "https://www.playground.ru/rss/news.xml",
-      "error": "таймаут",
-      "reused": 10
-    },
-    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -710,42 +704,6 @@
       "error": "HTTP 429"
     },
     {
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/feed/",
-      "error": "HTTP 403",
-      "reused": 10
-    },
-    {
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/feeds/latest",
-      "error": "HTTP 403",
-      "reused": 10
-    },
-    {
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/feeds/latest",
-      "error": "HTTP 403",
-      "reused": 10
-    },
-    {
-      "source": "Pure Xbox",
-      "url": "https://www.purexbox.com/feeds/latest",
-      "error": "HTTP 403",
-      "reused": 10
-    },
-    {
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/feed",
-      "error": "HTTP 403",
-      "reused": 10
-    },
-    {
-      "source": "Time Extension",
-      "url": "https://www.timeextension.com/feeds/latest",
-      "error": "HTTP 403",
-      "reused": 10
-    },
-    {
       "source": "80.lv",
       "url": "https://80.lv/feed/",
       "error": "лента пуста",
@@ -770,7 +728,7 @@
       "excerpt": "Digimon World 4 for PC with seamless online multiplayer",
       "image": "",
       "publishedAt": "2026-12-25T16:11:57Z",
-      "addedAt": "2026-12-25T16:29:27.158Z",
+      "addedAt": "2026-12-25T16:32:33.117Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -783,7 +741,7 @@
       "excerpt": "GameCube and Wii SDK layer for native decompilation and recompilation ports on Linux ARM handhelds. Translates GX to OpenGL ES 3.1 and covers disc, memory card, audio, input and OS services.",
       "image": "",
       "publishedAt": "2026-12-25T16:09:12Z",
-      "addedAt": "2026-12-25T16:29:27.158Z",
+      "addedAt": "2026-12-25T16:32:33.117Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -796,7 +754,7 @@
       "excerpt": "Fork of Project Nativ (TheLostPantheon/nativ) focused on Phantasy Star Nova: the Japanese PS Vita game recompiled as a native Windows program, with English, 60 FPS and HD. Bring your own game.",
       "image": "",
       "publishedAt": "2026-12-25T16:07:01Z",
-      "addedAt": "2026-12-25T16:29:27.158Z",
+      "addedAt": "2026-12-25T16:32:33.117Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -809,7 +767,7 @@
       "excerpt": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
       "image": "",
       "publishedAt": "2026-12-25T16:02:57Z",
-      "addedAt": "2026-12-25T16:29:27.158Z",
+      "addedAt": "2026-12-25T16:32:33.117Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -822,7 +780,7 @@
       "excerpt": "Portable engine fork of racers2-pc-decomp for Windows, Linux and other systems (planned) (LEGO Racers 2 PC decompilation). No game data.",
       "image": "",
       "publishedAt": "2026-12-25T16:28:25Z",
-      "addedAt": "2026-12-25T16:29:26.694Z",
+      "addedAt": "2026-12-25T16:32:32.746Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -835,33 +793,7 @@
       "excerpt": "Native PC port of Crash Bandicoot: The Wrath of Cortex, built on its decompilation",
       "image": "",
       "publishedAt": "2026-12-25T16:28:15Z",
-      "addedAt": "2026-12-25T16:29:26.694Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1492078494",
-      "title": "moralesrenzo31-dot/DantesInferno-Android: Dante's Inferno — Native Android ARM64 Port (ReXGlue Static Recompilation, Vulkan/Turnip, ADPF, OpenSL ES, Etched Sigil HUD — Launcher Only, No Game Assets)",
-      "url": "https://github.com/moralesrenzo31-dot/DantesInferno-Android",
-      "excerpt": "Dante's Inferno — Native Android ARM64 Port (ReXGlue Static Recompilation, Vulkan/Turnip, ADPF, OpenSL ES, Etched Sigil HUD — Launcher Only, No Game Assets)",
-      "image": "",
-      "publishedAt": "2026-12-25T15:56:24Z",
-      "addedAt": "2026-12-25T16:29:26.298Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1443530121",
-      "title": "richardyusan/multihero-online: MultiHero 0.96 for Windows & Linux – real-time online multiplayer with Android via Epic Online Services, gamepads for up to 4 players.",
-      "url": "https://github.com/richardyusan/multihero-online",
-      "excerpt": "MultiHero 0.96 for Windows & Linux – real-time online multiplayer with Android via Epic Online Services, gamepads for up to 4 players.",
-      "image": "",
-      "publishedAt": "2026-12-25T15:48:44Z",
-      "addedAt": "2026-12-25T16:29:26.298Z",
+      "addedAt": "2026-12-25T16:32:32.746Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -874,7 +806,7 @@
       "excerpt": "Native macOS (Apple Silicon) static recompilation of Burnout Paradise: The Ultimate Box (Bring Your Own Copy)",
       "image": "",
       "publishedAt": "2026-12-25T15:38:46Z",
-      "addedAt": "2026-12-25T16:29:26.298Z",
+      "addedAt": "2026-12-25T16:32:32.330Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -887,24 +819,97 @@
       "excerpt": "BioShock launcher for iOS IPA. Fully playable from Android 4.1.2 (OUYA) upwards with Controller or Touchcontrols. It needs an IPA file to install, no game data is included.",
       "image": "",
       "publishedAt": "2026-12-25T15:30:12Z",
-      "addedAt": "2026-12-25T16:29:26.298Z",
+      "addedAt": "2026-12-25T16:32:32.330Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
       "lang": "en"
     },
     {
-      "id": "gh-1510683279",
-      "title": "Andiweli/Halo-SpartanStrike-Android: Halo Spartan Strike launcher for iOS IPA. Fully playable from Android 4.1.2 (OUYA) upwards with Controller or Touchcontrols. It needs an IPA file to install, no game data is included.",
-      "url": "https://github.com/Andiweli/Halo-SpartanStrike-Android",
-      "excerpt": "Halo Spartan Strike launcher for iOS IPA. Fully playable from Android 4.1.2 (OUYA) upwards with Controller or Touchcontrols. It needs an IPA file to install, no game data is included.",
+      "id": "gh-1492078494",
+      "title": "moralesrenzo31-dot/DantesInferno-Android: Dante's Inferno — Native Android ARM64 Port (ReXGlue Static Recompilation, Vulkan/Turnip, ADPF, OpenSL ES, Etched Sigil HUD — Launcher Only, No Game Assets)",
+      "url": "https://github.com/moralesrenzo31-dot/DantesInferno-Android",
+      "excerpt": "Dante's Inferno — Native Android ARM64 Port (ReXGlue Static Recompilation, Vulkan/Turnip, ADPF, OpenSL ES, Etched Sigil HUD — Launcher Only, No Game Assets)",
       "image": "",
-      "publishedAt": "2026-12-25T15:29:23Z",
-      "addedAt": "2026-12-25T16:29:26.298Z",
+      "publishedAt": "2026-12-25T15:56:24Z",
+      "addedAt": "2026-12-25T16:32:32.329Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
       "lang": "en"
+    },
+    {
+      "id": "gh-1443530121",
+      "title": "richardyusan/multihero-online: MultiHero 0.96 for Windows & Linux – real-time online multiplayer with Android via Epic Online Services, gamepads for up to 4 players.",
+      "url": "https://github.com/richardyusan/multihero-online",
+      "excerpt": "MultiHero 0.96 for Windows & Linux – real-time online multiplayer with Android via Epic Online Services, gamepads for up to 4 players.",
+      "image": "",
+      "publishedAt": "2026-12-25T15:48:44Z",
+      "addedAt": "2026-12-25T16:32:32.329Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "25uz2i",
+      "title": "АВТОВАЗ снижает цены: «Ларгус» подешевел на 150 000 рублей",
+      "url": "https://5koleso.ru/articles/novosti/avtovaz-snizhaet-czeny-largus-podeshevel-na-150-000-rublej/",
+      "excerpt": "Больше всего, сразу на 150 тыс. рублей, подешевеет начальная версия фургона Lada Largus : с нового года она будет стоить1 447 000 рублей. Цены на пассажирскую версию универсала снижена на 100 тыс. – до 1 487 000 рублей. Ранее АВТОВАЗ также снизил цены на…",
+      "content": "Больше всего, сразу на 150 тыс. рублей, подешевеет начальная версия фургона Lada Largus : с нового года она будет стоить1 447 000 рублей. Цены на пассажирскую версию универсала снижена на 100 тыс. – до 1 487 000 рублей.\n\nРанее АВТОВАЗ также снизил цены на седан  Lada Aura. Теперь «Ауру» в начальной комплектации «Премьер» можно приобрести за 1 999 000 рублей (цена упала на 270 000 рублей), в топовом исполнении «Статус» – за 2 249 000 рублей (минус 217 тысяч).",
+      "image": "https://5koleso.ru/wp-content/uploads/2026/12/lada-largus-1024x683.jpg",
+      "images": [
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/lada-largus-1024x683.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T16:33:12.000Z",
+      "sourceId": "5koleso",
+      "source": "5 колесо",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "ryxnum",
+      "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
+      "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
+      "excerpt": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked. Support is limited, though, but a clever little workaround enables support in more cars. more…",
+      "content": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked. Support is limited, though, but a clever little workaround enables support in more cars.\n\nmore…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/youtube-android-auto-6.jpg?quality=82&strip=all&w=1600",
+      "images": [
+        {
+          "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/youtube-android-auto-6.jpg?quality=82&strip=all&w=1600",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T16:30:00.000Z",
+      "sourceId": "9to5google",
+      "source": "9to5Google",
+      "category": "software",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "4z9czq",
+      "title": "How HBO’s ‘Harry Potter’ Series Introduces Paapa Essiedu’s Professor Severus Snape",
+      "url": "https://deadline.com/2026/12/hbo-harry-potter-series-introduces-paapa-essiedu-snape-1237257777/",
+      "excerpt": "SPOILER ALERT! This post contains details from the first two episodes of HBO’s Harry Potter and the Philosopher’s Stone. Harry Potter and the Philosopher’s Stone takes its time getting viewers to Hogwarts School of Witchcraft and Wizardry, which delays the…",
+      "content": "SPOILER ALERT! This post contains details from the first two episodes of HBO’s Harry Potter and the Philosopher’s Stone. Harry Potter and the Philosopher’s Stone takes its time getting viewers to Hogwarts School of Witchcraft and Wizardry, which delays the introduction of some major characters, including Paapa Essideu’s Professor Severus Snape. After a unique opening, […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/paapa-essiedu.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/11/paapa-essiedu.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T16:30:00.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1rh1rs8",
@@ -919,7 +924,47 @@
       "source": "InterMedia",
       "category": "entertainment",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "1lvpdof",
+      "title": "Инди-разработчик добился 60 FPS с трассировкой пути на GeForce RTX 4070 благодаря крошечным нейросетям",
+      "url": "https://www.playground.ru/misc/news/indi_razrabotchik_dobilsya_60_fps_s_trassirovkoj_puti_na_geforce_rtx_4070_blagodarya_kroshechnym_nejrosetyam-1903173",
+      "excerpt": "Независимый разработчик под псевдонимом FrostPunchGames продемонстрировал возможности собственного экспериментального игрового движка Neushade, созданного с нуля на основе нейронного рендеринга. По утверждению энтузиаста, ему удалось добиться 60 кадров в…",
+      "content": "Независимый разработчик под псевдонимом FrostPunchGames продемонстрировал возможности собственного экспериментального игрового движка Neushade, созданного с нуля на основе нейронного рендеринга. По утверждению энтузиаста, ему удалось добиться 60 кадров в секунду с трассировкой пути в реальном времени...",
+      "image": "https://i.playground.ru/e/a1nFwFCH2xucjQAwzaNoTw.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/a1nFwFCH2xucjQAwzaNoTw.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T16:23:06.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "svsvtw",
+      "title": "\"Яндекс Игры\" введут взнос 5 000 рублей за модерацию новых игр с 1 февраля 2027 года",
+      "url": "https://www.playground.ru/misc/news/yandeks_igry_vvedut_vznos_5_000_rublej_za_moderatsiyu_novyh_igr_s_1_fevralya_2027_goda-1903172",
+      "excerpt": "Площадка \"Яндекс Игры\" объявила о резком изменении условий публикации из-за взрывного роста потока заявок, вызванного доступностью нейросетей. Администрация сервиса сообщила, что ранее нагрузка на проверяющих стала критической, из-за чего очередь растянулась…",
+      "content": "Площадка \"Яндекс Игры\" объявила о резком изменении условий публикации из-за взрывного роста потока заявок, вызванного доступностью нейросетей. Администрация сервиса сообщила, что ранее нагрузка на проверяющих стала критической, из-за чего очередь растянулась на месяцы. Начиная с...",
+      "image": "https://i.playground.ru/e/YfHGlc7btbYPYwp8a2jfZQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/YfHGlc7btbYPYwp8a2jfZQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T16:20:13.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "dzf6vc",
@@ -939,7 +984,47 @@
       "source": "The New York Times",
       "category": "war",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "1e0cgv9",
+      "title": "CD Projekt RED едва не сделали Геральта сексуальной эльфийкой - издатели просили изменить главного героя \"Ведьмака\"",
+      "url": "https://www.playground.ru/witcher/news/cd_projekt_red_edva_ne_sdelali_geralta_seksualnoj_elfijkoj_izdateli_prosili_izmenit_glavnogo_geroya_vedmaka-1903170",
+      "excerpt": "Сегодня серия \"Ведьмак\" (The Witcher) считается одной из главных визитных карточек игровой индустрии, однако в середине 2000-х годов польской студии CD Projekt RED пришлось приложить немало усилий, чтобы сохранить мрачный дух книжной саги Анджея Сапковского.",
+      "content": "Сегодня серия \"Ведьмак\" (The Witcher) считается одной из главных визитных карточек игровой индустрии, однако в середине 2000-х годов польской студии CD Projekt RED пришлось приложить немало усилий, чтобы сохранить мрачный дух книжной саги Анджея Сапковского.",
+      "image": "https://i.playground.ru/e/AtK8nFOPsucOnjlaNbVx-A.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/AtK8nFOPsucOnjlaNbVx-A.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T16:15:44.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "1mmj3p0",
+      "title": "Вышла первая предварительная версия RetroExtender - фреймворка для запуска современных программ на Windows NT 3.1 и XP",
+      "url": "https://www.playground.ru/misc/news/vyshla_pervaya_predvaritelnaya_versiya_retroextender_frejmvorka_dlya_zapuska_sovremennyh_programm_na_windows_nt_3_1_i_xp-1903168",
+      "excerpt": "Энтузиаст под ником ages2001 из объединения Retro-Driver-Consortium выложил на GitHub первую тестовую сборку RDC-RetroExtender с версией v1.0-prerelease1. Бесплатный архив размером 134 МБ с открытым исходным кодом по лицензии GPL v2 предназначен для запуска…",
+      "content": "Энтузиаст под ником ages2001 из объединения Retro-Driver-Consortium выложил на GitHub первую тестовую сборку RDC-RetroExtender с версией v1.0-prerelease1. Бесплатный архив размером 134 МБ с открытым исходным кодом по лицензии GPL v2 предназначен для запуска современных программ...",
+      "image": "https://i.playground.ru/e/0A3ZxzWZf4AT7jdy85tLeg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/0A3ZxzWZf4AT7jdy85tLeg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T16:10:32.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1rnj0ie",
@@ -959,7 +1044,7 @@
       "source": "Игромания",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "kqd85a",
@@ -991,7 +1076,7 @@
       "source": "5 колесо",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "zg0bn1",
@@ -1006,7 +1091,7 @@
       "source": "DW Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1q5vg7y",
@@ -1026,7 +1111,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "jr6rv7",
@@ -1046,7 +1131,7 @@
       "source": "Phys.org",
       "category": "science",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "rbgaxo",
@@ -1066,7 +1151,7 @@
       "source": "Deadline",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "11bjf9p",
@@ -1090,7 +1175,7 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1q3a2bb",
@@ -1105,7 +1190,7 @@
       "source": "InterMedia",
       "category": "entertainment",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "vlrmqi",
@@ -1145,7 +1230,7 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "sw0640",
@@ -1193,7 +1278,7 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "12jgg94",
@@ -1213,7 +1298,55 @@
       "source": "Rock Paper Shotgun",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "1xiyeuq",
+      "title": "Review: Schrödinger's Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
+      "excerpt": "\"Oh, you can't help that,\" said the Cat: \"We're all mad here.\". Schrödinger's Call launched on the Switch 1 eShop in May 2026 and October on Switch 2 . We weren't able to review it at the time, but as part of our new festive-catch-up tradition , let's open…",
+      "content": "\"Oh, you can't help that,\" said the Cat: \"We're all mad here.\".\n\nSchrödinger's Call launched on the Switch 1 eShop in May 2026 and October on Switch 2 . We weren't able to review it at the time, but as part of our new festive-catch-up tradition , let's open this book and take a look...\n\nHappy holidays from all of us here at Nintendo Life! What better way is there to help celebrate this time of connection, merriment, tradition, and nostalgia than a cosy little visual novel that explicates existential questions about regret, trauma, and the nature of one’s inevitable passage into death?\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/12f59f1486538/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/12f59f1486538/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/12f59f1486538/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T16:00:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "1v0k5o2",
+      "title": "Best of 2026: Thanks To These Upgrades, My Beloved Game Boy May Have Reached Its Final Form",
+      "url": "https://www.timeextension.com/features/best-of-2026-thanks-to-these-upgrades-my-beloved-game-boy-may-have-reached-its-final-form",
+      "excerpt": "And it only took 37 years! No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy! I've said it before, and I'll say it again – despite…",
+      "content": "And it only took 37 years!\n\nNo, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy!\n\nI've said it before, and I'll say it again – despite the passage of time and arrival of superior hardware, the original DMG-01 Game Boy is one of my favourite handhelds, and I still keep mine to hand whenever I fancy a quick game of Tetris or Super Mario Land .\n\nRead the full article on timeextension.com",
+      "image": "https://images.timeextension.com/932430c016cf5/small.jpg",
+      "images": [
+        {
+          "url": "https://images.timeextension.com/932430c016cf5/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.timeextension.com/932430c016cf5/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T16:00:00.000Z",
+      "sourceId": "timeextension",
+      "source": "Time Extension",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "163dgzj",
@@ -1233,7 +1366,7 @@
       "source": "Motor1",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1nv151c",
@@ -1253,7 +1386,7 @@
       "source": "Car and Driver",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "tn3a54",
@@ -1273,7 +1406,7 @@
       "source": "Car and Driver",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1l54s31",
@@ -1293,7 +1426,87 @@
       "source": "DTF",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "1xh6deq",
+      "title": "\"Вместо продажи будем сдавать в аренду\": Дженсен Хуанг рассказал о планах изменить бизнес-модель NVIDIA",
+      "url": "https://www.playground.ru/misc/news/vmesto_prodazhi_budem_sdavat_v_arendu_dzhensen_huang_rasskazal_o_planah_izmenit_biznes_model_nvidia-1903166",
+      "excerpt": "Генеральный директор NVIDIA Дженсен Хуанг рассказал о намерении частично пересмотреть бизнес-модель компании, сделав ставку на сдачу графических процессоров в аренду. По мнению руководителя корпорации, такой подход позволит не только усилить контроль над…",
+      "content": "Генеральный директор NVIDIA Дженсен Хуанг рассказал о намерении частично пересмотреть бизнес-модель компании, сделав ставку на сдачу графических процессоров в аренду. По мнению руководителя корпорации, такой подход позволит не только усилить контроль над оборудованием, но и...",
+      "image": "https://i.playground.ru/e/P1Q-JCvlgASpFjL3LRM0aQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/P1Q-JCvlgASpFjL3LRM0aQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T15:59:03.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "afp6po",
+      "title": "Deathloop стала новой бесплатной игрой рождественской раздачи Epic Games Store",
+      "url": "https://www.playground.ru/deathloop/news/deathloop_stala_novoj_besplatnoj_igroj_rozhdestvenskoj_razdachi_epic_games_store-1903165",
+      "excerpt": "Epic Games Store запустила новую ежедневную раздачу в рамках праздничной акции. На этот раз пользователи могут бесплатно получить Deathloop. Забрать игру можно до 19:00 МСК 26 декабря. После этого её сменит следующий подарок.",
+      "content": "Epic Games Store запустила новую ежедневную раздачу в рамках праздничной акции. На этот раз пользователи могут бесплатно получить Deathloop. Забрать игру можно до 19:00 МСК 26 декабря. После этого её сменит следующий подарок.",
+      "image": "https://i.playground.ru/e/7p9o8JcaAG1y-Nyq3ck-rA.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/7p9o8JcaAG1y-Nyq3ck-rA.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T15:57:52.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "m3m16d",
+      "title": "Kingdom Hearts IV станет одной из самых масштабных игр серии - разработку планируют завершить в 2027 году",
+      "url": "https://www.playground.ru/kingdom_hearts_4/news/kingdom_hearts_iv_stanet_odnoj_iz_samyh_masshtabnyh_igr_serii_razrabotku_planiruyut_zavershit_v_2027_godu-1903163",
+      "excerpt": "Square Enix рассчитывает завершить разработку Kingdom Hearts IV в 2027 году и выпустить игру ближе к концу года. Об этом рассказал сорежиссёр проекта Тай Ясуэ в новогоднем обращении.",
+      "content": "Square Enix рассчитывает завершить разработку Kingdom Hearts IV в 2027 году и выпустить игру ближе к концу года. Об этом рассказал сорежиссёр проекта Тай Ясуэ в новогоднем обращении.",
+      "image": "https://i.playground.ru/e/Dp-DY_4-G0aOT8bMXFmgdg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/Dp-DY_4-G0aOT8bMXFmgdg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T15:53:19.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "1ni5xvn",
+      "title": "Новые детали экшена \"Война миров: Сибирь\" - участие Серба и версия для PS5",
+      "url": "https://www.playground.ru/war_of_the_worlds_siberia/news/novye_detali_ekshena_vojna_mirov_sibir_uchastie_serba_i_versiya_dlya_ps5-1903162",
+      "excerpt": "Также ожидается крафт, а многие предметы будут физически отображаться на персонаже",
+      "content": "Также ожидается крафт, а многие предметы будут физически отображаться на персонаже",
+      "image": "https://i.playground.ru/e/dkdCDFVJOdqTU3MgzHk5BA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/dkdCDFVJOdqTU3MgzHk5BA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T15:52:24.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "17ha1lc",
@@ -1308,7 +1521,47 @@
       "source": "SteamDeckHQ",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "zwin22",
+      "title": "Игроки GTA 6 недовольны, что причёску Люсии из второй главы нельзя получить повторно",
+      "url": "https://www.playground.ru/gta_6/news/igroki_gta_6_nedovolny_chto_prichyosku_lyusii_iz_vtoroj_glavy_nelzya_poluchit_povtorno-1903160",
+      "excerpt": "Поклонники Grand Theft Auto VI просят Rockstar добавить в игру причёску Люсии, с которой героиня появляется в начале второй главы. Сейчас получить её повторно обычными игровыми способами невозможно, если однажды выбрать другой вариант.",
+      "content": "Поклонники Grand Theft Auto VI просят Rockstar добавить в игру причёску Люсии, с которой героиня появляется в начале второй главы. Сейчас получить её повторно обычными игровыми способами невозможно, если однажды выбрать другой вариант.",
+      "image": "https://i.playground.ru/e/e53QQoB8-GdUfIzfSEjq0g.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/e53QQoB8-GdUfIzfSEjq0g.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T15:46:25.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "pkb8xs",
+      "title": "Энтузиаст воссоздает Изенгард из \"Властелина колец\" в Crimson Desert на базе собственного аналога Creation Kit",
+      "url": "https://www.playground.ru/crimson_desert/news/entuziast_vossozdaet_izengard_iz_vlastelina_kolets_v_crimson_desert_na_baze_sobstvennogo_analoga_creation_kit-1903159",
+      "excerpt": "Моддер под ником Proper_Chemist_3106 показал ролик с демонстрацией масштабной фанатской локации Изенгард для ролевого экшена Crimson Desert. Почти за 2 месяца работы автор перенес на континент Пайвел знаменитую твердыню из вселенной \"Властелина колец\"…",
+      "content": "Моддер под ником Proper_Chemist_3106 показал ролик с демонстрацией масштабной фанатской локации Изенгард для ролевого экшена Crimson Desert. Почти за 2 месяца работы автор перенес на континент Пайвел знаменитую твердыню из вселенной \"Властелина колец\", превратив ее...",
+      "image": "https://i.playground.ru/e/HF4GC50g6RVaK1dMmtyqZg.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/HF4GC50g6RVaK1dMmtyqZg.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T15:46:19.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1fll5vs",
@@ -1323,7 +1576,7 @@
       "source": "Simon Willison",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "19lop2c",
@@ -1338,7 +1591,7 @@
       "source": "The Hollywood Reporter",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1n1efom",
@@ -1353,7 +1606,7 @@
       "source": "InterMedia",
       "category": "entertainment",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "ccsqik",
@@ -1368,7 +1621,7 @@
       "source": "Novaya Gazeta Europe",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1yrpayp",
@@ -1388,7 +1641,7 @@
       "source": "DTF",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "ab7291",
@@ -1408,7 +1661,7 @@
       "source": "Ukrainska Pravda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "183dnxe",
@@ -1423,7 +1676,7 @@
       "source": "Novaya Gazeta Europe",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1di0fob",
@@ -1443,7 +1696,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1a709dg",
@@ -1463,7 +1716,31 @@
       "source": "Deadline",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "ee8kys",
+      "title": "Feature: 25+ More Of The Best Discounted Games From Xbox's Countdown Sale 2026",
+      "url": "https://www.purexbox.com/features/25plus-more-of-the-best-discounted-games-from-xboxs-countdown-sale-2026",
+      "excerpt": "Treat yourself to a Christmas present. Xbox's Countdown Sale has been rolling on for the past week, and with still plenty of time to go until it ends in early January, we thought we'd return with yet another batch of deals to consider! You probably saw our…",
+      "content": "Treat yourself to a Christmas present.\n\nXbox's Countdown Sale has been rolling on for the past week, and with still plenty of time to go until it ends in early January, we thought we'd return with yet another batch of deals to consider!\n\nYou probably saw our list of 50 of the best games from the Countdown Sale last week, so we're going to avoid mentioning any of those ones in today's roundup. Go and familiarise yourself with those 50 titles if you haven't already:\n\nRead the full article on purexbox.com",
+      "image": "https://images.purexbox.com/976ed8be20277/small.jpg",
+      "images": [
+        {
+          "url": "https://images.purexbox.com/976ed8be20277/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.purexbox.com/976ed8be20277/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T15:30:00.000Z",
+      "sourceId": "purexbox",
+      "source": "Pure Xbox",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "xelcq1",
@@ -1483,7 +1760,7 @@
       "source": "The Moscow Times",
       "category": "war",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1649p2e",
@@ -1507,7 +1784,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1lnd9ps",
@@ -1522,7 +1799,7 @@
       "source": "InterMedia",
       "category": "entertainment",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1htb3h6",
@@ -1546,7 +1823,7 @@
       "source": "gHacks",
       "category": "software",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1ayld0s",
@@ -1566,7 +1843,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1af6xze",
@@ -1586,7 +1863,7 @@
       "source": "Meduza",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "b1szly",
@@ -1606,7 +1883,7 @@
       "source": "3DNews Игры",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1qplx7v",
@@ -1626,7 +1903,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1gr8tst",
@@ -1646,7 +1923,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1im856j",
@@ -1661,7 +1938,7 @@
       "source": "DW Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1op8wch",
@@ -1676,7 +1953,7 @@
       "source": "InterMedia",
       "category": "entertainment",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1oo7jur",
@@ -1691,7 +1968,7 @@
       "source": "Al Jazeera",
       "category": "war",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "187o108",
@@ -1711,7 +1988,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "e27xqj",
@@ -1726,7 +2003,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "xnv14h",
@@ -1746,7 +2023,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "rtuu5f",
@@ -1766,7 +2043,7 @@
       "source": "Deadline",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "et9dc2",
@@ -1790,7 +2067,7 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "145xay4",
@@ -1846,7 +2123,7 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1pch4aq",
@@ -1910,7 +2187,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1wpyl9h",
@@ -1974,7 +2251,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "q0vpkf",
@@ -1994,7 +2271,7 @@
       "source": "Игромания",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "17adq1w",
@@ -2014,7 +2291,7 @@
       "source": "3DNews Игры",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1dlqt4h",
@@ -2034,7 +2311,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "fpc64h",
@@ -2074,7 +2351,7 @@
       "source": "Kolesa.ru",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "14ptf8g",
@@ -2094,7 +2371,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1rco3tv",
@@ -2114,7 +2391,7 @@
       "source": "BBC Ukrainian",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1mj94p8",
@@ -2134,7 +2411,7 @@
       "source": "Meduza",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1nlahkl",
@@ -2149,7 +2426,7 @@
       "source": "InterMedia",
       "category": "entertainment",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1o0iurh",
@@ -2164,7 +2441,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "jfi793",
@@ -2200,7 +2477,7 @@
       "source": "Kolesa.ru",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "tx03va",
@@ -2224,7 +2501,7 @@
       "source": "gHacks",
       "category": "software",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1v8xwzu",
@@ -2244,7 +2521,7 @@
       "source": "DTF",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1pokbw8",
@@ -2259,7 +2536,7 @@
       "source": "The Hollywood Reporter",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1mhf8ao",
@@ -2274,7 +2551,7 @@
       "source": "InterMedia",
       "category": "entertainment",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "12sf7vy",
@@ -2294,7 +2571,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "13i8u8g",
@@ -2309,7 +2586,7 @@
       "source": "DW Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1vec5g8",
@@ -2329,7 +2606,7 @@
       "source": "Phys.org",
       "category": "science",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "5l7v2z",
@@ -2349,7 +2626,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "jrv3ag",
@@ -2381,7 +2658,7 @@
       "source": "5 колесо",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "fnl83u",
@@ -2401,7 +2678,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1qezfqp",
@@ -2425,7 +2702,7 @@
       "source": "DTF",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1ofcg5h",
@@ -2440,7 +2717,7 @@
       "source": "InterMedia",
       "category": "entertainment",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "14xlf82",
@@ -2504,7 +2781,7 @@
       "source": "5 колесо",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "bx7hae",
@@ -2524,7 +2801,7 @@
       "source": "Ukrainska Pravda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "5qt6yu",
@@ -2544,7 +2821,7 @@
       "source": "Газета.Ru Авто",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1mhc2sp",
@@ -2559,18 +2836,18 @@
       "source": "InterMedia",
       "category": "entertainment",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "2bfz7e",
       "title": "Новый «иноагент» — бывший издатель «Медузы» Илья Красильщик",
       "url": "https://meduza.io/news/2026/12/25/novyy-inoagent-byvshiy-izdatel-meduzy-ilya-krasilschik",
-      "excerpt": "Минюст РФ обновил реестр «иностранных агентов», включив в него восемь человек. В реестр включили: бывшего издателя «Медузы» и экс-руководителя «Яндекс. Лавки» Илью Красильщика; медиаменджера Илью Клишина; журналистку «Дождя» Екатерину Фомину; блогера Кристину…",
-      "content": "Минюст РФ обновил реестр «иностранных агентов», включив в него восемь человек. \n\nВ реестр включили: \n\n• бывшего издателя «Медузы» и экс-руководителя «Яндекс. Лавки» Илью Красильщика;\n\n• медиаменджера Илью Клишина;\n\n• журналистку «Дождя» Екатерину Фомину;\n\n• блогера Кристину Балмину;\n\n• калининградского кандидата в Госдуму от «Яблока» Антона Гендриксона;\n\n• активистку Алипат Султанбегову;\n\n• экологическую журналистку Ангелину Давыдову;\n\n• иссследовательницу Яну Колоду.\n\nКроме того, «иностранными агентами» объявили проект помощи политзаключенным «Зона свободы» и «Российскую коммунистическую партию (интернационалистов)».\n\nПосле начала полномасштабного вторжения российской армии в Украину Красильщик покинул Россию. В июне 2023 года Басманный районный суд Москвы заочно приговорил его к восьми годам лишения свободы по делу о распространении «фейков» о российской армии. Поводом для уголовного дела против Красильщика стал, в частности, его пост в инстаграме об убийстве мирных жителей в Буче.",
-      "image": "https://meduza.io/imgly/share/1798209551/news/2026/12/25/novyy-inoagent-byvshiy-izdatel-meduzy-ilya-krasilschik",
+      "excerpt": "Минюст РФ обновил реестр «иностранных агентов», включив в него восемь человек. В реестр включили: бывшего издателя «Медузы» и экс-руководителя «Яндекс. Лавки» Илью Красильщика; медиаменджера Илью Клишина; журналистку Екатерину Фомину; блогера Кристину…",
+      "content": "Минюст РФ обновил реестр «иностранных агентов», включив в него восемь человек. \n\nВ реестр включили: \n\n• бывшего издателя «Медузы» и экс-руководителя «Яндекс. Лавки» Илью Красильщика;\n\n• медиаменджера Илью Клишина;\n\n• журналистку Екатерину Фомину;\n\n• блогера Кристину Балмину;\n\n• калининградского кандидата в Госдуму от «Яблока» Антона Гендриксона;\n\n• активистку Алипат Султанбегову;\n\n• экологическую журналистку Ангелину Давыдову;\n\n• иссследовательницу Яну Колоду.\n\nКроме того, «иностранными агентами» объявили проект помощи политзаключенным «Зона свободы» и «Российскую коммунистическую партию (интернационалистов)».\n\nПосле начала полномасштабного вторжения российской армии в Украину Красильщик покинул Россию. В июне 2023 года Басманный районный суд Москвы заочно приговорил его к восьми годам лишения свободы по делу о распространении «фейков» о российской армии. Поводом для уголовного дела против Красильщика стал, в частности, его пост в инстаграме об убийстве мирных жителей в Буче.",
+      "image": "https://meduza.io/imgly/share/1798216136/news/2026/12/25/novyy-inoagent-byvshiy-izdatel-meduzy-ilya-krasilschik",
       "images": [
         {
-          "url": "https://meduza.io/imgly/share/1798209551/news/2026/12/25/novyy-inoagent-byvshiy-izdatel-meduzy-ilya-krasilschik",
+          "url": "https://meduza.io/imgly/share/1798216136/news/2026/12/25/novyy-inoagent-byvshiy-izdatel-meduzy-ilya-krasilschik",
           "alt": ""
         }
       ],
@@ -2579,7 +2856,7 @@
       "source": "Meduza",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "17wjo69",
@@ -2594,7 +2871,7 @@
       "source": "DW Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "q6k4m8",
@@ -2618,7 +2895,27 @@
       "source": "Nintendo Everything",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "wki8f9",
+      "title": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
+      "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
+      "excerpt": "2027 Preview: CD Projekt Red is going all-in on its expansion, which bodes well for fans… Source",
+      "content": "2027 Preview: CD Projekt Red is going all-in on its expansion, which bodes well for fans…\n\nSource",
+      "image": "https://www.videogameschronicle.com/files/2026/09/the-witcher-3-songs-of-the-past.jpg",
+      "images": [
+        {
+          "url": "https://www.videogameschronicle.com/files/2026/09/the-witcher-3-songs-of-the-past.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T14:00:07.000Z",
+      "sourceId": "vgc",
+      "source": "VGC",
+      "category": "industry",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1pd32i6",
@@ -2633,7 +2930,7 @@
       "source": "The Hollywood Reporter",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1qv397v",
@@ -2657,7 +2954,7 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "8q9u3s",
@@ -2713,7 +3010,7 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "biiz3u",
@@ -2733,7 +3030,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1we8ae0",
@@ -2753,7 +3050,7 @@
       "source": "Motor1",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "os9a5l",
@@ -2773,7 +3070,7 @@
       "source": "Car and Driver",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1mretzn",
@@ -2788,7 +3085,7 @@
       "source": "InterMedia",
       "category": "entertainment",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1889c9d",
@@ -2808,7 +3105,7 @@
       "source": "Meduza",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "k3kok1",
@@ -2828,7 +3125,7 @@
       "source": "DTF",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "10o3te5",
@@ -2848,7 +3145,7 @@
       "source": "Meduza",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1hd4gf",
@@ -2912,7 +3209,7 @@
       "source": "5 колесо",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1d8c52r",
@@ -2936,7 +3233,31 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "1n3tyfz",
+      "title": "This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays",
+      "url": "https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays",
+      "excerpt": "Worse than the winter flu. I’m not fully convinced unsettling first-person horror ILL is ever coming out, but Team Clout sure knows how to make a compelling pseudo-gameplay trailer. This new video – filled with unsettling imagery of tentacle-type substances…",
+      "content": "Worse than the winter flu.\n\nI’m not fully convinced unsettling first-person horror ILL is ever coming out, but Team Clout sure knows how to make a compelling pseudo-gameplay trailer.\n\nThis new video – filled with unsettling imagery of tentacle-type substances and various viscera – is the latest in a long line of concept trailers, which doesn’t end with a date.\n\nRead the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/637eace3b7243/small.jpg",
+      "images": [
+        {
+          "url": "https://images.pushsquare.com/637eace3b7243/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.pushsquare.com/637eace3b7243/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T13:30:00.000Z",
+      "sourceId": "pushsquare",
+      "source": "Push Square",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "fovn1t",
@@ -2951,7 +3272,7 @@
       "source": "9to5Google",
       "category": "software",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "146oiu2",
@@ -2971,7 +3292,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "6hs4yz",
@@ -2991,7 +3312,7 @@
       "source": "Ukrainska Pravda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "10p9p00",
@@ -3006,7 +3327,7 @@
       "source": "Al Jazeera",
       "category": "war",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1bpkh24",
@@ -3021,7 +3342,7 @@
       "source": "Novaya Gazeta Europe",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "kh8qrt",
@@ -3041,7 +3362,7 @@
       "source": "Radio Svoboda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "6ykkkf",
@@ -3061,7 +3382,7 @@
       "source": "BBC Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "siokaw",
@@ -3081,7 +3402,7 @@
       "source": "Ukrinform",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "142esz3",
@@ -3101,7 +3422,7 @@
       "source": "Ukrinform",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1hf9212",
@@ -3121,7 +3442,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "4z2q0f",
@@ -3141,7 +3462,7 @@
       "source": "Ukrinform",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "zeorlj",
@@ -3177,7 +3498,7 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "tf7zy3",
@@ -3192,7 +3513,7 @@
       "source": "The Hollywood Reporter",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "140bu0t",
@@ -3236,7 +3557,7 @@
       "source": "Deadline",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "4o1mnt",
@@ -3260,7 +3581,79 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "18k39ks",
+      "title": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
+      "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
+      "excerpt": "A Christmas Miiracle. We've all seen that video of the excited child on Christmas morning opening a present and screaming, \"It's a Nintendo 64!!!\" For Christmas 2007, I had dreams of being the very same. The Nintendo Wii was the hot new toy on the block, and…",
+      "content": "A Christmas Miiracle.\n\nWe've all seen that video of the excited child on Christmas morning opening a present and screaming, \"It's a Nintendo 64!!!\" For Christmas 2007, I had dreams of being the very same. The Nintendo Wii was the hot new toy on the block, and I wanted nothing more than to hit those screaming highs of Nice List ecstasy.\n\nThe only issue was that, after a bumper launch year, every other child in the world was doing the same, and, as my poor Mum and Dad can attest, Father Christmas was having trouble managing the demand. The Wii was sold out everywhere, and regardless of how many children had it on their Christmas list, the elves couldn't work fast enough to make more.\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/371fc8bfb6c13/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/371fc8bfb6c13/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/371fc8bfb6c13/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "pbrmjg",
+      "title": "Feature: Pure Xbox Game Of The Year 2026: The Top 10 Based On Your Votes",
+      "url": "https://www.purexbox.com/features/pure-xbox-game-of-the-year-2026-the-top-10-based-on-your-votes",
+      "excerpt": "Your verdict on the best releases of the past 12 months. Here we go, it's officially time for the Pure Xbox Game of the Year 2026 roundup! Late last week, we asked the Pure Xbox community to vote on your favourite Xbox releases of the past twelve months , and…",
+      "content": "Your verdict on the best releases of the past 12 months.\n\nHere we go, it's officially time for the Pure Xbox Game of the Year 2026 roundup!\n\nLate last week, we asked the Pure Xbox community to vote on your favourite Xbox releases of the past twelve months , and you responded with 2,500 votes within just a handful of days.\n\nRead the full article on purexbox.com",
+      "image": "https://images.purexbox.com/bb7c1973abf7e/small.jpg",
+      "images": [
+        {
+          "url": "https://images.purexbox.com/bb7c1973abf7e/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.purexbox.com/bb7c1973abf7e/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "sourceId": "purexbox",
+      "source": "Pure Xbox",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "11miwtl",
+      "title": "Best of 2026: 'He Is Truly One Of A Kind' - A Celebration Of Nobuo Uematsu, The Maestro Of Video Game Music",
+      "url": "https://www.timeextension.com/features/best-of-2026-he-is-truly-one-of-a-kind-a-celebration-of-nobuo-uematsu-the-maestro-of-video-game-music",
+      "excerpt": "\"For me, in a way, he's the best music teacher there is\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy! I first heard Nobuo…",
+      "content": "\"For me, in a way, he's the best music teacher there is\".\n\nNo, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy!\n\nI first heard Nobuo Uematsu's music in 1997, when I was only five. To give you some background, I was standing in the hallway of my childhood home when my older brothers excitedly darted down the stairs, about to head to the nearest video game store to buy a mysterious new role-playing game they had read about: Final Fantasy VII .\n\nRead the full article on timeextension.com",
+      "image": "https://images.timeextension.com/37b62860fc357/small.jpg",
+      "images": [
+        {
+          "url": "https://images.timeextension.com/37b62860fc357/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.timeextension.com/37b62860fc357/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "sourceId": "timeextension",
+      "source": "Time Extension",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "jsmymq",
@@ -3288,7 +3681,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "161b0cx",
@@ -3308,7 +3701,7 @@
       "source": "Ukrainska Pravda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "146d395",
@@ -3328,7 +3721,7 @@
       "source": "Meduza",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "wq83wp",
@@ -3348,7 +3741,7 @@
       "source": "Газета.Ru Авто",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "qxfmx0",
@@ -3368,7 +3761,7 @@
       "source": "The Moscow Times",
       "category": "war",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "13glkvw",
@@ -3388,7 +3781,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1tlnayg",
@@ -3408,7 +3801,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1tp0azt",
@@ -3423,7 +3816,7 @@
       "source": "Novaya Gazeta Europe",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "th51me",
@@ -3443,7 +3836,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "dqy672",
@@ -3467,7 +3860,7 @@
       "source": "Nintendo Everything",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "n621hp",
@@ -3482,7 +3875,7 @@
       "source": "DW Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "15925z1",
@@ -3497,7 +3890,7 @@
       "source": "DW Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "ymti6r",
@@ -3517,7 +3910,7 @@
       "source": "Radio Svoboda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "koy0ig",
@@ -3541,7 +3934,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "um302c",
@@ -3561,7 +3954,7 @@
       "source": "Meduza",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "16w0gkl",
@@ -3581,7 +3974,7 @@
       "source": "DTF",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "mrxiiw",
@@ -3601,7 +3994,7 @@
       "source": "Meduza",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "969z2l",
@@ -3621,7 +4014,7 @@
       "source": "Novaya Gazeta Europe",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "5ng0sr",
@@ -3641,7 +4034,7 @@
       "source": "The Moscow Times",
       "category": "war",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "9wiakr",
@@ -3665,7 +4058,7 @@
       "source": "Meduza",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1y94qp3",
@@ -3685,7 +4078,7 @@
       "source": "Phys.org",
       "category": "science",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "3lqu37",
@@ -3705,7 +4098,7 @@
       "source": "The Verge AI",
       "category": "ai",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1kzrvmf",
@@ -3729,7 +4122,7 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "a4bx6q",
@@ -3781,7 +4174,55 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "2pp4qr",
+      "title": "Feature: We Wish You a Very Merry Christmas",
+      "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
+      "excerpt": "Compliments of the season to you. Merry Christmas ! Whether you celebrate it or not, I hope I find you in good spirits today – preferably with a mouth full of Brussel sprouts. Read the full article on pushsquare.com",
+      "content": "Compliments of the season to you.\n\nMerry Christmas !\n\nWhether you celebrate it or not, I hope I find you in good spirits today – preferably with a mouth full of Brussel sprouts.\n\nRead the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/8550be8e7ec1d/small.jpg",
+      "images": [
+        {
+          "url": "https://images.pushsquare.com/8550be8e7ec1d/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.pushsquare.com/8550be8e7ec1d/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "sourceId": "pushsquare",
+      "source": "Push Square",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "492cao",
+      "title": "Site News: Merry Christmas And Happy Holidays From Time Extension",
+      "url": "https://www.timeextension.com/news/2026/12/site-news-merry-christmas-and-happy-holidays-from-time-extension",
+      "excerpt": "Is that a Game Boy under your tree? Today is Christmas Day, and hopefully, like us, you've already unwrapped your presents, pulled some crackers and scanned the TV guide to see when the James Bond movie is on. We also hope that you've been fortunate enough to…",
+      "content": "Is that a Game Boy under your tree?\n\nToday is Christmas Day, and hopefully, like us, you've already unwrapped your presents, pulled some crackers and scanned the TV guide to see when the James Bond movie is on.\n\nWe also hope that you've been fortunate enough to find something gaming-related in your stocking or underneath the tree. Christmas is a day when many gaming memories are made; for some, that will be a new console, and for others it might be the latest game, a video game-related gizmo, or a piece of merchandise ( Pac-Man socks WTF).\n\nRead the full article on timeextension.com",
+      "image": "https://images.timeextension.com/397e7e8a387b2/small.jpg",
+      "images": [
+        {
+          "url": "https://images.timeextension.com/397e7e8a387b2/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.timeextension.com/397e7e8a387b2/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "sourceId": "timeextension",
+      "source": "Time Extension",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "12s57wu",
@@ -3801,7 +4242,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1dud0c3",
@@ -3821,7 +4262,7 @@
       "source": "Motor1",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "17zq9x2",
@@ -3836,7 +4277,7 @@
       "source": "Novaya Gazeta Europe",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1fk3c2t",
@@ -3856,7 +4297,7 @@
       "source": "3DNews Игры",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1qi89kk",
@@ -3876,7 +4317,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "19rbzmz",
@@ -3896,7 +4337,7 @@
       "source": "Phys.org",
       "category": "science",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "sz799m",
@@ -3911,7 +4352,7 @@
       "source": "Novaya Gazeta Europe",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1e5ug5q",
@@ -3931,7 +4372,7 @@
       "source": "Meduza",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1wkf1yf",
@@ -3946,7 +4387,7 @@
       "source": "Simon Willison",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "wr2k3w",
@@ -3966,7 +4407,7 @@
       "source": "The Moscow Times",
       "category": "war",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1juf7h4",
@@ -3986,7 +4427,7 @@
       "source": "3DNews Железо",
       "category": "hardware",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1xbxid4",
@@ -4010,7 +4451,7 @@
       "source": "5 колесо",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "73q5c8",
@@ -4025,7 +4466,7 @@
       "source": "Novaya Gazeta Europe",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1thvmvn",
@@ -4040,7 +4481,7 @@
       "source": "SteamDeckHQ",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "2ng79n",
@@ -4060,7 +4501,7 @@
       "source": "Phys.org",
       "category": "science",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "jm01fw",
@@ -4080,7 +4521,7 @@
       "source": "Phys.org",
       "category": "science",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "rtz21a",
@@ -4095,7 +4536,7 @@
       "source": "DW Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "mf3lf0",
@@ -4110,7 +4551,7 @@
       "source": "Al Jazeera",
       "category": "war",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1ri8vxg",
@@ -4125,7 +4566,7 @@
       "source": "DW Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1y1ue86",
@@ -4145,7 +4586,7 @@
       "source": "Motor1",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1xl9ovy",
@@ -4177,7 +4618,7 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "qmwjy8",
@@ -4201,7 +4642,31 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "1ez88s2",
+      "title": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
+      "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
+      "excerpt": "Issue #43 - December 2026. Ho ho ho, welcome, one and all! Everyone here at Nintendo Life hopes you're having a wonderful day and spending the holiday with friends, family, and great video games. Read the full article on nintendolife.com",
+      "content": "Issue #43 - December 2026.\n\nHo ho ho, welcome, one and all! Everyone here at Nintendo Life hopes you're having a wonderful day and spending the holiday with friends, family, and great video games.\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/51971274f0395/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/51971274f0395/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/51971274f0395/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "v5nrqc",
@@ -4216,7 +4681,7 @@
       "source": "DTF",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "hu4vgu",
@@ -4240,7 +4705,7 @@
       "source": "Kolesa.ru",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "9sjl3s",
@@ -4260,7 +4725,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "bgv7i9",
@@ -4275,7 +4740,7 @@
       "source": "Novaya Gazeta Europe",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "v9azjx",
@@ -4323,7 +4788,7 @@
       "source": "Novaya Gazeta Europe",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1fyzlsw",
@@ -4343,7 +4808,7 @@
       "source": "3DNews Игры",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1a0ebsy",
@@ -4363,7 +4828,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "15s10t6",
@@ -4407,7 +4872,7 @@
       "source": "Kolesa.ru",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1dmh2t0",
@@ -4431,7 +4896,7 @@
       "source": "DTF",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "181o7a8",
@@ -4451,7 +4916,7 @@
       "source": "Rock Paper Shotgun",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "o3ozxh",
@@ -4483,7 +4948,7 @@
       "source": "5 колесо",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "uf8puq",
@@ -4503,7 +4968,7 @@
       "source": "Игромания",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "r9ydin",
@@ -4523,7 +4988,7 @@
       "source": "Газета.Ru Авто",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "udkwkr",
@@ -4543,7 +5008,7 @@
       "source": "BBC Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1b1tglq",
@@ -4563,7 +5028,7 @@
       "source": "3DNews Железо",
       "category": "hardware",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "em2svc",
@@ -4583,7 +5048,7 @@
       "source": "Игромания",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1pa3q1u",
@@ -4603,7 +5068,7 @@
       "source": "Игромания",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "12ifkg1",
@@ -4623,7 +5088,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "v0mkdq",
@@ -4643,7 +5108,7 @@
       "source": "The Moscow Times",
       "category": "war",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1opc74s",
@@ -4658,7 +5123,7 @@
       "source": "DW Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "1yl849q",
@@ -4678,7 +5143,7 @@
       "source": "Игромания",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "2l7pzd",
@@ -4702,7 +5167,7 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "tiznhh",
@@ -4722,7 +5187,7 @@
       "source": "Radio Svoboda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "18insfh",
@@ -4742,7 +5207,7 @@
       "source": "Игромания",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "14m1zyt",
@@ -4766,7 +5231,27 @@
       "source": "DTF",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "1ambskn",
+      "title": "Sugar Lies for Switch launches April 28, 2027",
+      "url": "https://www.gematsu.com/2026/12/sugar-lies-for-switch-launches-april-28-2027",
+      "excerpt": "The Switch version of romance visual novel Sugar Lies will launch on April 28, 2027 … Source",
+      "content": "The Switch version of romance visual novel Sugar Lies will launch on April 28, 2027 …\n\nSource",
+      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sugar-Lies-Switch_12-25-26.jpg",
+      "images": [
+        {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Sugar-Lies-Switch_12-25-26.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T09:00:39.000Z",
+      "sourceId": "gematsu",
+      "source": "Gematsu",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "11acdex",
@@ -4786,7 +5271,55 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "x9yln",
+      "title": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
+      "url": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
+      "excerpt": "And otherwise, natch. Feliz Navidad do-do-do-do-do-doo, Feliz Navidad do-do-do-do-do-doo... Happy Christmas and Merry Holidays to one and all - but especially you right there reading this. Read the full article on nintendolife.com",
+      "content": "And otherwise, natch.\n\nFeliz Navidad do-do-do-do-do-doo, Feliz Navidad do-do-do-do-do-doo...\n\nHappy Christmas and Merry Holidays to one and all - but especially you right there reading this.\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/e4ec4885f4ecc/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/e4ec4885f4ecc/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/e4ec4885f4ecc/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T09:00:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "bjiuzg",
+      "title": "Merry Christmas And Happy Holidays From Your Friends At Pure Xbox!",
+      "url": "https://www.purexbox.com/news/2026/12/merry-christmas-and-happy-holidays-from-your-friends-at-pure-xbox",
+      "excerpt": "And thank you for your constant support. Today's the day, folks! If you're celebrating Christmas, we hope you have a wonderful day filled with joy and hopefully some Xbox presents, maybe even including a console or two for some members of the PX community! As…",
+      "content": "And thank you for your constant support.\n\nToday's the day, folks! If you're celebrating Christmas, we hope you have a wonderful day filled with joy and hopefully some Xbox presents, maybe even including a console or two for some members of the PX community!\n\nAs always, we've been slowing down a little bit around the holidays in terms of content, but you'll still find some fun features and various bits of news over the next few days, including the big Pure Xbox Game of the Year roundup.\n\nRead the full article on purexbox.com",
+      "image": "https://images.purexbox.com/60caf65eba71c/small.jpg",
+      "images": [
+        {
+          "url": "https://images.purexbox.com/60caf65eba71c/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.purexbox.com/60caf65eba71c/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-25T09:00:00.000Z",
+      "sourceId": "purexbox",
+      "source": "Pure Xbox",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "11i1pvm",
@@ -4822,7 +5355,7 @@
       "source": "Kolesa.ru",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "ftm5fm",
@@ -4842,7 +5375,7 @@
       "source": "StopGame",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "3yka9g",
@@ -4857,7 +5390,27 @@
       "source": "PlayStation Universe",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-25T16:29:23.640Z"
+      "addedAt": "2026-12-25T16:32:29.408Z"
+    },
+    {
+      "id": "64z0gw",
+      "title": "Nintendo acquires PUX Corporation",
+      "url": "https://www.gematsu.com/2026/12/nintendo-acquires-pux-corporation",
+      "excerpt": "Nintendo has entered into a transfer agreement with Morpho for additional shares of of PUX … Source",
+      "content": "Nintendo has entered into a transfer agreement with Morpho for additional shares of of PUX …\n\nSource",
+      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Nintendo-PUX_12-24-26.jpg",
+      "images": [
+        {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Nintendo-PUX_12-24-26.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-24T08:00:40.000Z",
+      "sourceId": "gematsu",
+      "source": "Gematsu",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-25T16:32:29.408Z"
     },
     {
       "id": "gh-1511160608",
@@ -14433,7 +14986,7 @@
     },
     {
       "id": "5iax5d",
-      "title": "Famitsu Sales: 12/14/26 – 12/20/26",
+      "title": "Famitsu Sales: 12/14/26 – 12/20/26 [Update]",
       "url": "https://www.gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26",
       "excerpt": "Famitsu has published its estimated physical game software data for Japan for the week of … Source",
       "content": "Famitsu has published its estimated physical game software data for Japan for the week of …\n\nSource",
@@ -48954,7 +49507,7 @@
       "url": "https://github.com/NoRain211/Shizzo2U",
       "excerpt": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-25T16:23:48Z",
+      "publishedAt": "2026-12-25T16:31:46Z",
       "addedAt": "2026-12-22T07:55:09.938Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -66625,30 +67178,6 @@
       "addedAt": "2026-12-20T23:27:19.317Z"
     },
     {
-      "id": "rbkv58",
-      "title": "5 Reasons Why Dune: Part Three Was A Big Box Office Hit",
-      "url": "https://www.slashfilm.com/2351767/dune-part-three-box-office-success-explained/",
-      "excerpt": "Denis Villeneuve's Dune: Part Three had a triumphant opening weekend at the box office, despite serious competition from Avengers: Doomsday.",
-      "content": "Denis Villeneuve's Dune: Part Three had a triumphant opening weekend at the box office, despite serious competition from Avengers: Doomsday.",
-      "image": "https://www.slashfilm.com/img/gallery/5-reasons-why-dune-part-three-was-a-big-box-office-hit/l-intro-1797807653.jpg",
-      "images": [
-        {
-          "url": "https://www.slashfilm.com/img/gallery/5-reasons-why-dune-part-three-was-a-big-box-office-hit/l-intro-1797807653.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://www.slashfilm.com/img/gallery/5-reasons-why-dune-part-three-was-a-big-box-office-hit/intro-1797807653.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-20T23:12:46.000Z",
-      "sourceId": "slashfilm",
-      "source": "SlashFilm",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-20T23:27:19.317Z"
-    },
-    {
       "id": "aq4200",
       "title": "The Web Component (Datasette Advent Day 20)",
       "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
@@ -76369,7 +76898,7 @@
       "url": "https://github.com/xmoezzz/CrySirror",
       "excerpt": "A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware.",
       "image": "",
-      "publishedAt": "2026-12-25T08:12:21Z",
+      "publishedAt": "2026-12-25T15:31:06Z",
       "addedAt": "2026-12-19T17:52:46.880Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -80270,46 +80799,6 @@
       "addedAt": "2026-12-19T11:53:56.387Z"
     },
     {
-      "id": "4hhsj4",
-      "title": "Создателей 007 First Light и следующей игры о Бонде спросили о возможном кроссовере с Tomb Raider",
-      "url": "https://www.igromania.ru/news/170829/sozdatelej-007-first-light-i-sleduyuschej-igryi-o-bonde-sprosili-o-vozmozhnom-krossovere-s-tomb-raider/",
-      "excerpt": "Amazon MGM всё-таки доверила следующую игру о Джеймсе Бонде создателям 007 First Light из IO Interactive. Команда буквально вчера анонсировала продолжение.",
-      "content": "Amazon MGM всё-таки доверила следующую игру о Джеймсе Бонде создателям 007 First Light из IO Interactive. Команда буквально вчера анонсировала продолжение.",
-      "image": "https://newcdn.igromania.ru//r/42ab6863b1c7830b1562063a4d8413e4/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/19/3500f0d6-ae3f-4b87-b718-6c3c4bc3641b.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/42ab6863b1c7830b1562063a4d8413e4/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/19/3500f0d6-ae3f-4b87-b718-6c3c4bc3641b.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-19T09:54:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-19T11:53:56.387Z"
-    },
-    {
-      "id": "1j9y25z",
-      "title": "Изношенные видеокарты маскируют под обычные б/у, проходящие FurMark",
-      "url": "https://www.playground.ru/parasite_eve_2/news/iznoshennye_videokarty_maskiruyut_pod_obychnye_b_u_prohodyaschie_furmark-1901224",
-      "excerpt": "Как бы ни выросли цены на видеокарты, покупка флагманской б/у модели всегда остается лотереей, особенно когда продавцы точно знают, каким бенчмаркам доверяют покупатели для быстрой продажи. Один потенциальный покупатель недавно поделился историей…",
-      "content": "Как бы ни выросли цены на видеокарты, покупка флагманской б/у модели всегда остается лотереей, особенно когда продавцы точно знают, каким бенчмаркам доверяют покупатели для быстрой продажи. Один потенциальный покупатель недавно поделился историей, показывающей, как вычислительные...",
-      "image": "https://i.playground.ru/e/W_FvvDV_7zd7eKQ0CIwgMw.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/W_FvvDV_7zd7eKQ0CIwgMw.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-19T09:48:39.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-19T11:53:56.387Z"
-    },
-    {
       "id": "1yotj8h",
       "title": "EFF призвала Google предоставить пользователям возможность отключить ИИ в поиске",
       "url": "https://habr.com/ru/articles/1122322/",
@@ -80326,26 +80815,6 @@
       "sourceId": "habr-ai",
       "source": "Habr AI",
       "category": "ai",
-      "lang": "ru",
-      "addedAt": "2026-12-19T11:53:56.387Z"
-    },
-    {
-      "id": "od7q3z",
-      "title": "Спустя три года энтузиаст завершил работу над модом-ремастером Reality Redemption для Red Dead Redemption",
-      "url": "https://www.playground.ru/red_dead_redemption/news/spustya_tri_goda_entuziast_zavershil_rabotu_nad_modom_remasterom_reality_redemption_dlya_red_dead_redemption-1901222",
-      "excerpt": "Моддер TheBadassBaboon сообщил, что завершил почти трёхлетнюю работу над Reality Redemption - масштабной модификацией для оригинальной Red Dead Redemption. Проект получил множество графических улучшений, исправлений сюжетных несоответствий, изменений диалогов…",
-      "content": "Моддер TheBadassBaboon сообщил, что завершил почти трёхлетнюю работу над Reality Redemption - масштабной модификацией для оригинальной Red Dead Redemption. Проект получил множество графических улучшений, исправлений сюжетных несоответствий, изменений диалогов и доработок игрового процесса. Автор отмечает...",
-      "image": "https://i.playground.ru/e/fTqaFA2DnSV6iO7ZwVmcLw.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/fTqaFA2DnSV6iO7ZwVmcLw.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-19T09:44:01.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-19T11:53:56.387Z"
     },
@@ -80370,46 +80839,6 @@
       "addedAt": "2026-12-19T11:53:56.387Z"
     },
     {
-      "id": "54ahqa",
-      "title": "В Star Citizen вышло предварительное обновление альфа 5.0",
-      "url": "https://www.playground.ru/star_citizen/news/v_star_citizen_vyshlo_predvaritelnoe_obnovlenie_alfa_5_0-1901218",
-      "excerpt": "Разработчики выпустили обновление 5.0 на LIVE сервера, но с оговоркой, что ближайшие выходные будут следить за стабильностью серверов и вносить правки. И только 22 декабря разработчики официально будут \"праздновать\" выход 5.0.",
-      "content": "Разработчики выпустили обновление 5.0 на LIVE сервера, но с оговоркой, что ближайшие выходные будут следить за стабильностью серверов и вносить правки. И только 22 декабря разработчики официально будут \"праздновать\" выход 5.0.",
-      "image": "https://i.playground.ru/e/FHJZG4a3NlBC2Qpqd5_w8w.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/FHJZG4a3NlBC2Qpqd5_w8w.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-19T09:38:37.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-19T11:53:56.387Z"
-    },
-    {
-      "id": "1g2iqi3",
-      "title": "Космическая песочница Galaxy Unwritten вызвала споры в Steam из-за ИИ и сходства с X4",
-      "url": "https://www.playground.ru/galaxy_unwritten/news/kosmicheskaya_pesochnitsa_galaxy_unwritten_vyzvala_spory_v_steam_iz_za_ii_i_shodstva_s_x4-1901217",
-      "excerpt": "На площадке Steam вышла космическая песочница Galaxy Unwritten от независимой студии Exopoint Initiative. Игра по цене 890 рублей привлекла более 640 одновременных пользователей на пике и собрала 72 отзыва со смешанной оценкой на русскоязычных аккаунтах...",
-      "content": "На площадке Steam вышла космическая песочница Galaxy Unwritten от независимой студии Exopoint Initiative. Игра по цене 890 рублей привлекла более 640 одновременных пользователей на пике и собрала 72 отзыва со смешанной оценкой на русскоязычных аккаунтах...",
-      "image": "https://i.playground.ru/e/BtE7lTJKUneGdfAPvBP8Qg.jpeg",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/BtE7lTJKUneGdfAPvBP8Qg.jpeg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-19T09:36:58.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-19T11:53:56.387Z"
-    },
-    {
       "id": "1hfvdek",
       "title": "Ноябрь 2026 (№ 176)",
       "url": "https://5koleso.ru/archives/autopark/noyabr-2026-%e2%84%96-176/",
@@ -80421,46 +80850,6 @@
       "sourceId": "5koleso",
       "source": "5 колесо",
       "category": "cars",
-      "lang": "ru",
-      "addedAt": "2026-12-19T11:53:56.387Z"
-    },
-    {
-      "id": "1litm06",
-      "title": "Ноутбуки Google на Android теперь могут запускать десктопные Linux-приложения, но Steam пока не работает",
-      "url": "https://www.playground.ru/misc/news/noutbuki_google_na_android_teper_mogut_zapuskat_desktopnye_linux_prilozheniya_no_steam_poka_ne_rabotaet-1901212",
-      "excerpt": "Google выпустила предварительную версию Apps Lab для Googlebook OS. Новая функция позволяет устанавливать десктопные Linux-приложения и запускать их вместе с Android-приложениями с поддержкой аппаратного ускорения графики, звука и периферии. Apps Lab…",
-      "content": "Google выпустила предварительную версию Apps Lab для Googlebook OS. Новая функция позволяет устанавливать десктопные Linux-приложения и запускать их вместе с Android-приложениями с поддержкой аппаратного ускорения графики, звука и периферии. Apps Lab автоматически настраивает среду Debian...",
-      "image": "https://i.playground.ru/e/5TY65MUpsaVE3g8t1-J4Rg.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/5TY65MUpsaVE3g8t1-J4Rg.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-19T09:25:57.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-19T11:53:56.387Z"
-    },
-    {
-      "id": "fdz5n3",
-      "title": "Сэм Лейк подогрел интерес к пасхалке в Control Resonant об Alan Wake 3 и новой загадке",
-      "url": "https://www.playground.ru/control_2/news/sem_lejk_podogrel_interes_k_pashalke_v_control_resonant_ob_alan_wake_3_i_novoj_zagadke-1901210",
-      "excerpt": "Креативный директор Remedy Entertainment Сэм Лейк в последние дни привлекает внимание игроков к секретной отсылке к Alan Wake, обнаруженной в Control Resonant. Находки, собранные в отдельной теме на ResetEra, включают видеоролик с живыми актёрами и...",
-      "content": "Креативный директор Remedy Entertainment Сэм Лейк в последние дни привлекает внимание игроков к секретной отсылке к Alan Wake, обнаруженной в Control Resonant. Находки, собранные в отдельной теме на ResetEra, включают видеоролик с живыми актёрами и...",
-      "image": "https://i.playground.ru/e/JICyZBx24uKNqT9Flpq1kw.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/JICyZBx24uKNqT9Flpq1kw.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-19T09:23:00.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-19T11:53:56.387Z"
     },
@@ -80481,26 +80870,6 @@
       "sourceId": "habr-ai",
       "source": "Habr AI",
       "category": "ai",
-      "lang": "ru",
-      "addedAt": "2026-12-19T11:53:56.387Z"
-    },
-    {
-      "id": "lxxt3t",
-      "title": "Bethesda немного рассказала о том, что ждёт Fallout 76 в наступающем 2027 году и не только",
-      "url": "https://www.igromania.ru/news/170828/bethesda-nemnogo-rasskazala-o-tom-chto-zhdyot-fallout-76-v-nastupayuschem-2027-godu-i-ne-tolko/",
-      "excerpt": "Bethesda немного рассказала о планах на 2027 год для Fallout 76. Среди главных новинок — ранее анонсированное 76-е (юху!) обновление Raven Rock, которое выйдет следующим летом.",
-      "content": "Bethesda немного рассказала о планах на 2027 год для Fallout 76. Среди главных новинок — ранее анонсированное 76-е (юху!) обновление Raven Rock, которое выйдет следующим летом.",
-      "image": "https://newcdn.igromania.ru//r/4edd7ee41002bbbdcd67e3f51a3c6421/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/19/e580ec9e-9a8a-412a-b858-065d893ee983.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/4edd7ee41002bbbdcd67e3f51a3c6421/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/19/e580ec9e-9a8a-412a-b858-065d893ee983.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-19T09:22:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-19T11:53:56.387Z"
     },
@@ -80690,41 +81059,6 @@
       "source": "Nintendo Everything",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-19T11:53:56.387Z"
-    },
-    {
-      "id": "ykispl",
-      "title": "Четвёртый сезон «Магической битвы» стартует в октябре 2027 года — трейлер",
-      "url": "https://dtf.ru/anime/5483029-chetvyortyy-sezon-magicheskoy-bitvy",
-      "excerpt": "Студия назвала актрис, которые озвучат Хану Курусу и Ангела.",
-      "content": "Студия назвала актрис, которые озвучат Хану Курусу и Ангела.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-19T08:39:21.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-19T11:53:56.387Z"
-    },
-    {
-      "id": "13rg5e6",
-      "title": "Palworld временно убрали из EGS из-за «ошибки» — геймеры припомнили Epic Games вайб-кодинг и ИИ",
-      "url": "https://www.igromania.ru/news/170827/palworld-vremenno-ubrali-iz-egs-iz-za-oshibki-gejmeryi-pripomnili-epic-games-vajb-koding-i-ii/",
-      "excerpt": "Epic Games временно убрала Palworld из EGS, где она вышла буквально на днях. Это произошло после того, как компания допустила какую-то ошибку и не смогла предоставить игрокам обещанный костюм Depresso.",
-      "content": "Epic Games временно убрала Palworld из EGS, где она вышла буквально на днях. Это произошло после того, как компания допустила какую-то ошибку и не смогла предоставить игрокам обещанный костюм Depresso.",
-      "image": "https://newcdn.igromania.ru//r/947bff2f7f8ffd8a5f2e883146a06cba/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/19/5fd68eb8-c86e-48c4-ab0f-340c4358d217.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/947bff2f7f8ffd8a5f2e883146a06cba/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/19/5fd68eb8-c86e-48c4-ab0f-340c4358d217.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-19T08:38:49.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-19T11:53:56.387Z"
     },
     {
@@ -82144,7 +82478,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-25T16:26:59Z",
+      "publishedAt": "2026-12-25T16:31:51Z",
       "addedAt": "2026-12-19T01:14:13.906Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
