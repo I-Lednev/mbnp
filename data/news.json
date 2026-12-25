@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T01:44:15.164Z",
-  "tookMs": 9063,
+  "generatedAt": "2026-12-25T01:46:03.437Z",
+  "tookMs": 8354,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -33,17 +33,17 @@
     "software": 71,
     "science": 322,
     "entertainment": 600,
-    "ports": 323,
+    "ports": 324,
     "pc": 138,
     "consoles": 426,
     "hardware": 190,
     "industry": 39,
     "updates": 24,
     "aimods": 17,
-    "aisoft": 120,
+    "aisoft": 121,
     "cars": 492,
     "war": 581,
-    "total": 4409
+    "total": 4411
   },
   "sourceCount": 89,
   "sources": [
@@ -721,6 +721,39 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1485157277",
+      "title": "majbal87/silent-hill-rust-remaster: Silent Hill (PS1) Rust port: the original game rewritten in Rust as a native Mac app",
+      "url": "https://github.com/majbal87/silent-hill-rust-remaster",
+      "excerpt": "Silent Hill (PS1) Rust port: the original game rewritten in Rust as a native Mac app",
+      "image": "",
+      "publishedAt": "2026-12-25T01:00:37Z",
+      "addedAt": "2026-12-25T01:45:58.417Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "swkj1s",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "excerpt": "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work. If you missed the event, here’s what we covered: GitHub Copilot Fusion picks the model, or combination…",
+      "content": "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work.\n\nIf you missed the event, here’s what we covered:\n\n• GitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose. We also partnered with Microsoft AI for Good Lab and announced new energy savings from Copilot Fusion : 58% lower cost than Opus 5.5 Max with Claude Code and 41% lower energy.\n\n• Software factories in GitHub Copilot build a team’s standards, checks, and reviews into workflows that agents can run around the clock. You set the direction, review the results, and decide what merges. You can build these factories with the Copilot SDK alongside decision models and programmatic tool calling , both now in public preview.\n\n• Computer use in cloud sessions lets GitHub Copilot run and test apps in its cloud sandbox, then share screenshots and videos for you to review. Cloud sandboxes now have a file browser, terminal, port forwarding, and Tailscale connectivity , all generally available.\n\n• Automations can be copied between repositories, shared with a link, and attach their results to issues and pull requests.\n\n• In GitHub Copilot code review , Adaptive and Max review effort, secret protection AI scan, dependency vulnerabilities, and license scans are generally available.\n\n• Agent Merge in the cloud can address review feedback and code scanning alerts, and organizations can turn it on with one policy.\n\n• Pull request artifacts are in public preview, and GitHub Noodles is in technical preview by invitation.\n\n• Mary Shaw, an applied AI engineer at OpenAI, demoed GPT-6.3 Astra in GitHub Copilot by adding 3D furniture placement to a sample online store in VS Code. GPT-6.3 Astra is generally available in GitHub Copilot , including in GitHub Copilot Fusion.\n\n• Developer and streamer bashbunni closed the day with an hour of live coding in GitHub Copilot CLI, letting GitHub Copilot Fusion choose the models while she modded Stardew Valley to add Canadian items such as craftable poutine and bagged milk.\n\nOur live audience sent in questions through the event page, YouTube chat, and X. We put together this post to summarize and answer the 12 most frequently asked questions.\n\nGitHub Copilot Fusion\n\nHow does GitHub Copilot Fusion pick a model?\n\nFor each request, GitHub Copilot Fusion looks at what the task needs, such as reasoning, code generation, debugging, or tool use. It then chooses the most efficient approach that meets the quality bar for your effort level, and it checks each model's real-time health and availability before routing. It uses one of three execution patterns:\n\n• Single: one model does the work. Most requests run this way.\n\n• Cascade: an efficient model writes a draft, and a judge accepts it or escalates to a stronger model.\n\n• Critique: one model drafts, other models review it in parallel, and the first model revises. The reviewers point out problems and never edit the draft.\n\nGitHub Copilot Fusion picks from models across providers, limited to the ones your plan includes and your organization allows. That pool changes as GitHub evaluates new models. To see which models handled a response, hover over the effort level below it. For the full picture, read about GitHub Copilot Fusion and check out our latest blog .\n\nIs GitHub Copilot Fusion a separate product, and what does it cost?\n\nGitHub Copilot Fusion is part of GitHub Copilot on every plan. You choose it in the model picker the same way you'd choose a specific model in the GitHub Copilot app, GitHub Copilot CLI, VS Code, Visual Studio, JetBrains IDEs, github.com, and GitHub Mobile.\n\nThere's no extra charge for GitHub Copilot Fusion itself. You pay for each model it calls, at that model's standard rate . The High and Max effort levels can call more than one model per task, so they can use more AI credits than Standard.\n\nWhen you want a particular model for a task, pick it in the model picker. Enterprise administrators can also make GitHub Copilot Fusion the default model for their users, at any effort level. From now until December 31, 2026, you can take advantage of 30% off Copilot Fusion usage.\n\nCan I control which models GitHub Copilot Fusion uses?\n\nGitHub Copilot Fusion only picks from models your plan includes and your organization allows. Enterprise administrators can turn off a model for GitHub Copilot Fusion without turning it off everywhere. If they turn off a model that the Max effort level requires, Max disappears from the model picker.\n\nYou can also add local models. In public preview, the Standard effort level can route to MAI Code 1.1 Flash on Windows, or to Qwen3.8 Flash Next running through a provider such as Ollama in GitHub Copilot CLI. To use local models, turn on experimental features first. In GitHub Copilot CLI:\n\nStart a session with copilot --experimental or use /experimental on if you are already in a session.\n\nIn the GitHub Copilot app, turn on Local model auto routing under Settings > Experimental . The setup details are in Selecting local models in Copilot Fusion . Burke Holland ran one of his automations on a local model during the stream.\n\nGitHub Copilot code review\n\nHow do I keep code review thorough without overspending?\n\nTurn on Adaptive review effort , now generally available. For each pull request, Adaptive weighs complexity and risk and reviews at Lite, Balanced, or Max. It never goes above the maximum effort set for your enterprise, organization, or repository, and every review shows the level it picked. You can now enjoy 30% automatic reviews at Adaptive effort from now until December 31 .\n\nMax runs independent review passes with models from different providers and reconciles them into one review. On average, a review uses an estimated $0.25 in AI credits at Lite, $1.50 at Balanced, and $10 at Max. The estimated consumption section shows typical ranges. Starting January 14, 2027, Adaptive becomes the default review effort wherever no other setting picks one.\n\nThree new security features are generally available too : secret protection AI scan, dependency vulnerabilities, and license compliance. They're off by default, and each one adds to the AI credits a review uses.\n\nAutomations and the Copilot SDK\n\nHow do I build the factories from the stream?\n\nIf you played along with Burke Holland 's jargon bingo, you heard \"factory\" a lot. Each of the three workflows from the event page walks you through building one with automations:\n\n• Modernize legacy code one small, tested piece at a time.\n\n• Speed up CI with a continuous agent loop that finds bottlenecks and measures each fix.\n\n• Test and fix your app so bugs surface before you merge.\n\nThen read Creating automations . Automations work in private and internal repositories on all paid GitHub Copilot plans. You can create them from a repository's Agents tab on github.com, the Automations tab in the GitHub Copilot app, or the Agents window in VS Code.\n\nCan I share automations and keep a person in the loop?\n\nYes. Copy an automation to any repository you can write to, or share it with a link. Both keep its triggers, tools, and prompt. A shared link is a snapshot, so create a new one after you change the automation.\n\nAn automation runs with only the tools you give it, on its own branch unless you add the Change branch tool. To keep a person in charge of an action, have the automation write its result as an artifact with the Write issue artifacts or Write PR artifacts tool, and have a teammate review it before anything goes out. The automations changelog lists every new tool.\n\nWhat does it mean to run an agent \"as your organization\"?\n\nIt means the agent authenticates as a GitHub App installed in your organization. With server-to-server authentication , generally available since December 3, services and agents built with the Copilot SDK use short-lived GitHub App installation tokens to make requests for an organization, without a signed-in user's credentials.\n\nUsage is attributed and billed to that organization, and its model policies, budgets, and spending controls still apply. Organization owners can see app-attributed usage in AI usage CSV reports, and can cut off access by suspending or uninstalling the app.\n\nCloud sandboxes\n\nHow does an agent in a cloud sandbox reach our private resources?\n\nConnect your cloud sessions to your Tailscale network, now generally available . Add your auth key as an Agents secret named COPILOT_TAILSCALE_AUTH_KEY in the repository settings, or at the organization level for selected repositories. Then use Tailscale grants to limit what agent sessions can reach, such as a private package registry or a staging environment.\n\nTo bring your own instructions, skills, and custom agents into every sandbox, keep them in a dotfiles repository with a root .copilot directory. You can adjust other sandbox settings at github.com/copilot/customize .\n\nIs a cloud sandbox the same as a codespace?\n\nA cloud sandbox is an isolated, short-lived Linux environment that GitHub creates for one GitHub Copilot session. GitHub Copilot clones your repositories into it, runs commands and tests there, and keeps going after you disconnect, so you can run several sessions at once without tying up your machine. As of December 15, you can open a terminal in a sandbox, browse its files, and forward a port to try a running app from your own device.\n\nA codespace is a development environment that you set up and manage. If a session needs your own tools and setup, you can register a Linux machine or a codespace as a custom environment and run the session there. Read About cloud sandboxes to compare the options.\n\nFor engineering leaders\n\nHow do I keep AI spend predictable across a team?\n\n• Set budgets for usage-based billing and decide what happens when a team reaches its limit.\n\n• Use model policies to choose which models people—and GitHub Copilot Fusion—can use.\n\n• Set a maximum review effort for code review. Adaptive reviews stay within it.\n\n• Track usage with GitHub Copilot usage metrics . As of December 10, code review activity no longer appears in the cloud agent counts, so you can compare the two features directly.\n\n• Try programmatic tool calling , in public preview. The model chains tool calls in one short program, which means fewer round trips and lower token use on predictable workflows. In GitHub Copilot CLI, turn it on with /settings programmaticToolCalling on .\n\nHow do I get my security team on board?\n\nWalk them through the controls:\n\n• Content exclusion keeps specified files out of the context GitHub Copilot uses.\n\n• Model policies decide which models anyone in your organization can use.\n\n• Cloud sandboxes are isolated and short-lived, and they follow the policies you already set for GitHub Copilot running in the cloud.\n\n• Tailscale grants limit which internal resources agent sessions can reach.\n\n• Server-to-server authentication attributes agent usage to your organization, and owners can suspend an app at any time.\n\n• Secret Protection AI Scan in code review flags exposed secrets before they merge.\n\nThen propose one read-only workflow to start, with a named owner, a clear scope, and a way to stop it.\n\nHow to optimally use AI\n\nWith AI doing more of the work, should I still learn coding fundamentals?\n\nYes. While agents now draft more of the code, you still decide what ships. You’ll need to be able to understand the code your agents generate and make decisions about whether the code is safe and does what it is supposed to. To help you build those skills, ask GitHub Copilot to explain its changes, and use Plan mode to review its approach before it writes code.\n\nStart with GitHub Copilot app for Beginners , then take the GitHub Skills course Idea to Merge with the Copilot App .\n\nKeep building\n\nWatch the GitHub Copilot Day recording and try the three workflows on your own repositories. Through December 31, 2026, paid GitHub Copilot plans g",
+      "image": "https://i.ytimg.com/vi/BGAVxG5_ybs/hqdefault.jpg",
+      "images": [
+        {
+          "url": "https://i.ytimg.com/vi/BGAVxG5_ybs/hqdefault.jpg",
+          "alt": "GitHub Copilot Day livestream"
+        }
+      ],
+      "publishedAt": "2026-12-17T23:34:10.000Z",
+      "sourceId": "githubblog",
+      "source": "GitHub Blog",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-25T01:45:55.083Z"
+    },
     {
       "id": "gh-1443822670",
       "title": "luca-bv/star-wars-battlefront-3-wii-decompilation: Star Wars Battlefront III (Wii, cancelled 2008 build) matching decompilation and native PC/Mac static recompilation",
@@ -4462,7 +4495,7 @@
           "alt": ""
         },
         {
-          "url": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-computer-chip-glitching-against-a-dark-background-of-digital-static.jpg?id=68770359&width=2000&height=1500&coordinates=278%2C0%2C278%2C0",
+          "url": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-computer-chip-glitching-against-a-dark-background-of-digital-static.jpg?id=68770359&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
           "alt": ""
         }
       ],
@@ -10010,7 +10043,7 @@
       "url": "https://github.com/scarletnx/xspe",
       "excerpt": "Universal meta-recompiler entirely in Common Lisp",
       "image": "",
-      "publishedAt": "2026-12-25T01:42:51Z",
+      "publishedAt": "2026-12-25T01:45:09Z",
       "addedAt": "2026-12-24T08:43:31.975Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -12159,7 +12192,7 @@
           "alt": ""
         },
         {
-          "url": "https://spectrum.ieee.org/media-library/a-map-of-countless-plotted-and-connected-points-resembling-a-sky-of-stars.jpg?id=68941510&width=2000&height=1500&coordinates=320%2C0%2C320%2C0",
+          "url": "https://spectrum.ieee.org/media-library/a-map-of-countless-plotted-and-connected-points-resembling-a-sky-of-stars.jpg?id=68941510&width=1200&height=800&coordinates=120%2C0%2C120%2C0",
           "alt": ""
         },
         {
@@ -21968,7 +22001,7 @@
           "alt": ""
         },
         {
-          "url": "https://spectrum.ieee.org/media-library/row-of-illuminated-server-racks-in-a-modern-blue-lit-data-center.jpg?id=68941052&width=2000&height=1500&coordinates=253%2C0%2C254%2C0",
+          "url": "https://spectrum.ieee.org/media-library/row-of-illuminated-server-racks-in-a-modern-blue-lit-data-center.jpg?id=68941052&width=1200&height=800&coordinates=187%2C0%2C187%2C0",
           "alt": ""
         },
         {
@@ -27771,7 +27804,7 @@
           "alt": ""
         },
         {
-          "url": "https://spectrum.ieee.org/media-library/a-man-in-business-casual-attire-smiling-with-his-mouth-closed-while-holding-up-a-push-button-cellphone.jpg?id=68881257&width=2000&height=1500&coordinates=0%2C1%2C0%2C1",
+          "url": "https://spectrum.ieee.org/media-library/a-man-in-business-casual-attire-smiling-with-his-mouth-closed-while-holding-up-a-push-button-cellphone.jpg?id=68881257&width=1200&height=800&coordinates=0%2C196%2C0%2C196",
           "alt": ""
         }
       ],
@@ -27795,7 +27828,7 @@
           "alt": ""
         },
         {
-          "url": "https://spectrum.ieee.org/media-library/humanoid-robots-with-multi-jointed-arms-assembling-components-in-a-high-tech-factory.png?id=68721547&width=2000&height=1500&coordinates=71%2C0%2C71%2C0",
+          "url": "https://spectrum.ieee.org/media-library/humanoid-robots-with-multi-jointed-arms-assembling-components-in-a-high-tech-factory.png?id=68721547&width=1200&height=800&coordinates=0%2C0%2C0%2C0",
           "alt": ""
         }
       ],
@@ -37899,7 +37932,7 @@
           "alt": ""
         },
         {
-          "url": "https://spectrum.ieee.org/media-library/diagram-of-neural-network-layers-and-attention-matrix-with-colored-shapes-and-squares.png?id=68941140&width=2000&height=1500&coordinates=99%2C0%2C100%2C0",
+          "url": "https://spectrum.ieee.org/media-library/diagram-of-neural-network-layers-and-attention-matrix-with-colored-shapes-and-squares.png?id=68941140&width=1200&height=800&coordinates=0%2C25%2C0%2C26",
           "alt": ""
         },
         {
@@ -42169,7 +42202,7 @@
           "alt": ""
         },
         {
-          "url": "https://spectrum.ieee.org/media-library/close-up-of-an-industrial-robotic-arm-using-a-paint-brush-to-create-a-landscape-scene-on-paper.jpg?id=68899896&width=2000&height=1500&coordinates=0%2C0%2C0%2C0",
+          "url": "https://spectrum.ieee.org/media-library/close-up-of-an-industrial-robotic-arm-using-a-paint-brush-to-create-a-landscape-scene-on-paper.jpg?id=68899896&width=1200&height=800&coordinates=0%2C208%2C0%2C209",
           "alt": ""
         }
       ],
@@ -42213,7 +42246,7 @@
           "alt": ""
         },
         {
-          "url": "https://spectrum.ieee.org/media-library/illustration-of-an-ai-powered-banking-app-running-on-a-smart-phone.jpg?id=68902456&width=2000&height=1500&coordinates=416%2C0%2C417%2C0",
+          "url": "https://spectrum.ieee.org/media-library/illustration-of-an-ai-powered-banking-app-running-on-a-smart-phone.jpg?id=68902456&width=1200&height=800&coordinates=156%2C0%2C156%2C0",
           "alt": ""
         }
       ],
@@ -51828,7 +51861,7 @@
           "alt": ""
         },
         {
-          "url": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-hand-using-a-fountain-pen-to-draw-circuitry-patterns.jpg?id=68943781&width=2000&height=1500&coordinates=400%2C0%2C400%2C0",
+          "url": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-hand-using-a-fountain-pen-to-draw-circuitry-patterns.jpg?id=68943781&width=1200&height=800&coordinates=150%2C0%2C150%2C0",
           "alt": ""
         },
         {
@@ -72336,7 +72369,7 @@
           "alt": ""
         },
         {
-          "url": "https://spectrum.ieee.org/media-library/abstract-portrait-of-a-bespectacled-person-fragmented-by-digital-glitch-blocks.png?id=68899479&width=2000&height=1500&coordinates=142%2C0%2C143%2C0",
+          "url": "https://spectrum.ieee.org/media-library/abstract-portrait-of-a-bespectacled-person-fragmented-by-digital-glitch-blocks.png?id=68899479&width=1200&height=800&coordinates=35%2C0%2C36%2C0",
           "alt": ""
         }
       ],
