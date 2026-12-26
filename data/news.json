@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T19:40:23.107Z",
-  "tookMs": 7464,
+  "generatedAt": "2026-12-26T19:43:25.230Z",
+  "tookMs": 62220,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -42,8 +42,8 @@
     "aimods": 17,
     "aisoft": 117,
     "cars": 449,
-    "war": 585,
-    "total": 4111
+    "war": 586,
+    "total": 4112
   },
   "sourceCount": 89,
   "sources": [
@@ -678,6 +678,12 @@
       "error": "HTTP 403"
     },
     {
+      "source": "Playground",
+      "url": "https://www.playground.ru/rss/news.xml",
+      "error": "таймаут",
+      "reused": 10
+    },
+    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -728,7 +734,20 @@
       "excerpt": "Rogue Galaxy (PS2) as a native game for Windows, Linux and Steam Deck: a static recompilation on PS2Recomp, built from your own disc.",
       "image": "",
       "publishedAt": "2026-12-26T19:37:39Z",
-      "addedAt": "2026-12-26T19:40:19.460Z",
+      "addedAt": "2026-12-26T19:42:26.660Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1490000845",
+      "title": "MoAttic/MonkeyWars: Turok: Rage Wars (1999) for the Nintendo 64, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+      "url": "https://github.com/MoAttic/MonkeyWars",
+      "excerpt": "Turok: Rage Wars (1999) for the Nintendo 64, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+      "image": "",
+      "publishedAt": "2026-12-26T19:31:33Z",
+      "addedAt": "2026-12-26T19:42:26.660Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -741,20 +760,7 @@
       "excerpt": "Experimental R5900/IOP static recompilation of Devil May Cry (2001, PS2 SLES_503.58) via PS2Recomp.",
       "image": "",
       "publishedAt": "2026-12-26T19:30:50Z",
-      "addedAt": "2026-12-26T19:40:19.460Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1457232802",
-      "title": "USA-RedDragon/relift: Static recompiler that lifts programs ahead of time into portable C and native builds. Windows, macOS, Linux, WebAssembly, Switch and Switch 2, Wii U, GameCube and Wii, N64, 3DS, DS, GBA, Game Boy and Game Boy Color, PS1, PS2, PS3, PSP, Genesis, Master System and Game Gear, Neo Geo, Neo Geo Pocket",
-      "url": "https://github.com/USA-RedDragon/relift",
-      "excerpt": "Static recompiler that lifts programs ahead of time into portable C and native builds. Windows, macOS, Linux, WebAssembly, Switch and Switch 2, Wii U, GameCube and Wii, N64, 3DS, DS, GBA, Game Boy and Game Boy Color, PS1, PS2, PS3, PSP, Genesis, Master System and Game Gear, Neo Geo, Neo Geo Pocket",
-      "image": "",
-      "publishedAt": "2026-12-26T19:16:18Z",
-      "addedAt": "2026-12-26T19:40:19.460Z",
+      "addedAt": "2026-12-26T19:42:26.660Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -767,7 +773,7 @@
       "excerpt": "Jet Set Radio Future for PC, Mac, Linux and Android: a source port from a 100% byte-matching decompilation, with 64-player multiplayer",
       "image": "",
       "publishedAt": "2026-12-26T18:25:05Z",
-      "addedAt": "2026-12-26T19:40:19.012Z",
+      "addedAt": "2026-12-26T19:42:26.176Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -780,7 +786,7 @@
       "excerpt": "A flippin good Doom port for the PSP",
       "image": "",
       "publishedAt": "2026-12-26T18:07:27Z",
-      "addedAt": "2026-12-26T19:40:19.012Z",
+      "addedAt": "2026-12-26T19:42:26.176Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -793,7 +799,7 @@
       "excerpt": "Matching decompilation of Grachten Racer (Davilex, 2000, Windows), with a port to Windows, Linux and the browser. Needs your own copy of the game.",
       "image": "",
       "publishedAt": "2026-12-26T19:35:15Z",
-      "addedAt": "2026-12-26T19:40:18.522Z",
+      "addedAt": "2026-12-26T19:42:25.684Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -806,7 +812,7 @@
       "excerpt": "Metroid Prime 4: Beyond decompilation and native PC port for Windows and Linux: 4K, 120+ FPS, ultrawide, mouse & keyboard, FOV, photo mode, randomizer. Unofficial test version, no game data, your own dump required.",
       "image": "",
       "publishedAt": "2026-12-26T19:20:21Z",
-      "addedAt": "2026-12-26T19:40:18.522Z",
+      "addedAt": "2026-12-26T19:42:25.684Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -819,7 +825,7 @@
       "excerpt": "Multilingual WebAssembly browser port of Playmobil Alex Builds His Farm, with the original Windows engine and sound DLLs recompiled from x86. Six playable languages.",
       "image": "",
       "publishedAt": "2026-12-26T19:17:23Z",
-      "addedAt": "2026-12-26T19:40:18.522Z",
+      "addedAt": "2026-12-26T19:42:25.684Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -843,7 +849,22 @@
       "source": "Phys.org",
       "category": "science",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
+    },
+    {
+      "id": "gulhof",
+      "title": "Зеленский: При ударах по энергетике Россия применяла ракеты из КНДР",
+      "url": "https://www.dw.com/ru/%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8-%D1%83%D0%B4%D0%B0%D1%80%D0%B0%D1%85-%D0%BF%D0%BE-%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BA%D0%B5-%D1%80%D0%BE%D1%81%D1%81%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%8F%D0%BB%D0%B0-%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D1%8B-%D0%B8%D0%B7-%D0%BA%D0%BD%D0%B4%D1%80/a-80298846?maca=rus-rss-ru-all-1126-rdf",
+      "excerpt": "Сразу после окончания рождественского перемирия российские военные применяли для ударов по объектам энергетики в Украине в том числе баллистические ракеты, произведенные в КНДР, заявил Владимир Зеленский.",
+      "content": "Сразу после окончания рождественского перемирия российские военные применяли для ударов по объектам энергетики в Украине в том числе баллистические ракеты, произведенные в КНДР, заявил Владимир Зеленский.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-26T19:37:00.000Z",
+      "sourceId": "dw-ru",
+      "source": "DW Russian",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "27ihjh",
@@ -858,7 +879,31 @@
       "source": "SteamDeckHQ",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
+    },
+    {
+      "id": "fshchm",
+      "title": "HBO's Harry Potter Series Reveals A New Side Of Hermione The Movies Never Showed",
+      "url": "https://www.slashfilm.com/2355298/harry-potter-hbo-series-new-side-hermione-movies-never-showed/",
+      "excerpt": "Since it has more room to operate than the films did, the first season of HBO's Harry Potter TV show gives viewers a new perspective on Hermione's character.",
+      "content": "Since it has more room to operate than the films did, the first season of HBO's Harry Potter TV show gives viewers a new perspective on Hermione's character.",
+      "image": "https://www.slashfilm.com/img/gallery/hbos-harry-potter-series-reveals-a-new-side-of-hermione-the-movies-never-showed/l-intro-1798039949.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/hbos-harry-potter-series-reveals-a-new-side-of-hermione-the-movies-never-showed/l-intro-1798039949.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/hbos-harry-potter-series-reveals-a-new-side-of-hermione-the-movies-never-showed/intro-1798039949.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-26T19:30:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "suog5o",
@@ -878,7 +923,7 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "lvda6y",
@@ -898,7 +943,7 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1xo8xdi",
@@ -938,7 +983,7 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "105jh6q",
@@ -962,7 +1007,7 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "6a4sho",
@@ -994,7 +1039,7 @@
       "source": "GamesRadar+",
       "category": "aimods",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1b12brz",
@@ -1014,7 +1059,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1943inz",
@@ -1029,7 +1074,7 @@
       "source": "Al Jazeera",
       "category": "war",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1olob1g",
@@ -1049,27 +1094,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
-    },
-    {
-      "id": "1a9yhxd",
-      "title": "Paint и Блокнот в Windows 11 блокируют ИИ-функции за подпиской Microsoft 365",
-      "url": "https://www.playground.ru/misc/news/paint_i_bloknot_v_windows_11_blokiruyut_ii_funktsii_za_podpiskoj_microsoft_365-1903514",
-      "excerpt": "Проверка встроенных ИИ-функций Paint и Блокнота на актуальной сборке Windows 11 показала, что часть кнопок в базовых утилитах фактически превратилась в витрину для продажи подписки. При нажатии на генератор изображений Image Creator в Paint или...",
-      "content": "Проверка встроенных ИИ-функций Paint и Блокнота на актуальной сборке Windows 11 показала, что часть кнопок в базовых утилитах фактически превратилась в витрину для продажи подписки. При нажатии на генератор изображений Image Creator в Paint или...",
-      "image": "https://i.playground.ru/e/FBU8erqIAM-Git3kVjjJjg.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/FBU8erqIAM-Git3kVjjJjg.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-26T18:36:56.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "42ysj1",
@@ -1089,27 +1114,7 @@
       "source": "BBC Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
-    },
-    {
-      "id": "a99btj",
-      "title": "В сеть попала вторая демоверсия фанатского ремейка Need for Speed: Underground 2 на Unreal Engine 5",
-      "url": "https://www.playground.ru/nfs_underground_2/news/v_set_popala_vtoraya_demoversiya_fanatskogo_remejka_need_for_speed_underground_2_na_unreal_engine_5-1903512",
-      "excerpt": "Поклонники культовой Need for Speed: Underground 2 получили возможность опробовать новую демоверсию фанатского ремейка на движке Unreal Engine 5. Сборка проекта, также известного как TUFU (2Unreal5Underground), появилась на GitHub под номером 0.6.0.",
-      "content": "Поклонники культовой Need for Speed: Underground 2 получили возможность опробовать новую демоверсию фанатского ремейка на движке Unreal Engine 5. Сборка проекта, также известного как TUFU (2Unreal5Underground), появилась на GitHub под номером 0.6.0.",
-      "image": "https://i.playground.ru/e/9tZi3njF1AOsMkoW4ueWng.jpeg",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/9tZi3njF1AOsMkoW4ueWng.jpeg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-26T18:30:18.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "197dzhi",
@@ -1133,7 +1138,7 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1j82ii4",
@@ -1148,7 +1153,7 @@
       "source": "TechCrunch AI",
       "category": "ai",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "but7fw",
@@ -1168,7 +1173,7 @@
       "source": "3DNews Игры",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1kq7nro",
@@ -1188,7 +1193,7 @@
       "source": "Meduza",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1gzmxhs",
@@ -1208,7 +1213,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "15mmxnu",
@@ -1228,7 +1233,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "ezis2k",
@@ -1248,7 +1253,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "egedx8",
@@ -1272,7 +1277,7 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "180y9cd",
@@ -1328,7 +1333,7 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1wmgj4z",
@@ -1392,7 +1397,7 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "g9zcuz",
@@ -1416,7 +1421,7 @@
       "source": "Nintendo Life",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "pligeg",
@@ -1440,7 +1445,7 @@
       "source": "Time Extension",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1502jfq",
@@ -1460,7 +1465,7 @@
       "source": "Car and Driver",
       "category": "cars",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1u006rb",
@@ -1480,7 +1485,7 @@
       "source": "Deadline",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1qd3624",
@@ -1520,27 +1525,7 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
-    },
-    {
-      "id": "8li9d7",
-      "title": "Вышла демоверсия метроидвании Shadow of Oryda",
-      "url": "https://www.playground.ru/misc/news/vyshla_demoversiya_metroidvanii_shadow_of_oryda-1903508",
-      "excerpt": "В Steam стала доступна демоверсия Shadow of Oryda - двумерной метроидвании от insideside. Её выходу посвятили отдельный трейлер.",
-      "content": "В Steam стала доступна демоверсия Shadow of Oryda - двумерной метроидвании от insideside. Её выходу посвятили отдельный трейлер.",
-      "image": "https://i.playground.ru/e/8MLxF3ts6ZQNk9wk2WJdeg.jpeg",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/8MLxF3ts6ZQNk9wk2WJdeg.jpeg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-26T17:52:40.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1ddyg1a",
@@ -1555,7 +1540,7 @@
       "source": "ScienceDaily",
       "category": "science",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1jhl9xw",
@@ -1570,27 +1555,7 @@
       "source": "The Hollywood Reporter",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
-    },
-    {
-      "id": "9krfr3",
-      "title": "PS6 может оказаться дешевле, чем кажется, - Sony сделает ставку на субсидию",
-      "url": "https://www.playground.ru/misc/news/ps6_mozhet_okazatsya_deshevle_chem_kazhetsya_sony_sdelaet_stavku_na_subsidiyu-1903506",
-      "excerpt": "На фоне стремительного роста цен на консоли текущего поколения аналитик Omdia Джеймс Маквuртер не ожидает, что PS6 выйдет с пугающе высокой ценой. По его мнению, Sony захочет как можно раньше \"закрепить\" самых преданных игроков PlayStation...",
-      "content": "На фоне стремительного роста цен на консоли текущего поколения аналитик Omdia Джеймс Маквuртер не ожидает, что PS6 выйдет с пугающе высокой ценой. По его мнению, Sony захочет как можно раньше \"закрепить\" самых преданных игроков PlayStation...",
-      "image": "https://i.playground.ru/e/1XHBM_yUq6MY8vtJdbEshA.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/1XHBM_yUq6MY8vtJdbEshA.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-26T17:43:06.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1t39pku",
@@ -1610,7 +1575,7 @@
       "source": "Ukrainska Pravda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "yamnot",
@@ -1625,7 +1590,7 @@
       "source": "The Hollywood Reporter",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1lfudez",
@@ -1645,7 +1610,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1bne22w",
@@ -1669,7 +1634,7 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1rmiqdg",
@@ -1697,7 +1662,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "10wlp9x",
@@ -1717,27 +1682,7 @@
       "source": "GamesRadar+",
       "category": "aimods",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
-    },
-    {
-      "id": "11e3akd",
-      "title": "Moore Threads готовит анонс игровой видеокарты Lushan с аппаратной трассировкой лучей",
-      "url": "https://www.playground.ru/misc/news/moore_threads_gotovit_anons_igrovoj_videokarty_lushan_s_apparatnoj_trassirovkoj_luchej-1903501",
-      "excerpt": "Китайская компания Moore Threads подтвердила планы представить видеокарту следующего поколения Lushan на конференции MUSA Developer Conference (MDC 2026), которая пройдёт в Пекине 29 и 30 декабря. Lushan описывается как первая настольная видеокарта из Китая…",
-      "content": "Китайская компания Moore Threads подтвердила планы представить видеокарту следующего поколения Lushan на конференции MUSA Developer Conference (MDC 2026), которая пройдёт в Пекине 29 и 30 декабря. Lushan описывается как первая настольная видеокарта из Китая с...",
-      "image": "https://i.playground.ru/e/lJW_y94V6xgdyieI83jA4Q.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/lJW_y94V6xgdyieI83jA4Q.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-26T17:18:17.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "mqn7ha",
@@ -1757,27 +1702,7 @@
       "source": "Meduza",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
-    },
-    {
-      "id": "1y470no",
-      "title": "Кооперативный шутер Helldivers 2 получил полноценный взлом с поддержкой онлайна",
-      "url": "https://www.playground.ru/helldivers_2/news/kooperativnyj_shuter_helldivers_2_poluchil_polnotsennyj_vzlom_s_podderzhkoj_onlajna-1903499",
-      "excerpt": "Команда релизеров GameBounty совместно с энтузиастом под ником SOVEREIGN (0xSovereign) выпустила взломанную ПК-сборку кооперативного шутера Helldivers 2. Релиз состоялся 25 декабря 2026 года и стал рождественским подарком для сообщества - об этом авторы…",
-      "content": "Команда релизеров GameBounty совместно с энтузиастом под ником SOVEREIGN (0xSovereign) выпустила взломанную ПК-сборку кооперативного шутера Helldivers 2. Релиз состоялся 25 декабря 2026 года и стал рождественским подарком для сообщества - об этом авторы сообщили на...",
-      "image": "https://i.playground.ru/e/_t8l2qXaEU0zq1jaahNSUw.jpeg",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/_t8l2qXaEU0zq1jaahNSUw.jpeg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-26T17:12:57.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "utbcfb",
@@ -1797,7 +1722,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "124pnny",
@@ -1812,47 +1737,7 @@
       "source": "SteamDeckHQ",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
-    },
-    {
-      "id": "b1nm6y",
-      "title": "Разработчики считают GTA 6 доказательством превосходства человеческого творчества над ИИ",
-      "url": "https://www.playground.ru/gta_6/news/razrabotchiki_schitayut_gta_6_dokazatelstvom_prevoshodstva_chelovecheskogo_tvorchestva_nad_ii-1903498",
-      "excerpt": "Разработчики из разных игровых студий назвали Grand Theft Auto VI одним из главных аргументов в пользу человеческого творчества на фоне распространения генеративного ИИ. По их мнению, масштабный проект Rockstar Games показывает, каких результатов можно…",
-      "content": "Разработчики из разных игровых студий назвали Grand Theft Auto VI одним из главных аргументов в пользу человеческого творчества на фоне распространения генеративного ИИ. По их мнению, масштабный проект Rockstar Games показывает, каких результатов можно добиться...",
-      "image": "https://i.playground.ru/e/Uncq6ScmV2AOMKp9quisFg.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/Uncq6ScmV2AOMKp9quisFg.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-26T17:08:15.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
-    },
-    {
-      "id": "1vr29bx",
-      "title": "JAPANNEXT выпустила 49-дюймовый изогнутый монитор с частотой 120 Гц за $678",
-      "url": "https://www.playground.ru/misc/news/japannext_vypustila_49_dyujmovyj_izognutyj_monitor_s_chastotoj_120_gts_za_678-1903494",
-      "excerpt": "Компания JAPANNEXT 24 декабря 2026 года начала продажи в Японии 49-дюймового изогнутого монитора JN-49V120DQ-HSC9. Монитор рассчитан на пользователей, которым не хватает рабочего пространства обычного экрана.",
-      "content": "Компания JAPANNEXT 24 декабря 2026 года начала продажи в Японии 49-дюймового изогнутого монитора JN-49V120DQ-HSC9. Монитор рассчитан на пользователей, которым не хватает рабочего пространства обычного экрана.",
-      "image": "https://i.playground.ru/e/DuECMN9Xc_Fkkm6q_fhQEg.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/DuECMN9Xc_Fkkm6q_fhQEg.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-26T17:03:33.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "7sxhrq",
@@ -1872,7 +1757,7 @@
       "source": "Phys.org",
       "category": "science",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1bubm6v",
@@ -1887,7 +1772,7 @@
       "source": "9to5Google",
       "category": "software",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "xs6yeg",
@@ -1919,7 +1804,7 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "s3oawk",
@@ -1943,7 +1828,7 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1v8czu1",
@@ -2007,7 +1892,7 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1m51977",
@@ -2071,7 +1956,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1hm61m1",
@@ -2119,47 +2004,7 @@
       "source": "GamesRadar+",
       "category": "aimods",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
-    },
-    {
-      "id": "wbhooa",
-      "title": "007 First Light серьёзно переработали на позднем этапе разработки из-за критики тестировщиков",
-      "url": "https://www.playground.ru/007_first_light/news/007_first_light_seryozno_pererabotali_na_pozdnem_etape_razrabotki_iz_za_kritiki_testirovschikov-1903493",
-      "excerpt": "Несмотря на положительные отзывы после выхода в мае и номинацию на звание \"Игры года\" на The Game Awards 2026, 007 First Light прошла через масштабную переработку на заключительном этапе разработки. В разговоре с изданием Polygon...",
-      "content": "Несмотря на положительные отзывы после выхода в мае и номинацию на звание \"Игры года\" на The Game Awards 2026, 007 First Light прошла через масштабную переработку на заключительном этапе разработки. В разговоре с изданием Polygon...",
-      "image": "https://i.playground.ru/e/MHhNZAk_y0LXdc0az1pP2A.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/MHhNZAk_y0LXdc0az1pP2A.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-26T16:58:22.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
-    },
-    {
-      "id": "ofo6eu",
-      "title": "Анонсирована зомби-стратегия Undead States of America с картой 48 штатов",
-      "url": "https://www.playground.ru/misc/news/anonsirovana_zombi_strategiya_undead_states_of_america_s_kartoj_48_shtatov-1903492",
-      "excerpt": "Студия Hoodie Weather Games анонсировала Undead States of America - зомби-стратегию с видом сверху, в которой место начала апокалипсиса можно выбрать по адресу. Достаточно ввести его, и вспышка начнётся на указанной улице.",
-      "content": "Студия Hoodie Weather Games анонсировала Undead States of America - зомби-стратегию с видом сверху, в которой место начала апокалипсиса можно выбрать по адресу. Достаточно ввести его, и вспышка начнётся на указанной улице.",
-      "image": "https://i.playground.ru/e/Z6yDbnO0GH_YnepY8ZvhNA.jpeg",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/Z6yDbnO0GH_YnepY8ZvhNA.jpeg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-26T16:56:38.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "13jtd67",
@@ -2174,7 +2019,7 @@
       "source": "BleepingComputer",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "11bwb0b",
@@ -2189,7 +2034,7 @@
       "source": "DW Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "15v1nih",
@@ -2209,7 +2054,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1gwqeh8",
@@ -2224,7 +2069,7 @@
       "source": "Hacker News",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "oc8not",
@@ -2244,7 +2089,7 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "th6qb",
@@ -2264,7 +2109,7 @@
       "source": "Variety",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "10kop8m",
@@ -2300,7 +2145,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "lyez66",
@@ -2315,7 +2160,7 @@
       "source": "DW Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "7ta00e",
@@ -2330,7 +2175,7 @@
       "source": "Hacker News",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "10vnef7",
@@ -2370,7 +2215,7 @@
       "source": "Deadline",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "muesoi",
@@ -2394,7 +2239,7 @@
       "source": "SlashFilm",
       "category": "entertainment",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "15ldpmz",
@@ -2414,7 +2259,7 @@
       "source": "Игромания",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "159y309",
@@ -2434,7 +2279,7 @@
       "source": "VGC",
       "category": "industry",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1ymzut7",
@@ -2454,7 +2299,7 @@
       "source": "Gematsu",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1fbmgj1",
@@ -2506,7 +2351,7 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "giljf3",
@@ -2538,7 +2383,7 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "xnugpm",
@@ -2558,7 +2403,7 @@
       "source": "Rock Paper Shotgun",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1c4d2dg",
@@ -2582,7 +2427,7 @@
       "source": "Push Square",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "2vzquz",
@@ -2606,7 +2451,7 @@
       "source": "Pure Xbox",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "8u447o",
@@ -2630,7 +2475,7 @@
       "source": "Time Extension",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1q4txq5",
@@ -2686,7 +2531,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1d3g5u4",
@@ -2706,7 +2551,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "7rk846",
@@ -2726,7 +2571,7 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "wv83m2",
@@ -2746,7 +2591,7 @@
       "source": "Dexerto",
       "category": "rumors",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1nkpcyz",
@@ -2761,7 +2606,7 @@
       "source": "InterMedia",
       "category": "entertainment",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1hsxkfb",
@@ -2776,7 +2621,7 @@
       "source": "Hacker News",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "12e9f5e",
@@ -2804,7 +2649,7 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "j4qiem",
@@ -2819,7 +2664,7 @@
       "source": "Hacker News",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1qt9atm",
@@ -2839,7 +2684,7 @@
       "source": "3DNews Игры",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "wy0hmj",
@@ -2859,7 +2704,7 @@
       "source": "Meduza",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1bauvdz",
@@ -2879,7 +2724,7 @@
       "source": "Ukrainska Pravda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "lvysjc",
@@ -2894,7 +2739,7 @@
       "source": "DW Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "1tm4jxz",
@@ -2914,7 +2759,7 @@
       "source": "Radio Svoboda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "qxsjye",
@@ -2929,7 +2774,7 @@
       "source": "ScienceDaily",
       "category": "science",
       "lang": "en",
-      "addedAt": "2026-12-26T19:40:15.643Z"
+      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "gh-1460370271",
@@ -7823,7 +7668,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-26T19:03:20Z",
+      "publishedAt": "2026-12-26T19:42:21Z",
       "addedAt": "2026-12-26T01:45:40.384Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -67851,30 +67696,6 @@
       "addedAt": "2026-12-21T18:52:10.699Z"
     },
     {
-      "id": "ensi2w",
-      "title": "Luke Kirby To Headline ‘Bannerman’, Five Others Cast In Spy Drama Series For AMC & Netflix",
-      "url": "https://deadline.com/2026/12/luke-kirby-star-bannerman-amc-netflix-geoffrey-arend-1237254727/",
-      "excerpt": "EXCLUSIVE: Emmy winner Luke Kirby (The Marvelous Mrs. Maisel) will lead the cast as the titular character in Bannerman, AMC‘s upcoming spy drama series based on the popular novels by John R. Maxim, which is getting a second window on Netflix. Geoffrey Arend…",
-      "content": "EXCLUSIVE: Emmy winner Luke Kirby (The Marvelous Mrs. Maisel) will lead the cast as the titular character in Bannerman, AMC‘s upcoming spy drama series based on the popular novels by John R. Maxim, which is getting a second window on Netflix. Geoffrey Arend (Madam Secretary, Paradise), Hannah Anderson (Smoke, Return to Silent Hill), Judah Simard […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Luke-Kirby-.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Luke-Kirby-.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Geoffrey-Arend-Hannah-Anderson-Oscar-Hsu-Wrenn-Schmidt-and-Judah-Simard.jpg?w=1024&h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-21T17:30:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-21T18:52:10.699Z"
-    },
-    {
       "id": "jyueun",
       "title": "Wolverine PS5 Adds a Shirtless Logan for Thirsty Players",
       "url": "https://www.pushsquare.com/news/2026/12/wolverine-ps5-adds-a-shirtless-logan-for-thirsty-players",
@@ -77882,6 +77703,26 @@
       "addedAt": "2026-12-20T19:33:30.720Z"
     },
     {
+      "id": "zqajtx",
+      "title": "\"Мстители: Судный день\" заработали рекордные $975 миллионов по всему миру за первые выходные",
+      "url": "https://www.playground.ru/misc/news/mstiteli_sudnyj_den_zarabotali_rekordnye_975_millionov_po_vsemu_miru_za_pervye_vyhodnye-1901580",
+      "excerpt": "\"Мстители: Судный день\" установили новый рекорд американского кинопроката, собрав 365 миллионов долларов за первый уикенд. Фильм Disney и Marvel вышел в 4020 кинотеатрах Северной Америки и обошёл предыдущего рекордсмена - \"Человека-паука: Совершенно новый…",
+      "content": "\"Мстители: Судный день\" установили новый рекорд американского кинопроката, собрав 365 миллионов долларов за первый уикенд. Фильм Disney и Marvel вышел в 4020 кинотеатрах Северной Америки и обошёл предыдущего рекордсмена - \"Человека-паука: Совершенно новый день\", который...",
+      "image": "https://i.playground.ru/e/pROBpJwbAF5U8sr8crYHbQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/pROBpJwbAF5U8sr8crYHbQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T17:09:34.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T19:33:30.720Z"
+    },
+    {
       "id": "nhiev",
       "title": "Сенаторам США заборонили сексуальні стосунки з підлеглими",
       "url": "https://www.ukrinform.ua/rubric-world/4197294-senatoram-ssa-zaboronili-seksualni-stosunki-z-pidleglimi.html",
@@ -78115,6 +77956,26 @@
       "addedAt": "2026-12-20T19:33:30.720Z"
     },
     {
+      "id": "vfhcyq",
+      "title": "Graveyard Keeper отдают бесплатно в Epic Games Store",
+      "url": "https://www.igromania.ru/news/170841/graveyard-keeper-otdayut-besplatno-v-epic-games-store/",
+      "excerpt": "В магазине Epic Games Store началась бесплатная раздача Graveyard Keeper — симулятор управляющего средневековым кладбищем. Забрать игру можно в течение суток, до 21 декабря, 19:00 МСК.",
+      "content": "В магазине Epic Games Store началась бесплатная раздача Graveyard Keeper — симулятор управляющего средневековым кладбищем. Забрать игру можно в течение суток, до 21 декабря, 19:00 МСК.",
+      "image": "https://newcdn.igromania.ru//r/9dc4fdb62e8799b9943ee77e9bdd033d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/51d93cc4-f81f-48d3-91f0-2f57508c5a6b.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/9dc4fdb62e8799b9943ee77e9bdd033d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/51d93cc4-f81f-48d3-91f0-2f57508c5a6b.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T16:19:00.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T19:33:30.720Z"
+    },
+    {
       "id": "rjm7zr",
       "title": "FT: Зеленский не может найти кандидата на пост посла в США",
       "url": "https://www.dw.com/ru/ft-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9-%D0%BD%D0%B5-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%BD%D0%B0%D0%B9%D1%82%D0%B8-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%BE%D1%81%D1%82-%D0%BF%D0%BE%D1%81%D0%BB%D0%B0-%D0%B2-%D1%81%D1%88%D0%B0/a-80268212?maca=rus-rss-ru-all-1126-rdf",
@@ -78209,6 +78070,30 @@
       "sourceId": "nintendoeverything",
       "source": "Nintendo Everything",
       "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-20T19:33:30.720Z"
+    },
+    {
+      "id": "1c9zfl4",
+      "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
+      "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
+      "excerpt": "Many Xbox users recently found themselves temporarily suspended from the console's online services after getting reported for a mildly profane Grand Theft Auto VI achievement posted to their public activity feeds. Now, Microsoft says it has issued a fix to a…",
+      "content": "Many Xbox users recently found themselves temporarily suspended from the console's online services after getting reported for a mildly profane Grand Theft Auto VI achievement posted to their public activity feeds. Now, Microsoft says it has issued a fix to a problem it says was causing these accounts to be \"incorrectly suspended.\"\n\nSlight GTA VI spoilers follow.\n\nThe snafu centers on a GTA VI achievement named \"T**s Ass Drug Money\" (asterisks in original achievement name), a reference to a line delivered by Boobie in Chapter 2 of the game. Players automatically receive this achievement upon completing Chapter 2, and most Xbox accounts note that occurrence by default with an automatic post to their public activity feeds (turning this behavior off requires diving into Xbox privacy settings ).\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6-1152x648.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6-1152x648.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6-500x500.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-14T17:55:56.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
       "lang": "en",
       "addedAt": "2026-12-20T19:33:30.720Z"
     },
@@ -78627,6 +78512,26 @@
       "addedAt": "2026-12-20T16:05:38.550Z"
     },
     {
+      "id": "n3n5i9",
+      "title": "В Epic Games Store стартовала раздача симулятора управления кладбищем Graveyard Keeper",
+      "url": "https://www.playground.ru/graveyard_keeper/news/v_epic_games_store_startovala_razdacha_simulyatora_upravleniya_kladbischem_graveyard_keeper-1901561",
+      "excerpt": "В Epic Games Store продолжается праздничная раздача подарков. Пятой игрой стала Graveyard Keeper - самый неточный средневековый симулятор управления кладбищем в истории. Игру можно бесплатно забрать в течение суток - с 20 декабря 19:00 до...",
+      "content": "В Epic Games Store продолжается праздничная раздача подарков. Пятой игрой стала Graveyard Keeper - самый неточный средневековый симулятор управления кладбищем в истории. Игру можно бесплатно забрать в течение суток - с 20 декабря 19:00 до...",
+      "image": "https://i.playground.ru/e/FXszendQHMkATgyZRXHuXg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/FXszendQHMkATgyZRXHuXg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:58:13.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
       "id": "17jvtpz",
       "title": "The Top 50 Steam Deck Games Played This Week (December 14 – December 20, 2026)",
       "url": "https://steamdeckhq.com/news/top-50-steam-deck-games-december-14-20-2026/",
@@ -78693,6 +78598,26 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "vj0n5e",
+      "title": "Дэнни Бойл: Sony взяла паузу перед третьей частью \"28 лет спустя\", сценарий Алекса Гарланда готов",
+      "url": "https://www.playground.ru/misc/news/denni_bojl_sony_vzyala_pauzu_pered_tretej_chastyu_28_let_spustya_stsenarij_aleksa_garlanda_gotov-1901557",
+      "excerpt": "Вторая часть трилогии - \"28 лет спустя: Храм костей\" - оказалась \"непонятым монстром\": при восторженных отзывах критиков и почти идеальном рейтинге на Rotten Tomatoes фильм сильно провалился в прокате и быстро сошёл с экранов. Из-за...",
+      "content": "Вторая часть трилогии - \"28 лет спустя: Храм костей\" - оказалась \"непонятым монстром\": при восторженных отзывах критиков и почти идеальном рейтинге на Rotten Tomatoes фильм сильно провалился в прокате и быстро сошёл с экранов. Из-за...",
+      "image": "https://i.playground.ru/e/Q__tsnNfSFCrO1PheGiFJA.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/Q__tsnNfSFCrO1PheGiFJA.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:32:01.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
       "addedAt": "2026-12-20T16:05:38.550Z"
     },
     {
@@ -78791,6 +78716,26 @@
       "addedAt": "2026-12-20T16:05:38.550Z"
     },
     {
+      "id": "moqcmn",
+      "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+      "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+      "excerpt": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more",
+      "content": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person.\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:22:40.000Z",
+      "sourceId": "eurogamer",
+      "source": "Eurogamer",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
       "id": "7pilc7",
       "title": "PS5 Gets Cosy with New Animated Wallpaper, Complete with ASMR Sounds",
       "url": "https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds",
@@ -78815,6 +78760,26 @@
       "addedAt": "2026-12-20T16:05:38.550Z"
     },
     {
+      "id": "14f6q68",
+      "title": "Глава RGG Studio извинился за слова о женской аудитории франшизы Yakuza/Like a Dragon",
+      "url": "https://dtf.ru/gameindustry/5485517-izvineniya-glavy-rgg-studio-o-zhenskoy-auditorii-yakuza",
+      "excerpt": "Аудиторию признание вины не впечатлило.",
+      "content": "Аудиторию признание вины не впечатлило.",
+      "image": "https://leonardo.osnova.io/1517fba5-02fe-5f44-9969-76ab87db6882/",
+      "images": [
+        {
+          "url": "https://leonardo.osnova.io/1517fba5-02fe-5f44-9969-76ab87db6882/",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T15:12:26.000Z",
+      "sourceId": "dtf",
+      "source": "DTF",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
       "id": "1fb9qqw",
       "title": "Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
@@ -78832,6 +78797,66 @@
       "source": "Tom's Hardware",
       "category": "hardware",
       "lang": "en",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "122iggv",
+      "title": "Опубликован предварительный SVT-AV2 - быстрый кодировщик AV2 для стриминга и VOD, но с проблемами многопоточности",
+      "url": "https://www.playground.ru/misc/news/opublikovan_predvaritelnyj_svt_av2_bystryj_kodirovschik_av2_dlya_striminga_i_vod_no_s_problemami_mnogopotochnosti-1901535",
+      "excerpt": "Альянс за открытые медиа (AOMedia) выложил исходный код SVT-AV2 на GitHub - сейчас проект помечен как v0.1-rc2. Он поставляется в виде библиотеки и инструмента командной строки под общим именем svtav2 и распространяется по лицензии BSD-3-Clause-Clear.",
+      "content": "Альянс за открытые медиа (AOMedia) выложил исходный код SVT-AV2 на GitHub - сейчас проект помечен как v0.1-rc2. Он поставляется в виде библиотеки и инструмента командной строки под общим именем svtav2 и распространяется по лицензии BSD-3-Clause-Clear.",
+      "image": "https://i.playground.ru/e/h2CYgBxeUDV5dyWTJyupCQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/h2CYgBxeUDV5dyWTJyupCQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T14:13:50.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "wlj456",
+      "title": "Создатель Resident Evil убедил Capcom издать GTA III в Японии с помощью VHS-кассеты",
+      "url": "https://www.playground.ru/gta_3/news/sozdatel_resident_evil_ubedil_capcom_izdat_gta_iii_v_yaponii_s_pomoschyu_vhs_kassety-1901533",
+      "excerpt": "Влияние Grand Theft Auto III на индустрию в начале 2000-х оказалось настолько мощным, что впечатлило даже ведущих японских разработчиков ещё до официального выхода игры в регионе. Как выяснилось, главным инициатором локализации проекта для Японии выступил...",
+      "content": "Влияние Grand Theft Auto III на индустрию в начале 2000-х оказалось настолько мощным, что впечатлило даже ведущих японских разработчиков ещё до официального выхода игры в регионе. Как выяснилось, главным инициатором локализации проекта для Японии выступил...",
+      "image": "https://i.playground.ru/e/KZo2LEMOKQZzN1oLpDCYtA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/KZo2LEMOKQZzN1oLpDCYtA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T14:09:30.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-20T16:05:38.550Z"
+    },
+    {
+      "id": "xrgwlt",
+      "title": "Моддер создал технологию в духе NVIDIA Reflex для Mac на Apple Silicon со снижением задержки ввода до 72%",
+      "url": "https://www.playground.ru/misc/news/modder_sozdal_tehnologiyu_v_duhe_nvidia_reflex_dlya_mac_na_apple_silicon_so_snizheniem_zaderzhki_vvoda_do_72-1901527",
+      "excerpt": "Разработчик выпустил HedgehogWSI - открытый инструмент для снижения игровой задержки на Mac с Apple Silicon, распространяемый под лицензией MIT. Технология создавалась для соревновательного аренного шутера SHADOWFRAG и теперь доступна всем желающим.",
+      "content": "Разработчик выпустил HedgehogWSI - открытый инструмент для снижения игровой задержки на Mac с Apple Silicon, распространяемый под лицензией MIT. Технология создавалась для соревновательного аренного шутера SHADOWFRAG и теперь доступна всем желающим.",
+      "image": "https://i.playground.ru/e/Va3GzK6V6VJUEoTNPehnUA.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/Va3GzK6V6VJUEoTNPehnUA.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-20T13:46:48.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
       "addedAt": "2026-12-20T16:05:38.550Z"
     },
     {
