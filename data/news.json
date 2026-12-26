@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:32:26.996Z",
-  "tookMs": 10004,
+  "generatedAt": "2026-12-26T08:34:42.732Z",
+  "tookMs": 19043,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -30,20 +30,20 @@
     "mobile": 0,
     "releases": 42,
     "rumors": 8,
-    "software": 61,
+    "software": 62,
     "science": 249,
     "entertainment": 600,
-    "ports": 318,
+    "ports": 319,
     "pc": 126,
     "consoles": 371,
     "hardware": 166,
     "industry": 25,
-    "updates": 21,
+    "updates": 22,
     "aimods": 13,
     "aisoft": 112,
     "cars": 462,
     "war": 583,
-    "total": 4114
+    "total": 4117
   },
   "sourceCount": 89,
   "sources": [
@@ -715,12 +715,154 @@
       "error": "HTTP 404"
     },
     {
+      "source": "Radio Svoboda",
+      "url": "https://www.radiosvoboda.org/api/zrqiteuuir",
+      "error": "лента пуста",
+      "reused": 10
+    },
+    {
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/ukraine/rss",
       "error": "HTTP 403"
     }
   ],
   "items": [
+    {
+      "id": "gh-1464023680",
+      "title": "zephyr7030/x2ios: Offline static recompilation of x86-64 PC games to iOS/iPadOS arm64 — no JIT; Win64 layer, Direct3D 11 → Metal, AI-reproducible porting docs",
+      "url": "https://github.com/zephyr7030/x2ios",
+      "excerpt": "Offline static recompilation of x86-64 PC games to iOS/iPadOS arm64 — no JIT; Win64 layer, Direct3D 11 → Metal, AI-reproducible porting docs",
+      "image": "",
+      "publishedAt": "2026-12-26T08:14:57Z",
+      "addedAt": "2026-12-26T08:34:28.185Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "1qmextq",
+      "title": "Sea of Thieves может переплыть на движок Unreal Engine 5 — фанаты просят оставить Xbox One за бортом",
+      "url": "https://www.igromania.ru/news/171001/sea-of-thieves-mozhet-pereplyit-na-dvizhok-unreal-engine-5-fanatyi-prosyat-ostavit-xbox-one-za-bortom/",
+      "excerpt": "Пиратское приключение Sea of Thieves, возможно, всё-таки переплывёт на движок Unreal Engine 5. Инсайдерской информацией поделился неназванный сотрудник Rare.",
+      "content": "Пиратское приключение Sea of Thieves, возможно, всё-таки переплывёт на движок Unreal Engine 5. Инсайдерской информацией поделился неназванный сотрудник Rare.",
+      "image": "https://newcdn.igromania.ru//r/dc0049d4de1c13699ae4544e22d5b467/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/26/9613d538-d2a4-4e9e-8cb3-7bf30397648c.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/dc0049d4de1c13699ae4544e22d5b467/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/26/9613d538-d2a4-4e9e-8cb3-7bf30397648c.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-26T08:34:10.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-26T08:34:23.690Z"
+    },
+    {
+      "id": "1xj3axe",
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "excerpt": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most…",
+      "content": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips to China is good, actually; why Elon Musk thinks the solution to AI is data centers in space; why Alex Karp at various times represents his company as \"anti-woke\" and \"progressive,\" depending on who happens to be occupying the halls of power.\n\nIt's not just the rich and famous guys. A friend - a programmer - had used …",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "images": [
+        {
+          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "sourceId": "verge-ent",
+      "source": "The Verge Entertainment",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-26T08:34:23.690Z"
+    },
+    {
+      "id": "1sas6wj",
+      "title": "We’re getting a Halo movie and Warcraft TV series",
+      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+      "excerpt": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance . Not much is currently known about \"the first-ever Halo feature film\"…",
+      "content": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance . Not much is currently known about \"the first-ever Halo feature film\" announced by Xbox on Friday, but Skydance says the Warcraft series will build on three decades' worth of history from Blizzard's fantasy gaming universe, while \"creating an accessible entry point\" for new audiences.\n\nThe currently untitled Warcraft TV series will be executive produced by Kilter Films' Jonathan Nolan, Lisa Joy, and Athena Wickham - the same team that produced HBO's Westwo …",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "images": [
+        {
+          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&strip=all&crop=0,0,100,100",
+          "alt": "Three Spartans are on the battlefield in Halo Infinite."
+        }
+      ],
+      "publishedAt": "2026-12-21T11:53:59.000Z",
+      "sourceId": "verge-ent",
+      "source": "The Verge Entertainment",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-26T08:34:23.690Z"
+    },
+    {
+      "id": "jafb01",
+      "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
+      "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
+      "excerpt": "Today, we’re excited to share that we’re expanding our partnership with Skydance to bring two of our most iconic worlds to new screens. Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series…",
+      "content": "Today, we’re excited to share that we’re expanding our partnership with Skydance to bring two of our most iconic worlds to new screens. Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by Kilter Films’ Jonathan Nolan, Lisa Joy, and Athena Wickham.\n\nHalo and Warcraft are two of the most beloved franchises in video gaming. If you’ve spent time in either of these worlds, you know how much they mean to the people who play them. Halo has taken players on adventures across its science-fiction universe for 25 years. Warcraft has given players a world to explore, stories to share and a community to be part of for more than three decades. Bringing them to film and television creates a chance for longtime fans to experience something new and for others to discover these worlds for the first time.\n\nThis builds on work already underway across XBOX franchises with Skydance. On July 23, 2027, Skydance’s Warner Bros. and XBOX will release “A Minecraft Movie Squared,” the sequel to the smash 2025 hit “A Minecraft Movie,” which set a new record for the largest opening weekend for a video game adaptation and finished 2025 as the #1 movie at the domestic box office. On June 30, 2028, Paramount Pictures will release its upcoming “Call of Duty: Modern Warfare” film, directed and co-written by Peter Berg with Taylor Sheridan. Call of Duty has surpassed $40 billion in lifetime franchise revenue, and its latest release, Call of Duty: Modern Warfare 4 , has earned some of the series’ best reviews in over a decade.\n\nOur goal with every adaptation and expansion is to help our franchises reach more people, create deeper connections with players and new fans, and unlock new opportunities for these fandoms to grow around the world.\n\nXBOX Wire .",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-19T01:42:00.000Z",
+      "sourceId": "xbox-wire",
+      "source": "Xbox Wire",
+      "category": "updates",
+      "lang": "en",
+      "addedAt": "2026-12-26T08:34:23.690Z"
+    },
+    {
+      "id": "1dyl47m",
+      "title": "Ubuntu 27.04 Snapshot 2 released for testing",
+      "url": "https://www.omgubuntu.co.uk/2026/12/ubuntu-27-04-snapshot-2-released-for-testing",
+      "excerpt": "Development of Ubuntu 27.04 continues as a second monthly snapshot is made available for download. Canonical’s Utkarsh Gupta cautions (as always) that monthly snapshot images are not production ready nor should they be considered anything more than ‘throwaway…",
+      "content": "Development of Ubuntu 27.04 continues as a second monthly snapshot is made available for download. Canonical’s Utkarsh Gupta cautions (as always) that monthly snapshot images are not production ready nor should they be considered anything more than ‘throwaway artefacts’. The point of them is the same when they were introduced in 2025: to help Canonical test and iterate on a new build system that involves more automation and less human involvement. In almost all cases, anyone who is looking to test the upcoming release should instead download the most recent daily build image as it’ll be newer than a snapshot […]\n\nYou're reading Ubuntu 27.04 Snapshot 2 released for testing , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.",
+      "image": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/snapshot-2-1.webp?resize=406%2C232&ssl=1",
+      "images": [
+        {
+          "url": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/snapshot-2-1.webp?resize=406%2C232&ssl=1",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T22:21:00.000Z",
+      "sourceId": "omgubuntu",
+      "source": "OMG! Ubuntu",
+      "category": "software",
+      "lang": "en",
+      "addedAt": "2026-12-26T08:34:23.690Z"
+    },
+    {
+      "id": "1to3tz8",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "excerpt": "After years of work on Encave , the four-person Lithuanian development studio Imagination Port was counting on Steam’s Next Fest to provide the final visibility boost ahead of an Early Access release in May. The team had already decided against putting…",
+      "content": "After years of work on Encave , the four-person Lithuanian development studio Imagination Port was counting on Steam’s Next Fest to provide the final visibility boost ahead of an Early Access release in May. The team had already decided against putting together a demo for October’s Next Fest to spend more time polishing the game. But just last week they committed to the February Next Fest and spent the last of their available marketing budget on a Reddit advertising campaign around it.\n\nDays after Imagination Port made that ad commitment, Valve announced it was canceling the February Next Fest , citing an inability to handle “the volume of demos seeking review in time to participate.” Now, Imagination Port is one of many indie developers scrambling as the sudden cancellation of February's Next Fest throws their developmental, promotional, and financial calendars into chaos.\n\n“We are currently exploring every possible way to keep the project alive,” Encave developer Lukas Kleiza told Ars.\n\n“We have now effectively exhausted our financial runway,” Imagination Port developer Lukas Kleiza told Ars. “Our commercial launch strategy was built around the February Steam Next Fest … We will have to fire all the additional people that we are hiring, because the revenue won't be there when we will need it.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam-500x360.jpeg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/encave.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-06T12:15:42.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-26T08:34:23.690Z"
+    },
     {
       "id": "gh-1443519371",
       "title": "Dittobyte/Recompia: A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
@@ -14149,7 +14291,7 @@
       "url": "https://github.com/EstebanPdN/twilight-princess-3d",
       "excerpt": "Twilight Princess 3D: native New Nintendo 3DS port of The Legend of Zelda: Twilight Princess, with stereoscopic 3D, gyroscope aiming and a dual-screen interface.",
       "image": "",
-      "publishedAt": "2026-12-24T21:15:05Z",
+      "publishedAt": "2026-12-26T07:24:59Z",
       "addedAt": "2026-12-24T21:30:13.657Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -36673,7 +36815,7 @@
       "url": "https://github.com/ChupathingyCE/chupathingyce",
       "excerpt": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-26T08:31:13Z",
+      "publishedAt": "2026-12-26T08:33:35Z",
       "addedAt": "2026-12-23T09:04:23.024Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -39524,7 +39666,7 @@
       "url": "https://github.com/ElKiro1311/ffpr-recompiled",
       "excerpt": "FFPR Recomp: an unofficial Android port of the six Final Fantasy Pixel Remasters (PC), recompiled on the device from your own copies. No game files included.",
       "image": "",
-      "publishedAt": "2026-12-25T21:27:17Z",
+      "publishedAt": "2026-12-26T07:32:25Z",
       "addedAt": "2026-12-23T02:14:11.732Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -65979,30 +66121,6 @@
       "addedAt": "2026-12-21T18:52:10.699Z"
     },
     {
-      "id": "1rmqe5q",
-      "title": "Why Avengers: Doomsday And Secret Wars Could Hurt The MCU's Future",
-      "url": "https://www.slashfilm.com/2352129/why-avengers-doomsday-secret-wars-hurt-mcu-future/",
-      "excerpt": "It's clear that Avengers: Doomsday and Secret Wars are the MCU's attempt to course-correct after the uneven Multiverse Saga, but their approach is misguided.",
-      "content": "It's clear that Avengers: Doomsday and Secret Wars are the MCU's attempt to course-correct after the uneven Multiverse Saga, but their approach is misguided.",
-      "image": "https://www.slashfilm.com/img/gallery/why-avengers-doomsday-and-secret-wars-could-hurt-the-mcus-future/l-intro-1797874220.jpg",
-      "images": [
-        {
-          "url": "https://www.slashfilm.com/img/gallery/why-avengers-doomsday-and-secret-wars-could-hurt-the-mcus-future/l-intro-1797874220.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://www.slashfilm.com/img/gallery/why-avengers-doomsday-and-secret-wars-could-hurt-the-mcus-future/intro-1797874220.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-21T13:38:32.000Z",
-      "sourceId": "slashfilm",
-      "source": "SlashFilm",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-21T18:52:10.699Z"
-    },
-    {
       "id": "1a1mk7l",
       "title": "Запуск альфа-версии Fragmentary Order отложили на неопределённый срок",
       "url": "https://stopgame.ru/newsdata/73966/zapusk_alfa_versii_fragmentary_order_otlozhili_na_neopredelennyy_srok",
@@ -66289,30 +66407,6 @@
       "sourceId": "psu",
       "source": "PlayStation Universe",
       "category": "consoles",
-      "lang": "en",
-      "addedAt": "2026-12-21T18:52:10.699Z"
-    },
-    {
-      "id": "109ie7h",
-      "title": "Dune: Part Three's Paul Atreides Mirrors One Of Anime's Most Controversial Villains",
-      "url": "https://www.slashfilm.com/2352078/dune-part-three-paul-atreides-mirror-anime-villain-eren-yeager-attack-on-titan/",
-      "excerpt": "The story of Paul in the Dune trilogy mirrors the rise and fall of Eren Jaeger in the hugely popular Attack on Titan anime.",
-      "content": "The story of Paul in the Dune trilogy mirrors the rise and fall of Eren Jaeger in the hugely popular Attack on Titan anime.",
-      "image": "https://www.slashfilm.com/img/gallery/dune-part-threes-paul-atreides-mirrors-one-of-animes-most-controversial-villains/l-intro-1797857953.jpg",
-      "images": [
-        {
-          "url": "https://www.slashfilm.com/img/gallery/dune-part-threes-paul-atreides-mirrors-one-of-animes-most-controversial-villains/l-intro-1797857953.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://www.slashfilm.com/img/gallery/dune-part-threes-paul-atreides-mirrors-one-of-animes-most-controversial-villains/intro-1797857953.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-21T13:07:06.000Z",
-      "sourceId": "slashfilm",
-      "source": "SlashFilm",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-21T18:52:10.699Z"
     },
@@ -77515,26 +77609,6 @@
       "addedAt": "2026-12-20T08:42:35.866Z"
     },
     {
-      "id": "2l2klh",
-      "title": "\"Уже не в той лиге\": игроки высмеяли Activision за попытку поставить Call of Duty выше ремейка Zelda",
-      "url": "https://www.playground.ru/legend_of_zelda_ocarina_of_time/news/uzhe_ne_v_toj_lige_igroki_vysmeyali_activision_za_popytku_postavit_call_of_duty_vyshe_remejka_zelda-1901426",
-      "excerpt": "Игровое сообщество активно обсуждает ноябрьский отчет о продажах от аналитической компании Circana, который опроверг громкие осенние прогнозы руководства Activision. Ремейк The Legend of Zelda: Ocarina of Time обошел Call of Duty: Modern Warfare 4 в...",
-      "content": "Игровое сообщество активно обсуждает ноябрьский отчет о продажах от аналитической компании Circana, который опроверг громкие осенние прогнозы руководства Activision. Ремейк The Legend of Zelda: Ocarina of Time обошел Call of Duty: Modern Warfare 4 в...",
-      "image": "https://i.playground.ru/e/WgeauV5IVCQrE1p94a1DjQ.webp",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/WgeauV5IVCQrE1p94a1DjQ.webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-20T06:05:28.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-20T08:42:35.866Z"
-    },
-    {
       "id": "1cidbvt",
       "title": "Почему возможное возвращение памятника Дзержинскому на Лубянку — это очень тревожный сигнал для российского общества? Разбираемся в День чекиста",
       "url": "https://meduza.io/feature/2026/12/20/pochemu-vozmozhnoe-vozvraschenie-pamyatnika-dzerzhinskomu-na-lubyanku-eto-ochen-trevozhnyy-signal-dlya-rossiyskogo-obschestva",
@@ -77551,26 +77625,6 @@
       "sourceId": "meduza",
       "source": "Meduza",
       "category": "war",
-      "lang": "ru",
-      "addedAt": "2026-12-20T08:42:35.866Z"
-    },
-    {
-      "id": "1mdal8n",
-      "title": "Съемки новых \"Мстителей\" официально стартуют только в 2027 году",
-      "url": "https://www.playground.ru/misc/news/semki_novyh_mstitelej_ofitsialno_startuyut_tolko_v_2027_godu-1901422",
-      "excerpt": "Режиссер Джо Руссо подтвердил, что съемки фильма \"Мстители: Секретные войны\" еще даже не начинались. Команда студии пока не отсняла ни одного полноценного эпизода будущей картины.",
-      "content": "Режиссер Джо Руссо подтвердил, что съемки фильма \"Мстители: Секретные войны\" еще даже не начинались. Команда студии пока не отсняла ни одного полноценного эпизода будущей картины.",
-      "image": "https://i.playground.ru/e/FBd8y6Wt0Z93e2tRb-RzRw.webp",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/FBd8y6Wt0Z93e2tRb-RzRw.webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-20T05:57:29.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
       "lang": "ru",
       "addedAt": "2026-12-20T08:42:35.866Z"
     },
