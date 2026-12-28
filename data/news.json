@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T20:45:26.972Z",
-  "tookMs": 7550,
+  "generatedAt": "2026-12-28T21:07:11.374Z",
+  "tookMs": 8936,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 309,
+    "ai": 317,
     "games": 600,
     "announces": 12,
     "mobile": 0,
     "releases": 24,
     "rumors": 8,
     "software": 61,
-    "science": 197,
+    "science": 200,
     "entertainment": 600,
-    "ports": 316,
+    "ports": 318,
     "pc": 109,
     "consoles": 348,
     "hardware": 152,
-    "industry": 25,
-    "updates": 18,
+    "industry": 26,
+    "updates": 24,
     "aimods": 14,
-    "aisoft": 113,
-    "cars": 424,
-    "war": 581,
-    "total": 3911
+    "aisoft": 116,
+    "cars": 425,
+    "war": 582,
+    "total": 3936
   },
   "sourceCount": 89,
   "sources": [
@@ -704,21 +704,21 @@
       "error": "HTTP 429"
     },
     {
+      "source": "PlayStation Universe",
+      "url": "https://www.psu.com/feed/",
+      "error": "ответ не похож на RSS/Atom",
+      "reused": 10
+    },
+    {
       "source": "80.lv",
       "url": "https://80.lv/feed/",
       "error": "лента пуста",
-      "reused": 3
+      "reused": 2
     },
     {
       "source": "Kyiv Independent",
       "url": "https://kyivindependent.com/feed/",
       "error": "HTTP 404"
-    },
-    {
-      "source": "Ukrinform",
-      "url": "https://www.ukrinform.ua/rss/block-lastnews",
-      "error": "лента пуста",
-      "reused": 10
     },
     {
       "source": "Radio Svoboda",
@@ -733,6 +733,777 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1427712152",
+      "title": "tsapZ/TrapTeamRecomp: Unofficial native Windows port of Skylanders: Trap Team (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+      "url": "https://github.com/tsapZ/TrapTeamRecomp",
+      "excerpt": "Unofficial native Windows port of Skylanders: Trap Team (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+      "image": "",
+      "publishedAt": "2026-12-28T21:04:08Z",
+      "addedAt": "2026-12-28T21:07:06.818Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1422398343",
+      "title": "tsapZ/SwapForceRecomp: Unofficial native Windows port of Skylanders: Swap Force (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+      "url": "https://github.com/tsapZ/SwapForceRecomp",
+      "excerpt": "Unofficial native Windows port of Skylanders: Swap Force (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+      "image": "",
+      "publishedAt": "2026-12-28T21:04:04Z",
+      "addedAt": "2026-12-28T21:07:06.818Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "1k72728",
+      "title": "Разработчики Fragmentary Order не успели к декабрьскому запуску и перенесли альфа-тест на вторую половину января",
+      "url": "https://www.playground.ru/cor3/news/razrabotchiki_fragmentary_order_ne_uspeli_k_dekabrskomu_zapusku_i_perenesli_alfa_test_na_vtoruyu_polovinu_yanvarya-1904174",
+      "excerpt": "Команда Fragmentary Order, нового проекта Никиты Буянова, объявила о переносе начала альфа-тестирования на январь. Разработчики рассчитывали открыть доступ к сборке 21 декабря, однако не успели подготовить её к запланированной дате. Перед полноценным запуском…",
+      "content": "Команда Fragmentary Order, нового проекта Никиты Буянова, объявила о переносе начала альфа-тестирования на январь. Разработчики рассчитывали открыть доступ к сборке 21 декабря, однако не успели подготовить её к запланированной дате. Перед полноценным запуском студия решила...",
+      "image": "https://i.playground.ru/e/n576cMTrb78m53_hcPvqwg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/n576cMTrb78m53_hcPvqwg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-28T21:01:20.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "zcvsdi",
+      "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+      "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+      "excerpt": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons…",
+      "content": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, molecules can be excited stepwise into higher vibrational states. This process, known as vibrational ladder climbing (VLC), concentrates energy in a specific vibrational mode, providing a means of controlling molecular quantum states and chemical reaction dynamics.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/driving-surface-molecu-1.jpg",
+      "images": [
+        {
+          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/driving-surface-molecu-1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-28T21:00:01.000Z",
+      "sourceId": "physorg",
+      "source": "Phys.org",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "vf4nn0",
+      "title": "BondIt Media Capital Closes $50 Million Credit Facility With East West Bank",
+      "url": "https://deadline.com/2026/12/bondit-media-capital-credit-facility-east-west-bank-1237259232/",
+      "excerpt": "EXCLUSIVE: Indie financier BondIt Media Capital has closed a $50 million commercial bank credit facility with East West Bank, expanding the firm’s capacity to finance film, television, music and digital media and positioning it to compete for larger, more…",
+      "content": "EXCLUSIVE: Indie financier BondIt Media Capital has closed a $50 million commercial bank credit facility with East West Bank, expanding the firm’s capacity to finance film, television, music and digital media and positioning it to compete for larger, more complex transactions. The East West pact follows New York investment firm MEP Capital’s majority investment in […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Azure-Santa-Monica-Pier-Dual-Logos-1.png",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/Azure-Santa-Monica-Pier-Dual-Logos-1.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-28T21:00:00.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "d2s31m",
+      "title": "Фанаты выпустили полнометражный полуторачасовой фильм о Гарри Поттере и Малфоиде, созданный с помощью ИИ",
+      "url": "https://www.playground.ru/misc/news/fanaty_vypustili_polnometrazhnyj_polutorachasovoj_film_o_garri_pottere_i_malfoide_sozdannyj_s_pomoschyu_ii-1904173",
+      "excerpt": "Режиссер и автор популярного TikTok-канала из Германии под ником Psyern выпустил полную версию первой части своей фанатской фэнтези-трилогии - \"Draconia & Harry - Where Our Worlds Meet\". Картина длительностью 86 минут объединяет все ранее выходившие...",
+      "content": "Режиссер и автор популярного TikTok-канала из Германии под ником Psyern выпустил полную версию первой части своей фанатской фэнтези-трилогии - \"Draconia & Harry - Where Our Worlds Meet\". Картина длительностью 86 минут объединяет все ранее выходившие...",
+      "image": "https://i.playground.ru/e/q_b7iXwI262tU_5V0khdiw.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/q_b7iXwI262tU_5V0khdiw.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-28T20:59:24.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "6u7lfn",
+      "title": "На фронті 156 зіткнень, майже 40 з них сталися на Покровському напрямку",
+      "url": "https://www.ukrinform.ua/rubric-ato/4199754-na-fronti-156-zitknen-majze-40-z-nih-stalisa-na-pokrovskomu-napramku.html",
+      "excerpt": "НА фронті 156 бойових зіткнень, ворог здійснив 37 атак на позиції ЗСУ на Покровському напрямку, втративши при цьому майже 80 окупантів.",
+      "content": "НА фронті 156 бойових зіткнень, ворог здійснив 37 атак на позиції ЗСУ на Покровському напрямку, втративши при цьому майже 80 окупантів.",
+      "image": "https://static.ukrinform.com/photos/2026_03/thumb_files/630_360_1773951242-767.jpg",
+      "images": [
+        {
+          "url": "https://static.ukrinform.com/photos/2026_03/thumb_files/630_360_1773951242-767.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-28T20:57:24.000Z",
+      "sourceId": "ukrinform",
+      "source": "Ukrinform",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "vqw11y",
+      "title": "Everything We Know About ‘Bridgerton’ Season 5 So Far",
+      "url": "https://deadline.com/feature/bridgerton-season-5-news-updates-everything-we-know-1236867592/",
+      "excerpt": "As viewers retire the Cinderella slippers — or the white glove and Sophie’s amethyst necklace — they can look forward to Season 5 of Bridgerton following Francesca (Hannah Dodd) and Michaela’s (Masali Baduza) love story. It looks as though Season 6 will then…",
+      "content": "As viewers retire the Cinderella slippers — or the white glove and Sophie’s amethyst necklace — they can look forward to Season 5 of Bridgerton following Francesca (Hannah Dodd) and Michaela’s (Masali Baduza) love story. It looks as though Season 6 will then follow Eloise’s love story, because Brownell told Deadline that the two sisters […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/02/BRIDGERTON_406_Unit_03189R.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/02/BRIDGERTON_406_Unit_03189R.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/02/BRIDGERTON_405_Unit_02008R.jpg?w=1024&h=1000",
+          "alt": ""
+        },
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/02/BRIDGERTON_407_Unit_01274R.jpg?w=1024&h=1000",
+          "alt": ""
+        },
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/02/BRIDGERTON_406_Unit_09134R.jpg?w=1024&h=1000",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-28T20:55:29.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "ahuwue",
+      "title": "PlayStation UK посоветовала владельцам PS5 выбросить коробки от консолей — это противоречит её же правилам возврата",
+      "url": "https://dtf.ru/gameindustry/5502633-playstation-uk-vybrasyvat-korobki-ot-ps5",
+      "excerpt": "Игроки предостерегли не торопиться избавляться от упаковки.",
+      "content": "Игроки предостерегли не торопиться избавляться от упаковки.",
+      "image": "https://leonardo.osnova.io/79032396-e545-5a98-8fb5-ed00da0a3e46/",
+      "images": [
+        {
+          "url": "https://leonardo.osnova.io/79032396-e545-5a98-8fb5-ed00da0a3e46/",
+          "alt": ""
+        },
+        {
+          "url": "https://leonardo.osnova.io/1e9c6cc0-2655-5d85-97e3-f2a97213c042/",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-28T17:48:36.000Z",
+      "sourceId": "dtf",
+      "source": "DTF",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "wfkgjd",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "content": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-28T08:55:00.000Z",
+      "sourceId": "techcrunch-ai",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "1vw55av",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "excerpt": "Nintendo is capping off The Legend of Zelda 's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a…",
+      "content": "Nintendo is capping off The Legend of Zelda 's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the iconic music. Unfortunately, Link did not speak, so we still don't know what his voice sounds like.\n\nThe Zelda movie was first announced in 2023 , and since then Nintendo has been relatively quiet in terms of details. We know that Bo Bragason and Benjamin Evan Ainsworth have been cast as the main duo of Princess Zelda and Lin …",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "images": [
+        {
+          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "alt": "A still image from the live-action Legend of Zelda movie."
+        }
+      ],
+      "publishedAt": "2026-12-22T14:09:36.000Z",
+      "sourceId": "verge-ent",
+      "source": "The Verge Entertainment",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "16qpxdc",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "excerpt": "An AI conjecture machine unsettled biologists: Anthropic released over 250 AI-generated scientific hypotheses last week, sparking fierce debate. Some dismissed them as trivial; others found the sheer volume of credible ideas deeply unnerving. The real fight…",
+      "content": "• An AI conjecture machine unsettled biologists: Anthropic released over 250 AI-generated scientific hypotheses last week, sparking fierce debate. Some dismissed them as trivial; others found the sheer volume of credible ideas deeply unnerving.\n\n• The real fight is over who controls science: Anthropic is now paying scientists up to $120,000 to test Claude's ideas. It's a bargain that is dividing biologists: Fight for dwindling government dollars to test your own ideas, or take Anthropic’s money to do the pipetting for Claude?\n\n• Trust is eroding fast: Researchers allege Claude may be mining their private conversations for scientific leads. Several labs are abandoning Anthropic's tools entirely, fearing their own ideas are being quietly harvested.\n\n\" data-chronoton-post-id=\"1154381\" data-chronoton-expand-collapse=\"1\" data-chronoton-analytics-enabled=\"1\">\n\nThis story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here .\n\nLast Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.”\n\nThey were all any biologist could talk about last week. To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X.\n\nBut to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer number of credible ideas was unsettling. “It’s like somebody walked into your house and is walking around finding stuff that you haven’t found before, and pointing out all these problems,” he told me.\n\nHe felt a mixture of awe and anxiety about his own relevance: “You’re like, okay, well—great that these problems are being pointed out. But can I still live here? Is this still my house or or am I going to get pushed out?”\n\nAnthropic’s decision to flood the zone clearly struck a nerve with biologists, who have been hearing for months from AI boosters— including the company’s CEO, Dario Amodei—that the progress seen in mathematics this year is now coming for their field too. Some biologists are skeptical, pointing to a hurdle they face that mathematicians don’t: Math results can be proved, on paper, but breakthroughs in life sciences usually require years of experimentation with cells, tissues, or living organisms . To know whether Claude is exceptionally good at generating scientific ideas, in other words, someone has to do the experiments.\n\nWhat’s generating the most division among biologists is not a dispute over whether Claude’s ideas are good, but the fact Anthropic is now paying scientists to test them and, in doing so, may increasingly dominate how science is done. The company is offering a bargain that biologists are now debating: Fight for dwindling government dollars to test your own ideas, or take Anthropic’s money to do the pipetting for Claude?\n\nCentral to that bargain will be the number of scientists who think Claude’s nearly 300 leads are worth pursuing. Michael Eisen, a professor of genetics at UC Berkeley, wrote on X that Anthropic has essentially created “an automated way to generate top notch graduate student thesis proposals,” which he described as “legitimately cool.” Others have compared them to the sorts of questions a first-year postdoc might bring. They are, in other words, sharp questions. (Though it’s also worth noting how much whittling down the human scientists at Anthropic did: Claude generated 2.3 million leads and presented 60,000 to human scientists, who showed only 690 to a team of experts.)\n\nTo test them, scientists outside Anthropic can now apply for grants of up to $120,000 (the company plans to give away one grant per conjecture and spend up to $100 million on the program). Labs can design and run their own experiments, and Anthropic says it won’t dictate what they publish. But biologists have bristled at one provision in particular: Anthropic asks its recipients to publish results within six months.\n\n“It’s definitely too short,” Tom Ellis, a genomics researcher at Imperial College London, told me.\n\n“I’d guess that 90% of their conjectures won’t be testable in six months with $100K,” he says, simply because most of them are based on “finding weird stuff” in organisms that labs don’t commonly study: “No way our microbial lab could suddenly do a project on hummingbird immunology, for example.”\n\nOn top of the $120,000, Anthropic is offering $100,000 in credits for Claude. But the release of the conjectures has made some biologists less inclined to use Claude, for fear that their work might become fodder for its discoveries.\n\nOne researcher at Berkeley noticed similarities between one of the conjectures and what he had been talking about with the chatbot and alleged that Anthropic had allowed Claude to steal from his conversations (an Anthropic researcher denied this). A biologist at MIT suggested that Anthropic might be trying to find novel scientific insights by scouring messages the system flags for potential biosafety risk. A biologist at Seoul National University, among others , wrote on LinkedIn that he’s moving his lab away from Anthropic entirely because he no longer trusts that the company isn’t stealing his ideas. (Anthropic did not immediately respond to my requests for comment.)\n\nHere’s how the biologists most skeptical of Anthropic see it: The company is benefiting from open access to scientific data to build increasingly smart models, but then shutting the door behind it, using the smartest models for its own discoveries and making scientists pay to use less capable ones. (The allegations of snooping, coupled with the hubris of Silicon Valley types talking about “solving biology,” have only hardened that animosity.)\n\nBut Kukushkin at NYU is reluctant to cast Anthropic as the villain when many scientists feel that academia itself is broken. “It’s not like the system that we have is functioning incredibly,” he says. Biologists often cater to the research interests of a select few prestigious for-profit journals. Government funding for science has grown more precarious: Congress blocked the Trump administration’s proposed cuts to the National Institutes of Health, but scientists report funding delays, fewer grants , and shifting research priorities.\n\nAnthropic and other AI companies are stepping into the void. Anthropic’s proffered arrangement—an agreement to test Claude’s ideas in what one post called a Y Combinator for science—isn’t Kukushkin’s dream vision of discovery. But increasingly, he told me, “I just don’t think that we have any leverage.”\n\n“What do we have to offer from that world to the frontier labs?” he told me. “I guess just our hands.”\n\nUpdate: This article originally stated that “government funding for science has plummeted under the Trump administration.” That line has been updated since to more accurately reflect the fact that Congress has blocked proposed cuts to the National Institutes of Health but scientists report funding delays, fewer grants, and shifting research priorities.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T19:26:41.000Z",
+      "sourceId": "mit-ai",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "1vk1r2y",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "excerpt": "",
+      "content": "",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "sourceId": "hf-blog",
+      "source": "Hugging Face",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "1z0crwi",
+      "title": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast",
+      "url": "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/",
+      "excerpt": "On this episode of the Official XBOX Podcast, we’re sitting down with Jason Beaumont of the XBOX Experiences Team to go over all of the big updates to the console experience from this past year. TRANSCRIPT SPEAKER 1: Games in this podcast range from E to M. […",
+      "content": "On this episode of the Official XBOX Podcast, we’re sitting down with Jason Beaumont of the XBOX Experiences Team to go over all of the big updates to the console experience from this past year.\n\nTRANSCRIPT\n\nSPEAKER 1: Games in this podcast range from E to M.\n[ XBOX Sound ]\nJOSH STEIN: Hey, everybody.\nWelcome to the Official XBOX Podcast.\nIt’s the only podcast coming to you from inside XBOX.\nI’m Josh, and with 2026 quickly coming to a close, we felt like it was the perfect time to sit down with one of our favorite people here at XBOX to talk about the updates and changes to the console experience from this whole year.\nJoining us from the XBOX Experiences team is none other than Jason Beaumont.\nJason, welcome back to the show.\nJASON BEAUMONT: I’m so glad to be here.\nI always love stopping by.\nThis is a lot of fun.\nJOSH STEIN: I know.\nWe usually get to sit in the hallways and talk about video games, but now they want to make us do some work and talk about console updates.\nJASON BEAUMONT: That is most of our conversations.\nI totally agree.\n\nJOSH STEIN: Honestly, talking about console updates and games is both equally fun, so I’m going to jump in.\nThis year, players saw a steady run of updates, more than I think they’ve ever seen before.\nIf you’re an XBOX Console player, what changed for you this year?\nPlayers told us they wanted more ways to make their XBOX their own.\nThis year, we brought that to life through a whole bunch of different features, including things like groups on “Home,” greater customization, and really just finding new ways to give players more control over how their console looks and feels.\nWhether that’s something that you do every day, like finding the game you want and making that easier, or things that maybe you do less often, like making search better or making that clearer and cleaner, adding richer artwork to find all your favorites.\nOne thing we added was making it so that through Cloud Gaming, you can then jump into your games while they’re downloading or updating, so your downloads are continuing in the background, and then as the network conditions allow, we allow you to play the game over the cloud.\nJOSH STEIN: No more waiting to play.\nNo more waiting to play.\nYou can just jump right in.\nWe also wanted to find new ways for players to celebrate what they’ve accomplished.\nThat’s everything from tracking the progress you’ve had in the game to showcasing badges and milestones on your profile and in other places.\nReally, a lot of the themes this year were about also finding and making it easier to show that kind of progress and things that you’ve earned while playing games.\nJOSH STEIN: So when you look back, there were a lot of updates this year.\nWhat would you say is the theme of it all?\nIf I were to pick one, it’s really about giving players more control.\nThat was everything from adding additional features to customize “Home,” your profile.\nIt’s also a bunch of small behaviors that you do every night.\nThe mix of this was interesting.\nMaybe there are really big features like changing the startup animations or adding new dynamic backgrounds, but then we also want to intermingle those with some smaller features.\nThat way, we kept a steady drumbeat going.\nJOSH STEIN: I like the idea of a bit of a sandwich, so you get a little bit of your side.\nYou get your chips and your pickle, but then you also get your big ones there.\nJASON BEAUMONT: An example would be Mythic Achievements, right?\nWe really wanted to add to the fun of accomplishing your achievements, but that’s the thing you saw earlier in the year where we would drop maybe some smaller features.\nMythic Achievements weren’t out yet, but Achievements were maybe highlighted more in the UX, or now we added some additional tracking mechanisms.\nThose were all little breadcrumbs leading up to the larger feature release.\nJOSH STEIN: A lot of these started with the community, both internally and externally, I would say.\nInternally, our community of engineers, developers, and fans, like ourselves.\nWe talk about these things that we wish, we want, and we hope to see, but then also, of course, forums, online, XBOX Insiders, directly tapped into the community.\nAbsolutely.\nMy example before about Quick Resume is a good example of that, but there are also things like more groups on “Home.” We released a new version of “Home” a few years ago, and players were always asking, hey, how can I add more customization?\nOver that time period, we’ve been trying to find additional features, so removing games from your “Home” MRU or creating that immersive background mode, all things that made “Home” feel more like your home and not just our home.\nJOSH STEIN: Yeah, and some of these things can be little.\nI know, like, Gamertag length.\nSome of them can be much more complicated, like you choose your own custom boot-up animation.\nWhen you think about all the updates that the team has delivered this year, what do you think players are most excited about?\nI know this can be opinion-based, but I’m curious, even from your team’s point of view, what were you guys most excited to get out there and ship this year?\nI would say, like, the two things the team — there are really three things the team loved the most.\nI assume in a second I’m going to say four things, but first of all, they loved working on Disc-to-Digital.\nThat was just a really fun program to work on.\nAnother example of where that took the effort of multiple teams across XBOX and all started coming together, the second, was really those Mythic Achievements.\nI remember the morning that Mythic Achievements hit our Internal Insiders, me, you, and Jason Ronald were all sharing screenshots.\nWe were all turning around in our offices, taking pictures.\nJOSH STEIN: I had to know who had the — I felt like it was going to be Ronald, but between the three of us, I was like, all right, who on J-Squad is owning the top brag of the week here?\nJASON BEAUMONT: That’s right.\nThe other one that I loved was the startup animations.\nThis was work that the team was really excited about.\nSome of the original startup animations we had to go find all of the files for.\nJOSH STEIN: Oh, an archive dive.\nYeah, I think the original XBOX startup, one of the things the team noticed was that the left and right channels were swapped when in certain surround sound configurations.\nThen they even dove in, and they were, well, obviously, now’s our chance to fix that thing, right?\nIt was one of those things where I was like, how did you guys figure this out?\nThey were, well, we had to test the animation across multiple configurations.\nYou test it with stereo.\nYou test it just coming from a TV speaker.\nYou test it from Surround, and so you start to find all these little nuances, and so that’s an example of these really passionate feature areas where the team works to go the extra mile.\nIt was our 25th anniversary this year, and you and I, we’re really lucky.\nWe get to go out and talk to fans and hear their feedback and their ideas and what they’re excited about.\nOne thing that tied the 25th anniversary together for me was this combination of Disc-to-Digital and those original boot-up animations.\nOne thing I feel like fans have told me repeatedly is they can pull that XBOX 360 game out of their closet.\nThey can put it into their XBOX, and now, the convenience of opening it at any time because it’s digital, it brings them back to playing some games that they were playing earlier.\nThen you go into “Customization,” and you change your boot-up, and you also get that older boot-up animation.\nIt really can take you back to these moments in time where you had a really special time playing a game.\nThose two features combined bring all of that together.\nJOSH STEIN: It’s like your own XBOX time machine of nostalgia.\nAbsolutely.\nThat’s exactly it.\nThat’s a perfect way to think about it, and that’s just something that I think, especially during a year like this, players have told both of us that they’re really excited to relive.\nJOSH STEIN: That’s cool.\nI know one community that ate well was Achievement Hunters.\nThey got a lot of attention this year.\nWe talked a little bit about Mythic Achievements, including new ways to show off their profile badges, but they also got Milestone Badges, of course, the legendary Mythic Achievements.\nWhat do you think all these changes meant for that community to see it resonate there?\nBecause I know you’ve hopped online, you’ve seen some of the comments.\nJASON BEAUMONT: A hundred percent, yeah, Achievements have really been a core part of XBOX since the beginning.\nFor about 20 years, they’ve given players a way to celebrate everything from their first big win to finally completing a game they’ve been spending hundreds of hours playing.\nThey’re really a part of XBOX history.\nEverything from the sound to just saying things like “Achievement Unlocked.” That’s a core part of our internal and external culture.\nJOSH STEIN: It’s a brick in our foundation.\nJASON BEAUMONT: It is.\nIt is, and we’ve loved seeing how excited players have been about all the new badges and achievements this year, chasing a Mythic or trying to get your Gamerscore up.\nWe just kept trying to find new ways to add features to make that more exciting and fun for you.\nThe Milestone Badges are fun, so when we first started working on the Milestone Badges, the design team came, and they showed a couple of badges to us.\nWe were working and iterating and refining with them together, but then somebody was like, wait a second.\nWhat about the milestones that nobody has reached yet?\nWe were like, okay, well, let’s make those badges, but then maybe when we announce, we’ll hide those or gray them out or make them just something to chase.\nWe love doing the different Milestone Badges for both Gamerscore and for Mythics, but then we were always thinking about, well, what’s something fun for the community if we give them something they haven’t seen before?\nThat was about getting those additional badges in place.\nJOSH STEIN: I love that you guys took that achievement=hunting flavor and element and put it also in, well, what could it be?\nWho is going to unlock it?\nJASON BEAUMONT: That’s right.\nJOSH STEIN: What is that next thing going to be?\nJASON BEAUMONT: That’s right.\nI think one thing listeners may not realize is how much of us are doing achievement chasing and stuff like that at home and how much that is part of the conversation internally.\nI think you and I were chatting about Balatro before we went on, and chasing some of those final endgame achievements in Balatro is a lot of work.\nJOSH STEIN: I don’t know if I’m going to Mythic that one.\nThere are some Mythics I know I’ll never get, but then when I see that on my buddy’s badge or on his profile, that’s like a sign of respect.\nYeah, totally.\nJOSH STEIN: You really went the mile to get that, but it gives them something else to chase.\nJASON BEAUMONT: It absolutely does.\nJOSH STEIN: So achievements, obviously, being a big one, but some updates to players are a little less noticeable, like per-game Quick Resume settings or cloud play while a game is downloading.\nHow do these smaller updates come onto the team’s radar?\nHow do they find these little gems that just improve everyday play?\nOne is, it’s usually not the topic of the forum post.\nIt’s usually the comment somebody says later, right?\nSomeone will post about a bigger grievance that they have, right?\nThen as you read it and try to learn more about what players are experiencing, you start to notice some things that players talk about: better tile art or cleaning up parts of search.\nYou’ll hear players often just express these small frustrations.\nThe team tries to prioritize the things that sound like players are hitting often.\nJOSH STEIN: You’ll see recurring little themes.\nJASON BEAUMONT: Recurring little themes, exactly.\nIt’s definitely stuff worth going after, and then the other thing to remember is that we’re all playing games oursel",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T18:05:00.000Z",
+      "sourceId": "xbox-wire",
+      "source": "Xbox Wire",
+      "category": "updates",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "1yoxl4k",
+      "title": "So Your Agent Is Testing Its Own Assumptions",
+      "url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+      "excerpt": "",
+      "content": "",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T17:17:53.000Z",
+      "sourceId": "stackoverflow",
+      "source": "Stack Overflow",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "1vvkepi",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "excerpt": "",
+      "content": "",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "sourceId": "hf-blog",
+      "source": "Hugging Face",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "if18gx",
+      "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
+      "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
+      "excerpt": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, out today on PlayStation 5! Play Video Meet Tagah Tagah makes his fighting game debut after his big-screen introduction in Avatar Aang: The Last Airbender. Born a…",
+      "content": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, out today on PlayStation 5!\n\nPlay Video\n\nMeet Tagah\n\nTagah makes his fighting game debut after his big-screen introduction in Avatar Aang: The Last Airbender. Born a nonbender, he earned his airbending powers from Avatar Sonam’s staff thousands of years ago and became one of her most gifted and powerful students. He shares Aang’s dream of repopulating the skies with Airbenders, but his methods are far more aggressive. His radical ambitions put him at odds with the Avatar, and he spent the next 5,000 years sealed away on Mount Baihu. Team Avatar released him millennia later, but soon regretted it after he unleashed chaos.\n\nWIP sketches of Tagah’s support options: Avatar Sonam, The Denied, and Hami, his ancient air bison.\n\nTagah can also call on three support characters, each opening up a new way to play:\n\n• Avatar Sonam: Gives Tagah additional Flow usage in the air, for more movement and combo options.\n\n• The Denied: Lets Tagah extend combos by using Air Burst to cancel special moves.\n\n• Ancient Air Bison (Hami): Adds more flexibility to his Flow movement in the air.\n\nA different kind of airbender\n\nTagah plays unlike anyone else on the roster, according to QA Lead Darren Thornback. His Flow movement doubles as an attack, letting him blast himself across the screen with Storm Spear. He’s also the first fighter in the game with charge inputs to pull off his Thundering Javelin special move.\n\nTagah also has a trick no one else has: five critical hits based on his fight with Team Avatar in the film. Which ones you can land depends on the element your opponent bends.\n\nAgainst Earthbenders (Toph and Kyoshi): His air throw launches higher and earns an extra Energy Point. Standing C, Charged Storm Spear and Thundering Javelin also instantly break their armored moves, earning an Energy Point each time.\n\nAgainst Waterbenders (Katara, Korra and Nightmare Korra): Landing Charged Standing C earns an extra Energy Point, and Furious Tempest launches them higher.\n\nAgainst Firebenders (Zuko, Azula and Ozai): The B version of Tempest Heel launches them higher.\n\nAvatars can only be hit by the critical hits that match their primary element, while fellow Airbenders are spared entirely. “We wanted to focus on how his protectiveness of Airbenders and his experience with other elements had consumed him,” says Game Director Campbell Tran. Non-benders get a pass, too. “He’s really thinking of his experiences in the past.” Tran says.\n\nSo how do you play him? Tagah mixes rushdown with zoning. “Use Thundering Javelin to keep opponents at bay, then go in with Storm Spear and his big normal attacks,” Thornback says. “Deciding the right mix of patience and aggression will be key to mastering him.” New players should get comfortable with charge inputs, and the newly added in-game Tutorial and Trials for Tagah are a great place to start.\n\nBringing Tagah to life\n\nTran says the team’s starting point was Tagah’s fight against Team Avatar in the film. “He has a very distinct, explosive method of fighting that really contrasts against other Airbenders shown in the series,” he explains. Mega fans might also catch that the pose Tagah strikes during his throw comes from an earlier storyboard version of that fight, shared online by one of the film’s storyboard artists.\n\nFor Art Director Santiago R. Villa, one detail stood above the rest: Tagah’s cape. “Because it was our first cape, it felt like a rich character of its own,” Villa says, “and we always encouraged animators to use it as a secondary layer of storytelling to sell the weight and emotion of Tagah’s movements.”\n\nSketches of Tagah detailing cape movement\n\nEven his size took work: the team went through up to seven versions of Tagah’s proportions, measuring him against the roster, before his silhouette worked.\n\nTagah’s WIP Character Sheet, he’s a big guy.\n\nWant to see him in action? Check out this exclusive Tagah match.\n\nPlay Video\n\nAlso in patch 5.0\n\nPatch 5.0 opens up a new place to settle the score: Jharana Temple, straight from the film’s final chapter. The battle takes place on a falling section of the temple, with debris and wreckage rushing past mid-fight. Two new support packs (Baby and Winter) add six support skins, each with a matching fighter color.\n\nPatch 5.0 is available now on PlayStation 5, and Tagah is free for everyone until December 27. Download him before then and he’s yours to keep. After that, he’s $6.99. Tagah’s content includes 10 colors, an announcer voiceover and a unique HUD. The Winter and Baby Support Packs ($4.99 each) and Jharana Temple stage ($2.99) are available now too. Thanks for all your support this first year. There’s much more coming next year. Happy holidays!",
+      "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg",
+      "images": [
+        {
+          "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg",
+          "alt": "Tagah Joins Avatar Legends: The Fighting Game on PS5"
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55710414725_5be7c81a97_4k.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55710414755_d65727c87f_4k.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55710414720_de03bb1bdc_4k.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55710414805_3c325bf836_4k.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55710414700_638bf6495f_4k.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55709022352_e487c1b997_4k.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55710126318_9ed019253a_5k.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T17:00:40.000Z",
+      "sourceId": "ps-blog",
+      "source": "PlayStation Blog",
+      "category": "updates",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "a2qy9a",
+      "title": "We may have spotted a cluster of the Universe's first stars",
+      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+      "excerpt": "The Universe began as a mixture of hydrogen and helium, with a tiny bit of lithium and almost none of the heavier elements. This made the formation of the first stars difficult. We have plenty of theoretical models about how these stars formed and what they…",
+      "content": "The Universe began as a mixture of hydrogen and helium, with a tiny bit of lithium and almost none of the heavier elements. This made the formation of the first stars difficult. We have plenty of theoretical models about how these stars formed and what they looked like, but very little data to compare them with. Now, though, researchers are saying they may have found a cloud of gas illuminated by the light of the very first stars.\n\nNew data from the Webb telescope indicates that the gas, located in the distant Universe, contains copious amounts of hydrogen and helium, but no heavier elements. And the photons it emits indicate it's being lit by intense UV radiation—radiation the first stars likely produced in abundance.\n\nThe first stars\n\nIt might seem counterintuitive, but you need to get rid of a lot of energy to make a star. The gravitational collapse of a cloud of gas imparts a lot of energy into the gas's atoms, which will push against the gravitational pull that is acting to draw it all into a single body. To get the gas to actually condense into a star, you have to get rid of some of that energy.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-500x500-1797870479.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T16:54:31.000Z",
+      "sourceId": "arsscience",
+      "source": "Ars Technica Science",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "p1cw88",
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "excerpt": "On October 21, the theoretical computer scientist Ryan Williams of the Massachusetts Institute of Technology emailed four prominent colleagues and asked them to entertain a hypothetical: Suppose OpenAI approached you about a momentous new breakthrough and…",
+      "content": "On October 21, the theoretical computer scientist Ryan Williams of the Massachusetts Institute of Technology emailed four prominent colleagues and asked them to entertain a hypothetical: Suppose OpenAI approached you about a momentous new breakthrough and asked you to “shepherd” it into a readable paper for human beings. What, he asked, would you do? No one was fooled by his talk of…\n\nSource",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp",
+      "images": [
+        {
+          "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T16:25:56.000Z",
+      "sourceId": "quanta",
+      "source": "Quanta Magazine",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "kizi1g",
+      "title": "The Top 6 Tech Policy Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+      "excerpt": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the…",
+      "content": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address its harms.\n\n2026 is the first year we have covered technology policy as an explicit beat. At the start of the year, I thought three things would fill my beat. First, the efforts by countries to exert sovereignty over their technology . Second, the continued rise of surveillance and the death of privacy. And third, the response: sousveillance, or ordinary people resisting and watching the watchers. The artificial intelligence boom, and conversations about how to handle it, are also everywhere in our top tech policy stories from this year.\n\n1. Can a Radioactive Ore Break China’s Grip on Rare Earths?\n\nLynas Rare Earths\n\nThe superpowers and those countries wedged between them alike are fearful of their dependency on one another for everything, including critical minerals and AI software. AI data centers, for example, need those minerals for their cooling systems. Retiring editor Glenn Zorpette wrote a globe-spanning swan song of a feature that reveals how companies around the world are trying to extract critical minerals such as neodymium, praseodymium, and dysprosium from a widely available ore called monazite.\n\n2. The Race to Build a “Find My” for AI Chips\n\nNicole Millman; Source images: iStock\n\nThis year, the U.S. anxiety over China’s access to its top AI chips landed Nvidia CEO Jensen Huang before lawmakers . An engineering challenge underneath the politics is how to track the physical location of class-leading AI chips. Contributing editor Rina Diane Caballar reported on the leading technical approaches to tracking and detecting AI chips, like consumer “Find My” services help locate Apple phones and other devices.\n\n3. Facial Recognition Is Spreading Everywhere\n\nAdvances in machine learning and cheap cameras mean that in many public places you can assume a machine knows your face. That’s handy for some things, like unlocking your phone, and scary for others, like when algorithmic bias rears its head, as we showed in our April data visualization .\n\n4. Adversarial Fashion Confronts Surveillance Norms\n\nUrban Privacy\n\nSome people are fighting back against the feeling of being tracked with “ adversarial fashion ” clothing designed with patterns that confuse machine-vision systems. They may not work for long, because machine-vision algorithms evolve quickly. At the very least, the clothes signal to other humans that the wearer is not okay with ubiquitous technical surveillance .\n\n5. China’s Regulators Take Aim at “AI Boyfriends”\n\nNicole Millman; Source images: CFOTO/Getty Images; iStock\n\nPeople and governments are also reconsidering their sometimes-toxic relationships with AI. Freelance contributor David Berreby writes about anthropomorphic AI chatbots that act as romantic partners . He cites a survey in which about 60 percent of respondents claimed to have virtual partners. In July, China’s Cyberspace Administration and other agencies banned the romance-bots. Sometimes tech policy is heartbreaking.\n\n6. Pakistani Judges Give Their Verdict on JudgeGPT\n\nNicole Millman\n\nIn Pakistan, meanwhile, federal judges tested whether AI training could improve their legal research and productivity. Contributing editor Edd Gent writes that AI-assisted judges saved a lot of time . Their rulings also had somewhat lower appeal rates than those in a control group, while saving judges a lot of time. JudgeGPT may be less romantic than an AI companion, but maybe it will prove more useful.",
+      "image": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-hand-using-a-fountain-pen-to-draw-circuitry-patterns.jpg?id=68943781&width=980",
+      "images": [
+        {
+          "url": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-hand-using-a-fountain-pen-to-draw-circuitry-patterns.jpg?id=68943781&width=980",
+          "alt": ""
+        },
+        {
+          "url": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-hand-using-a-fountain-pen-to-draw-circuitry-patterns.jpg?id=68943781&width=2000&height=1500&coordinates=400%2C0%2C400%2C0",
+          "alt": ""
+        },
+        {
+          "url": "https://spectrum.ieee.org/media-library/text.png?id=67033315&width=980",
+          "alt": "text"
+        },
+        {
+          "url": "https://spectrum.ieee.org/media-library/a-single-earth-moving-vehicle-drives-on-a-terraced-area-in-a-surface-mine.jpg?id=68422625&width=980",
+          "alt": "A single earth-moving vehicle drives on a terraced area in a surface mine."
+        },
+        {
+          "url": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-radar-scanning-a-large-computer-chip-with-pieces-of-the-chip-featuring-different-regions-of-the-un.jpg?id=68612492&width=980",
+          "alt": "Conceptual illustration of a radar scanning a large computer chip, with pieces of the chip featuring different regions of the United States of America and China"
+        },
+        {
+          "url": "https://spectrum.ieee.org/media-library/infographic-of-34-orange-icons-representing-dark-skinned-women-and-one-blue-icon-representing-light-skinned-men.jpg?id=65407585&width=980",
+          "alt": "Infographic of 34 orange icons representing dark-skinned women, and one blue icon representing light-skinned men."
+        },
+        {
+          "url": "https://spectrum.ieee.org/media-library/two-young-adults-wearing-hooded-sweatshirts-with-abstract-black-and-white-patterns.jpg?id=67764229&width=980",
+          "alt": "Two young adults wearing hooded sweatshirts with abstract black and white patterns."
+        },
+        {
+          "url": "https://spectrum.ieee.org/media-library/collage-of-the-female-avatar-used-as-doubao-u2019s-mascot-with-message-bubbles-dangling-from-her-hand-on-puppet-strings.jpg?id=67740919&width=980",
+          "alt": "Collage of the female avatar used as Doubao\\u2019s mascot, with message bubbles dangling from her hand on puppet strings."
+        },
+        {
+          "url": "https://spectrum.ieee.org/media-library/illustration-of-a-translucent-gavel-against-a-background-of-legal-books.jpg?id=67600001&width=980",
+          "alt": "Illustration of a translucent gavel against a background of legal books."
+        }
+      ],
+      "publishedAt": "2026-12-21T16:00:02.000Z",
+      "sourceId": "ieee-ai",
+      "source": "IEEE Spectrum AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "lq3xpf",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "excerpt": "You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context? Laura Coursen ( @lecoursen ), a technical writer at GitHub, built a…",
+      "content": "You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context?\n\nLaura Coursen ( @lecoursen ), a technical writer at GitHub, built a Copilot skill to find and open the pages she needs to check. Laura still does the review.\n\nI like the line Laura drew. She handed off the setup and kept the judgment. Try asking yourself: What do I want Copilot to get ready for me?\n\nAn agent skill is a folder with a SKILL.md file that tells Copilot when and how to do a task. You can share that folder with a teammate, review changes in a pull request and improve the instructions together.\n\nTry your first skill in the GitHub Copilot app\n\nFirst, teach Copilot to tell articles from shared snippets by looking at their file paths. You don’t need the GitHub Docs repository or any of the example files. Copilot will classify the names you give it.\n\nDownload the GitHub Copilot app and sign in. Start a local session in a repository you trust.\n\n1. Write the instructions\n\nAsk Copilot to create .github/skills/sort-docs/SKILL.md in this session using the text below. Review the file in Changes.\n\n---\nname: sort-docs\ndescription: Classify a list of documentation paths before a review.\n---\nUse only the paths supplied in the prompt. Don't use tools.\nPrint one line per path, in order: label, colon, space, path.\nUse these labels:\n- Article for .md paths under content/\n- Shared snippet for .md paths under data/reusables/\n- Check manually for everything else\n\n2. Run the skill\n\nType /skills reload , then ask:\n\nUse the sort-docs skill to classify content/start.md\nand data/reusables/auth.md.\n\nCheck that Copilot used sort-docs. Compare the result with the example below.\n\nArticle: content/start.md\nShared snippet: data/reusables/auth.md\n\nIf the skill doesn’t appear, check the file path in Changes and open Customize > Skills in the app.\n\n3. Test an unfamiliar file path\n\nAsk, “Use the sort-docs skill to classify README.md.” You should get Check manually: README.md . That’s deliberate. The folder names are a convention we chose for this example. Your project might use different ones.\n\nNow go back to that pull request. Suppose the only file that changed was data/reusables/auth.md . Our skill flags it as a shared snippet. How do you find the pages that use it?\n\nIn a project that includes snippets by filename, search for auth.md in your editor. If content/sign-in.md includes it, add the sign-in guide to your review list. That page never appeared in the diff. Laura’s skill helps with this next step. Ours only sorts paths.\n\nFour more workflows at GitHub\n\nYou can adapt these example prompts to your own tools and permissions. Dan’s plugin is also publicly available.\n\nCheck a contract summary against the source\n\nThe workflow: Dan Velton ( @dvelton ) in GitHub Legal checks AI summaries against the source. A section number tells you where to look. It doesn’t tell you whether the summary got the clause right.\n\nThe prompt: “Show me the exact language behind each claim in this summary.”\n\nThe skill: Dan’s Eyeball plugin includes a skill that puts highlighted screenshots of relevant excerpts next to the analysis in a Word document.\n\nWhy it works: Dan can compare the AI tool's claim with the clause and decide whether he agrees with the interpretation.\n\nKeep captions clear of video controls\n\nThe workflow: Amanda Evans Kramer ( @al-evans ) works on social media at GitHub. A transcript can get every word right and still leave a viewer trying to read a caption behind a button.\n\nThe prompt: “Add captions to this vertical clip using the attached SRT. Keep the text clear of the app UI on Instagram Reels and TikTok.”\n\nThe skill: embed-captions breaks the supplied captions into short cues and burns them into the video. It uses Mona Sans in a rounded box, with captions placed in a safe zone away from platform controls.\n\nWhy it works: The workflow makes caption placement consistent across clips. It also aligns captions to speech and scene cuts, then checks the rendered video for timing issues and flashes.\n\nCheck for a reply before following up\n\nIf I ask a question in a message and someone answers on a GitHub Issue, I want to find that reply before I send a follow-up email.\n\nSo I ask, “Who am I waiting on this week?”\n\nI call my skill Cat Herder. It looks for replies across conversations, emails, and GitHub threads it can access. If it can’t find an answer, it drafts a follow-up for me to review.\n\nSometimes I check the thread and decide nobody needs another ping. When someone does, I edit the draft and send it myself.\n\nCompare uptime targets with team guidelines\n\nThe workflow: Mike Crittenden ( @crittermike ), an engineering manager at GitHub, compares a service’s uptime target with GitHub’s internal guidelines.\n\nThe prompt: “Where does this service’s uptime target differ from our guidelines?”\n\nThe skill: Mike’s slo-review compares the service level objective, or SLO, with the guidelines and lists differences for the team to review.\n\nWhy it works: The team can start with a specific difference and decide whether to change the target or explain the exception.\n\nGive a teammate a turn\n\nPick a workflow you repeat. Write down one input, the result you expect, and a case where you’d rather have Copilot ask you than guess. Keep the first version small enough to check by hand.\n\nTo share your skill with a project, open a pull request with .github/skills/ /SKILL.md . Link to it from the README. Include the command, sample input and expected output.\n\nAsk a teammate to try the skill on your branch without you there to explain it. Use their first question to improve SKILL.md .\n\nEach person needs access to the repository, Copilot, and any tools or data the workflow uses. Instructions don’t grant or restrict permissions. Use the permission settings in your tools to limit what a skill can do.\n\nWhere to go next\n\nUse a skill across projects. For personal use, put it in ~/.copilot/skills/ /SKILL.md . For a team collection, create a private repository such as my-skills with a skills/ /SKILL.md folder structure. Give teammates read access. That alone won’t load the skills. After reviewing a skill, they can copy its whole folder into ~/.copilot/skills/ and start a new local session in the app.\n\nPrefer the terminal? Start copilot in the same project and enter /sort-docs content/start.md data/reusables/auth.md .\n\nOptionally, preview a public skill with GitHub CLI. Install GitHub CLI if you want to use this optional path. This is a different tool from the GitHub Copilot app and Copilot CLI. With GitHub CLI 2.90.0 or later , run this in your terminal:\n\ngh skill preview github/awesome-copilot documentation-writer\n\nThis shows you the instructions. It doesn’t install the skill or write documentation. Review the files and any scripts before you install a skill . If you adapt someone else’s work, check the license, and keep any required attribution.\n\nContribute your own skill. Remove private details and check that you have permission to share it. If it fills a gap in Awesome Copilot, follow the contribution guide to propose it.\n\nYou can ask for help in GitHub Community . For more on sharing skills across tools, see Build once, run on any agent .\n\nReady to try it? Download the GitHub Copilot app and build sort-docs, then change one rule to match how your team works.\n\nThe GitHub Blog .",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "sourceId": "githubblog",
+      "source": "GitHub Blog",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "xc8d6y",
+      "title": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
+      "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
+      "excerpt": "Today, we’re launching official mod support for S.T.A.L.K.E.R. 2: Heart of Chornobyl on PS5 through the in-game Mod Browser. You can expect: The most popular mods, available to install today Mods of every size, from small tweaks to big changes and overhauls…",
+      "content": "Today, we’re launching official mod support for S.T.A.L.K.E.R. 2: Heart of Chornobyl on PS5 through the in-game Mod Browser. You can expect:\n\n• The most popular mods, available to install today\n\n• Mods of every size, from small tweaks to big changes and overhauls\n\n• One-click installs\n\n• More mods on the way\n\nPlus, a first look at what’s next for modding.\n\nThe Day 0 mods, already available\n\nWe wanted to pick the team’s favorites for this post, since almost everyone on the GSC Game World team has tried a S.T.A.L.K.E.R. mod at least once, whether in the original trilogy or in S.T.A.L.K.E.R. 2.\n\nBut we quickly found out that everyone has a different favorite. Some of us go for weapon mods, some for combat and peaceful AI adjustments, some try new or overhauled mechanics, and some just want to tweak or add one small thing. There’s far more on PS5 than fits in one post, so here’s a selection from across the board to start with.\n\nAdd some challenge to your survival and make combat a bit more realistic and hardcore. With Master difficulty on top, good luck surviving that.\n\n• With Better Ballistics Redux , tougher mechanics, scarce loot and brutal gunplay make every move a fight for survival.\n\n• Realistic Death Animations show you exactly where your shot landed.\n\n• Living Zone sends the worst mutants out after dark and keeps some regions deadly no matter how far you’ve come.\n\n• Tacticool gives you a more aggressive grip on your weapon.\n\nOr live the stalker’s life, wandering off the road and taking whatever work turns up.\n\n• MoreSideQuestOptions lets you pick any side job a quest-giver has.\n\n• BetterQuestRewards makes the long, dangerous trips pay off more.\n\n• Alife Found A Way changes where stalkers and mutants come from, so you never quite know who you’ll meet on a familiar road.\n\n• With RareNPCDrops , the odd fallen enemy might be carrying a detector or an artifact.\n\nThen there’s the look and sound of the Zone.\n\n• Dynamic Weather Overhaul brings 14 weather types, from hazy overcast to lightning-charged supercells, and can turn a clear morning into a storm by noon.\n\n• Enhanced Combat VFX reworks muzzle flashes and gunsmoke for every type of weapon.\n\n• When an Emission rolls in, the Emission Warning System sounds the sirens.\n\n• Make time for a trip to Kaimanov’s Duga , where lightning and psi-radiation now crackle around the giant radar.\n\nAnd if you only want to change one thing, that works too.\n\n• Travel lighter and run further with Shay’s QoL changes .\n\n• Distant Horizons lets you spot life further out.\n\n• Steady your aim behind the scope with HoldYourBreath .\n\n• NoFallDamage lets you drop from any height without a scratch.\n\nAll of these come from S.T.A.L.K.E.R. 2’s modding community, hundreds of modmakers strong, and we want to thank every one of them, especially Shay, Kazz, Feliche, sdwvit, letswoolgather and Kaimanov, whose work you just read about. Our content creators are keeping up, too: take a look at this Modding Showcase trailer made by our community member Mozi.\n\nPlay Video\n\nHow do I get mods on PS5?\n\nIt takes a few inputs: open the Mod Browser from the main menu, pick a mod you like, press Download, and you’re set. Read each mod’s description carefully before you install, as some mods change the same parts of the game and may not work together. Some mods may also affect performance. Also, using mods disables achievements.\n\nPlans for the future of S.T.A.L.K.E.R. 2 modding\n\nWith the next major Zone Kit update, planned for early 2027, modmakers get our internal debug tool in Zone Kit “Play In Editor” sessions to test and polish their work faster. We’re also looking into ways to make it simpler for modmakers to bring their mods to consoles, and there’s more we’ll share separately.\n\nToday’s Update 2.1.5, the one that brings mods to PS5, also opens up more of the game’s data to modmakers and adds some features they’ve been asking for. To make more room for mods, the update raises the space for mod data to 20 GB. This adds to the game’s size on every PS5.\n\nWe’ve published a modding breakdown of Update 2.1.5 , with more technical details on this and future updates, plus an updated form to apply for the Zone Kit Closed Beta for those modmakers who want to try new features early.\n\nMods are here to stay\n\nPick the ones that suit how you play and change the Zone your way. If you haven’t set foot in the Zone yet, S.T.A.L.K.E.R. 2: Heart of Chornobyl is available now on PS5 . And if you missed it, check out S.T.A.L.K.E.R. 2: Cost of Hope, the first story expansion we released in August. It takes you straight to the conflict between Duty and Freedom in new regions, including the Chornobyl Nuclear Power Plant and Iron Forest.\n\nGood hunting, stalkers.",
+      "image": "https://live.staticflickr.com/65535/55712475526_1704fd79e4_k.jpg",
+      "images": [
+        {
+          "url": "https://live.staticflickr.com/65535/55712475526_1704fd79e4_k.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg",
+          "alt": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today"
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55712602813_0ef1dc8a44_k.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T15:00:28.000Z",
+      "sourceId": "ps-blog",
+      "source": "PlayStation Blog",
+      "category": "updates",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "1pc6n22",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "content": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "9o6xw1",
+      "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
+      "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
+      "excerpt": "As the holidays draw near and our calendars clear up for the year, there’s no better time to start thinking about the games we’re going to play over the festive break. From new adventures still sitting on our backlogs to familiar worlds we’re longing to…",
+      "content": "As the holidays draw near and our calendars clear up for the year, there’s no better time to start thinking about the games we’re going to play over the festive break. From new adventures still sitting on our backlogs to familiar worlds we’re longing to revisit – there’s something for everyone to enjoy across XBOX. \n\nThis holiday season is a special one for XBOX players. As XBOX passes the 25-year milestone, we’re looking back at just a few of the incredible games that have helped shape decades of entertainment, from modern AAA epics to nostalgic classics.\n\nAnd, with a Game Pass Ultimate subscription, players can enjoy titles spanning four generations of XBOX – from the original console, XBOX 360 and XBOX One eras, right through to today’s XBOX Series X|S and XBOX on PC library – making it easier than ever to revisit old forgotten classics or discover your next favorite game. Here are just some of the incredible games you can try out today: \n\nAvowed\n\nExplore the Living Lands, a mysterious island where adventure and danger await. Avowed is a first-person fantasy action-RPG from the award-winning Obsidian Entertainment team, set in Eora, the world first introduced in the Pillars of Eternity franchise (more on those games below). As an envoy of the distant land of Aedyr, you must investigate rumors of a spreading plague across an untamed island rich in secrets, perilous wilderness, and meaningful choices.\n\nAvowed is available on XBOX Series X|S, XBOX on PC, Cloud, and with Game Pass. Play it on both console and PC at no additional cost with XBOX Play Anywhere.\n\nDiablo IV\n\nBattle the minions of Hell with endless evil to slay, countless abilities to master, and nightmarish dungeons full of legendary loot. Play the campaign solo or with friends and meet memorable characters in a beautifully dark open world tied together with a gripping story campaign. Then continue the adventure with the latest expansion, Lord of Hatred , which also includes Vessel of Hatred, Diablo IV’s first expansion .\n\nDiablo IV is available on XBOX Series X|S, XBOX One, XBOX on PC, and with Game Pass.\n\nDOOM: The Dark Ages\n\nA prequel to the critically acclaimed DOOM (2016) and DOOM Eternal , this third entry in the modern DOOM series tells an epic cinematic story worthy of the Slayer’s legend. Step into the blood-stained boots of the DOOM Slayer in a dark, never-before-seen medieval war against Hell – then continue that struggle when Hell freezes over in DOOM: The Dark Ages | Revelations , an all-new campaign expansion released earlier this year that unleashes a brutal new chapter of the Slayer’s saga.\n\nDOOM: The Dark Ages is available on XBOX Series X|S, XBOX on PC, Cloud, and with Game Pass. Play it on both console and PC at no additional cost with XBOX Play Anywhere.\n\nThe Elder Scrolls IV: Oblivion Remastered\n\nThis remastered edition brings the XBOX 360 2006 Game of the Year into the modern era with stunning new visuals and refined gameplay. Rediscover the vast land of Cyrodiil and stop the forces of Oblivion from conquering it in one of the greatest RPGs ever.\n\nThe Elder Scrolls IV: Oblivion Remastered is available on XBOX Series X|S, XBOX on PC, Cloud, and with Game Pass. Play it on both console and PC at no additional cost with XBOX Play Anywhere.\n\nThe Elder Scrolls Online: Standard Edition\n\nIf the wait for T he Elder Scrolls VI: Sentinel has you itching for adventure, don’t sleep on The Elder Scrolls Online . The base game, available with Game Pass, has hundreds of hours of adventures waiting for you, with both Greymoor and Markarth now available with ESO ‘s base game to help you brush up on your Skyrim lore before the launch of the brand-new Winterhold zone and storyline next year. Winterhold will arrive as part of The Elder Scrolls Online Season Three in early 2027.This new major zone and storyline will arrive as part of The Elder Scrolls Online Season Three in early 2027.\n\nThe Elder Scrolls Online is available on XBOX Series X|S, XBOX One, XBOX on PC, Cloud, and with Game Pass. Play it on both console and PC at no additional cost with XBOX Play Anywhere.\n\nThe Elder Scrolls V: Skyrim: Special Edition\n\nHow many Skyrim playthroughs is too many? That’s right, there’s no such thing. When the temperature drops and snow begins to fall, the correct thing to do is head back to the brisk home of the Nords. As the fated Dragonborn, wield the power of ancient dragons and uncover their history in Bethesda’s seminal RPG, in a world that is both timeless and endlessly replayable.\n\nThe extended holiday break is the perfect time to disappear into the rugged mountains of Skyrim, available on XBOX Series X|S and XBOX on PC.\n\nFallout 76\n\nIf the Wasteland is your preferred destination this season, Fallout 76 has you covered. Build the survivor you want using Fallout’s iconic S.P.E.C.I.A.L. system. Become a heavily armored Power Armor tank, a stealthy sniper, a gunslinging cowboy, a melee brawler, or create a build that’s uniquely your own. After rounding out another year of great content, Fallout 76 ’s pets are going beyond the C.A.M.P. and joining you in the Wasteland – the free World Pets update (available now) will let you take your cat, dog, or radhog, or even a domesticated Deathclaw (seriously) out on adventure.\n\nFallout 76 is available on XBOX Series X|S, XBOX One, Cloud, and with Game Pass.\n\nFallout: New Vegas\n\nThe second season of Prime Video’s “Fallout” reflects back to Obsidian’s beloved entry in the series, Fallout: New Vegas, which still holds up as an exceptionally compelling RPG over 15 years after release.\n\nYou play as a courier delivering a mysterious poker chip and left for dead in the Mojave Desert. Following the man that did you dirty weaves you through both sides of a war between Caesar’s Legion and the New California Republic over the Hoover Dam, with the enigmatic Mr. House pulling strings in the middle. Ultimately, your choices will shape the balance of power in the whole region. With Obsidian early in development on a new Fallout game, take some time to go back and see what has fans so excited.\n\nFallout: New Vegas is available on XBOX One, XBOX Series X|S and XBOX on PC, and with Game Pass.\n\nForza Horizon 6\n\nFew games capture the pure joy of getting behind the wheel like Forza Horizon 6 , which takes players on a tour around a stunning recreation of Japan. Explore the region’s spectacular roads and breathtaking scenery, and race up the ranks of the Horizon Festival in your pursuit to become a racing legend. Forza Horizon 6 is perfect to pick up for a quick race, but difficult to put down, and its rotating in-game seasons will see a thick blanket of snow land just as the holidays begin, for an extra wintry experience.\n\nGet some racing practice in for Forza Horizon 6: Racers Paradise , the all-new expansion coming to Forza Horizon 6 on January 21, 2027. Take the wheel on XBOX Series X|S, XBOX on PC, Game Pass, and with Cloud Gaming via XBOX Play Anywhere.\n\nGears of War: E-Day\n\nGears of War has reigned as one of XBOX’s defining franchises for two decades, and Gears of War: E-Day takes players back to the moment everything started. Set 14 years before the events of the first game, E-Day is a gripping origin story that sees Marcus and Dom experience the emergence of the Locust Horde, and the fight for survival that erupts across the city of Kalona. Jump in alone or with up to four players online, or enjoy the campaign with two-player, split-screen co-op on console, like the old days.\n\nE-Day also reintroduces Gears of War’s multiplayer action – bringing back Gears’ iconic PvP and PvE modes, alongside Horde Siege, a new co-op mode built especially for E-Day’s immense open-world. Gears of War: E-Day is available on XBOX Series X|S, XBOX on PC, Game Pass, and you can enjoy it across console and PC at no additional cost with XBOX Play Anywhere.\n\nGrabbed by the Ghoulies\n\nExperience one of Rare’s classic original XBOX games with Grabbed by the Ghoulies – now playable on XBOX on PC and Cloud! Take on the role of Cooper, trying to rescue his girlfriend who has been… well… grabbed by the ghoulies. Venture through the haunted and ominous Ghoulhaven Hall and battle it out with a variety of monsters while trying to escape the many tricks, traps, and shocks along the way.\n\nGrabbed by the Ghoulies is available on XBOX Series X|S, XBOX One, XBOX on PC, Cloud, and with Game Pass. Play it on both console and PC at no additional cost with XBOX Play Anywhere.\n\nHalo: Campaign Evolved\n\nGet a faithful yet modernized dose of XBOX nostalgia over the holidays with Halo: Campaign Evolved, a complete remake of Halo: Combat Evolved ’s original campaign. Experience the story that started it all rebuilt with high-definition visuals, updated cinematics, refined controls, new weapons, plus a brand-new three-mission adventure featuring the Master Chief and Sgt. Johnson.\n\nCampaign Evolved also introduces 4-player co-op to the campaign, letting you and three other buds experience the story together for the first time ever. If you fancy something more casual, fan-favorite PvE mode Firefight is back for Campaign Evolved . Hop in XBOX Series X|S and XBOX on PC.\n\nHalo: The Master Chief Collection\n\nHalo: The Master Chief Collection brings multiple generations of Halo together, letting players experience the Chief’s legendary story from the very beginning. The collection contains Halo: Combat Evolved Anniversary , Halo 2: Anniversary , Halo 3 , Halo 4, Halo: Reach and Halo 3: ODST as one integrated experience – a total of 67 campaign missions plus more than 120 multiplayer maps. It’s the optimal way to experience Halo’s pivotal classic instalments, and a great excuse to gather your loved ones for one more game of Slayer, or to relive that legendary Halo 3 ending.\n\nThe Master Chief Collection is available on XBOX Series X|S, XBOX on PC, Game Pass, and you can play it across console and PC at no additional cost with XBOX Play Anywhere.\n\nIndiana Jones and the Great Circle\n\nThere’s a high chance of an Indiana Jones movie being put on during the holidays – why not go one step further? Indiana Jones and the Great Circle puts players into the dusty shoes of cinema’s intrepid explorer to uncover a secret, ancient power. This globe-trotting adventure set after the events of “Raiders of the Lost Ark” combines satisfying combat, open exploration and puzzle-solving as you try to beat your enemies to the punch, figuratively and literally. It’s an action-packed, memorable story with Indy at the helm, perfect for players looking for a new narrative-driven adventure over the holidays. And yes, there’s a whip.\n\nIndiana Jones and the Great Circle is available on XBOX Series X|S and XBOX on PC.\n\nMinecraft Dungeons II\n\nThe sequel to Minecraft Dungeons , Minecraft Dungeons II is here with more action, more loot, and more adventure. Gear up and venture into The Sift, an uncharted dimension teeming with threats, mysteries, and breathtaking beauty. Brave it alone, or gather up your loved ones over the holidays to explore together in couch, online and mixed co-op modes.\n\nJump into Minecraft Dungeons II on XBOX Series X|S, XBOX on PC, Game Pass, and enjoy it across console and PC at no additional cost with XBOX Play Anywhere.\n\nThe Outer Worlds 2\n\nIf an interstellar adventure calls, The Outer Worlds 2 has got you covered. The sequel to The Outer Worlds sees players take on the role of an Earth Directorate Agent, tasked with investigating devastating rifts threatening to destroy humanity. Meanwhile, the people of Arcadia are engulfed in their own factional war, each with their own goals to take control of the colony.\n\nThe Outer Worlds 2 offers a perfect seasonal escape into a rich universe full of eccentric characters, hidden lore, and a narrative where every decision matters – and the new Side Effects Guaranteed expansion offers even more stories and choice. Jump in on XBOX Series X|S, XBOX on PC, Game Pass, and enjoy across console and PC at no additional cost wi",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2025/02/Avowed-Hero-27abf38e273b19d2eacd.jpg",
+      "images": [
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2025/02/Avowed-Hero-27abf38e273b19d2eacd.jpg",
+          "alt": "Avowed Hero Image"
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2024/02/DiabloIV_KeyArt_1920x1080-abc67ab80ab59f77517c.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2025/05/DOOM-TheDarkAges_Standard_1920x1080-a2a0bdc5b6a0a045e7f4-eee74a77c64df30fdf01.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Oblivion-Remastered-Key-Art-8e4e9f84bb2852e9b95e.jpeg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/06/assets_2026_03_1774291696_ESO2026_NightMarket_StarlitPlazaGroupShot_3840x2160-512f68cb975e82973170.jpg",
+          "alt": "The Elder Scrolls Online Screenshot"
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Skyrim-Riverwood-395edcb18f9950c42dcd.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/08/Fallout76_PTS_Xbox_Background_1920x1080-01-3eb68ee7bf00d2c2b206.jpg",
+          "alt": "Fallout 76 PTS"
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/New-Vegas-image-2cfef50b74c3c5926d98.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/01/FH6-cceb65516ac69a09e9ee.jpg",
+          "alt": "Forza Hero Image"
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/09/GearsofWarEDay_KeyArt_Horizontal_1920x1080-68b72b47cf4085cb607e.jpg",
+          "alt": "GEARS OF WAR E-DAY KEY ART"
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ghoulies-96b7c997f8833600de10.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/07/HaloCampaignEvolved_KeyArt_Horizontal_1920x1080-ce8672c6248a07096799.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "sourceId": "xbox-wire",
+      "source": "Xbox Wire",
+      "category": "updates",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "80rj16",
+      "title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
+      "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
+      "excerpt": "Gears of War creator Cliff Bleszinski has said that the \"vast majority\" of developers are using AI, though \"nobody's willing to admit they're doing it\". Read more",
+      "content": "Gears of War creator Cliff Bleszinski has said that the \"vast majority\" of developers are using AI, though \"nobody's willing to admit they're doing it\".\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-21-134357.png?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-21-134357.png?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T13:47:10.000Z",
+      "sourceId": "gamesindustry",
+      "source": "GamesIndustry.biz",
+      "category": "industry",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "1c05u3y",
+      "title": "PlayStation Store’s Holiday Sale promotion starts December 21",
+      "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
+      "excerpt": "Plan out your gaming holiday early with PlayStation Store’s latest promotion. For a limited time*, enjoy a wide range of discounts across multiple games, from blockbuster franchises, family-friendly cooperative adventures and many more. The sale runs through…",
+      "content": "Plan out your gaming holiday early with PlayStation Store’s latest promotion. For a limited time*, enjoy a wide range of discounts across multiple games, from blockbuster franchises, family-friendly cooperative adventures and many more. The sale runs through to January 20, and some titles leave before the promotion’s end, so be sure to check the dedicated promotion page for updates and discount pricing in your region*.\n\nBrowse a selection of games on offer below, then head to PlayStation Store to discover your regional discounts.\n\nBrowse a selection of games on offer below, then head to PlayStation Store to discover your regional discounts.\n\nEA SPORTS FC™ 27 Standard Edition PS4 & PS5\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nCall of Duty®: Modern Warfare® 4\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nNBA 2K27\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nBeamNG.drive\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\n007 First Light\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nGrand Theft Auto V and Great White Shark Card Bundle\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nMarvel’s Wolverine Digital Deluxe Edition\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nPEAK\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nMinecraft\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nEA SPORTS™ Playoff Bundle (Madden NFL 27 & College Football 27)\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nARC Raiders\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nCONTROL Resonant\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nRed Dead Redemption 2\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nBattlefield™ 6\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nGran Turismo® 7 25th Anniversary Digital Deluxe Edition\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nSTAR WARS: Galactic Racer™\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nCyberpunk 2077\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nTom Clancy’s Rainbow Six Siege – Ultimate Edition\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nIt Takes Two PS4™ & PS5™\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nHogwarts Legacy PS5 Version\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nACE COMBAT 8: WINGS OF THEVE\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nThe Blood of Dawnwalker\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nCall of Duty®: Black Ops II\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nDead by Daylight: 10th Anniversary Edition\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nEA SPORTS FC™ 27 Standard Edition PS4 & PS5\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nCall of Duty®: Modern Warfare® 4\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nNBA 2K27\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nBeamNG.drive\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\n007 First Light\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nGrand Theft Auto V and Great White Shark Card Bundle\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nMarvel’s Wolverine Digital Deluxe Edition\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nPEAK\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nMinecraft\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nEA SPORTS™ Playoff Bundle (Madden NFL 27 & College Football 27)\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nARC Raiders\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nCONTROL Resonant\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nRed Dead Redemption 2\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nBattlefield™ 6\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nGran Turismo™ 7 25th Anniversary Digital Deluxe Edition\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nSTAR WARS: Galactic Racer™\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nCyberpunk 2077\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nTom Clancy’s Rainbow Six Siege – Ultimate Edition\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nIt Takes Two PS4™ & PS5™\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nHogwarts Legacy PS5 Version\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nACE COMBAT 8: WINGS OF THEVE\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nThe Blood of Dawnwalker\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nCall of Duty®: Black Ops II\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\nDead by Daylight: 10th Anniversary Edition\n\nPlayStation Store\n\nInformation subject to change, prices may differ by region.\n\n*PlayStation Store’s Holiday Sale promotion starts Monday December 21@ 00:00 PST/GMT/JST until Wednesday January 20 @ 23:59 PST/GMT/JST. Products may have different sales periods. See specific offer details on product detail pages. Availability and promotional lineup may vary by region.",
+      "image": "https://blog.playstation.com/tachyon/2026/11/c7c534e1e9b24ccf7ff11c429948f31494ccce402b452647.jpg?fit=300%2C300",
+      "images": [
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/11/c7c534e1e9b24ccf7ff11c429948f31494ccce402b452647.jpg?fit=300%2C300",
+          "alt": "EA SPORTS FC™ 27 Standard Edition PS4 & PS5"
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/12/39e532d5d5a31d9113c7fa8f3e4c332af9428613efe01037.jpg",
+          "alt": "Call of Duty®: Modern Warfare® 4"
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/11/4a31f711e2ff460cd44ad646983f36533278cea61f639be9.jpg?fit=300%2C300",
+          "alt": "NBA 2K27"
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/12/4f7bccbd06cdd2bcb1abfe25179c31c12ea3b4cfae75b286.jpg",
+          "alt": "BeamNG.drive"
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/12/61681b0cacd2bd9c12339a6d90a0f870e1e97cce09b7c5b7.jpg",
+          "alt": "007 First Light"
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/12/f89463273ffb99f1c4030315c4fdddcdc01535223a80721c.jpg",
+          "alt": "Grand Theft Auto V and Great White Shark Card Bundle"
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/11/ed6fe87bbc1845f1ddba4e5bd95b55e76c4fe4a8b2e843da.jpg",
+          "alt": "Marvel’s Wolverine Digital Deluxe Edition"
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/12/315dfdb93d45e28b4923f21780b1ac23241b65d91f10981e.jpg",
+          "alt": "PEAK"
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/12/670c294ded3baf4fa11068db2ec6758c63f7daeb266a35a1.jpg",
+          "alt": "Minecraft"
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/12/aee3475e17085f5fbd114acfaa9eb4f04ec8bac4035d8a59.jpg",
+          "alt": "EA SPORTS™ Playoff Bundle (Madden NFL 27 & College Football 27)"
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/12/8131fe6869c058f0fbeb96554801aa5b86b1600844769b5e.jpg",
+          "alt": "ARC Raiders"
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/11/9fedf57ea1649249a0e3ac24770ea9afa6f4bfa795b5fd05.jpg?fit=300%2C300",
+          "alt": "CONTROL Resonant"
+        }
+      ],
+      "publishedAt": "2026-12-21T13:00:13.000Z",
+      "sourceId": "ps-blog",
+      "source": "PlayStation Blog",
+      "category": "updates",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "1pbaxjy",
+      "title": "Gear Up For The Holidays With XBOX Accessories",
+      "url": "https://news.xbox.com/en-us/2026/12/21/designed-for-xbox-holiday-gift-guide-2026/",
+      "excerpt": "Looking for the right gift for the player in your life? This year’s guide has something for every kind of gamer and every budget. You’ll find deals on custom controllers with XBOX Design Lab, limited editions inspired by Gears of War: E-Day and Forza Horizon…",
+      "content": "Looking for the right gift for the player in your life? This year’s guide has something for every kind of gamer and every budget. You’ll find deals on custom controllers with XBOX Design Lab, limited editions inspired by Gears of War: E-Day and Forza Horizon 6 , and Designed for XBOX headsets, storage and charging gear from our partners. XBOX also turned 25 this year, so we’ve included anniversary gear for fans. You can surprise someone on your list or pick up something for your own setup. Happy holidays from all of us at XBOX.\n\nGears of War: E-Day Design Lab Controller\n\nShopping for a Gears fan this year? Build them a controller that’s unmistakably theirs with the Gears of War: E-Day Limited Edition with XBOX Design Lab . The custom top case has exclusive artwork by heavy metal illustrator Luke Preece: a skull on top of crossed Lancers, with more skulls and battle-worn details from the war between the COG and the Locust Horde. You can add metallic triggers and a D-pad, rubberized grips and a personal engraving. Give the gritty gift to a Gears fan who’s ready to take on the grubs. Want to add even more gears to your setup? Pair with the 8BitDo Ultimate Charging Dock for XBOX Controllers – Gears of War: E-Day.\n\nFor our mouse and keyboard users, check out the 8BitDo Retro 87 Keyboard & Retro R8 Mouse – Gears of War: E-Day | 8BitDo . Inspired by the war-torn world of Gears of War, this special edition transforms the keyboard and mouse with the visual language of Emergence Day.From the chaos of the Locust emergence to the fight for survival, every detail pays tribute to the Emergence.\n\nXBOX Nano Controller\n\nBig play comes in a small package. Meet the XBOX Nano Controller, our newest and smallest XBOX controller yet. Compact, portable and easy to gift, Nano brings familiar XBOX controls to a smaller form factor made to play in more places.\n\nFind it this holiday at Microsoft.com and authorized retailers. And for those shopping for a new TV, select Samsung TVs come with an XBOX Nano Controller and two months of XBOX Game Pass Ultimate for new members through January 17.\n\nForza Horizon 6 Limited Edition Controller and Headset\n\nFor the racer on your list, the Forza Horizon 6 Limited Edition Controller and Headset are a great way to give the Horizon Festival this holiday. The controller’s transparent cyan top case fades into a metallic finish with volt green and hot pink accents. The design comes from a top-down view of Japan’s winding Touge mountain roads, where drifting started. The matching headset plays custom sounds that mix a Japanese V8 engine with the Forza Horizon 6 menu sounds, so turning it on feels like starting a car.\n\nBoth connect over Xbox Wireless and Bluetooth, so they work on XBOX, PC, phones and cloud gaming right out of the box. Pick them up for $89.99 and $134.99 MSRP at XBOX.com or your local retailer. To complete the gift, add the matching 8BitDo charging dock . Game sold separately.\n\nDesigned for XBOX 25 th Anniversary Collection\n\nGive the gift of 25 years of XBOX with the Designed for XBOX 25th Anniversary Collection . A festive lineup inspired by the iconic colors of XBOX that have defined 25 years of play. Upgrade your PC setup with the Razer Basilisk V3 Pro 35K mouse paired with the Razer BlackWidow V4 75% keyboard and enjoy immersive sound with the Razer Hammerhead V3 X HyperSpeed earbuds.\n\nKeep your X25 controller powered up with the matching 8Bitdo Ultimate charging Dock X25 Special Edition . Or game on the go with the collectable Backbone Pro XBOX 25th Anniversary Edition or translucent green GameSir X5 Lite for XBOX . Lastly, need something to carry all of your amazing merch? Take it to go with the official XBOX 25 th anniversary PowerA XBOX Sling Bag .\n\nDesigned for XBOX Cozy Collection\n\nCozy gifts for every gamer on your list. Make their setup a little more magical this season with the Designed for XBOX Cozy collection. Add warmth to their PC setup with the 8BitDo Retro 87 Forest Wonder keyboard and matching Retro R8 mouse , or make a splash with the Ultimate 3 Controller – Mossy Lagoon . Add the SteelSeries Arctis Gamebuds in matcha or Yuzu and KontrolFreek No-Slip Thumb Grips – XBOX Cozy Edition to complete the cozy vibe.\n\n8BitDo Ultimate Charging Dock for XBOX Controllers\n\nDesigned to seamlessly complement XBOX wireless controllers, 8BitDo’s Ultimate Charging Dock offers a convenient, hassle-free wireless charging experience. Simply place your controller on the dock to start charging — no contact pins, no oxidation. It features a rechargeable 1000mAh semi-solid-state lithium battery, adjustable LED charging indicators, and fanless passive cooling. A practical upgrade for any XBOX gaming setup!\n\nLucidSound LS500X Wireless Gaming Headset for XBOX Series X|S\n\nGive them an audio upgrade this holiday with the LucidSound LS500X Wireless Gaming Headset. Designed for XBOX Series X|S, PC and mobile, LS500X delivers immersive audio, all-day comfort and seamless switching between low-latency wireless gaming and Bluetooth devices. Custom-tuned 50mm drivers, three EQ modes, Quick-Access Audio Controls put everything they need within easy reach. Plus, with up to 50 hours of wireless play or 70 hours via Bluetooth*, the gaming doesn’t have to stop when the holidays do.\n\n*Results may vary. Multiple variables affect battery life estimate\n\nSteelSeries Aeon Pro\n\nThe SteelSeries Aeon Pro is the ultimate gift for the player who moves between XBOX and PC and demands premium performance. Its patent-pending dual-device dock lets you switch instantly between systems without re-pairing or re-plugging—while providing a sleek place to store and charge the controller. An innovative dual-battery system delivers extensive playtime, while the built-in OLED screen provides easy access to custom mapping and eight onboard presets for the mechanical buttons, rear paddles, Hall Effect triggers and thumbsticks, and more.\n\nTurtle Beach Stealth Pro II\n\nMake this holiday sound unforgettable with the Stealth Pro II, Turtle Beach’s flagship wireless headset. Certified Hi-Res Audio delivers 24-bit/96kHz wireless sound on compatible platforms, while 60mm Eclipse dual drivers and Dolby Atmos bring your games to life. Adjustable Active Noise Cancellation tunes out the holiday chaos, and a shock-mounted, 9mm noise-cancelling mic keeps your voice clear in party chat. CrossPlay 2.0 wirelessly switches between XBOX, PlayStation, PC, and more, while dual swappable 40-hour batteries power through every new game under the tree. Finished in anodized aluminum with chrome accents and diamond-edged metal controls, it’s a gift that looks as good as it sounds.\n\nAvailable now in black or white for $349.99 USD. Visit TurtleBeach.com for more information.\n\nSanDisk Optimus GX C50 Storage Expansion Card for XBOX Series X|S\n\nWith releases for both AAA titles and indie games happening all the time, your XBOX Series X|S console storage can fill s up fast and, once it’s full, how do you pick which games to delete? Introducing the SANDISK Optimus GX C50 Storage Expansion Card for XBOX with up to 2TB of capacity you can store your ever-growing library. Built with a super-speed core that leverages XBOX Velocity Architecture to deliver extremely fast, low-latency performance that matches the console’s internal SSD, so you can play your AAA games directly off the card. Just plug the SANDISK Optimus C50 Storage Expansion Card for XBOX in – and game on.\n1GB = 1 billion bytes and 1TB = 1 trillion bytes. Actual user capacity may be less depending on operating environment. \nNumber of games based on a 36GB average per game. The number of games will vary based on file size, formatting, other programs, and factors.\n\nThrustmaster T.FLIGHT HOTAS NEO ACE COMBAT 8 WINGS OF THEVE Edition\n\nMaster the skies with T.FLIGHT HOTAS NEO ACE COMBAT 8: WINGS OF THEVE Edition , officially licensed for XBOX Series X|S, XBOX One and PC. Stay in control with 7 axes, 16 action buttons, a mini-stick, a rapid-fire trigger and a dual rudder system, for intuitive and immersive piloting. Feel all the intensity of your battles thanks to the built-in vibrations, plus enjoy 16-bit precision and a more immersive flight experience.\n\nAll of these accessories are available now, just in time for the gift-giving season. From all of us at XBOX, have a wonderful holiday and a happy New Year.\n\nXBOX Wire .",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Gears-XDL_F-c6314ebb0cb477064879.jpg",
+      "images": [
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Gears-XDL_F-c6314ebb0cb477064879.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Gears-8BitDo-dbb8dc5b4d134b23288e.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/10/XBOX-Nano-Controller-textless-full-image-resize-163b4cf933e25ff565e2.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Forza_1920x1080-1-86c2192cf430756a2934.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XBOX_D4X_Anniversary_16x9_R8-43854d9996d437c3a676.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/CozyCollection_16x9_Final-Textless-b8de26a189bd2ab07489.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/8bitdo-charging-stands_F-f76ca5a35a9ebd7196de.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/LucidSound-LS500X-b5de04a806e0350333d7.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/SteelSeries-Aeon-Pro-86c635e5c92223055b10.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Stealth-Pro-II_F-0b3e3b4dcc32a7e40e1f.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Life_SNDK_Optimus_GX_C50_Storage_Expansion_Card_Xbox_Series_X_S_13_PIT-ce2af9d67a7bb72542e9.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Thrustmaster-T.FLIGHT-HOTAS-NEO-ACE-COMBAT-8-WINGS-OF-THEVE-3f43aba7b2872af69c2f.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T13:00:00.000Z",
+      "sourceId": "xbox-wire",
+      "source": "Xbox Wire",
+      "category": "updates",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "j4brui",
+      "title": "Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating",
+      "url": "https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/",
+      "excerpt": "In this episode, Mandeep Singh explores the evolving role of system design in the AI era. The conversation delves into the iterative nature of software design, emphasising that no architecture is final and systems must adapt to scale, budget, and business…",
+      "content": "In this episode, Mandeep Singh explores the evolving role of system design in the AI era. The conversation delves into the iterative nature of software design, emphasising that no architecture is final and systems must adapt to scale, budget, and business needs. Singh shares practical insights on avoiding vendor lock-in with battle-tested open-source software.\n\nBy Mandeep Singh",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "sourceId": "infoq-ai",
+      "source": "InfoQ AI/ML",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "1x5ms6z",
+      "title": "Правительство пообещало россиянам дешевые автомобили. Но есть нюанс",
+      "url": "https://www.gazeta.ru/auto/2026/12/21/long-24046051.shtml",
+      "excerpt": "Цены на автомобили в России стабилизируются после того, как в них станет больше деталей отечественного производства. Об этом заявил первый вице-премьер правительства России Денис Мантуров. Он также заверил, что утильсбор на автомобили отменен не будет. О…",
+      "content": "Цены на автомобили в России стабилизируются после того, как в них станет больше деталей отечественного производства. Об этом заявил первый вице-премьер правительства России Денис Мантуров. Он также заверил, что утильсбор на автомобили отменен не будет. О перспективах российского авторынка и автопрома — в материале \"Газеты.Ru\".",
+      "image": "https://img.gazeta.ru/files3/665/24047665/RIA_9221169-pic905-895x505-59756.jpg",
+      "images": [
+        {
+          "url": "https://img.gazeta.ru/files3/665/24047665/RIA_9221169-pic905-895x505-59756.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-21T10:59:32.000Z",
+      "sourceId": "gazeta-auto",
+      "source": "Газета.Ru Авто",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "1ptzocn",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "content": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
+    {
+      "id": "17zhu9y",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "content": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-28T21:07:02.438Z"
+    },
     {
       "id": "gh-1514489969",
       "title": "v0idwalker-ai855/ProjectAlteredBeast-PS5-Builder: Windows builder that turns your own Altered Beast (PS2) disc image into a native PS5 homebrew title. No game files included.",
@@ -3122,8 +3893,8 @@
       "id": "14ws3rn",
       "title": "Geoffrey Hinton wants open weights banned",
       "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-      "excerpt": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 182 # Comments: 267",
-      "content": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban\n\nComments URL: https://news.ycombinator.com/item?id=51090253\n\nPoints: 182\n\n# Comments: 267",
+      "excerpt": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 192 # Comments: 280",
+      "content": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban\n\nComments URL: https://news.ycombinator.com/item?id=51090253\n\nPoints: 192\n\n# Comments: 280",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-28T16:47:41.000Z",
@@ -5771,8 +6542,8 @@
       "id": "1yjldcj",
       "title": "FastAPI now supports MCP (powered by FastMCP)",
       "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "excerpt": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 159 # Comments: 40",
-      "content": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/\n\nComments URL: https://news.ycombinator.com/item?id=51086720\n\nPoints: 159\n\n# Comments: 40",
+      "excerpt": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 163 # Comments: 41",
+      "content": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/\n\nComments URL: https://news.ycombinator.com/item?id=51086720\n\nPoints: 163\n\n# Comments: 41",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-28T12:43:26.000Z",
@@ -6589,8 +7360,8 @@
       "id": "1oqtfxy",
       "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
       "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-      "excerpt": "Article URL: https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html Comments URL: https://news.ycombinator.com/item?id=51036649 Points: 175 # Comments: 67",
-      "content": "Article URL: https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html\n\nComments URL: https://news.ycombinator.com/item?id=51036649\n\nPoints: 175\n\n# Comments: 67",
+      "excerpt": "Article URL: https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html Comments URL: https://news.ycombinator.com/item?id=51036649 Points: 181 # Comments: 67",
+      "content": "Article URL: https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html\n\nComments URL: https://news.ycombinator.com/item?id=51036649\n\nPoints: 181\n\n# Comments: 67",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-24T12:23:51.000Z",
@@ -7223,7 +7994,7 @@
       "url": "https://github.com/TheGh0stShip/RenegadeVita",
       "excerpt": "Native PS Vita and PSTV port of Command & Conquer: Renegade using the original EA/Westwood engine. Experimental campaign build • M13 and M01 completed on Vita • PC game files required.",
       "image": "",
-      "publishedAt": "2026-12-28T20:38:43Z",
+      "publishedAt": "2026-12-28T20:56:53Z",
       "addedAt": "2026-12-28T09:41:21.460Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -9238,8 +10009,8 @@
       "id": "87ij2y",
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "excerpt": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 2560 # Comments: 696",
-      "content": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657\n\nComments URL: https://news.ycombinator.com/item?id=51080837\n\nPoints: 2560\n\n# Comments: 696",
+      "excerpt": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 2593 # Comments: 703",
+      "content": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657\n\nComments URL: https://news.ycombinator.com/item?id=51080837\n\nPoints: 2593\n\n# Comments: 703",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-28T02:32:15.000Z",
@@ -20149,7 +20920,7 @@
       "url": "https://github.com/Furion-93/lamorn-archive",
       "excerpt": "Metroid Prime 4: Beyond decompilation and native PC port for Windows and Linux: 4K, 120+ FPS, ultrawide, mouse & keyboard, FOV, photo mode, randomizer. Unofficial test version, no game data, your own dump required.",
       "image": "",
-      "publishedAt": "2026-12-28T20:03:22Z",
+      "publishedAt": "2026-12-28T21:01:14Z",
       "addedAt": "2026-12-26T19:42:25.684Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -25483,6 +26254,32 @@
       "addedAt": "2026-12-26T08:34:23.690Z"
     },
     {
+      "id": "gh-1427712241",
+      "title": "tsapZ/ImaginatorsRecomp: Unofficial native Windows port of Skylanders: Imaginators (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+      "url": "https://github.com/tsapZ/ImaginatorsRecomp",
+      "excerpt": "Unofficial native Windows port of Skylanders: Imaginators (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+      "image": "",
+      "publishedAt": "2026-12-28T21:04:17Z",
+      "addedAt": "2026-12-26T08:32:21.137Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1427712191",
+      "title": "tsapZ/SuperChargersRecomp: Unofficial native Windows port of Skylanders: SuperChargers (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+      "url": "https://github.com/tsapZ/SuperChargersRecomp",
+      "excerpt": "Unofficial native Windows port of Skylanders: SuperChargers (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+      "image": "",
+      "publishedAt": "2026-12-28T21:04:12Z",
+      "addedAt": "2026-12-26T08:32:21.137Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1509666266",
       "title": "rages4calm/BreathOfFire3PSXRecomp: Breath of Fire III (PlayStation: American, Japanese, French or German disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, touch, save states, rewind, maps, warp, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
       "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp",
@@ -25515,32 +26312,6 @@
       "excerpt": "Overboard! (Psygnosis, 1997) statically recompiled to native C with pcrecomp: menus, music and the first level play. Bring your own CD.",
       "image": "",
       "publishedAt": "2026-12-26T08:24:07Z",
-      "addedAt": "2026-12-26T08:32:21.137Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1427712241",
-      "title": "tsapZ/ImaginatorsRecomp: Unofficial native Windows port of Skylanders: Imaginators (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
-      "url": "https://github.com/tsapZ/ImaginatorsRecomp",
-      "excerpt": "Unofficial native Windows port of Skylanders: Imaginators (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
-      "image": "",
-      "publishedAt": "2026-12-26T08:12:27Z",
-      "addedAt": "2026-12-26T08:32:21.137Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1427712191",
-      "title": "tsapZ/SuperChargersRecomp: Unofficial native Windows port of Skylanders: SuperChargers (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
-      "url": "https://github.com/tsapZ/SuperChargersRecomp",
-      "excerpt": "Unofficial native Windows port of Skylanders: SuperChargers (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
-      "image": "",
-      "publishedAt": "2026-12-26T08:11:57Z",
       "addedAt": "2026-12-26T08:32:21.137Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -27027,7 +27798,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-28T20:35:27Z",
+      "publishedAt": "2026-12-28T21:05:03Z",
       "addedAt": "2026-12-26T01:45:40.384Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -28570,12 +29341,25 @@
       "lang": "en"
     },
     {
+      "id": "gh-1415797237",
+      "title": "tmcleroy/recomp-common: Code shared between recomp ports (native ports made by static recompilation): an in-game overlay menu with no dependencies",
+      "url": "https://github.com/tmcleroy/recomp-common",
+      "excerpt": "Code shared between recomp ports (native ports made by static recompilation): an in-game overlay menu with no dependencies",
+      "image": "",
+      "publishedAt": "2026-12-28T21:04:53Z",
+      "addedAt": "2026-12-25T21:32:42.427Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1417252543",
       "title": "tmcleroy/cps2recomp: CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
       "url": "https://github.com/tmcleroy/cps2recomp",
       "excerpt": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
       "image": "",
-      "publishedAt": "2026-12-28T01:26:19Z",
+      "publishedAt": "2026-12-28T20:47:04Z",
       "addedAt": "2026-12-25T21:32:42.427Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -28589,19 +29373,6 @@
       "excerpt": "Native Windows port of Gran Turismo 5 Prologue via static recompilation (PPU/SPU to C++, RSX to D3D11). No game content included.",
       "image": "",
       "publishedAt": "2026-12-27T21:14:31Z",
-      "addedAt": "2026-12-25T21:32:42.427Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1415797237",
-      "title": "tmcleroy/recomp-common: Code shared between recomp ports (native ports made by static recompilation): an in-game overlay menu with no dependencies",
-      "url": "https://github.com/tmcleroy/recomp-common",
-      "excerpt": "Code shared between recomp ports (native ports made by static recompilation): an in-game overlay menu with no dependencies",
-      "image": "",
-      "publishedAt": "2026-12-25T21:28:33Z",
       "addedAt": "2026-12-25T21:32:42.427Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -30527,7 +31298,7 @@
       "url": "https://github.com/Torisutan/racers2-pc-sdl",
       "excerpt": "Portable engine fork of racers2-pc-decomp for Windows, Linux and other systems (planned) (LEGO Racers 2 PC decompilation). No game data.",
       "image": "",
-      "publishedAt": "2026-12-28T20:26:20Z",
+      "publishedAt": "2026-12-28T21:00:58Z",
       "addedAt": "2026-12-25T16:32:32.746Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -67104,7 +67875,7 @@
       "url": "https://github.com/VibePorter/Palaven",
       "excerpt": "Mass Effect 3 (Xbox 360) statically recompiled for Nintendo Switch and PC: native ARM/x64 code via ReXGlue, with Vulkan/deko3d rendering, built from your own game files.",
       "image": "",
-      "publishedAt": "2026-12-23T21:03:48Z",
+      "publishedAt": "2026-12-28T20:54:43Z",
       "addedAt": "2026-12-22T21:24:27.782Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -72598,26 +73369,6 @@
       "addedAt": "2026-12-22T15:47:50.831Z"
     },
     {
-      "id": "ip905o",
-      "title": "Livelier 2026 Moviegoing Fueled By Theater Reinvestment, Strong Slate, Says Cinema United",
-      "url": "https://deadline.com/2026/12/cinema-united-chief-2026-moviegoing-trends-1237256102/",
-      "excerpt": "Habitual moviegoers aged 12-74 — defined by those who saw at least six movies a year — rose to 34% in 2026 from 22% in 2022. Gen Z averaged 6.2 visits to the theater in the past year, up from 4.6 in 2022 and listed “a new movie in theaters” as the no. 1 topic…",
-      "content": "Habitual moviegoers aged 12-74 — defined by those who saw at least six movies a year — rose to 34% in 2026 from 22% in 2022. Gen Z averaged 6.2 visits to the theater in the past year, up from 4.6 in 2022 and listed “a new movie in theaters” as the no. 1 topic […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Cozy-Dunesday.png",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Cozy-Dunesday.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-22T15:30:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-22T15:47:50.831Z"
-    },
-    {
       "id": "nuq0b0",
       "title": "'There Was Some Exploration' - DOOM Studio Head Responds To Perfect Dark Rumours",
       "url": "https://www.purexbox.com/news/2026/12/there-was-some-exploration-doom-studio-head-responds-to-perfect-dark-rumours",
@@ -72699,26 +73450,6 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-22T15:47:50.831Z"
-    },
-    {
-      "id": "12wnsw",
-      "title": "‘The Legend Of Zelda’ Trailer: Nintendo Confirms Additional Cast Including Sam Neill & Simon Helberg",
-      "url": "https://deadline.com/2026/12/the-legend-of-zelda-nintendo-trailer-sam-neill-1237256509/",
-      "excerpt": "Nintendo debuted the first The Legend of Zelda trailer Tuesday morning during a Nintendo Direct presentation. Check it out above. The film’s cast features Bo Bragason as Zelda and Benjamin Evan Ainsworth as Link. Additional cast members announced today…",
-      "content": "Nintendo debuted the first The Legend of Zelda trailer Tuesday morning during a Nintendo Direct presentation. Check it out above. The film’s cast features Bo Bragason as Zelda and Benjamin Evan Ainsworth as Link. Additional cast members announced today include Uli Latukefu (Young Rock) as Ganondorf, Dichen Lachman (Severance) as Impa, Simon Helberg (The Big […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Link_BenjaminEvanAinsworth.webp",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Link_BenjaminEvanAinsworth.webp",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-22T15:25:02.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-22T15:47:50.831Z"
     },
     {
@@ -73018,21 +73749,6 @@
       "source": "Stack Overflow",
       "category": "aisoft",
       "lang": "en",
-      "addedAt": "2026-12-22T15:47:50.831Z"
-    },
-    {
-      "id": "148bh6b",
-      "title": "Стартовало производство танцевального драмеди «Под дождем»",
-      "url": "https://www.intermedia.ru/news/408954",
-      "excerpt": "Киностудия Игоря Днепрова и Санкт-Петербургский театр танца «Шторм» объявили о начале производства полнометражной танцевальной...",
-      "content": "Киностудия Игоря Днепрова и Санкт-Петербургский театр танца «Шторм» объявили о начале производства полнометражной танцевальной...",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-22T15:13:00.000Z",
-      "sourceId": "intermedia",
-      "source": "InterMedia",
-      "category": "entertainment",
-      "lang": "ru",
       "addedAt": "2026-12-22T15:47:50.831Z"
     },
     {
@@ -78401,26 +79117,6 @@
       "addedAt": "2026-12-22T07:55:06.645Z"
     },
     {
-      "id": "8o79li",
-      "title": "В отмененной версии ремейка KOTOR планировался роман в духе Baldur's Gate 3",
-      "url": "https://www.playground.ru/star_wars_knights_of_the_old_republic/news/v_otmenennoj_versii_remejka_kotor_planirovalsya_roman_v_duhe_baldurs_gate_3-1902054",
-      "excerpt": "Популярный тематический канал 100% Star Wars раскрыл неожиданные подробности об отмененной версии ремейка Star Wars: Knights of the Old Republic, над которой ранее трудилась студия Aspyr Media. По данным информатора, прежние разработчики планировали выстроить…",
-      "content": "Популярный тематический канал 100% Star Wars раскрыл неожиданные подробности об отмененной версии ремейка Star Wars: Knights of the Old Republic, над которой ранее трудилась студия Aspyr Media. По данным информатора, прежние разработчики планировали выстроить систему...",
-      "image": "https://i.playground.ru/e/2ADyibeUZbdWVwj7NnmTxg.png",
-      "images": [
-        {
-          "url": "https://i.playground.ru/e/2ADyibeUZbdWVwj7NnmTxg.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-22T07:41:36.000Z",
-      "sourceId": "playground",
-      "source": "Playground",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-22T07:55:06.645Z"
-    },
-    {
       "id": "1whpnjf",
       "title": "El Niño watch: The impacts around the world this week",
       "url": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
@@ -78458,50 +79154,6 @@
       "source": "Radio Svoboda",
       "category": "war",
       "lang": "uk",
-      "addedAt": "2026-12-22T07:55:06.645Z"
-    },
-    {
-      "id": "tl28c4",
-      "title": "На будущее Destiny 2 направят большую часть сил Bungie, заявил ведущий разработчик",
-      "url": "https://www.igromania.ru/news/170876/na-buduschee-destiny-2-napravyat-bolshuyu-chast-sil-bungie-zayavil-veduschij-razrabotchik/",
-      "excerpt": "Генеральный менеджер Marathon Джош Дин заявил, что в следующем году на формирование будущего Destiny 2 будет направлена большая часть ресурсов Bungie.",
-      "content": "Генеральный менеджер Marathon Джош Дин заявил, что в следующем году на формирование будущего Destiny 2 будет направлена большая часть ресурсов Bungie.",
-      "image": "https://newcdn.igromania.ru//r/9b3e1d1b1afd7d45a310afcaf4928500/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/22/2c846357-4243-439b-9b73-a1de76bc58c6.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/9b3e1d1b1afd7d45a310afcaf4928500/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/22/2c846357-4243-439b-9b73-a1de76bc58c6.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-22T07:37:37.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-22T07:55:06.645Z"
-    },
-    {
-      "id": "1b4ogxt",
-      "title": "Code Violet, Edge of Memories, Shrek 2 Remastered и Legacy of Kain: самые низкооценённые игры на Metacritic в 2026 году",
-      "url": "https://dtf.ru/games/5489154-nizkoocenennye-igry-na-metacritic-code-violet-edge-of-memories-shrek-2",
-      "excerpt": "На что, возможно, не стоит обращать внимание.",
-      "content": "На что, возможно, не стоит обращать внимание.",
-      "image": "https://leonardo.osnova.io/7dc71df9-c91d-5836-b721-aa2dd1c769af/",
-      "images": [
-        {
-          "url": "https://leonardo.osnova.io/7dc71df9-c91d-5836-b721-aa2dd1c769af/",
-          "alt": ""
-        },
-        {
-          "url": "https://leonardo.osnova.io/662864de-e3a1-5ddc-9c36-88d59de05dce/",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-22T07:30:35.000Z",
-      "sourceId": "dtf",
-      "source": "DTF",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-22T07:55:06.645Z"
     },
     {
