@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T01:39:50.428Z",
-  "tookMs": 62314,
+  "generatedAt": "2026-12-28T02:22:45.971Z",
+  "tookMs": 11541,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 325,
+    "ai": 324,
     "games": 600,
     "announces": 19,
     "mobile": 0,
     "releases": 32,
     "rumors": 9,
     "software": 65,
-    "science": 228,
+    "science": 225,
     "entertainment": 600,
-    "ports": 313,
-    "pc": 118,
-    "consoles": 371,
+    "ports": 318,
+    "pc": 117,
+    "consoles": 369,
     "hardware": 151,
     "industry": 30,
     "updates": 22,
     "aimods": 16,
     "aisoft": 114,
-    "cars": 439,
+    "cars": 438,
     "war": 590,
-    "total": 4042
+    "total": 4039
   },
   "sourceCount": 89,
   "sources": [
@@ -678,12 +678,6 @@
       "error": "HTTP 403"
     },
     {
-      "source": "Playground",
-      "url": "https://www.playground.ru/rss/news.xml",
-      "error": "таймаут",
-      "reused": 10
-    },
-    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -724,9 +718,247 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/ukraine/rss",
       "error": "HTTP 403"
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "error": "лента пуста",
+      "reused": 10
     }
   ],
   "items": [
+    {
+      "id": "gh-1444894919",
+      "title": "pedrohenrique505/digimon-rumble-arena-2-recomp: [WIP] Static recompilation of Digimon Rumble Arena 2 (PS2, SLUS-21067) to a native Linux executable: EE MIPS R5900 to C++ plus a runtime replacing GS, VU1, IOP and SPU2. Bring your own disc.",
+      "url": "https://github.com/pedrohenrique505/digimon-rumble-arena-2-recomp",
+      "excerpt": "[WIP] Static recompilation of Digimon Rumble Arena 2 (PS2, SLUS-21067) to a native Linux executable: EE MIPS R5900 to C++ plus a runtime replacing GS, VU1, IOP and SPU2. Bring your own disc.",
+      "image": "",
+      "publishedAt": "2026-12-28T02:16:46Z",
+      "addedAt": "2026-12-28T02:22:38.074Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1511020417",
+      "title": "giogosgame8/AnyPSP: Open-source static recompiler and native PRX/NID runtime for porting PSP executables to Windows and Linux",
+      "url": "https://github.com/giogosgame8/AnyPSP",
+      "excerpt": "Open-source static recompiler and native PRX/NID runtime for porting PSP executables to Windows and Linux",
+      "image": "",
+      "publishedAt": "2026-12-28T02:12:17Z",
+      "addedAt": "2026-12-28T02:22:38.074Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1415686242",
+      "title": "fabegalo/x360-native: An open-source Xbox 360 recompilation project bringing original games and the authentic dashboard to modern PCs. Experimental and actively developed.",
+      "url": "https://github.com/fabegalo/x360-native",
+      "excerpt": "An open-source Xbox 360 recompilation project bringing original games and the authentic dashboard to modern PCs. Experimental and actively developed.",
+      "image": "",
+      "publishedAt": "2026-12-28T02:04:57Z",
+      "addedAt": "2026-12-28T02:22:38.074Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1484292069",
+      "title": "BlashtedPC/Uno-2006-Xbox-360-Recompilation: Originally developed by Carbonated Games, the Xbox Live Arcade classic UNO (2006) returns as a native PC experience. Play online or locally and relive the Xbox 360 social experience with the RexLiveless Guide.",
+      "url": "https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation",
+      "excerpt": "Originally developed by Carbonated Games, the Xbox Live Arcade classic UNO (2006) returns as a native PC experience. Play online or locally and relive the Xbox 360 social experience with the RexLiveless Guide.",
+      "image": "",
+      "publishedAt": "2026-12-28T01:59:14Z",
+      "addedAt": "2026-12-28T02:22:38.074Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1514260704",
+      "title": "jajdp/umvc2-xbox: Run Ultimate Marvel vs. Capcom 2 (UMVC2), djultra64's PC port of the Dreamcast game, on an Xbox Series X|S in Developer Mode: the UWP port, as a recipe you build from its source and play from your own two discs. Not an emulator: 16:9 and 60 FPS. No discs, no game data, no binaries.",
+      "url": "https://github.com/jajdp/umvc2-xbox",
+      "excerpt": "Run Ultimate Marvel vs. Capcom 2 (UMVC2), djultra64's PC port of the Dreamcast game, on an Xbox Series X|S in Developer Mode: the UWP port, as a recipe you build from its source and play from your own two discs. Not an emulator: 16:9 and 60 FPS. No discs, no game data, no binaries.",
+      "image": "",
+      "publishedAt": "2026-12-28T01:56:55Z",
+      "addedAt": "2026-12-28T02:22:37.250Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1514179904",
+      "title": "jajdp/supermetroid-rebirth-xbox: Run Super Metroid: Rebirth on an Xbox Series X|S in Developer Mode: the UWP port of its Godot engine, as a recipe you apply to your own copy of the game. 60 FPS, and it comes back to the room you left. No ROM, no game files, no binaries.",
+      "url": "https://github.com/jajdp/supermetroid-rebirth-xbox",
+      "excerpt": "Run Super Metroid: Rebirth on an Xbox Series X|S in Developer Mode: the UWP port of its Godot engine, as a recipe you apply to your own copy of the game. 60 FPS, and it comes back to the room you left. No ROM, no game files, no binaries.",
+      "image": "",
+      "publishedAt": "2026-12-28T01:56:21Z",
+      "addedAt": "2026-12-28T02:22:37.250Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1514485405",
+      "title": "jajdp/smw-remastered-xbox: Run Super Mario World Remastered Plus on an Xbox Series X|S in Developer Mode: a UWP port of Godot 4.7.2 and the game, as a recipe you build yourself. 60 FPS, one to four players, and it comes back to where you were. No ROM, no game files, no binaries.",
+      "url": "https://github.com/jajdp/smw-remastered-xbox",
+      "excerpt": "Run Super Mario World Remastered Plus on an Xbox Series X|S in Developer Mode: a UWP port of Godot 4.7.2 and the game, as a recipe you build yourself. 60 FPS, one to four players, and it comes back to where you were. No ROM, no game files, no binaries.",
+      "image": "",
+      "publishedAt": "2026-12-28T01:52:16Z",
+      "addedAt": "2026-12-28T02:22:37.250Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1509671673",
+      "title": "woahhcrackers/Splattershot-Web: Recompile of Splatoon 2 to web, by crackers & slqnt",
+      "url": "https://github.com/woahhcrackers/Splattershot-Web",
+      "excerpt": "Recompile of Splatoon 2 to web, by crackers & slqnt",
+      "image": "",
+      "publishedAt": "2026-12-28T02:21:12Z",
+      "addedAt": "2026-12-28T02:22:37.249Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "12j3q6r",
+      "title": "Неофициальный ПК-порт GTA 6 Tequila обновился до версии 0.8.0: улучшена производительность, добавлены новые настройки",
+      "url": "https://www.playground.ru/gta_6/news/neofitsialnyj_pk_port_gta_6_tequila_obnovilsya_do_versii_0_8_0_uluchshena_proizvoditelnost_dobavleny_novye_nastrojki-1903881",
+      "excerpt": "Неофициальный ПК-порт GTA 6 Tequila получил обновление 0.8.0, в котором была улучшена производительность, добавлены новые графические настройки, маркетплейс модов и экспериментальная поддержка AMD Radeon и Intel Arc.",
+      "content": "Неофициальный ПК-порт GTA 6 Tequila получил обновление 0.8.0, в котором была улучшена производительность, добавлены новые графические настройки, маркетплейс модов и экспериментальная поддержка AMD Radeon и Intel Arc.",
+      "image": "https://i.playground.ru/e/Pj5aiKyzwZJilz6z_eI6gw.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/Pj5aiKyzwZJilz6z_eI6gw.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-28T02:01:19.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-28T02:22:34.430Z"
+    },
+    {
+      "id": "1tkcrsx",
+      "title": "Sonic Racing: CrossWorlds 'Year Two' Might Be Getting More Free Characters Than Expected",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
+      "excerpt": "Who else would you like to see join the race? Sonic Racing: CrossWorlds is now in its second season of DLC, and while Sega has already given fans a rough idea of what to expect in terms of free and paid content, it seems one other surprise may have been…",
+      "content": "Who else would you like to see join the race?\n\nSonic Racing: CrossWorlds is now in its second season of DLC, and while Sega has already given fans a rough idea of what to expect in terms of free and paid content, it seems one other surprise may have been revealed.\n\nIn the original \"Year Two\" announcement, Sega revealed eight more free racers would be added (one of these included the McLaren Racing version of Sonic). Now, in what appears to be an updated graphic on the official Steam game page , there's an additional slot, bumping up the total free character count in season two to nine slots.\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/f18447185addc/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/f18447185addc/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/f18447185addc/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-28T02:00:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-28T02:22:34.430Z"
+    },
+    {
+      "id": "10yq1ct",
+      "title": "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns",
+      "url": "https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors/",
+      "excerpt": "Despite its (extremely) tight production timeline, Avengers: Secret Wars directors Anthony and Joe Russo have a plan to finish the film on-schedule.",
+      "content": "Despite its (extremely) tight production timeline, Avengers: Secret Wars directors Anthony and Joe Russo have a plan to finish the film on-schedule.",
+      "image": "https://www.slashfilm.com/img/gallery/avengers-secret-wars-production-timeline-explained-by-directors-amid-delay-concerns/l-intro-1798252644.jpg",
+      "images": [
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-secret-wars-production-timeline-explained-by-directors-amid-delay-concerns/l-intro-1798252644.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://www.slashfilm.com/img/gallery/avengers-secret-wars-production-timeline-explained-by-directors-amid-delay-concerns/intro-1798252644.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-28T01:45:00.000Z",
+      "sourceId": "slashfilm",
+      "source": "SlashFilm",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-28T02:22:34.430Z"
+    },
+    {
+      "id": "e0ddey",
+      "title": "Разработчики Vindictus: Defying Fate были удивлены статистикой: оказывается, на Западе тоже любят красивых персонажей",
+      "url": "https://www.playground.ru/vindictus_defying_fate/news/razrabotchiki_vindictus_defying_fate_byli_udivleny_statistikoj_okazyvaetsya_na_zapade_tozhe_lyubyat_krasivyh_personazhej-1903865",
+      "excerpt": "Руководитель разработки экшен-RPG Vindictus: Defying Fate О Дон Сок дал интервью изданию Polygon во время церемонии The Game Awards 2026. В беседе с журналистами он рассказал, как менялось представление студии Nexon о вкусах западной аудитории...",
+      "content": "Руководитель разработки экшен-RPG Vindictus: Defying Fate О Дон Сок дал интервью изданию Polygon во время церемонии The Game Awards 2026. В беседе с журналистами он рассказал, как менялось представление студии Nexon о вкусах западной аудитории...",
+      "image": "https://i.playground.ru/e/h0Hppb-NGW7lt8qEN-UInQ.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/h0Hppb-NGW7lt8qEN-UInQ.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-27T23:31:02.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-28T02:22:34.430Z"
+    },
+    {
+      "id": "cf011k",
+      "title": "Исполнитель роли Кэла Хэмптона рассказал, как Rockstar следила за секретностью GTA 6",
+      "url": "https://www.playground.ru/gta_6/news/ispolnitel_roli_kela_hemptona_rasskazal_kak_rockstar_sledila_za_sekretnostyu_gta_6-1903862",
+      "excerpt": "Актёр Бобби Мойнихэн, подаривший голос Кэлу Хэмптону в Grand Theft Auto VI, рассказал о строгих правилах секретности Rockstar Games во время разработки игры. По его словам, студия потребовала удалить даже обычное селфи, сделанное в костюме...",
+      "content": "Актёр Бобби Мойнихэн, подаривший голос Кэлу Хэмптону в Grand Theft Auto VI, рассказал о строгих правилах секретности Rockstar Games во время разработки игры. По его словам, студия потребовала удалить даже обычное селфи, сделанное в костюме...",
+      "image": "https://i.playground.ru/e/q3z8frciiNzDEZ69L5JpnQ.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/q3z8frciiNzDEZ69L5JpnQ.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-27T22:29:19.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-28T02:22:34.430Z"
+    },
+    {
+      "id": "182gdbj",
+      "title": "HandBrake update adds 11 new audio filters, Intel VP9 encoder",
+      "url": "https://www.omgubuntu.co.uk/2026/12/handbrake-1-12-update",
+      "excerpt": "HandBrake 1.12.0 is out, in time for any post-Christmas video transcoding tasks. This update to the open-source media conversion tool, the first since June 2026, adds 11 new audio filters, including a compressor, limiter, dialog enhancer and loudness…",
+      "content": "HandBrake 1.12.0 is out, in time for any post-Christmas video transcoding tasks. This update to the open-source media conversion tool, the first since June 2026, adds 11 new audio filters, including a compressor, limiter, dialog enhancer and loudness normaliser. It also ships a pair of new video filters: a BM3D denoiser and a deband filter. GPU encoders for NVIDIA Blackwell GPUs (10-bit h.264 NVENC) and Intel (QSV VP9) are provided in HandBrake 1.12.0, which also introduces experimental AMD VCN hardware decoding. Beyond that, v1.12 ships a lot of bug fixes and quality-of-life tweaks, including a few for Linux. A bug […]\n\nYou're reading HandBrake update adds 11 new audio filters, Intel VP9 encoder , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.",
+      "image": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2023/11/handbrake-logo-on-colourful-background.jpg?resize=406%2C232&ssl=1",
+      "images": [
+        {
+          "url": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2023/11/handbrake-logo-on-colourful-background.jpg?resize=406%2C232&ssl=1",
+          "alt": "HandBrake app logo on a colourful background"
+        }
+      ],
+      "publishedAt": "2026-12-20T22:38:21.000Z",
+      "sourceId": "omgubuntu",
+      "source": "OMG! Ubuntu",
+      "category": "software",
+      "lang": "en",
+      "addedAt": "2026-12-28T02:22:34.430Z"
+    },
     {
       "id": "gh-1164452451",
       "title": "maci0/rebrew: Compiles C with the target's compiler and compares each function with the original binary",
@@ -767,12 +999,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1509393948",
-      "title": "LinkFarore/Fusion3DS: A free 3DS emulator for Windows and Linux that can recompile your own games into native PC code, with widescreen, smoother motion and custom themes.",
-      "url": "https://github.com/LinkFarore/Fusion3DS",
-      "excerpt": "A free 3DS emulator for Windows and Linux that can recompile your own games into native PC code, with widescreen, smoother motion and custom themes.",
+      "id": "gh-1514208581",
+      "title": "ch1ppyone/shrek-extra-large-recomp: Shrek Extra Large recompiled for Windows, macOS, Linux and Android. One launcher for USA and European GameCube discs, with widescreen support, 4× HD textures and optional Russian text.",
+      "url": "https://github.com/ch1ppyone/shrek-extra-large-recomp",
+      "excerpt": "Shrek Extra Large recompiled for Windows, macOS, Linux and Android. One launcher for USA and European GameCube discs, with widescreen support, 4× HD textures and optional Russian text.",
       "image": "",
-      "publishedAt": "2026-12-28T01:33:51Z",
+      "publishedAt": "2026-12-28T01:40:55Z",
       "addedAt": "2026-12-28T01:38:50.610Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -780,12 +1012,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1514208581",
-      "title": "ch1ppyone/shrek-extra-large-recomp: Shrek Extra Large recompiled for Windows, macOS, Linux and Android. One launcher for USA and European GameCube discs, with widescreen support, 4× HD textures and optional Russian text.",
-      "url": "https://github.com/ch1ppyone/shrek-extra-large-recomp",
-      "excerpt": "Shrek Extra Large recompiled for Windows, macOS, Linux and Android. One launcher for USA and European GameCube discs, with widescreen support, 4× HD textures and optional Russian text.",
+      "id": "gh-1509393948",
+      "title": "LinkFarore/Fusion3DS: A free 3DS emulator for Windows and Linux that can recompile your own games into native PC code, with widescreen, smoother motion and custom themes.",
+      "url": "https://github.com/LinkFarore/Fusion3DS",
+      "excerpt": "A free 3DS emulator for Windows and Linux that can recompile your own games into native PC code, with widescreen, smoother motion and custom themes.",
       "image": "",
-      "publishedAt": "2026-12-28T01:20:16Z",
+      "publishedAt": "2026-12-28T01:33:51Z",
       "addedAt": "2026-12-28T01:38:50.610Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -1184,8 +1416,8 @@
       "id": "1slno87",
       "title": "AI debt insurance cost surges to record level",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "excerpt": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 175 # Comments: 106",
-      "content": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de\n\nComments URL: https://news.ycombinator.com/item?id=51077249\n\nPoints: 175\n\n# Comments: 106",
+      "excerpt": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 184 # Comments: 120",
+      "content": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de\n\nComments URL: https://news.ycombinator.com/item?id=51077249\n\nPoints: 184\n\n# Comments: 120",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-27T19:28:49.000Z",
@@ -1201,7 +1433,7 @@
       "url": "https://github.com/Linox-IDK/LNX-xsp",
       "excerpt": "Xbox Series X|S compatibility layer for Windows PCs, tuned for 8 GB NVIDIA cards. No game files.",
       "image": "",
-      "publishedAt": "2026-12-27T22:07:30Z",
+      "publishedAt": "2026-12-28T02:20:18Z",
       "addedAt": "2026-12-27T22:08:44.555Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -1248,6 +1480,19 @@
       "lang": "en"
     },
     {
+      "id": "gh-1505066417",
+      "title": "EstudioCases/DBZ-Burst-Limit-PS-Vita-Port: Dragon Ball Z: Burst Limit para PS Vita · Arena 228 con EC Play 2.1, salas online y Ad Hoc · Generador para Windows x64 desde tu copia PAL de Xbox 360, sin instalar el SDK de Vita.",
+      "url": "https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port",
+      "excerpt": "Dragon Ball Z: Burst Limit para PS Vita · Arena 228 con EC Play 2.1, salas online y Ad Hoc · Generador para Windows x64 desde tu copia PAL de Xbox 360, sin instalar el SDK de Vita.",
+      "image": "",
+      "publishedAt": "2026-12-28T02:13:22Z",
+      "addedAt": "2026-12-27T22:08:43.862Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1408612077",
       "title": "MattSG/midtown-madness-3-recomp: Native PC port of Midtown Madness 3 (Xbox) via static recompilation. Windows x64 playable, Linux x64 in testing. Bring your own disc. Experimental, AI-assisted.",
       "url": "https://github.com/MattSG/midtown-madness-3-recomp",
@@ -1274,28 +1519,15 @@
       "lang": "en"
     },
     {
-      "id": "gh-1505066417",
-      "title": "EstudioCases/DBZ-Burst-Limit-PS-Vita-Port: Dragon Ball Z: Burst Limit para PS Vita · Arena 227 · Generador para Windows x64 a partir de tu copia PAL de Xbox 360. Sin instalar el SDK de Vita.",
-      "url": "https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port",
-      "excerpt": "Dragon Ball Z: Burst Limit para PS Vita · Arena 227 · Generador para Windows x64 a partir de tu copia PAL de Xbox 360. Sin instalar el SDK de Vita.",
-      "image": "",
-      "publishedAt": "2026-12-27T21:50:17Z",
-      "addedAt": "2026-12-27T22:08:43.862Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
       "id": "xqnt3s",
       "title": "Фанаты нашли намёки на состав \"Мстителей: Секретные войны\" в списке Доктора Дума",
       "url": "https://www.playground.ru/misc/news/fanaty_nashli_namyoki_na_sostav_mstitelej_sekretnye_vojny_v_spiske_doktora_duma-1903859",
       "excerpt": "Роберт Дауни-младший опубликовал в социальных сетях необычный рождественский список от лица Доктора Дума, чем спровоцировал обсуждение возможного состава фильма \"Мстители: Секретные войны\". На изображении перечислены более 80 персонажей Marvel, которых…",
       "content": "Роберт Дауни-младший опубликовал в социальных сетях необычный рождественский список от лица Доктора Дума, чем спровоцировал обсуждение возможного состава фильма \"Мстители: Секретные войны\". На изображении перечислены более 80 персонажей Marvel, которых злодей, судя по подписи, собирается...",
-      "image": "https://i.playground.ru/e/ib6db1cyIkKlCjd7EZpL_w.png",
+      "image": "https://i.playground.ru/e/fqFYlneVDTCYs20FJPrp5A.png",
       "images": [
         {
-          "url": "https://i.playground.ru/e/ib6db1cyIkKlCjd7EZpL_w.png",
+          "url": "https://i.playground.ru/e/fqFYlneVDTCYs20FJPrp5A.png",
           "alt": ""
         }
       ],
@@ -2684,7 +2916,7 @@
       "url": "https://github.com/kirklandsig/halo2-decompiled",
       "excerpt": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-28T01:14:55Z",
+      "publishedAt": "2026-12-28T01:45:28Z",
       "addedAt": "2026-12-27T18:00:26.667Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -5670,8 +5902,8 @@
       "id": "1tmuuc",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 351 # Comments: 280",
-      "content": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share\n\nComments URL: https://news.ycombinator.com/item?id=51073598\n\nPoints: 351\n\n# Comments: 280",
+      "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 355 # Comments: 283",
+      "content": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share\n\nComments URL: https://news.ycombinator.com/item?id=51073598\n\nPoints: 355\n\n# Comments: 283",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-27T13:29:24.000Z",
@@ -9098,12 +9330,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1510869293",
-      "title": "EliteDro2003/wii-sports-native: Wii Sports PC port for Windows: play Wii Sports natively, without an emulator. All five sports, real Wii Remote and Nunchuk, higher resolutions, your own Miis. Built from the decomp. Bring your own disc.",
-      "url": "https://github.com/EliteDro2003/wii-sports-native",
-      "excerpt": "Wii Sports PC port for Windows: play Wii Sports natively, without an emulator. All five sports, real Wii Remote and Nunchuk, higher resolutions, your own Miis. Built from the decomp. Bring your own disc.",
+      "id": "gh-1449543727",
+      "title": "EtherAura/xenogears-pc: Native Xenogears port from matching C. Android, FreeBSD, Linux, and Windows releases.",
+      "url": "https://github.com/EtherAura/xenogears-pc",
+      "excerpt": "Native Xenogears port from matching C. Android, FreeBSD, Linux, and Windows releases.",
       "image": "",
-      "publishedAt": "2026-12-28T01:27:44Z",
+      "publishedAt": "2026-12-28T01:52:52Z",
       "addedAt": "2026-12-27T05:33:47.727Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -9111,12 +9343,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1449543727",
-      "title": "EtherAura/xenogears-pc: Native Xenogears port from matching C. Android, FreeBSD, Linux, and Windows releases.",
-      "url": "https://github.com/EtherAura/xenogears-pc",
-      "excerpt": "Native Xenogears port from matching C. Android, FreeBSD, Linux, and Windows releases.",
+      "id": "gh-1510869293",
+      "title": "EliteDro2003/wii-sports-native: Wii Sports PC port for Windows: play Wii Sports natively, without an emulator. Download, bring your own disc image and play all five sports with a real Wii Remote and Nunchuk. Built from the decomp.",
+      "url": "https://github.com/EliteDro2003/wii-sports-native",
+      "excerpt": "Wii Sports PC port for Windows: play Wii Sports natively, without an emulator. Download, bring your own disc image and play all five sports with a real Wii Remote and Nunchuk. Built from the decomp.",
       "image": "",
-      "publishedAt": "2026-12-28T00:34:20Z",
+      "publishedAt": "2026-12-28T01:40:51Z",
       "addedAt": "2026-12-27T05:33:47.727Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -9227,7 +9459,7 @@
           "alt": ""
         }
       ],
-      "publishedAt": "2026-12-27T21:30:21.000Z",
+      "publishedAt": "2026-12-27T21:30:22.000Z",
       "sourceId": "nyt-world",
       "source": "The New York Times",
       "category": "war",
@@ -26435,7 +26667,7 @@
       "url": "https://github.com/BenGlut/DragonBallFinalBoutRecomp",
       "excerpt": "Native PC/Mac port of Dragon Ball - Final Bout (PS1, PAL) built with psxrecomp. Bring your own disc; no game data included.",
       "image": "",
-      "publishedAt": "2026-12-28T01:10:57Z",
+      "publishedAt": "2026-12-28T02:15:09Z",
       "addedAt": "2026-12-25T08:54:21.981Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -52626,7 +52858,7 @@
       "url": "https://github.com/ChupathingyCE/chupathingyce",
       "excerpt": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-28T01:31:59Z",
+      "publishedAt": "2026-12-28T02:19:11Z",
       "addedAt": "2026-12-23T09:04:23.024Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -55464,7 +55696,7 @@
       "url": "https://github.com/openQ4/openQ4",
       "excerpt": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, Steam Deck and macOS.",
       "image": "",
-      "publishedAt": "2026-12-27T22:31:42Z",
+      "publishedAt": "2026-12-28T02:17:30Z",
       "addedAt": "2026-12-23T02:14:12.144Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -63516,7 +63748,7 @@
       "url": "https://github.com/Cirno-Labs/opentouhou",
       "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
       "image": "",
-      "publishedAt": "2026-12-28T00:31:38Z",
+      "publishedAt": "2026-12-28T02:01:27Z",
       "addedAt": "2026-12-22T15:47:53.885Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -70455,7 +70687,7 @@
       "url": "https://github.com/NoRain211/Shizzo2U",
       "excerpt": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-28T01:33:07Z",
+      "publishedAt": "2026-12-28T02:03:22Z",
       "addedAt": "2026-12-22T07:55:09.938Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -72835,26 +73067,6 @@
       "sourceId": "aljazeera",
       "source": "Al Jazeera",
       "category": "war",
-      "lang": "en",
-      "addedAt": "2026-12-22T02:05:22.336Z"
-    },
-    {
-      "id": "azd48y",
-      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-      "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
-      "excerpt": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where…",
-      "content": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won't show up in Spotify's search, recommendations, or charts, and it can't be monetized or earn royalties, but it can be shared with up to ten other people on the app. You can add your uploads to private, public, and collaborative playlists, but Spotify says \"only you and the people you've shared them with can see them.\"\n\nSpotify's new treatment of u …",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "images": [
-        {
-          "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "alt": "Vector illustration of the Spotify logo."
-        }
-      ],
-      "publishedAt": "2026-12-17T15:41:55.000Z",
-      "sourceId": "verge-ent",
-      "source": "The Verge Entertainment",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-22T02:05:22.336Z"
     },
@@ -77774,26 +77986,6 @@
       "addedAt": "2026-12-21T18:52:10.699Z"
     },
     {
-      "id": "1or8smr",
-      "title": "GTA VI — игра года по версии Polygon",
-      "url": "https://stopgame.ru/newsdata/73969/gta_vi_igra_goda_po_versii_polygon",
-      "excerpt": "Сайт Polygon подвёл итоги 2026-го игрового года. Первую строчку в топ-50 предсказуемо заняла Grand Theft Auto VI, но место нашлось и для куда менее громких релизов.… […]",
-      "content": "Сайт Polygon подвёл итоги 2026-го игрового года. Первую строчку в топ-50 предсказуемо заняла Grand Theft Auto VI, но место нашлось и для куда менее громких релизов.… […]",
-      "image": "https://images.stopgame.ru/news/2026/12/21/v0-7-zj.jpg",
-      "images": [
-        {
-          "url": "https://images.stopgame.ru/news/2026/12/21/v0-7-zj.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-21T16:18:42.000Z",
-      "sourceId": "stopgame",
-      "source": "StopGame",
-      "category": "games",
-      "lang": "ru",
-      "addedAt": "2026-12-21T18:52:10.699Z"
-    },
-    {
       "id": "1jwoape",
       "title": "Оборонные компании Европы усиливают меры безопасности из-за угроз со стороны России",
       "url": "https://meduza.io/news/2026/12/21/oboronnye-kompanii-evropy-usilivayut-mery-bezopasnosti-iz-za-ugroz-so-storony-rossii",
@@ -77851,26 +78043,6 @@
       "source": "Gematsu",
       "category": "consoles",
       "lang": "en",
-      "addedAt": "2026-12-21T18:52:10.699Z"
-    },
-    {
-      "id": "o6i3eg",
-      "title": "Карточный аниме-рогалик Demonic Mahjong стали бесплатно отдавать в Epic Games Store",
-      "url": "https://www.igromania.ru/news/170862/kartochnyij-anime-rogalik-demonic-mahjong-stali-besplatno-otdavat-v-epic-games-store/",
-      "excerpt": "В Epic Games Store стартовала очередная бесплатная раздача. На сей раз открылся новый тайный подарок — карточный аниме-рогалик Demonic Mahjong. Его нужно успеть забрать в течение суток.",
-      "content": "В Epic Games Store стартовала очередная бесплатная раздача. На сей раз открылся новый тайный подарок — карточный аниме-рогалик Demonic Mahjong. Его нужно успеть забрать в течение суток.",
-      "image": "https://newcdn.igromania.ru//r/1e07dbfa2d9e1231beb33a290c641a63/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/21/41e136e3-e8f6-40ee-88c3-e5dcff0a7c67.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/1e07dbfa2d9e1231beb33a290c641a63/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/21/41e136e3-e8f6-40ee-88c3-e5dcff0a7c67.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-21T16:05:00.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-21T18:52:10.699Z"
     },
     {
@@ -77978,26 +78150,6 @@
       "source": "PC Gamer",
       "category": "pc",
       "lang": "en",
-      "addedAt": "2026-12-21T18:52:10.699Z"
-    },
-    {
-      "id": "1u6beay",
-      "title": "Сюжет GTA 6 прошли лишь около 11% игроков на PS5 и Xbox Series за месяц с момента релиза",
-      "url": "https://www.igromania.ru/news/170861/syuzhet-gta-6-proshli-lish-okolo-11-igrokov-na-ps5-i-xbox-series-za-mesyats-s-momenta-reliza/",
-      "excerpt": "В индустрии уже никто не удивляется тому, что большинство геймеров покупает игры, но так и не проходит их до конца — об этом свидетельствует статистика достижений на различных платформах.",
-      "content": "В индустрии уже никто не удивляется тому, что большинство геймеров покупает игры, но так и не проходит их до конца — об этом свидетельствует статистика достижений на различных платформах.",
-      "image": "https://newcdn.igromania.ru//r/2ddf76ae5cb982e68ff5c8d02793209f/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/21/41b81ba2-3d44-418f-8ed7-6cb925acd07b.jpg",
-      "images": [
-        {
-          "url": "https://newcdn.igromania.ru//r/2ddf76ae5cb982e68ff5c8d02793209f/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/21/41b81ba2-3d44-418f-8ed7-6cb925acd07b.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-21T15:50:25.000Z",
-      "sourceId": "igromania",
-      "source": "Игромания",
-      "category": "games",
-      "lang": "ru",
       "addedAt": "2026-12-21T18:52:10.699Z"
     },
     {
@@ -83446,256 +83598,6 @@
       "category": "hardware",
       "lang": "ru",
       "addedAt": "2026-12-21T02:38:15.027Z"
-    },
-    {
-      "id": "gh-1504801634",
-      "title": "digitalpigskin/college-football-2004: Native PC static recompilation of NCAA Football 2004 (original Xbox). No game code or assets included; bring your own disc.",
-      "url": "https://github.com/digitalpigskin/college-football-2004",
-      "excerpt": "Native PC static recompilation of NCAA Football 2004 (original Xbox). No game code or assets included; bring your own disc.",
-      "image": "",
-      "publishedAt": "2026-12-24T21:27:11Z",
-      "addedAt": "2026-12-21T01:58:56.257Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1505017460",
-      "title": "almost-drowned-rat/God-of-War-Recompiled: Static recompilation of God of War (PS2, Europe/PAL) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
-      "url": "https://github.com/almost-drowned-rat/God-of-War-Recompiled",
-      "excerpt": "Static recompilation of God of War (PS2, Europe/PAL) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
-      "image": "",
-      "publishedAt": "2026-12-21T01:47:54Z",
-      "addedAt": "2026-12-21T01:58:55.860Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1485983075",
-      "title": "almost-drowned-rat/God-of-War-2-Recompiled: Static recompilation of God of War II (PS2, Europe/PAL) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
-      "url": "https://github.com/almost-drowned-rat/God-of-War-2-Recompiled",
-      "excerpt": "Static recompilation of God of War II (PS2, Europe/PAL) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
-      "image": "",
-      "publishedAt": "2026-12-21T01:29:18Z",
-      "addedAt": "2026-12-21T01:58:55.860Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "1hq3m1i",
-      "title": "Q&A: How does a film crew's experience affect box office success—or failure?",
-      "url": "https://phys.org/news/2026-12-qa-crew-affect-office-success.html",
-      "excerpt": "In the classic hero's journey, a film's protagonist overcomes challenges, doubts and setbacks before breaking through even stronger than before. According to new research by faculty at Penn State and the University of California, Los Angeles, however, the…",
-      "content": "In the classic hero's journey, a film's protagonist overcomes challenges, doubts and setbacks before breaking through even stronger than before. According to new research by faculty at Penn State and the University of California, Los Angeles, however, the production teams behind those very same films may not find failure as effective a mentor.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/film-crew-1.jpg",
-      "images": [
-        {
-          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/film-crew-1.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-21T01:30:04.000Z",
-      "sourceId": "physorg",
-      "source": "Phys.org",
-      "category": "science",
-      "lang": "en",
-      "addedAt": "2026-12-21T01:58:52.235Z"
-    },
-    {
-      "id": "1tfhyr0",
-      "title": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game",
-      "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
-      "excerpt": "\"I want everyone to imagine\". Pragmata has officially sold more than three million copies worldwide and it's once again led to discussion about this new IP's future. Capcom has previously suggested the \" likelihood of a sequel is high \", and now Pragmata…",
-      "content": "\"I want everyone to imagine\".\n\nPragmata has officially sold more than three million copies worldwide and it's once again led to discussion about this new IP's future.\n\nCapcom has previously suggested the \" likelihood of a sequel is high \", and now Pragmata producer Naoto Oyama has chimed in, saying it's definitely a possibility to go beyond \"just this one game\", and is aware many players want more after the ending. Unfortunately, he can't say for sure \"if there's going to be a sequel or not\".\n\nRead the full article on nintendolife.com",
-      "image": "https://images.nintendolife.com/dbe6bf5f9e235/small.jpg",
-      "images": [
-        {
-          "url": "https://images.nintendolife.com/dbe6bf5f9e235/small.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://images.nintendolife.com/dbe6bf5f9e235/large.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-21T01:30:00.000Z",
-      "sourceId": "nintendolife",
-      "source": "Nintendo Life",
-      "category": "consoles",
-      "lang": "en",
-      "addedAt": "2026-12-21T01:58:52.235Z"
-    },
-    {
-      "id": "o3qwtr",
-      "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
-      "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
-      "excerpt": "Two weeks ago, a YouTuber who goes by AnotherFunkingGamer spotted an oddity. Team Buddies, a PS1 game made by Psygnosis, was released on Steam. The developers are listed as Kaeru Interactive and Hiroshi Shimizu, with Kaeru Interactive also credited as…",
-      "content": "Two weeks ago, a YouTuber who goes by AnotherFunkingGamer spotted an oddity. Team Buddies, a PS1 game made by Psygnosis, was released on Steam. The developers are listed as Kaeru Interactive and Hiroshi Shimizu, with Kaeru Interactive also credited as publisher. Neither Psygnosis nor Sony rate a mention.\n\nAnd, while there's no AI disclosure on the store page , players have noticed signs of AI upscaling on textures, entire cutscenes replaced by AI-generated versions, and a bunch of leftovers from the PS1 original like TV screen adjustment. It seems to be a vibecoded recomp of the original game, with Steamworks integration like an achievement system bolted on top.\n\nKaeru Interactive has one other credit on Steam, a page for Alundra with a release date of December, 2026. Like Team Buddies, Alundra's a PS1–exclusive that never received a PC port, and was distributed in Europe by Psygnosis. A look at SteamDB shows that, until two days ago, original creator Matrix Software was listed as the developer. Now, there's no mention of them.\n\nScreenshots show the protagonist in front of a fence they should be standing behind, while the trailer, which repeats footage from a handful of locations, makes it seem like something's gone wrong with the hit detection. Posts on Alundra's Steam forum accuse it of being a \"low effort vibe coded recomp\" and suggest anyone who wants to play it today just download an emulator instead.\n\nIn October, Shaun Prescott pointed out that Wonder Boy in Monster Land had arrived on Steam without any fanfare or announcement, and several details that seemed suspicious. For starters, the protagonist was called Wonderboy instead of Wonder Boy, and neither of the two companies who currently own the rights were involved. It's since been delisted, and I suspect the same will happen to Team Buddies and Alundra once everyone gets back to their desks.\n\nBest laptop games : Low-spec life\nBest Steam Deck games : Handheld must-haves\nBest browser games : No install needed\nBest indie games : Independent excellence\nBest co-op games : Better together",
-      "image": "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ-1920-80.jpg",
-      "images": [
-        {
-          "url": "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ-1920-80.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://cdn.mos.cms.futurecdn.net/o2twU6ehEfeJDWWUZMiEsB-1920-80.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-21T01:05:14.000Z",
-      "sourceId": "pcgamer",
-      "source": "PC Gamer",
-      "category": "pc",
-      "lang": "en",
-      "addedAt": "2026-12-21T01:58:52.235Z"
-    },
-    {
-      "id": "qk0qnq",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "excerpt": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "content": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-21T01:00:00.000Z",
-      "sourceId": "techcrunch-ai",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "lang": "en",
-      "addedAt": "2026-12-21T01:58:52.235Z"
-    },
-    {
-      "id": "1lgg4jw",
-      "title": "Чтобы водитель меньше отвлекался от дороги: в КНР в авто вернут физические кнопки",
-      "url": "https://www.zr.ru/content/news/990208-chtoby-voditel-menshe-otvlekal/",
-      "excerpt": "Китай обязал вернуть в машины физические кнопки: основные изменения",
-      "content": "Китай обязал вернуть в машины физические кнопки: основные изменения",
-      "image": "https://www.zr.ru/_ah/img/eFo1eW00fYbkakV4LcV9vg",
-      "images": [
-        {
-          "url": "https://www.zr.ru/_ah/img/eFo1eW00fYbkakV4LcV9vg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-21T00:40:00.000Z",
-      "sourceId": "zr",
-      "source": "За рулём",
-      "category": "cars",
-      "lang": "ru",
-      "addedAt": "2026-12-21T01:58:52.235Z"
-    },
-    {
-      "id": "1plvp9x",
-      "title": "Sugar transport in plants is key to crop yields and plant protection",
-      "url": "https://phys.org/news/2026-12-sugar-key-crop-yields.html",
-      "excerpt": "How does sugar travel from a plant's leaves to its fruits, roots or tubers? The phloem is responsible for transporting nutrients. It carries energy-rich substances produced during photosynthesis to the plant's organs and, as a result, also affects yields…",
-      "content": "How does sugar travel from a plant's leaves to its fruits, roots or tubers? The phloem is responsible for transporting nutrients. It carries energy-rich substances produced during photosynthesis to the plant's organs and, as a result, also affects yields. However, its nutrient-rich sap also makes it attractive to pests.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/2-wissenschaftlerinnen.jpg",
-      "images": [
-        {
-          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/2-wissenschaftlerinnen.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-21T00:30:01.000Z",
-      "sourceId": "physorg",
-      "source": "Phys.org",
-      "category": "science",
-      "lang": "en",
-      "addedAt": "2026-12-21T01:58:52.235Z"
-    },
-    {
-      "id": "qzq1v0",
-      "title": "SoulCalibur's 30th Anniversary Begins With Official Logo Reveal",
-      "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
-      "excerpt": "\"The Legend Will Never Die\". This year is coming to an end, but many companies are busy preparing for some rather big anniversaries. With this in mind, Bandai Namco has now officially begun its 30th anniversary celebrations for its popular fighting game…",
-      "content": "\"The Legend Will Never Die\".\n\nThis year is coming to an end, but many companies are busy preparing for some rather big anniversaries. With this in mind, Bandai Namco has now officially begun its 30th anniversary celebrations for its popular fighting game series, SoulCalibur .\n\nRead the full article on nintendolife.com",
-      "image": "https://images.nintendolife.com/5768ef0150e91/small.jpg",
-      "images": [
-        {
-          "url": "https://images.nintendolife.com/5768ef0150e91/small.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://images.nintendolife.com/5768ef0150e91/large.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-21T00:30:00.000Z",
-      "sourceId": "nintendolife",
-      "source": "Nintendo Life",
-      "category": "consoles",
-      "lang": "en",
-      "addedAt": "2026-12-21T01:58:52.235Z"
-    },
-    {
-      "id": "qs33b7",
-      "title": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
-      "url": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
-      "excerpt": "According to a new report, Samsung is aiming for an October 2027 release date for its first pair of Android XR glasses with a display. more…",
-      "content": "According to a new report, Samsung is aiming for an October 2027 release date for its first pair of Android XR glasses with a display.\n\nmore…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-intelligent-eyewear-warby-parker-1.jpg?quality=82&strip=all&w=1600",
-      "images": [
-        {
-          "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-intelligent-eyewear-warby-parker-1.jpg?quality=82&strip=all&w=1600",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-20T23:45:00.000Z",
-      "sourceId": "9to5google",
-      "source": "9to5Google",
-      "category": "software",
-      "lang": "en",
-      "addedAt": "2026-12-21T01:58:52.235Z"
-    },
-    {
-      "id": "1unwgb6",
-      "title": "Using satellites and traditional knowledge to map nature's grocery store",
-      "url": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html",
-      "excerpt": "Wetlands are nature's grocery store, and just as in a grocery store, it's important to know what's in stock and where. Weather conditions, remoteness and accessibility make northern Australia's wetlands notoriously hard to map, but a combination of satellite…",
-      "content": "Wetlands are nature's grocery store, and just as in a grocery store, it's important to know what's in stock and where. Weather conditions, remoteness and accessibility make northern Australia's wetlands notoriously hard to map, but a combination of satellite imagery, Indigenous knowledge and machine learning is creating a clearer picture of this crucial landscape.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/using-satellites-and-t.jpg",
-      "images": [
-        {
-          "url": "https://scx1.b-cdn.net/csz/news/tmb/2026/using-satellites-and-t.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-20T23:30:01.000Z",
-      "sourceId": "physorg",
-      "source": "Phys.org",
-      "category": "science",
-      "lang": "en",
-      "addedAt": "2026-12-21T01:58:52.235Z"
-    },
-    {
-      "id": "1hti41m",
-      "title": "Nintendo Switch eShop latest sales: lowest prices ever for Atelier, Slime Rancher, SteamWorld, Tales of Graces f Remastered, more",
-      "url": "https://nintendoeverything.com/nintendo-switch-eshop-latest-sales-lowest-prices-ever-for-atelier-slime-rancher-steamworld-tales-of-graces-f-remastered-more/",
-      "excerpt": "A bunch of new sales are up and running on the North American Nintendo Switch eShop. These include the lowest prices ever for the Atelier games, Slime Rancher, SteamWorld, Tales of Graces f Remastered, and more. Here’s the full roundup: – 1000xResist – $9.99…",
-      "content": "A bunch of new sales are up and running on the North American Nintendo Switch eShop. These include the lowest prices ever for the Atelier games, Slime Rancher, SteamWorld, Tales of Graces f Remastered, and more. Here’s the full roundup: – 1000xResist – $9.99 (was $19.99) – A Boy and His Blob – $4.49 (was $14.99) – Ace Attorney Anthology...\n\nNintendo Everything .",
-      "image": "https://nintendoeverything.com/wp-content/uploads/Bandai-Namco-Switch-eShop-sale-Tales-of-Graces-f-Symphonia-Remastered-150x84.jpg",
-      "images": [
-        {
-          "url": "https://nintendoeverything.com/wp-content/uploads/Bandai-Namco-Switch-eShop-sale-Tales-of-Graces-f-Symphonia-Remastered-150x84.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://nintendoeverything.com/wp-content/uploads/Bandai-Namco-Switch-eShop-sale-Tales-of-Graces-f-Symphonia-Remastered.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-20T23:00:23.000Z",
-      "sourceId": "nintendoeverything",
-      "source": "Nintendo Everything",
-      "category": "consoles",
-      "lang": "en",
-      "addedAt": "2026-12-21T01:58:52.235Z"
     }
   ]
 }
