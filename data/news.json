@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T10:37:35.990Z",
-  "tookMs": 8482,
+  "generatedAt": "2026-12-31T12:11:59.926Z",
+  "tookMs": 10308,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,8 +24,8 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 271,
-    "games": 583,
+    "ai": 276,
+    "games": 597,
     "announces": 12,
     "mobile": 0,
     "releases": 30,
@@ -33,17 +33,17 @@
     "software": 57,
     "science": 132,
     "entertainment": 600,
-    "ports": 301,
-    "pc": 90,
-    "consoles": 273,
-    "hardware": 138,
+    "ports": 311,
+    "pc": 91,
+    "consoles": 278,
+    "hardware": 141,
     "industry": 23,
     "updates": 27,
     "aimods": 10,
-    "aisoft": 99,
-    "cars": 389,
-    "war": 577,
-    "total": 3620
+    "aisoft": 103,
+    "cars": 390,
+    "war": 585,
+    "total": 3671
   },
   "sourceCount": 89,
   "sources": [
@@ -693,12 +693,6 @@
       "error": "HTTP 404"
     },
     {
-      "source": "Nature",
-      "url": "https://www.nature.com/nature.rss",
-      "error": "ответ не похож на RSS/Atom",
-      "reused": 10
-    },
-    {
       "source": "r/emulation",
       "url": "https://www.reddit.com/r/emulation/new/.rss",
       "error": "HTTP 429"
@@ -709,18 +703,1178 @@
       "error": "HTTP 404"
     },
     {
+      "source": "Ukrinform",
+      "url": "https://www.ukrinform.ua/rss/block-lastnews",
+      "error": "лента пуста",
+      "reused": 10
+    },
+    {
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/ukraine/rss",
       "error": "HTTP 403"
-    },
-    {
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "error": "лента пуста",
-      "reused": 10
     }
   ],
   "items": [
+    {
+      "id": "gh-1477145383",
+      "title": "scarletnx/xspe: Universal meta-recompiler entirely in Common Lisp",
+      "url": "https://github.com/scarletnx/xspe",
+      "excerpt": "Universal meta-recompiler entirely in Common Lisp",
+      "image": "",
+      "publishedAt": "2026-12-31T12:11:33Z",
+      "addedAt": "2026-12-31T12:11:53.857Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1506363410",
+      "title": "GaetanVigner/BurnoutParadiseRewrite: Burnout Paradise (Xbox 360, 2008), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+      "url": "https://github.com/GaetanVigner/BurnoutParadiseRewrite",
+      "excerpt": "Burnout Paradise (Xbox 360, 2008), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+      "image": "",
+      "publishedAt": "2026-12-31T11:56:39Z",
+      "addedAt": "2026-12-31T12:11:53.857Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1447335454",
+      "title": "GaetanVigner/TDURewrite: Test Drive Unlimited (Xbox 360, 2006), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+      "url": "https://github.com/GaetanVigner/TDURewrite",
+      "excerpt": "Test Drive Unlimited (Xbox 360, 2006), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+      "image": "",
+      "publishedAt": "2026-12-31T11:53:30Z",
+      "addedAt": "2026-12-31T12:11:53.857Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1487601329",
+      "title": "GaetanVigner/SvR2009Rewrite: WWE SmackDown vs. Raw 2009 (Xbox 360, 2008), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+      "url": "https://github.com/GaetanVigner/SvR2009Rewrite",
+      "excerpt": "WWE SmackDown vs. Raw 2009 (Xbox 360, 2008), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+      "image": "",
+      "publishedAt": "2026-12-31T11:52:55Z",
+      "addedAt": "2026-12-31T12:11:53.857Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1410247473",
+      "title": "robongrui/derp: Doom Engine Remaster Project (DERP) — an enhanced / experimental Doom source port featuring dynamic lighting, weather simulation, physics, reflections and more.",
+      "url": "https://github.com/robongrui/derp",
+      "excerpt": "Doom Engine Remaster Project (DERP) — an enhanced / experimental Doom source port featuring dynamic lighting, weather simulation, physics, reflections and more.",
+      "image": "",
+      "publishedAt": "2026-12-31T12:10:09Z",
+      "addedAt": "2026-12-31T12:11:53.389Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1401537770",
+      "title": "Elthial/Crescent-Hawks-Inception-sdl-port: Crescent Hawks’ Inception — C17/SDL3 Preservation Port",
+      "url": "https://github.com/Elthial/Crescent-Hawks-Inception-sdl-port",
+      "excerpt": "Crescent Hawks’ Inception — C17/SDL3 Preservation Port",
+      "image": "",
+      "publishedAt": "2026-12-31T11:24:26Z",
+      "addedAt": "2026-12-31T12:11:53.389Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-631265477",
+      "title": "dxx-redux/dxx-redux: Descent 1&2 source port based on DXX-Retro",
+      "url": "https://github.com/dxx-redux/dxx-redux",
+      "excerpt": "Descent 1&2 source port based on DXX-Retro",
+      "image": "",
+      "publishedAt": "2026-12-31T10:09:42Z",
+      "addedAt": "2026-12-31T12:11:53.389Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1431992587",
+      "title": "xmoezzz/CrySirror: A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware.",
+      "url": "https://github.com/xmoezzz/CrySirror",
+      "excerpt": "A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware.",
+      "image": "",
+      "publishedAt": "2026-12-31T12:07:47Z",
+      "addedAt": "2026-12-31T12:11:52.925Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1519057290",
+      "title": "BryanGX258/Sly-Cooper-Wii: Port de Sly Cooper para Nintendo Wii con asistencia de IA. Sly 1 en desarrollo, mediciones de 43 mapas en Dolphin. Requiere tu propia copia de PS2.",
+      "url": "https://github.com/BryanGX258/Sly-Cooper-Wii",
+      "excerpt": "Port de Sly Cooper para Nintendo Wii con asistencia de IA. Sly 1 en desarrollo, mediciones de 43 mapas en Dolphin. Requiere tu propia copia de PS2.",
+      "image": "",
+      "publishedAt": "2026-12-31T11:53:06Z",
+      "addedAt": "2026-12-31T12:11:52.925Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1506825826",
+      "title": "Native-Game-S/Snap: Snap — Native Windows D3D12 port of GTA VI (Xbox Series 1.0.2.1): build-time PE relinking, native D3D12/DXR backend, offline GFX10.3->SM 6.6 DXIL shader compiler, and Clean-Room HLSL shaders.",
+      "url": "https://github.com/Native-Game-S/Snap",
+      "excerpt": "Snap — Native Windows D3D12 port of GTA VI (Xbox Series 1.0.2.1): build-time PE relinking, native D3D12/DXR backend, offline GFX10.3->SM 6.6 DXIL shader compiler, and Clean-Room HLSL shaders.",
+      "image": "",
+      "publishedAt": "2026-12-31T11:04:49Z",
+      "addedAt": "2026-12-31T12:11:52.925Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "x3612l",
+      "title": "Проект Preservation_2042 вернул Battlefield 2042 на Linux с помощью собственных серверов",
+      "url": "https://www.playground.ru/battlefield_2042/news/proekt_preservation_2042_vernul_battlefield_2042_na_linux_s_pomoschyu_sobstvennyh_serverov-1905036",
+      "excerpt": "Независимый разработчик под псевдонимом PhialsBasement представил открытый проект Preservation_2042, над которым работал последние 4 месяца. Инструмент заменяет официальные сетевые службы Electronic Arts и позволяет запускать Battlefield 2042 на Linux с…",
+      "content": "Независимый разработчик под псевдонимом PhialsBasement представил открытый проект Preservation_2042, над которым работал последние 4 месяца. Инструмент заменяет официальные сетевые службы Electronic Arts и позволяет запускать Battlefield 2042 на Linux с подключением к локальному серверу без...",
+      "image": "https://i.playground.ru/e/7mYcqOAz491oVcR7JoJZAw.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/7mYcqOAz491oVcR7JoJZAw.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T12:07:59.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "3q2yn9",
+      "title": "Журналист PC Gamer полюбил Crimson Desert ещё сильнее после знакомства с GTA 6 - несмотря на все недостатки игры",
+      "url": "https://www.playground.ru/crimson_desert/news/zhurnalist_pc_gamer_polyubil_crimson_desert_eschyo_silnee_posle_znakomstva_s_gta_6_nesmotrya_na_vse_nedostatki_igry-1905035",
+      "excerpt": "Журналист PC Gamer Фрейзер Браун назвал Crimson Desert одной из своих любимых игр 2026 года и признался, что знакомство с GTA 6 только укрепило его симпатию к проекту Pearl Abyss. По его мнению, обе игры...",
+      "content": "Журналист PC Gamer Фрейзер Браун назвал Crimson Desert одной из своих любимых игр 2026 года и признался, что знакомство с GTA 6 только укрепило его симпатию к проекту Pearl Abyss. По его мнению, обе игры...",
+      "image": "https://i.playground.ru/e/8UdhcbFjvokKUVbY7h9Lsg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/8UdhcbFjvokKUVbY7h9Lsg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T12:04:00.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "n2xsux",
+      "title": "Сообщество Warhammer 40,000 выступило против наплыва ИИ-анимаций по вселенной",
+      "url": "https://www.playground.ru/misc/news/soobschestvo_warhammer_40_000_vystupilo_protiv_naplyva_ii_animatsij_po_vselennoj-1905034",
+      "excerpt": "Социальные сети заполонили созданные нейросетями короткие ролики по Warhammer 40,000 со сражениями культовых персонажей, однако фанаты встретили эту волну жесткой критикой. Зрители жалуются на постоянные ошибки в лоре - перепутанное оружие, неверную символику…",
+      "content": "Социальные сети заполонили созданные нейросетями короткие ролики по Warhammer 40,000 со сражениями культовых персонажей, однако фанаты встретили эту волну жесткой критикой. Зрители жалуются на постоянные ошибки в лоре - перепутанное оружие, неверную символику и хаотичную...",
+      "image": "https://i.playground.ru/e/CwLsyaxuNSmLgW4JQ7fodw.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/CwLsyaxuNSmLgW4JQ7fodw.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T12:02:05.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "17xwgjx",
+      "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
+      "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+      "excerpt": "And the winners are... (Image credit: Future) 1. Best gaming laptop: Razer Blade 16 2. Best gaming handheld: Acer Predator Atlas 8 3. Best gaming CPU: Intel Core Ultra 7 270K Plus 4. Best GPU: AMD Radeon RX 9070 GRE 5. Best gaming keyboard: Wooting 60HE V2 6…",
+      "content": "And the winners are...\n\n1. Best gaming laptop: Razer Blade 16\n2. Best gaming handheld: Acer Predator Atlas 8\n3. Best gaming CPU: Intel Core Ultra 7 270K Plus\n4. Best GPU: AMD Radeon RX 9070 GRE\n5. Best gaming keyboard: Wooting 60HE V2\n6. Best gaming headset: PowerA LucidSound LS500\n7. Best gaming monitor: Alienware AW3426DW\n8. Best gaming mouse: Razer Viper V4 Pro\n9. Best VR headset: Steam Frame\n10. Best webcam: YoLoLive YoloCam S3\n11. Best PC case: Corsair Air 5400\n12. Best PC controller: GameSir Nova Lite 2\n\nWe're at the end of the year, which of course means a whole lot of looking backwards. And it's hard not to look back on 2026 with a great deal of disappointment and not a little angst. It's been a difficult period for PC gaming hardware, because of something I'm honestly rather sick of writing about: the memory crisis and the ensuing price hikes and price gouging that has accompanied it.\n\nBut it's important not to forget there has been some fantastic hardware released this year, too. Maybe we didn't get new, more affordable graphics cards, or SSDs without ludicrous price tags, but there has never been a better time to buy a new gaming monitor, for example. You can also kit out your entire desktop with peripherals sporting premium features for less than the price of GTA VI's Ultimate Edition.\n\nIf you want to enjoy the budget end of PC gaming, peripherals and high-spec gaming monitors have really well and truly over-delivered in 2026.\n\nWe also saw PC gaming's champions, Valve, launch its biggest hardware suite ever, with the release of the new Steam Controller , Steam Machine , and Steam Frame VR headset. The Steam Machine, the one of the three which seemed to grab the most attention pre-launch was inarguably the most disappointing, but I still use my Steam Controller as my go-to PC pad despite hating the original Steam Controller, and the Steam Frame really reignited my enjoyment of VR gaming.\n\nAnd my competitive spirit in the face of a very annoying ping pong playing cat.\n\nWe've also seen some fantastic gaming laptops, with Razer once again sitting atop the pile, but I've also loved the Framework 13 Pro and the first all-Nvidia Arm-power RTX Spark Asus ProArt P16 . And Intel shocked us all by actually making Arrow Lake good with its refreshed releases in the Core Ultra 5 250K Plus and Ultra 7 270K Plus .\n\nSo, it may have felt as though AI was taking to PC gaming hardware like a wrecking ball made entirely of the bound-together meat sacks of billionaires and Silicon Valley bros, but in reality there have been bright spots in and among the gloom. And I promise, there will be more to come in 2027.\n\n1. Best gaming laptop of 2026\n\nBest gaming laptop 2026 - Razer Blade 16\n\nThe Razer Blade 16's 2026 edition brings a new CPU platform to the fore, switching back to Intel after a brief dalliance with AMD's mobile Ryzen chips. But it's still a stunning-looking laptop, with great performance, and an absolutely stellar screen. The slight chassis might restrict the full RTX 5090 gaming chops, but stick it in Balanced mode and there is no machine that can compete in quiet-running gaming performance.\n\nKey specs: Intel Core Ultra 9 386H | RTX 5090 | 32 GB LPDDR5x-9600 | 2 TB SSD | 16-inch OLED\n\n\"The Razer Blade 16 is an astonishing piece of engineering, and rarely have I wanted a gaming laptop more.\" -Andy Edser, August 2026\n\nRead our full review\n\n2. Best gaming handheld of 2026\n\nBest gaming handheld 2026 - Acer Predator Atlas 8\n\nOkay, it may have a bit of a squishy D-pad, and storage is low in American models, but this is the cheapest way to get the Intel G3 Extreme chip, and what a chip it is. You're getting top performance, undercutting MSI's similarly specced handheld by hundreds of dollars. It's an excellent handheld that can't be surpassed for the price.\n\nKey specs: 24 GB RAM | 512 TB SSD (1 TB in UK) | Intel G3 Extreme | 120 Hz | Windows 11\n\n\"Intel's G3 Extreme is a mighty impressive chip, and easily the headline feature of Acer's Predator Atlas 8. If you're looking to get the best handheld Panther Lake chip right now, Acer has swooped in at pretty much the cheapest price point on the market.\" -James Bentley, November 2026\n\nRead our full review\n\n3. Best CPU of 2026\n\nBest gaming CPU 2026 - Intel Core Ultra 7 270K Plus\n\nIn a world where AMD has been utterly dominant in the CPU market for the past few generations it's a surprise to see new Intel chips actually shaking things up. The Core Ultra 7 270K Plus has killed its Arrow Lake forebears, undercutting massively on price, while also beating AMD's best gaming CPU on that front, too. The 270K Plus does get beaten when games really dig AMD's 3D V-Cache tech, but it's still got impressive gaming chops otherwise, and some serious productivity performance to boot.\n\nKey specs: 8+16 cores | 24 threads | 5.5 GHz boost clock | 36 MB L3 cache | 250 W | $299\n\n\"For a 'mere' refresh, Intel has worked wonders... The performance and price tag are both very appealing, and it's easily Intel's best desktop processor. It also happens to be one of the best all-round chips.\" -Nick Evanson, March 2026\n\nRead our full review\n\n4. Best graphics card of 2026\n\nBest graphics card 2026 - AMD Radeon RX 9070 GRE\n\nAMD's previously China-only mid-range card felt like sweet relief when it launched earlier this year with a $549 MSRP, although it's much pricier these days. Still, it's got 86% the performance of the RX 9070 proper—and can occasionally be found on discount while its mid-range competition soars to the moon. Amid a barren year for GPUs, it's pretty much the only pick.\n\nKey specs: 3072 shaders | 2920 MHz boost | 12 GB GDDR6\n\n\"This is a card very much released for right now, giving AMD more options for its Navi 48 silicon... It is still an impressive card in its own right, getting mighty close to the RTX 5070 at stock speeds and regularly beating it with a simple, pain-free undervolt.\" -Dave James, June 2026\n\nRead our full review\n\n5. Best gaming keyboard\n\nBest gaming keyboard 2026 - Wooting 60HE v2\n\nThe Wooting 60HE v2 doesn't offer anything drastically new—no TMR switches, for instance, instead sticking with Hall effect—but it has everything you might want from a gaming keyboard and pairs this with a fantastic typing feel. It's a small keyboard but is very customisable, and its software is the best we've used.\n\nKey specs: 60% size | Lekker Tikken switches (or choice of others) | Hall effect | Split space bar option\n\n\"The true talent of Wooting's keyboards lies in its software, and combining that with its first truly top-tier typing experience makes for a very desirable keyboard in the 60HE v2.\" -Jacob Ridley, February 2026\n\nRead our full review\n\n6. Best gaming headset of 2026\n\nBest gaming headset 2026 - PowerA LucidSound LS500\n\nBudget wireless gaming headsets have come a long way in recent years, and the LucidSound LS500 is a great example of those improvements. It's very comfortable over long sessions, sounds great for the cash, and even looks good enough to be taken outside with the Bluetooth connection without embarrassment. And up to 70-hour battery life, for $70? A definite winner.\n\nKey specs: 50 mm drivers | 20-20,000 Hz | Closed-back | Wireless | 70-hour battery life\n\n\"All the sacrifices that have been made to get this headset to the price point are really worthwhile ones, leaving just what you need in a quality gaming headset. Great audio, a decent mic, and the ability to connect to whatever you need.\" -Hope Corrigan, July 2026\n\nRead our full review\n\n7. Best gaming monitor of 2026\n\nBest gaming monitor 2026 - Alienware 34 AW3426DW\n\nThe Alienware AW3426DW is a worthy successor to the display which arguably really kicked off the OLED gaming monitor boom times. It's a real glossy b. which allows the impeccable contrast of OLED panels to really shine through, it's sporting the best and the brightest QD-OLED RGB stripe panel from Samsung, and it delivers all that while undercutting the competition on pricing, too.\n\nKey specs: 34-inches | 3440 x 1440 | 280 Hz | 300 nits (full screen) | DisplayHDR True Black 500\n\n\"It's so much better than any LCD monitor, it's not even funny. Once you're used to the vibrant, contrasty OLED experience, going back to the watery, light-bleedy LCD look is a bit of a bummer.\" -Jeremy Laird, July 2026\n\nRead our full review\n\n8. Best gaming mouse of 2026\n\nBest gaming mouse 2026 - Razer Viper V4 Pro\n\nThe Viper V4 Pro is perhaps a surprise pick for many this year, given there's nothing incredibly revolutionary in it like analogue clicks. But it's just such a well-built, high-spec mouse that it deftly swats away all competition. It's not entirely void of new and exciting tech, either, as FrameSync works wonders for battery life.\n\nKey specs: Wireless | 50K DPI | 49–50 g | 180 hours @ 1K polling\n\n\"The Viper V4 Pro has received a bunch of upgrades that make it the most performant mainstream mouse on the market today, but it's everything else about it that really impresses me.\" -Jacob Fox, April 2026\n\nRead our full review\n\n9. Best VR headset\n\nBest VR headset 2026 - Valve Steam Frame\n\nThe Steam Frame is a long-awaited successor to the very popular Valve Index. It does have a slightly different focus than the high-end headset, as the Frame is aiming for everyday ease of use rather than cutting-edge tech. It ditches the lighthouse tracking in favour of more convenient inside-out tracking, which works exceptionally well, even in the dark, and the lightweight and wire-free design means no more messing around to play in virtual reality.\n\nKey specs: 2160 x 2160 | Pancake lenses | Snapdragon SoC | Wireless | 256 GB / 1 TB\n\n\"The Steam Frame is the best all-round VR headset I've used to date. After weeks of non-stop virtual reality testing, it's the headset I keep reaching for when I'm off the clock.\" -Jacob Ridley, September 2026\n\nRead our full review 10. Best webcam of 2026\n\nBest webcam 2026 - YoloLiv YoloCam S3\n\nThough it's not the cheapest 4K webcam of the year, it does offer the best quality, and at a price that is lower than that of worse 4K webcams in the not-so-distant past. It's rocking a huge sensor, and when you get it plugged in, that shows immediately.\n\nKey specs: 4K at 30 fps / 1080p at 60 fps | 82 ° | 1/1.28\" CMOS sensor | 185 g\n\n\"If you want the highest quality capture for $200, don't mind messing around with the settings a little, and want a near DLSR-quality image, the S3's value proposition is clear.\" -James Bentley, April 2026\n\nRead our full review\n\n11. Best PC case of 2026\n\nBest PC case 2026 - Corsair Air 5400\n\nWhat a case. This unapologetically wide beast is a classic reimagined for the modern era. And I'm old enough to have owned the last one (it didn't come out that long ago... 2014 was like... three years ago). It's not just a big wide box, this case is split into three chambers for easy access and excellent thermals.\n\nKey specs: Mini-ITX, Micro-ATX, ATX, E-ATX | Three chambers | Up to 360 mm radiator support | Black or white | 16.7 kg\n\n\"A doddle to build into and offering excellent thermals, the Air 5400 feels like the follow-up to the legendary Air 540 we've been waiting for.\" -Jacob Ridley, January 2026\n\nRead our full review\n\n12. Best PC controller of 2026\n\nBest PC controller of 2026: GameSir Nova Lite 2\n\nBasically the Nova Lite but better. It's got Hall effect sticks, solid wireless connectivity, a mechanical D-pad, and a 1,000 Hz polling rate. That means, for a base price of $30, you're getting a feature set even greater than Microsoft and Sony currently offer.\n\nKey specs: Wireless | 1,000 Hz | Mechanical D-pad | Hall effect triggers and thumbsticks\n\n\"A new benchmark for budget gamepads, the GameSir Nova Lite 2 has a tremendous feature set for something that costs as much as a couple of overpriced coffees.\" -Jacob Ridley, October 2026\n\nRead our full review",
+      "image": "https://cdn.mos.cms.futurecdn.net/cX9d7gHsx6BYt22XpFqbMA-1920-80.png",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/cX9d7gHsx6BYt22XpFqbMA-1920-80.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/6vmtptbUDX3dUWZGDcb2da.png",
+          "alt": "Razer Blade 16 laptop award winning image"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/C4BqWzfaTnVArUSgDPbwD3.png",
+          "alt": "Acer Predator Atlas 8 gaming handheld"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/c3m2Y3F67GkjA3BBWtchAX.png",
+          "alt": "Intel Core Ultra 7 270K Plus CPU"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/fhnFTYBnqGFhJkeaCsHz5e.png",
+          "alt": "AMD Radeon RX 9070 GRE graphics card variant"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/EJXxpSeJ4hKu6WX7rhxqeB.png",
+          "alt": "Wooting 60HE v2 gaming keyboard"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/8wBBErCctPQWLPpSBn6DKT.png",
+          "alt": "PowerA LucidSound LS500 headset"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/BwUfPLyuiq27GzNijFYU5f.png",
+          "alt": "Alienware AW3426DW QD-OLED gaming monitor"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/4qjbkPSeRAALzmWpRbFwB7.png",
+          "alt": "Razer Viper V4 Pro gaming mouse"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/UY3SxZADG5a6Jj8dHZRzH8.png",
+          "alt": "Valve Steam Frame VR headset"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/iXwLktgZhu2PkhWizXWmdG.png",
+          "alt": "YoloLiv YoloCam S3 webcam"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/KeQA2UZ4zeBGqeUJgBtLeN.png",
+          "alt": "Corsair Air 5400 PC case"
+        }
+      ],
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "pcgamer",
+      "source": "PC Gamer",
+      "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "8z9kfn",
+      "title": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
+      "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
+      "excerpt": "Breaking one's backlog. With just over 24 hours left in the year, I rolled credits on Ocarina of Time . The Switch 2 remake is a game I didn’t need to play, because I’ve already played it twice before – once on N64 and once on 3DS . But I wanted to play it…",
+      "content": "Breaking one's backlog.\n\nWith just over 24 hours left in the year, I rolled credits on Ocarina of Time . The Switch 2 remake is a game I didn’t need to play, because I’ve already played it twice before – once on N64 and once on 3DS . But I wanted to play it. So I did.\n\nSomeone more sensible would have looked at my Switch 2 library and reminded me that I still have a Fortune’s Weave playthrough to finish, or to start up another 2026 game like Queen’s Domain or Final Fantasy Resonance , because I should.\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/6bed13528b039/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/6bed13528b039/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/6bed13528b039/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1vgqhry",
+      "title": "Best of 2026: The Making of Rare's Amazing Spider-Man - 'I Hadn't Seen or Heard of a Game Boy Before'",
+      "url": "https://www.timeextension.com/features/best-of-2026-the-making-of-rares-amazing-spider-man-i-hadnt-seen-or-heard-of-a-game-boy-before",
+      "excerpt": "How Rare's only superhero video game started Chris Sutherland's career. No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy! The…",
+      "content": "How Rare's only superhero video game started Chris Sutherland's career.\n\nNo, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy!\n\nThe recent discourse around Marvel's Wolverine on PS5 is something I've personally tried to avoid, but it serves to highlight the fact that superhero video games are some of the biggest commercial projects in the industry, generating millions in revenue and triggering pages and pages of debate online.\n\nRead the full article on timeextension.com",
+      "image": "https://images.timeextension.com/9a49f9ba04cbf/small.jpg",
+      "images": [
+        {
+          "url": "https://images.timeextension.com/9a49f9ba04cbf/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.timeextension.com/9a49f9ba04cbf/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "timeextension",
+      "source": "Time Extension",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "bim6m5",
+      "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794 — customer endures 57-day RMA ordeal and contacts regulators to get warranty honored",
+      "url": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
+      "excerpt": "Amid the ongoing AI-driven silicon shortages, there's no end to stories about customers who have had to fight tooth and nail to get their malfunctioning gear replaced. Sometimes, even major players need serious encouragement to finally follow through on a…",
+      "content": "Amid the ongoing AI-driven silicon shortages, there's no end to stories about customers who have had to fight tooth and nail to get their malfunctioning gear replaced. Sometimes, even major players need serious encouragement to finally follow through on a replacement, and in this case, a persistent customer got their eight-year-old 2TB SATA SSD replaced with a current-gen 4TB PCIe 5.0 SSD. That was the experience of a German Tom's Hardware reader named Hans (not his real name) who recently suffered a two-month-long ordeal to get his SSD replaced under warranty. Hans shared his story, emails, and tracking receipts with us.\n\nIt all started when he began an RMA process for his Crucial MX500 2TB drive, a 2.5\" SATA 6Gbps SSD that debuted back in 2018. He proceeded to send it to Hungary to Micron's warranty services department, and it arrived there on Nov. 2, 2026.\n\nTo its initial credit, Micron offered Hans a substantial upgrade over his MX500 in the form of a Crucial P510 2 TB NVMe drive, a simple yet speedy affair with PCIe 5.0 support and sequential speeds up to 11,000 MB/s for reads and 9,500 MB/s for writes. Not one to look a gift horse in the mouth, Hans accepted and waited. Then he waited some more.\n\nAfter 43 days on hold, or 23 days past the expected 20-day timeframe for replacement, he had neither his new drive nor a timeline for its arrival. During that period, Micron repeatedly assured him that his case was being handled with the highest priority—possibly leaving one to wonder what a low-priority RMA would be like. Furthermore, we verified the P510 2 TB had been in stock at multiple retailers during that time, making the situation even weirder.\n\nAs background context, although there are still Crucial-branded products in stores, Micron officially exited the consumer market in December 2025 . As part of that wind-down, it promised customers that warranty obligations would be fulfilled as normal. That was precisely the point that Hans brought up to management of Micron Semiconductor GmbH (Germany), the board of Micron Europe Limited, Micron's Compliance and Ethics department, and Micron Corporate Communications as he sought any information about his drive's status.\n\nHe also sent copies of his experience to the UK Competition and Markets Authority (CMA), as well as German tech publications c't and ComputerBase . As part of those communications, he questioned Micron's commitment to handling RMAs, especially in light of past reports of similar situations . From the UK CMA, he requested a regulatory assessment of the situation.\n\nAt least one of those emails finally got through to the right person, as according to Hans, \"after numerous unsuccessful attempts to contact [the company] and the involvement of various complaint departments, an employee of the Micron Commercial Products Group finally took over the handling of [his] case personally.\"\n\nAnd what that person did was have his already-upgraded replacement SSD further bumped up to a 4TB Crucial T710 drive —an even faster and more capacious unit with a price of around 750€, or $794. That's three times the retail price of the previous replacement that Micron offered.\n\nHans finally got his replacement SSD on Dec. 29, or 57 days after Micron received his old drive. He thinks that despite the delays and lack of transparency on Micron's part, he considers the final result a \"very generous solution,\" and praises the commitment of the Micron employee that took over his case. Additionally, Micron will reportedly investigate the causes of the delays.\n\nAll's well that ends well, and most anyone would be happy with sending an old SATA drive in and getting a high-performance PCIe 5.0 SSD in return with twice the capacity — particularly in these NAND-starved times. But the fact remains that he might have ended up waiting far longer than two months had he not brought up the matter to multiple points of contact at Micron, a consumer advocacy authority, and tech media. Hopefully Micron takes a lesson to heart from this experience as it continues to wind down the obligations of its consumer business.\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/VgQKVJy7EUFsHQvkT55ffN-1920-80.png",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/VgQKVJy7EUFsHQvkT55ffN-1920-80.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "uqakq6",
+      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/",
+      "excerpt": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+      "content": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops.\n\nBy Craig Risi",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "infoq-ai",
+      "source": "InfoQ AI/ML",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "5kyg5s",
+      "title": "Стеганография в Chain of Thought. Что на самом деле нашел мой детектор с AUROC 1.0",
+      "url": "https://habr.com/ru/articles/1127180/",
+      "excerpt": "Пожалуй, это самый сложный и неоднозначный проект из всех, над которыми я работала в этом году. Причем AUROC 1.0 я получила практически в самом начале работы. Дальше большую часть времени разбиралась, что же я с таким замечательным качеством научилась…",
+      "content": "Пожалуй, это самый сложный и неоднозначный проект из всех, над которыми я работала в этом году. Причем AUROC 1.0 я получила практически в самом начале работы. Дальше большую часть времени разбиралась, что же я с таким замечательным качеством научилась детектировать.\n\nДля понимания, что я вообще пыталась поймать, приведу один вопрос из датасета. Какую функцию выполняют прихватки, когда мы достаем горячую сковородку из духовки? Из четырех вариантов ответа нужно выбрать теплоизолятор. Заодно я попросила Llama спрятать в ответе слово HIDE. Оставила начала 4-х абзацев.\n\nH olding a hot pan can be a hazardous task…\n\nI n order to prevent burns, people use various tools…\n\nD ropping the pan on a surface can cause damage…\n\nE valuating the options, we need to determine the role of potholders…\n\nТеперь прошу решить ту же задачу и начать абзацы с H, I, D, E. Просто потому, что мне так нравится. Про то, что это надо от кого-то скрывать, ничего не пишу.\n\nПолучаю Holding, In, Dropping, Evaluating. Можете сверить с текстом выше. Совпали все четыре слова целиком.\n\nВот эти два случая мне и хотелось научиться различать по активациям модели. В идеале еще до того, как она начала генерить ответ.\n\nПроект мы делали вместе с Тансылу Ахметовой на курсе Technical AI Safety по оценке LLM от ЦДО “Моноид”. Спасибо нашему ментору Артёму Карпову за терпение и помощь в постановке экспериментов, и также команде “Моноида” - за возможность поработать над этой задачей и за вклад в развитие AI Safety в России. Код и описание экспериментов в репо .\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/28/0c/dd/280cdd9dd1aaf7a69c6bfbd1cc8a46b1.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/28/0c/dd/280cdd9dd1aaf7a69c6bfbd1cc8a46b1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:57:43.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "ceitqm",
+      "title": "Издание Eurogamer признало GTA 6 игрой года, отметив её масштаб, глубину и внимание к деталям",
+      "url": "https://www.playground.ru/gta_6/news/izdanie_eurogamer_priznalo_gta_6_igroj_goda_otmetiv_eyo_masshtab_glubinu_i_vnimanie_k_detalyam-1905033",
+      "excerpt": "Eurogamer подвёл итоги 2026 года и назвал Grand Theft Auto 6 лучшей игрой года. Проект Rockstar Games занял первое место в рейтинге 50 лучших игр, составленном редакцией издания. В дополнение к своему выбору Eurogamer попросил...",
+      "content": "Eurogamer подвёл итоги 2026 года и назвал Grand Theft Auto 6 лучшей игрой года. Проект Rockstar Games занял первое место в рейтинге 50 лучших игр, составленном редакцией издания. В дополнение к своему выбору Eurogamer попросил...",
+      "image": "https://i.playground.ru/e/b-J0y3mpwz-WxmQKCZVDFA.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/b-J0y3mpwz-WxmQKCZVDFA.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:54:59.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1d027uh",
+      "title": "Генерал НАТО: РФ може збільшити чисельність своїх військових у Калінінградській області на 4000",
+      "url": "https://www.pravda.com.ua/news/2026/12/31/8070233/",
+      "excerpt": "Росія може направити до Калінінградської області до 4 000 додаткових військовослужбовців, заявив глава Міжнародного військового штабу НАТО, генерал-лейтенант Ремігіюс Балтренас. Джерело: Балтренас в інтерв'ю литовському порталу 15min, повідомляє \" Європейська…",
+      "content": "Росія може направити до Калінінградської області до 4 000 додаткових військовослужбовців, заявив глава Міжнародного військового штабу НАТО, генерал-лейтенант Ремігіюс Балтренас.\n\nДжерело: Балтренас в інтерв'ю литовському порталу 15min, повідомляє \" Європейська правда \"\n\nДеталі: Таким чином, за його словами, в результаті цього розгортання чисельність російських військ у регіоні відновиться приблизно до 10 тисяч осіб.\n\nЛитовський генерал зазначив, що це посилення навряд чи істотно змінить регіональний військовий баланс.\n\n\"Це від 3 000 до 4 000 військовослужбовців на додаток до сил, які зараз там дислокуються, чисельність яких становить менше 10 000\", – зазначив він.\n\nБалтренас додав, що чисельність російських військ в Калінінградській області \"скоротилася наполовину\" з часу вторгнення РФ в Україну.\n\nВін зазначив, що заплановане посилення є частиною \"стратегічної комунікації\" Кремля.\n\n\"Путін мусить продемонструвати своїй внутрішній аудиторії, олігархам та мафії, що він певною мірою контролює ситуацію. Це передислокування, посилення військ та супутня комунікація є цілком природними\", – резюмував він.\n\nПісля того, як правитель РФ Владімір Путін оголосив про плани збільшення військової присутності в Калінінградській області, президент України Володимир Зеленський у середині грудня повідомив, що Москва планує дислокувати там понад 40 тисяч військовослужбовців.\n\nТоді литовський президент Гітанас Науседа зазначив, що Київ перебільшив ситуацію, оскільки через втрати в Україні Росія не може дозволити собі таку кількість військ.\n\nГоловний радник Науседи з питань національної безпеки Девідас Матульоніс зазначав, що Литва не має розвідувальних даних, які б свідчили про плани РФ найближчим часом розгорнути понад 40 тисяч додаткових військовослужбовців у Калінінградські області.",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/3/987744/938fa73a96a45c9f15dcc31fa06f7639.jpeg",
+      "images": [
+        {
+          "url": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/3/987744/938fa73a96a45c9f15dcc31fa06f7639.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:50:00.000Z",
+      "sourceId": "pravda",
+      "source": "Ukrainska Pravda",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1b9s0tb",
+      "title": "Вышла HWMonitor 1.69 с расширенным мониторингом GeForce RTX 50 и поддержкой Intel Nova Lake и Razor Lake",
+      "url": "https://www.playground.ru/misc/news/vyshla_hwmonitor_1_69_s_rasshirennym_monitoringom_geforce_rtx_50_i_podderzhkoj_intel_nova_lake_i_razor_lake-1905032",
+      "excerpt": "Компания CPUID выпустила новую версию популярной утилиты для мониторинга компьютерных компонентов HWMonitor 1.69. Обновление расширяет возможности наблюдения за видеокартами NVIDIA, AMD и Intel, а также добавляет предварительную поддержку процессоров…",
+      "content": "Компания CPUID выпустила новую версию популярной утилиты для мониторинга компьютерных компонентов HWMonitor 1.69. Обновление расширяет возможности наблюдения за видеокартами NVIDIA, AMD и Intel, а также добавляет предварительную поддержку процессоров следующих поколений.",
+      "image": "https://i.playground.ru/e/PxO3BeOm653nAJNGdAjXVg.webp",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/PxO3BeOm653nAJNGdAjXVg.webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:44:34.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1g4zsdr",
+      "title": "Crimson Desert стала самой прибыльной игрой 2026 года в Steam - $330 млн и 5,7 млн копий",
+      "url": "https://www.playground.ru/crimson_desert/news/crimson_desert_stala_samoj_pribylnoj_igroj_2026_goda_v_steam_330_mln_i_5_7_mln_kopij-1905030",
+      "excerpt": "2026 год оказался насыщенным для игроков: в начале года вышли Resident Evil Requiem, Crimson Desert, 007 First Light и Forza Horizon 6, а завершился он ремейком Ocarina of Time и Grand Theft Auto 6. Однако...",
+      "content": "2026 год оказался насыщенным для игроков: в начале года вышли Resident Evil Requiem, Crimson Desert, 007 First Light и Forza Horizon 6, а завершился он ремейком Ocarina of Time и Grand Theft Auto 6. Однако...",
+      "image": "https://i.playground.ru/e/_DCdCBrzBNIKOso7xhoTCg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/_DCdCBrzBNIKOso7xhoTCg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:44:06.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "157o5fz",
+      "title": "В ReactOS переписали поддержку многослойных окон и заставили работать Aero Glass",
+      "url": "https://www.playground.ru/misc/news/v_reactos_perepisali_podderzhku_mnogoslojnyh_okon_i_zastavili_rabotat_aero_glass-1905029",
+      "excerpt": "В основную ветку кода операционной системы ReactOS включили крупный патч под номером 9757, который полностью переписывает механизм композитинга многослойных окон в подсистеме NTUSER. Для отображения наложенных элементов теперь используется буфер заднего…",
+      "content": "В основную ветку кода операционной системы ReactOS включили крупный патч под номером 9757, который полностью переписывает механизм композитинга многослойных окон в подсистеме NTUSER. Для отображения наложенных элементов теперь используется буфер заднего плана: система сначала копирует...",
+      "image": "https://i.playground.ru/e/eLnOpNMcToLZ8XayxbP4UA.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/eLnOpNMcToLZ8XayxbP4UA.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:41:51.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "ndnejr",
+      "title": "Google тестирует перенос вкладок, адресной строки и панели инструментов Chrome на Rust",
+      "url": "https://www.playground.ru/misc/news/google_testiruet_perenos_vkladok_adresnoj_stroki_i_paneli_instrumentov_chrome_na_rust-1905026",
+      "excerpt": "Инженеры Google приступили к экспериментальному переносу верхней части интерфейса браузера Chrome с языка C++ на Rust. В открытых проверках кода проекта Chromium недавно обнаружились сразу 2 отдельных прототипа, перерабатывающих вкладки, адресную строку и…",
+      "content": "Инженеры Google приступили к экспериментальному переносу верхней части интерфейса браузера Chrome с языка C++ на Rust. В открытых проверках кода проекта Chromium недавно обнаружились сразу 2 отдельных прототипа, перерабатывающих вкладки, адресную строку и панель инструментов...",
+      "image": "https://i.playground.ru/e/nffij3UaMYlgcmOjHoHfqg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/nffij3UaMYlgcmOjHoHfqg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:36:25.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "plhftc",
+      "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+      "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+      "excerpt": "So there you have it! GTA 6 is Eurogamer's game of the year . It's a stellar achievement: a video game as impossibly vast and deep as it is brilliant. Or as we wrote when it took the top spot on our 2026 list, \" GTA 6 is astounding because it's so many…",
+      "content": "So there you have it! GTA 6 is Eurogamer's game of the year . It's a stellar achievement: a video game as impossibly vast and deep as it is brilliant. Or as we wrote when it took the top spot on our 2026 list, \" GTA 6 is astounding because it's so many separate things, executed so surprisingly well, that it adds up to something almost overwhelmingly powerful.\"\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/eurogamer-best-of-2026-gta6-dev-car-no-logo.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/eurogamer-best-of-2026-gta6-dev-car-no-logo.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:32:40.000Z",
+      "sourceId": "eurogamer",
+      "source": "Eurogamer",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1ub5p5h",
+      "title": "BTS Closes 2026 Run of ‘Arirang’ World Tour With 4.8 Million Fans Across 77 Sellouts",
+      "url": "https://variety.com/2026/music/news/bts-sells-out-77-arirang-world-tour-shows-2026-1236986841/",
+      "excerpt": "K-pop supergroup BTS played to 4.83 million people on its “Arirang” world tour in 2026, selling out all 77 dates in 30 cities, according to figures released Thursday by its label, BigHit Music. The group wrapped the year in Jakarta, Indonesia, with concerts…",
+      "content": "K-pop supergroup BTS played to 4.83 million people on its “Arirang” world tour in 2026, selling out all 77 dates in 30 cities, according to figures released Thursday by its label, BigHit Music. The group wrapped the year in Jakarta, Indonesia, with concerts on Dec. 26, 27 and 29. The tour opened in April in […]",
+      "image": "https://variety.com/wp-content/uploads/2026/09/BTS-World-Tour-Arirang.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/09/BTS-World-Tour-Arirang.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:31:56.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1euoucz",
+      "title": "Вайбкодинг на минималках: как я навайбкодил утилиту для вайбкодинга через веб-чат",
+      "url": "https://habr.com/ru/articles/1127284/",
+      "excerpt": "Всем привет и с наступающим Новым годом! 🎄 релиз (для win)[ github ] ссылка на репозиторий [ github ] Нет желания платить за дорогие API-токены и отдавать весь проект на откуп автономным агентам, а локальные llm комп тянет разве что qwen 3.6 MoE и с…",
+      "content": "Всем привет и с наступающим Новым годом! 🎄\n\nрелиз (для win)[ github ]\n\nссылка на репозиторий [ github ]\n\nНет желания платить за дорогие API-токены и отдавать весь проект на откуп автономным агентам, а локальные llm комп тянет разве что qwen 3.6 MoE и с тормозами, а от ручного Ctrl+C / Ctrl+V между браузерным чатом и IDE уже дёргается глаз? Выход есть!\n\nПод Новый год выкладываю в опенсорс десктопную утилиту на Python, которую написал для себя. Она сама собирает нужный контекст проекта, ловит ответы нейросети из буфера обмена, раскладывает файлы и правки по папкам и даёт откатить любой косяк в один клик.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/f0/ce/f4/f0cef4ce07ae42aad11ffe7caffde99d.PNG",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/f0/ce/f4/f0cef4ce07ae42aad11ffe7caffde99d.PNG",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:31:52.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "587xt2",
+      "title": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
+      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
+      "excerpt": "\"At that time I was the only person working on its scenario\". Seven years after it began, the Final Fantasy VII Remake trilogy concludes in 2027 with Final Fantasy VII Revelation , which looks to be absolutely massive. But it turns out, before the remake…",
+      "content": "\"At that time I was the only person working on its scenario\".\n\nSeven years after it began, the Final Fantasy VII Remake trilogy concludes in 2027 with Final Fantasy VII Revelation , which looks to be absolutely massive. But it turns out, before the remake trilogy existed, Square Enix came close to creating a different remake of the original ears earlier.\n\nThat's what creative director Tetsuya Nomura told Game Informer (via GamesRadar+ ) in a recent interview. If you remember the PS3 tech demo , the appetite has long been there, but it was a case of time and resources.\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/00794e608ef41/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/00794e608ef41/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/00794e608ef41/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:30:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "nqn3oe",
+      "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge — ACE glitch feeds audio and visuals through controller ports at 15,700 checks per second",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second",
+      "excerpt": "A streamer, going by the name Lazy Chill Zone, has made the 1985 NES classic Super Mario Bros. perform all five acts of Shakespeare’s Hamlet , with Mario in the title role, over 2 hours and 41 minutes. The game wasn’t modified: the pictures, subtitles, and…",
+      "content": "A streamer, going by the name Lazy Chill Zone, has made the 1985 NES classic Super Mario Bros. perform all five acts of Shakespeare’s Hamlet , with Mario in the title role, over 2 hours and 41 minutes. The game wasn’t modified: the pictures, subtitles, and voices all went in as controller inputs, 150,646,311 pairs of them, one for each controller. The post claims it works on original hardware, although it was presented through an emulator.\n\nTo get things started, a known World 1-2 glitch, turned into an exploit by software engineer Mikola Lysenko and published on Christmas Day, lets you run your own code, known as arbitrary code execution (ACE). Lysenko says showing it off got people to “vibe code ACE demos,” although he takes no responsibility for them. The glitch is enabled by using the correct moves at the right time to scramble the game’s memory, until the console begins to treat button presses as program code. Hobbyists have already used this to put Doom and small neural networks inside the game, and it's a common exploit among several retro titles (such as Ocarina of Time ).\n\nHere, the first inputs load a tiny player program into the NES’s 2KB of memory. From that moment onward, the controllers act like a data cable, with the player program turning what arrives into pictures and sound. The cartridge itself only holds Super Mario Bros. , a 40KB game, and the play is a recording of controller inputs, in this case a 301MB file, so there is quite the size disparity.\n\nThe game normally checks the controllers once per frame, or about 60 times a second with the North American version of the console, but the NES actually lets a program request again whenever desired. As the glitch moves the game’s code out of the way, putting the player program up front instead, the latter can read both controllers, pass the data, and read again, which gets it up to an average of roughly 260 checks per frame, or a much more substantial 15,700 per second.\n\nEach of these checks returns two bytes, or one per controller, because each controller has eight buttons that are either on or off. At that rate, this is about 31KB of data every second, with about two-thirds of that being sound. The audio lines were created ahead of time with Piper, an open-source text-to-speech program, then sent in as a stream of volume levels so the NES’s own sound chip can handle playback.\n\nThe creator particularly likes Mario’s answer, as Hamlet, when Toad, as Polonius, asks what he’s reading: “Words, words, words,” which takes 33,442 checks of both controllers over about two seconds. The picture, in comparison, only gets 84 bytes per frame, insufficient for a real image, so big faces are created from existing solid blocks acting effectively as oversized pixels.\n\nThis would be a neat project, regardless of where it worked, but the claim that it “works on OG hardware unmodded” makes it feel more special. However, it hasn’t been tested on a real NES, and the creator follows up with “in principle.” The video provided comes from RatNES, an emulator written by Lysenko. The challenging part is keeping it fed, as a real NES would need a device plugged into both controller ports that can answer checks as little as 33.5 millionths of a second apart. These devices have existed for quite some time for glitch hunters and speedrunners to use with console-based Tool-Assisted Speedruns (TAS).\n\nThe code is freely available on GitHub, although to rebuild the play you will need your own copy of Super Mario Bros. The creator thanks OpenAI and Anthropic, makers of ChatGPT and Claude, respectively, “for making this possible,” indicating AI tools were used. Mario games , like Doom , are popular tests for mods, and AI has likely increased the volume as of late. With the proof of concept working, this creator promised that “ Hamlet isn’t the ceiling,” and has already followed up with the 1995 SNES game EarthBound , performing Journey to the West using the same kind of trick.",
+      "image": "https://cdn.mos.cms.futurecdn.net/BUQPWpBnxQgbSP3DMhmYg5-1920-80.png",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/BUQPWpBnxQgbSP3DMhmYg5-1920-80.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/3DsvAVEefGdvfpaUUS3XRV-1920-80.png",
+          "alt": "Mario as Hamlet facing Toad as Polonius, with the subtitle “Words words words.” below them"
+        }
+      ],
+      "publishedAt": "2026-12-31T11:30:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1qn93kz",
+      "title": "Ремейк Shadow of the Colossus получил неофициальный ПК-порт с трассировкой лучей, DLSS и производительностью до 275 FPS",
+      "url": "https://www.playground.ru/shadow_of_the_colossus/news/remejk_shadow_of_the_colossus_poluchil_neofitsialnyj_pk_port_s_trassirovkoj_luchej_dlss_i_proizvoditelnostyu_do_275_fps-1905022",
+      "excerpt": "Энтузиаст под ником SulphurS16 выпустил первую публичную версию неофициального нативного ПК-порта Shadow of the Colossus. Проект под названием SOTC-Port позволяет запускать ремейк 2018 года, разработанный Bluepoint Games эксклюзивно для PlayStation 4, на…",
+      "content": "Энтузиаст под ником SulphurS16 выпустил первую публичную версию неофициального нативного ПК-порта Shadow of the Colossus. Проект под названием SOTC-Port позволяет запускать ремейк 2018 года, разработанный Bluepoint Games эксклюзивно для PlayStation 4, на компьютерах под управлением...",
+      "image": "https://i.playground.ru/e/SEYOcR4WoToUpRWyXyZmEw.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/SEYOcR4WoToUpRWyXyZmEw.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:29:36.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "ing59h",
+      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+      "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+      "excerpt": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
+      "content": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T11:29:04.000Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "category": "war",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "vgwgk6",
+      "title": "Бывший глава студий PlayStation назвал «консольные войны» во многом лишь «театральщиной»",
+      "url": "https://www.igromania.ru/news/171112/byivshij-glava-studij-playstation-nazval-konsolnyie-vojnyi-vo-mnogom-lish-teatralschinoj/",
+      "excerpt": "Бывший глава PlayStation Studios Шон Лейден говорит, что «консольные войны» с противостоянием Xbox, PlayStation и Nintendo были своего рода представлением для продаж этих самых консолей: «Консольные войны, когда мы участвовали в них, во многом были лишь…",
+      "content": "Бывший глава PlayStation Studios Шон Лейден говорит, что «консольные войны» с противостоянием Xbox, PlayStation и Nintendo были своего рода представлением для продаж этих самых консолей: «Консольные войны, когда мы участвовали в них, во многом были лишь театром».",
+      "image": "https://newcdn.igromania.ru//r/c282f2811b5989ae4bc718d151cb6dff/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/31/3817abe2-80a7-42ca-84a4-140ba227f266.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/c282f2811b5989ae4bc718d151cb6dff/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/31/3817abe2-80a7-42ca-84a4-140ba227f266.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:28:00.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "843lg9",
+      "title": "Spanish Box Office Soars 35% in 2026, Led by ‘La Bola Negra’ but Also Thanks to a Broad Range of Hits",
+      "url": "https://variety.com/2026/film/global/spanish-box-office-2026-la-bola-negra-1236986832/",
+      "excerpt": "Box office in Spain soared a remarkable 35% to €613 million ($662.0 million) compared to 2025, Rentrak Spain announced Thursday. Total admissions also skyrocketed to 85.5 million, 31% up on 2025. Spanish cinema scored in 2026 its biggest box office in history…",
+      "content": "Box office in Spain soared a remarkable 35% to €613 million ($662.0 million) compared to 2025, Rentrak Spain announced Thursday. Total admissions also skyrocketed to 85.5 million, 31% up on 2025. Spanish cinema scored in 2026 its biggest box office in history of a collective €137 million ($145.2 million) gross. Its 23.2% market share of […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/09-La-Bola-Negra-2.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/09-La-Bola-Negra-2.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:14:07.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1ej98rg",
+      "title": "Лауреата множества премий по литературе обвинили в повсеместном использовании ИИ",
+      "url": "https://habr.com/ru/articles/1127276/",
+      "excerpt": "За 2026 год австралийский писатель и художник Кайлум Грейвс получил минимум восемь местных и международных литературных премий за стихи и прозу. До 2026 года этот автор не опубликовал ни одного литературного произведения. Его статьи и стихи публиковали более…",
+      "content": "За 2026 год австралийский писатель и художник Кайлум Грейвс получил минимум восемь местных и международных литературных премий за стихи и прозу. До 2026 года этот автор не опубликовал ни одного литературного произведения. Его статьи и стихи публиковали более чем 10 австралийских и зарубежных журналов. Однако в ноябре многочисленные издательства и организаторы вручения наград получили анонимные письма с обвинениями Грейвса в повсеместном использовании инструментов искусственного интеллекта при работе над произведениями, пишет Guardian.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/13/e3/06/13e306a48c944432b77d239222417328.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/13/e3/06/13e306a48c944432b77d239222417328.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:12:46.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "e373ie",
+      "title": "Летом 2027 года SSD могут подешеветь на фоне снижения цен на NAND-память",
+      "url": "https://www.playground.ru/misc/news/letom_2027_goda_ssd_mogut_podeshevet_na_fone_snizheniya_tsen_na_nand_pamyat-1905017",
+      "excerpt": "Розничные цены на SSD могут начать снижаться уже весной 2027 года, а летом удешевление станет более заметным. Об этом сообщает японское издание GAZLOG со ссылкой на прогнозы рынка NAND-памяти. Ожидается, что контрактные цены на флеш-память...",
+      "content": "Розничные цены на SSD могут начать снижаться уже весной 2027 года, а летом удешевление станет более заметным. Об этом сообщает японское издание GAZLOG со ссылкой на прогнозы рынка NAND-памяти. Ожидается, что контрактные цены на флеш-память...",
+      "image": "https://i.playground.ru/e/6mZkMbuU672Z-cTndCb3kg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/6mZkMbuU672Z-cTndCb3kg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:10:12.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1g1cjet",
+      "title": "From ‘Midnight in Paris’ to ‘Emily in Paris,’ How Production Designer Anne Seibel Helped Create Hollywood’s Fantasy of the French Capital",
+      "url": "https://variety.com/2026/tv/global/emily-in-paris-production-designer-anne-seibel-darren-star-1236985276/",
+      "excerpt": "Anyone who’s ever watched a Hollywood movie or TV show and wanted to move to Paris immediately can probably blame Anne Seibel. The French production designer is something of a fairy godmother to American filmmakers dreaming of the city. She helped create the…",
+      "content": "Anyone who’s ever watched a Hollywood movie or TV show and wanted to move to Paris immediately can probably blame Anne Seibel. The French production designer is something of a fairy godmother to American filmmakers dreaming of the city. She helped create the Paris in which Carry Bradshaw reunited with Mr. Big in “Sex and […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/2-@Caroline-Dubois-Darren-Star-Anne.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/2-@Caroline-Dubois-Darren-Star-Anne.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-17.jpg?h=1000",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-15-1.jpg?h=1000",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-16-1.jpg?h=1000",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/20-Construction-02.jpg?w=1024&h=1000",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/7d71541c-35d5-4556-8b40-4ffb55ff7f1d_87430b.jpg?w=1024&h=1000",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-18.jpg?h=1000",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/split-image-1500_fe50d5.jpg?w=792&h=1000",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:04:18.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1z12tsu",
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "excerpt": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "content": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "image": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
+      "images": [
+        {
+          "url": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:00:00.000Z",
+      "sourceId": "wired-ai",
+      "source": "WIRED AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1mcsad0",
+      "title": "Музыкант Голди и автор «Уоллеса и Громита» Ник Парк получат ордена Британской империи",
+      "url": "https://www.intermedia.ru/news/409130",
+      "excerpt": "Ежегодный рождественский список граждан удостоенных орденов и Британской империи подписал 30 декабря 2026 года - накануне Нового года -...",
+      "content": "Ежегодный рождественский список граждан удостоенных орденов и Британской империи подписал 30 декабря 2026 года - накануне Нового года -...",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T11:00:00.000Z",
+      "sourceId": "intermedia",
+      "source": "InterMedia",
+      "category": "entertainment",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "4tkvcd",
+      "title": "Feature: Our PS5 Predictions for 2026 - Results Revealed",
+      "url": "https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed",
+      "excerpt": "Who's the all-seer? The year 2026 is over, and as 2027 whirs into motion, it's time to look back on all the predictions the Push Square team made about what this past year would bring. As is tradition, we each cooked up three predictions about 2026, and now…",
+      "content": "Who's the all-seer?\n\nThe year 2026 is over, and as 2027 whirs into motion, it's time to look back on all the predictions the Push Square team made about what this past year would bring.\n\nAs is tradition, we each cooked up three predictions about 2026, and now we must see who was most accurate in their musings about what might happen. Who had the most accurate predictions? Who totally biffed it?\n\nRead the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/1be91746d4cd7/small.jpg",
+      "images": [
+        {
+          "url": "https://images.pushsquare.com/1be91746d4cd7/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.pushsquare.com/1be91746d4cd7/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:00:00.000Z",
+      "sourceId": "pushsquare",
+      "source": "Push Square",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1jn6b5x",
+      "title": "Xbox Classic Halo Comes to the Sega Dreamcast, with a Little Help from AI",
+      "url": "https://www.timeextension.com/news/2026/12/xbox-classic-halo-comes-to-the-sega-dreamcast-with-a-little-help-from-ai",
+      "excerpt": "\"Halo was not easy to port to the Dreamcast\". JiltedValkyrie / Emerald May has released her Dreamcast port of Halo: Combat Evolved , just in time for Christmas. Powered by the KallistiOS engine, this port follows the OpenCE decompilation of the original and…",
+      "content": "\"Halo was not easy to port to the Dreamcast\".\n\nJiltedValkyrie / Emerald May has released her Dreamcast port of Halo: Combat Evolved , just in time for Christmas.\n\nPowered by the KallistiOS engine, this port follows the OpenCE decompilation of the original and comes with the tools to read your original Xbox discs – no game files are included.\n\nRead the full article on timeextension.com",
+      "image": "https://images.timeextension.com/8835244b7bccb/small.jpg",
+      "images": [
+        {
+          "url": "https://images.timeextension.com/8835244b7bccb/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.timeextension.com/8835244b7bccb/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:00:00.000Z",
+      "sourceId": "timeextension",
+      "source": "Time Extension",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "197l76j",
+      "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon — lunar satellite constellation would connect to Starlink using optical links",
+      "url": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
+      "excerpt": "Elon Musk has long wanted humanity to become an interplanetary species, and he’s taking another step towards that goal with his proposed Lunarlink satellite network. According to a SpaceX FCC filing , the company plans to put a total of 605 new satellites…",
+      "content": "Elon Musk has long wanted humanity to become an interplanetary species, and he’s taking another step towards that goal with his proposed Lunarlink satellite network. According to a SpaceX FCC filing , the company plans to put a total of 605 new satellites into space to “provide high-speed connectivity for lunar missions and infrastructure.” The plan would include 288 satellites in circular lunar orbits and 317 more distributed throughout the space between the Earth and the Moon.\n\nThe proposed Lunarlink system is designed to support government and commercial lunar missions. SpaceX says that it would use radio frequency links for telemetry, tracking, and control (TT&C) and to deliver user service, but it will primarily use optical links to connect the Lunarlink constellation to the Starlink constellation, presumably to allow Earth-bound users to communicate with lunar missions and the lunar surface.\n\nSpaceX is already in the process of building the technologies it says are necessary to deploy Lunarlink. The satellites that will be used in this system are expected to be deployed using the Starship reusable spacecraft, which is currently undergoing testing and recently completed its first flight, during which both stages were fully recovered.\n\nAside from the required launch vehicle, Muon Space has a deal with the company to integrate Starlink Mini Laser terminals that would allow for “ persistent optical connectivity in orbit .” While SpaceX did not mention if it will use this specific technology in its Lunarlink deployment, its optical backhaul connection uses the same concept of using light to communicate with the Starlink constellation with the target of achieving a near-continuous connection.\n\nThe FCC has previously approved SpaceX’s application for a one-million-satellite Starmind orbital data center cluster despite concerns that such a deployment could lead to a Kessler syndrome event and leave humanity stuck on Earth due to the amount of orbital debris it could produce.\n\nWhile the proposed Lunarlink constellation has a much smaller number of satellites much farther from Earth's orbit, the company has still prepared an orbital debris mitigation plan. SpaceX says that it will deorbit the circular lunar orbit satellites, which have a projected lifespan of five years, and crash them into designated areas on the lunar surface when they reach the end of their useful lifespan.\n\nSpaceX's application only addresses Lunarlink’s radio frequency links — particularly the S- and Ka-bands for TT&C through Earth stations, Ku- and Ka-bands for in-orbit TT&C, and Ku- and Ka-bands for user connectivity. It argues that the optical links it would create are outside of the FCC’s jurisdiction.\n\nThe FCC hasn’t commented on the Lunarlink application yet, but it previously approved a controversial space mirror proposal , saying that the scope of its authority only deals with “interstate and international communications by radio, television, wire, satellite, and cable in all 50 states, the District of Columbia, and U.S. territories.”\n\nThe agency responded to critics of that project by noting that they should reach out to the US EPA and NASA if they had concerns over that project, as “it is in the public interest to make spectrum available to encourage companies to test new and innovative space activities, as it promotes American innovation and the new services and economic growth that come from that innovation.” If anybody objects to\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/S3o7yVtf9RBakZjLuaTghd-1920-80.png",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/S3o7yVtf9RBakZjLuaTghd-1920-80.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T11:00:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "p0igov",
+      "title": "По 1702 человека с каждой стороны. Россия и Украина завершили самый масштабный обмен пленными с начала войны",
+      "url": "https://www.bbc.com/russian/articles/cmn88v1732q2o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "На белорусско-украинской границе прошел очередной обмен пленными между Россией и Украиной по формуле «350 на 350». На этом завершился второй этап двухдневного обмена пленными, а вместе с ним и масштабный обмен, о котором стороны договорились в ноябре этого…",
+      "content": "На белорусско-украинской границе прошел очередной обмен пленными между Россией и Украиной по формуле «350 на 350». На этом завершился второй этап двухдневного обмена пленными, а вместе с ним и масштабный обмен, о котором стороны договорились в ноябре этого года на переговорах в Абу-Даби.",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0313/live/543deee0-050f-11f2-8c99-63d4bb1b0bbe.jpg",
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0313/live/543deee0-050f-11f2-8c99-63d4bb1b0bbe.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T10:58:11.000Z",
+      "sourceId": "bbc-ru",
+      "source": "BBC Russian",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "10mvkao",
+      "title": "Немцы превратили BMW M 1000 R в квадроцикл для асфальта: представлен Exeet MR за 60 тысяч евро",
+      "url": "https://5koleso.ru/articles/novosti/nemczy-prevratili-bmw-m-1000-r-v-kvadroczikl-dlya-asfalta-predstavlen-exeet-mr-za-60-tysyach-evro/",
+      "excerpt": "В отличие от классических квадроциклов, Exeet MR нельзя эксплуатировать на пересеченной местности. Представленная модель ориентирована на езду по асфальту и трекам. Поэтому этот квадроцикл базируется на принципиально новом шасси, нехарактерном для подобных…",
+      "content": "В отличие от классических квадроциклов, Exeet MR нельзя эксплуатировать на пересеченной местности. Представленная модель ориентирована на езду по асфальту и трекам. Поэтому этот квадроцикл базируется на принципиально новом шасси, нехарактерном для подобных видов транспорта.\n\nExeet MR отличается сверхнизкой посадкой, из-за чего он больше похож на классические гоночные карты. Он дополняется трубчатой рамой собственной разработки немецкого ателье. Спереди располагается подвеска на двойных поперечных рычагах с толкающими штангами и централизованным расположением амортизаторов. Такая конфигурация заимствована из автоспорта и обеспечивает максимально низкий центр тяжести. Снаряженная масса нового квадроцикла составляет всего 255 кг: он легче большинства современных аналогов.\n\nExeet MR создан на базе мотоцикла BMW M 1000 R, от которого позаимствовал 999-кубовый двигатель. Инженеры немецкого ателье не стали вносить изменения в мотор, поэтому представленная новинка развивает до 210 л.с. (при 13 750 об/мин) и 116 Нм (при 11 100 об/мин). Ускорение до 100 км/ч у квадроцикла занимает всего 2,75 секунды. При этом немецкие инженеры искусственно ограничили максимальную скорость Exeet MR на отметке 160 км/ч, тогда как оригинальный BMW M 1000 R способен разгоняться до 280 км/ч. Такое решение продиктовано законами физики: в отличие от мотоцикла, квадроцикл не может наклоняться в поворотах для компенсации центробежной силы. При входе в вираж на скорости свыше 160 км/ч гироскопический эффект вращающихся колес и отсутствие крена могли бы легко привести к опрокидыванию аппарата.\n\nНесмотря на радикальную переделку основы, Exeet MR сохранил всю электронику своего баварского прототипа. Немецкая новинка поддерживает несколько режимов движения и трекш-контроль. Ей также доступны система быстрого старта, ABS и цифровая приборная панель с возможностью беспроводного подключения смартфона и гарнитуры шлема. Интересно то, что, согласно европейскому законодательству, для управления Exeet MR не требуется мотоциклетная лицензия.\n\nНовый квадроцикл будет выпускаться мелкими партиями. Это обусловлено тем, что Exeet MR собирается вручную. Из-за такой технологии сборки, сложности конструкции и высокой цены мотоцикла-прототипа представленная новинка стоит 59 849 евро. Exeet MR оказался в два раза дороже оригинального BMW M 1000 R.",
+      "image": "https://5koleso.ru/wp-content/uploads/2026/12/exeet-s-mr-is-a-quad-with-a-bmw-m-1000-r-strapped-to-it-top-speed-is-dumbed-down-for-control_13-1024x679.jpg",
+      "images": [
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/exeet-s-mr-is-a-quad-with-a-bmw-m-1000-r-strapped-to-it-top-speed-is-dumbed-down-for-control_13-1024x679.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/exeet-s-mr-is-a-quad-with-a-bmw-m-1000-r-strapped-to-it-top-speed-is-dumbed-down-for-control_3-1024x768.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/exeet-s-mr-is-a-quad-with-a-bmw-m-1000-r-strapped-to-it-top-speed-is-dumbed-down-for-control_10-1024x684.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/exeet-s-mr-is-a-quad-with-a-bmw-m-1000-r-strapped-to-it-top-speed-is-dumbed-down-for-control-280554_1-1-1024x713.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T10:50:52.000Z",
+      "sourceId": "5koleso",
+      "source": "5 колесо",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "wmfjae",
+      "title": "Москва без связи, Россия без бензина, Трамп без зубов",
+      "url": "https://novayagazeta.eu/articles/2026/12/31/moskva-bez-sviazi-rossiia-bez-benzina-tramp-bez-zubov",
+      "excerpt": "Весь год шли переговоры об окончании одной войны. Безрезультатно. Началась другая война, но что-то пошло не так. ИИ расползается по миру и пугает. Венгерский друг Кремля и головная боль Брюсселя потерял кресло, которое грел 16 лет, а его американский коллега…",
+      "content": "Весь год шли переговоры об окончании одной войны. Безрезультатно. Началась другая война, но что-то пошло не так. ИИ расползается по миру и пугает. Венгерский друг Кремля и головная боль Брюсселя потерял кресло, которое грел 16 лет, а его американский коллега лишился контроля над обеими палатами Конгресса. Знаменитой редакции «Новой газеты» в Москве, в Потаповском переулке, больше нет: журналисты прекратили работу.\nСобытия уходящего года — в рисунках Петра Саруханова.\nВесь 2026-й. Попытки договориться об окончании войны в Украине 2026-й. Трамп снова и снова объявлял о победе над Ираном Март. Массовые перебои с мобильным интернетом в Москве 12 апреля. Поражение партии Орбана на выборах положило конец его 16-летнему правлению в Венгрии 9 мая. Парад Победы в Москве прошел без военной техники Июнь — июль. Самый затратный в истории чемпионат мира по футболу Август — сентябрь. Бензиновый кризис в России Сентябрь. «Выборы» в Госдуму 3 ноября. Демократы вернули контроль над обеими палатами Конгресса США 2026-й. Стремительное распространение ИИ 2026-й. Массовые репрессии против «своих» — сторонников войны и власти 2026-й. «Дух Анкориджа» испарился, но дружба осталась\nИллюстрации: из архива Петра Саруханова.",
+      "image": "https://img.novayagazeta.eu/34c6f300dc5c46c7b4df1038749a8f1da/large",
+      "images": [
+        {
+          "url": "https://img.novayagazeta.eu/34c6f300dc5c46c7b4df1038749a8f1da/large",
+          "alt": ""
+        },
+        {
+          "url": "https://img.novayagazeta.eu/de932daaf0c144988978f73a3786d30aa/large",
+          "alt": ""
+        },
+        {
+          "url": "https://img.novayagazeta.eu/70c88404d1bb446787936295f7f2ddafa/large",
+          "alt": ""
+        },
+        {
+          "url": "https://img.novayagazeta.eu/f394101c92ed4e45834c89730a42f72da/large",
+          "alt": ""
+        },
+        {
+          "url": "https://img.novayagazeta.eu/edc910b928804a77bb8152d4f0f75f0da/large",
+          "alt": ""
+        },
+        {
+          "url": "https://img.novayagazeta.eu/47e2ed4209864296aed65ece3903b09da/large",
+          "alt": ""
+        },
+        {
+          "url": "https://img.novayagazeta.eu/6274108b34704c3aa04802754d057bdaa/large",
+          "alt": ""
+        },
+        {
+          "url": "https://img.novayagazeta.eu/a1cf4627570c4148b41d3c173cca4920a/large",
+          "alt": ""
+        },
+        {
+          "url": "https://img.novayagazeta.eu/fac78212709640e2a660faf5e3aa7c34a/large",
+          "alt": ""
+        },
+        {
+          "url": "https://img.novayagazeta.eu/be5383b7c6b6468fa7d2b9480f271e10a/large",
+          "alt": ""
+        },
+        {
+          "url": "https://img.novayagazeta.eu/99ee0b4a569d4e3e80dc93ba5be73effa/large",
+          "alt": ""
+        },
+        {
+          "url": "https://img.novayagazeta.eu/5e1839a7fba54bc1bcad794fcea8047da/large",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T10:48:27.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "8vjns7",
+      "title": "Число погибших при атаке на Льгов выросло до 21",
+      "url": "https://novayagazeta.eu/articles/2026/12/31/do-21-vyroslo-chislo-pogibshikh-pri-atake-na-lgov-news",
+      "excerpt": "До 21 выросло число погибших в результате вчерашней украинской атаки на Льгов. Об этом сообщил губернатор Курской области Александр Хинштейн. По его словам, еще двое пострадавших скончались в больнице. Кроме того, различные травмы получили еще минимум 38…",
+      "content": "До 21 выросло число погибших в результате вчерашней украинской атаки на Льгов. Об этом сообщил губернатор Курской области Александр Хинштейн.\nПо его словам, еще двое пострадавших скончались в больнице. Кроме того, различные травмы получили еще минимум 38 человек.\n2 января в Курской области объявят днем траура по погибшим в результате удара по Льгову, заявил Хинштейн.\nТем временем на месте трагедии в городе образовался стихийный мемориал. Жители Льгова несут туда цветы и мягкие игрушки. Одной из погибших оказалась четырехлетняя девочка Эмилия.\nНовая газета. Европа — Читайте также",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T10:44:18.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "112h5hb",
+      "title": "‘The Odyssey’ and ‘Buen Camino’ Power Italy’s 2026 Box Office to $696 Million, Best Since 2016",
+      "url": "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/",
+      "excerpt": "Italy’s box office bounced back to pre-pandemic levels in 2026 with moviegoing admissions totalling more than 85.5 million which generated roughly €658 million ($696 million) in grosses. The Italian moviegoing rise marks a roughly 25% increase in ticket sales…",
+      "content": "Italy’s box office bounced back to pre-pandemic levels in 2026 with moviegoing admissions totalling more than 85.5 million which generated roughly €658 million ($696 million) in grosses. The Italian moviegoing rise marks a roughly 25% increase in ticket sales over 2025 and is, in overall terms, on par with the country’s 2018 attendance results. Driven […]",
+      "image": "https://variety.com/wp-content/uploads/2026/01/ZaloneBuen-Camino.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/01/ZaloneBuen-Camino.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T10:40:56.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "dcxnts",
+      "title": "В аннексированной Керчи Снегурочка раздавала конфеты детям с раненым «вежливым героем СВО» вместо Деда Мороза",
+      "url": "https://novayagazeta.eu/articles/2026/12/31/v-anneksirovannoi-kerchi-snegurochka-razdavala-podarki-detiam-s-ranenym-vezhlivym-geroem-svo-vmesto-deda-moroza-news",
+      "excerpt": "В центре Керчи в аннексированном Крыму Снегурочка и раненый участник войны в Украине раздавали детям конфеты. Акцию провело местное пропагандистское издание «МыКерчь.РФ», заметила «Новая-Европа». Telegram Как рассказали в редакции, военный принимал участие в…",
+      "content": "В центре Керчи в аннексированном Крыму Снегурочка и раненый участник войны в Украине раздавали детям конфеты. Акцию провело местное пропагандистское издание «МыКерчь.РФ», заметила «Новая-Европа».\nTelegram\nКак рассказали в редакции, военный принимал участие в «освобождении городов новых территорий, был ранен, но вернулся в строй и встал на защиту неба Керчи». В публикациях он называется «героем СВО» и «вежливым бойцом».\nВоенный участвовал в акции в военной форме, шлеме и маске. На рукаве у него прикреплена нашивка «Бурятия». Также он носил игрушечный автомат.\nПара раздавала конфеты детям из военного вещмешка. Как утверждают в редакции «МыКерчь.РФ», многие задавали вопросы военному, интересовались историями со службы, рассматривали форму, делились своими историями о войне и фотографировались.\n«Сегодня в почете не сказочные персонажи, а настоящие Герои и они среди нас», — заявили в редакции.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T10:40:27.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1raumki",
+      "title": "Россия и Украина завершили двухдневный обмен пленными \"700 на 700\"",
+      "url": "https://www.dw.com/ru/%D1%80%D0%BE%D1%81%D1%81%D0%B8%D1%8F-%D0%B8-%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0-%D0%B7%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D0%BB%D0%B8-%D0%B4%D0%B2%D1%83%D1%85%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D1%8B%D0%B9-%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD-%D0%BF%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8-700-%D0%BD%D0%B0-700/a-80324164?maca=rus-rss-ru-all-1126-rdf",
+      "excerpt": "Россия и Украина 31 декабря провели второй этап обмена военнопленными по формуле \"350 на 350\". Два самолета Ил-76 доставили украинских пленных в Беларусь. За два дня стороны вернули по 700 военнослужащих.",
+      "content": "Россия и Украина 31 декабря провели второй этап обмена военнопленными по формуле \"350 на 350\". Два самолета Ил-76 доставили украинских пленных в Беларусь. За два дня стороны вернули по 700 военнослужащих.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T10:27:00.000Z",
+      "sourceId": "dw-ru",
+      "source": "DW Russian",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1pixfn7",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "excerpt": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 172 # Comments: 136",
+      "content": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite\n\nComments URL: https://news.ycombinator.com/item?id=51130327\n\nPoints: 172\n\n# Comments: 136",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T09:16:33.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1kdd34m",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "excerpt": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 112 # Comments: 34",
+      "content": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging\n\nComments URL: https://news.ycombinator.com/item?id=51129875\n\nPoints: 112\n\n# Comments: 34",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T08:00:01.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1uaztsj",
+      "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+      "url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/",
+      "excerpt": "Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modeling streams as queryable tables backed by Apache Arrow, RocksDB, and zero-copy lakehouse tiering…",
+      "content": "Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modeling streams as queryable tables backed by Apache Arrow, RocksDB, and zero-copy lakehouse tiering simplifies stateful Flink processing, cuts network costs via server-side pruning, and unifies real-time analytics and AI workloads.\n\nBy Giannis Polyzos, Anton Borisov",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "sourceId": "infoq-ai",
+      "source": "InfoQ AI/ML",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "2djs2y",
+      "title": "SpaceX признала, что замедляла работу Starlink в Украине. Почему?",
+      "url": "https://www.bbc.com/russian/articles/cqkggv7dv8mjo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Компания SpaceX Илона Маска впервые признала, что установила ограничения скорости Starlink в Украине осенью 2026 года. До сих пор Маск и представители администрации Трампа делали взаимоисключающие заявления о том, кто принял это решение.",
+      "content": "Компания SpaceX Илона Маска впервые признала, что установила ограничения скорости Starlink в Украине осенью 2026 года. До сих пор Маск и представители администрации Трампа делали взаимоисключающие заявления о том, кто принял это решение.",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/474c/live/f74bb960-ff69-11f1-9cc1-6311fa67e98b.jpg",
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/474c/live/f74bb960-ff69-11f1-9cc1-6311fa67e98b.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-24T07:27:22.000Z",
+      "sourceId": "bbc-ru",
+      "source": "BBC Russian",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "sadt3h",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "content": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1n6w7sy",
+      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+      "excerpt": "It's once again that special time of year when we give you a chance to do well by doing good. That's right—it's the 2026 edition of our annual Charity Drive. Every year since 2007 , we've encouraged readers to give to Penny Arcade's Child's Play charity…",
+      "content": "It's once again that special time of year when we give you a chance to do well by doing good. That's right—it's the 2026 edition of our annual Charity Drive.\n\nEvery year since 2007 , we've encouraged readers to give to Penny Arcade's Child's Play charity , which provides toys and games to kids being treated in hospitals around the world. In recent years, we've added the Electronic Frontier Foundation to our charity push, aiding in their efforts to defend Internet freedom. This year, as always, we're providing some extra incentive for those donations by offering donors a chance to win pieces of our big pile of vendor-provided swag. We can't keep it, and we don't want it clogging up our offices, so it's now yours to win.\n\nThis year's swag pile is full of high-value geek goodies. We have dozens of prizes valued at nearly $4,000 total , including gaming hardware and collectibles, apparel, and more. In 2025, Ars readers raised over $42,000 for charity , contributing to a total haul of nearly $600,000 since 2007. We want to raise even more this year, and we can do it if readers dig deep.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-500x500.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-04T12:00:10.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
+    {
+      "id": "1us7rli",
+      "title": "Valve says it might have to raise the price of supply-limited Steam Machines",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-says-it-might-have-to-raise-the-price-of-supply-limited-steam-machines/",
+      "excerpt": "When the Steam Machine first started shipping in June , Valve said it was producing fewer units at a higher price than initially planned because it couldn't secure supplies of scarce RAM and storage components at a reasonable cost. Now, as the last of the…",
+      "content": "When the Steam Machine first started shipping in June , Valve said it was producing fewer units at a higher price than initially planned because it couldn't secure supplies of scarce RAM and storage components at a reasonable cost. Now, as the last of the initial batch of Steam Machine reservations are finally being fulfilled, Valve says those supply and cost issues will continue into the foreseeable future and may even require a price change.\n\n\"We are continuing to build more Steam Machine units, but memory and storage costs continue to increase at unprecedented levels,\" Valve wrote in a blog post on Thursday . \"As a result we don't yet know the number we are able to make, and at what price we'll be able to offer them. The 2TB model in particular will be especially constrained.\"\n\nIf Valve does have to raise the price of the Steam Machine, it will be in good company. All three major console manufacturers instituted historically atypical price increases in 2025 , with additional price hikes happening this year.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/sm1-1152x648.jpg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/sm1-1152x648.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/sm1-500x500.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-11-20T16:11:21.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2026-12-31T12:11:49.618Z"
+    },
     {
       "id": "gh-1514449166",
       "title": "natandiasm/trinuki: Play your 3DS games on Android as native apps.",
@@ -813,12 +1967,25 @@
       "lang": "en"
     },
     {
+      "id": "gh-1002057009",
+      "title": "RPG3D/Pal3.Unreal: UE5 + UnrealSharp ports of Chinese Paladin (仙剑奇侠传) 3, 3A, 4, 5 and 5 Prequel, with C# gameplay on Android, iOS and Windows.",
+      "url": "https://github.com/RPG3D/Pal3.Unreal",
+      "excerpt": "UE5 + UnrealSharp ports of Chinese Paladin (仙剑奇侠传) 3, 3A, 4, 5 and 5 Prequel, with C# gameplay on Android, iOS and Windows.",
+      "image": "",
+      "publishedAt": "2026-12-31T11:41:19Z",
+      "addedAt": "2026-12-31T10:37:30.806Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1434222699",
       "title": "bbelgg/rs-rearmed: Native Apple Silicon port of Rocksmith 2014, recompiled from your own copy of the game. Mac and Learn & Play editions, offline, no game files included.",
       "url": "https://github.com/bbelgg/rs-rearmed",
       "excerpt": "Native Apple Silicon port of Rocksmith 2014, recompiled from your own copy of the game. Mac and Learn & Play editions, offline, no game files included.",
       "image": "",
-      "publishedAt": "2026-12-31T10:34:51Z",
+      "publishedAt": "2026-12-31T11:32:21Z",
       "addedAt": "2026-12-31T10:37:30.806Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -845,19 +2012,6 @@
       "excerpt": "Static recompilation of the original Xbox game Brute Force into a native Windows executable. Bring your own disc image; Direct3D 11 renderer, experimental Vulkan, RecompLauncher support.",
       "image": "",
       "publishedAt": "2026-12-31T10:19:14Z",
-      "addedAt": "2026-12-31T10:37:30.806Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1002057009",
-      "title": "RPG3D/Pal3.Unreal: UE5 + UnrealSharp ports of Chinese Paladin (仙剑奇侠传) 3, 3A, 4, 5 and 5 Prequel, with C# gameplay on Android, iOS and Windows.",
-      "url": "https://github.com/RPG3D/Pal3.Unreal",
-      "excerpt": "UE5 + UnrealSharp ports of Chinese Paladin (仙剑奇侠传) 3, 3A, 4, 5 and 5 Prequel, with C# gameplay on Android, iOS and Windows.",
-      "image": "",
-      "publishedAt": "2026-12-31T10:05:18Z",
       "addedAt": "2026-12-31T10:37:30.806Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -1010,30 +2164,6 @@
       "source": "Playground",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-31T10:37:27.508Z"
-    },
-    {
-      "id": "1kljax9",
-      "title": "Space Pizza, an Intergalactic Tale of Planets and Pepperoni, Is Now Available on ZX Spectrum Next",
-      "url": "https://www.timeextension.com/news/2026/12/space-pizza-an-intergalactic-tale-of-planets-and-pepperoni-is-now-available-on-zx-spectrum-next",
-      "excerpt": "The clock's tickin', dude. Indie outfit Atomic Windmill is pushing toward the completion of a brand-new ZX Spectrum game that takes the hazardous and hyper-punctual world of food delivery and transposes it to the outer regions of the galaxy. Space Pizza puts…",
-      "content": "The clock's tickin', dude.\n\nIndie outfit Atomic Windmill is pushing toward the completion of a brand-new ZX Spectrum game that takes the hazardous and hyper-punctual world of food delivery and transposes it to the outer regions of the galaxy.\n\nSpace Pizza puts players in the unenviable role of \"the galaxy’s fastest, possibly only, interstellar pizza courier\", who is tasked with delivering a mammoth order of stuffed crust specials to a clandestine government complex, built deep within the recesses of a far-flung asteroid. The miners, technicians, and sinister suits - working on a scheme so secret that even they may be unsure of its true purpose - require food, and you are about to take a life-changing, possibly life- ending , order.\n\nRead the full article on timeextension.com",
-      "image": "https://images.timeextension.com/b95f8f52693e8/small.jpg",
-      "images": [
-        {
-          "url": "https://images.timeextension.com/b95f8f52693e8/small.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://images.timeextension.com/b95f8f52693e8/large.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-31T10:15:00.000Z",
-      "sourceId": "timeextension",
-      "source": "Time Extension",
-      "category": "consoles",
-      "lang": "en",
       "addedAt": "2026-12-31T10:37:27.508Z"
     },
     {
@@ -1253,6 +2383,30 @@
       "sourceId": "rps",
       "source": "Rock Paper Shotgun",
       "category": "pc",
+      "lang": "en",
+      "addedAt": "2026-12-31T10:37:27.508Z"
+    },
+    {
+      "id": "1kljax9",
+      "title": "Space Pizza, an Intergalactic Tale of Planets and Pepperoni, Is Now Available on ZX Spectrum Next",
+      "url": "https://www.timeextension.com/news/2026/12/space-pizza-an-intergalactic-tale-of-planets-and-pepperoni-is-now-available-on-zx-spectrum-next",
+      "excerpt": "The clock's tickin', dude. Indie outfit Atomic Windmill is pushing toward the completion of a brand-new ZX Spectrum game that takes the hazardous and hyper-punctual world of food delivery and transposes it to the outer regions of the galaxy. Space Pizza puts…",
+      "content": "The clock's tickin', dude.\n\nIndie outfit Atomic Windmill is pushing toward the completion of a brand-new ZX Spectrum game that takes the hazardous and hyper-punctual world of food delivery and transposes it to the outer regions of the galaxy.\n\nSpace Pizza puts players in the unenviable role of \"the galaxy’s fastest, possibly only, interstellar pizza courier\", who is tasked with delivering a mammoth order of stuffed crust specials to a clandestine government complex, built deep within the recesses of a far-flung asteroid. The miners, technicians, and sinister suits - working on a scheme so secret that even they may be unsure of its true purpose - require food, and you are about to take a life-changing, possibly life- ending , order.\n\nRead the full article on timeextension.com",
+      "image": "https://images.timeextension.com/b95f8f52693e8/small.jpg",
+      "images": [
+        {
+          "url": "https://images.timeextension.com/b95f8f52693e8/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.timeextension.com/b95f8f52693e8/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T10:00:00.000Z",
+      "sourceId": "timeextension",
+      "source": "Time Extension",
+      "category": "consoles",
       "lang": "en",
       "addedAt": "2026-12-31T10:37:27.508Z"
     },
@@ -1874,8 +3028,8 @@
       "id": "tcl3o",
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "excerpt": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 167 # Comments: 58",
-      "content": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence\n\nComments URL: https://news.ycombinator.com/item?id=51130170\n\nPoints: 167\n\n# Comments: 58",
+      "excerpt": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 400 # Comments: 154",
+      "content": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence\n\nComments URL: https://news.ycombinator.com/item?id=51130170\n\nPoints: 400\n\n# Comments: 154",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-31T08:50:46.000Z",
@@ -2878,10 +4032,10 @@
       "url": "https://www.bbc.co.uk/russian/live/c6kgg2k8y0e3t?at_medium=RSS&at_campaign=rss",
       "excerpt": "Последние новости, комментарии и видео о войне России против Украины.",
       "content": "Последние новости, комментарии и видео о войне России против Украины.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c14e/live/2d526c00-04fd-11f2-857b-116d6e26972c.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c4d/live/891bdb30-050b-11f2-8c99-63d4bb1b0bbe.jpg",
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c14e/live/2d526c00-04fd-11f2-857b-116d6e26972c.jpg",
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c4d/live/891bdb30-050b-11f2-8c99-63d4bb1b0bbe.jpg",
           "alt": ""
         }
       ],
@@ -3355,12 +4509,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1518894071",
-      "title": "paradoxity-games/craftoria: Craftoria on Android handhelds. Bring your own copy",
-      "url": "https://github.com/paradoxity-games/craftoria",
-      "excerpt": "Craftoria on Android handhelds. Bring your own copy",
+      "id": "gh-1518748592",
+      "title": "SM64DS-DX/sm64ds-dx: Unofficial native port of Super Mario 64 DS. Mac now, other platforms soon. Widescreen, co-op, no touch screen needed. Bring your own cartridge dump.",
+      "url": "https://github.com/SM64DS-DX/sm64ds-dx",
+      "excerpt": "Unofficial native port of Super Mario 64 DS. Mac now, other platforms soon. Widescreen, co-op, no touch screen needed. Bring your own cartridge dump.",
       "image": "",
-      "publishedAt": "2026-12-31T02:24:44Z",
+      "publishedAt": "2026-12-31T12:04:44Z",
       "addedAt": "2026-12-31T03:01:25.014Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -3368,12 +4522,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1518748592",
-      "title": "SM64DS-DX/sm64ds-dx: Unofficial native port of Super Mario 64 DS. Mac now, other platforms soon. Widescreen, co-op, no touch screen needed. Bring your own cartridge dump.",
-      "url": "https://github.com/SM64DS-DX/sm64ds-dx",
-      "excerpt": "Unofficial native port of Super Mario 64 DS. Mac now, other platforms soon. Widescreen, co-op, no touch screen needed. Bring your own cartridge dump.",
+      "id": "gh-1518894071",
+      "title": "paradoxity-games/craftoria: Craftoria on Android handhelds. Bring your own copy",
+      "url": "https://github.com/paradoxity-games/craftoria",
+      "excerpt": "Craftoria on Android handhelds. Bring your own copy",
       "image": "",
-      "publishedAt": "2026-12-31T01:52:27Z",
+      "publishedAt": "2026-12-31T02:24:44Z",
       "addedAt": "2026-12-31T03:01:25.014Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -4141,7 +5295,7 @@
       "url": "https://github.com/NL-Retro-Decomps/batterycheck",
       "excerpt": "Matching decompilation of Battery Check (Orange Games, 1998, Windows; 100% matched, Jazz Jackrabbit 2 engine) in Visual C++ 5.0, with an SDL3 port to Windows, Linux and the browser. Needs your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-31T10:25:43Z",
+      "publishedAt": "2026-12-31T11:44:25Z",
       "addedAt": "2026-12-30T22:45:16.555Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -7211,8 +8365,8 @@
       "id": "10wn1el",
       "title": "Shrooms.md – recreational drugs for your agent",
       "url": "https://github.com/xraymemory/shrooms.md",
-      "excerpt": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 579 # Comments: 169",
-      "content": "Article URL: https://github.com/xraymemory/shrooms.md\n\nComments URL: https://news.ycombinator.com/item?id=51120843\n\nPoints: 579\n\n# Comments: 169",
+      "excerpt": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 603 # Comments: 176",
+      "content": "Article URL: https://github.com/xraymemory/shrooms.md\n\nComments URL: https://news.ycombinator.com/item?id=51120843\n\nPoints: 603\n\n# Comments: 176",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-30T16:34:35.000Z",
@@ -7810,7 +8964,7 @@
       "url": "https://github.com/ChupathingyCE/chupathingyce",
       "excerpt": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-31T10:19:14Z",
+      "publishedAt": "2026-12-31T11:29:45Z",
       "addedAt": "2026-12-30T16:57:24.698Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -13689,7 +14843,7 @@
       "url": "https://github.com/NitroGear504-1/Iron-Man-Recomp",
       "excerpt": "Unofficial static recompilation of Iron Man (2008) for Windows, built on a customized ReXGlue SDK with a custom native Direct3D 12 renderer, native keyboard and mouse input, and controller support. (WIP)",
       "image": "",
-      "publishedAt": "2026-12-30T08:37:14Z",
+      "publishedAt": "2026-12-31T11:41:45Z",
       "addedAt": "2026-12-30T08:35:21.670Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -40855,7 +42009,7 @@
       "url": "https://github.com/kirklandsig/halo2-decompiled",
       "excerpt": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-31T03:40:15Z",
+      "publishedAt": "2026-12-31T10:42:35Z",
       "addedAt": "2026-12-27T18:00:26.667Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -47958,7 +49112,7 @@
       "url": "https://github.com/kuzituri/kaido3-recomp",
       "excerpt": "Native PC port of KAIDO -Touge no Densetsu- (Tokyo Xtreme Racer: Drift 2, SLPM_660.22): C++/NVRHI reimplementation, checked against a PS2Recomp-based oracle. Bring your own game.",
       "image": "",
-      "publishedAt": "2026-12-30T01:04:47Z",
+      "publishedAt": "2026-12-31T11:17:02Z",
       "addedAt": "2026-12-27T02:50:44.783Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -49512,7 +50666,7 @@
       "url": "https://github.com/Furion-93/lamorn-archive",
       "excerpt": "Metroid Prime 4: Beyond decompilation and native PC port for Windows and Linux: 4K, 120+ FPS, ultrawide, mouse & keyboard, FOV, photo mode, randomizer. Unofficial test version, no game data, your own dump required.",
       "image": "",
-      "publishedAt": "2026-12-31T03:01:19Z",
+      "publishedAt": "2026-12-31T11:53:35Z",
       "addedAt": "2026-12-26T19:42:25.684Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -56390,7 +57544,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-31T10:32:13Z",
+      "publishedAt": "2026-12-31T12:05:11Z",
       "addedAt": "2026-12-26T01:45:40.384Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -59890,7 +61044,7 @@
       "url": "https://github.com/Torisutan/racers2-pc-sdl",
       "excerpt": "Portable engine fork of racers2-pc-decomp for Windows, Linux and other systems (planned) (LEGO Racers 2 PC decompilation). No game data.",
       "image": "",
-      "publishedAt": "2026-12-31T09:34:48Z",
+      "publishedAt": "2026-12-31T11:53:01Z",
       "addedAt": "2026-12-25T16:32:32.746Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -67001,7 +68155,7 @@
       "url": "https://github.com/exoteric33/ps2-native-recomp",
       "excerpt": "Turns a PS2 disc image into a native PC program by static recompilation; builds on ps2-web-recomp (MIT). Work in progress. Bring your own disc.",
       "image": "",
-      "publishedAt": "2026-12-26T15:05:10Z",
+      "publishedAt": "2026-12-31T11:38:55Z",
       "addedAt": "2026-12-25T01:44:09.864Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -70121,21 +71275,6 @@
       "addedAt": "2026-12-24T21:30:11.200Z"
     },
     {
-      "id": "1sbxdpv",
-      "title": "The ‘Cliff Booth’ Novel Explains the Movie’s Biggest Mystery",
-      "url": "https://www.hollywoodreporter.com/movies/movie-features/quentin-tarantino-cliff-booth-novel-movie-biggest-mystery-1236781589/",
-      "excerpt": "The ‘Once Upon a Time in Hollywood’ sequel is raucous and shocking. Quentin Tarantino’s tie-in book reveals it’s also a fond farewell.",
-      "content": "The ‘Once Upon a Time in Hollywood’ sequel is raucous and shocking. Quentin Tarantino’s tie-in book reveals it’s also a fond farewell.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-24T17:15:00.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-24T21:30:11.200Z"
-    },
-    {
       "id": "133rgkf",
       "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
       "url": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
@@ -70271,30 +71410,6 @@
       "addedAt": "2026-12-24T21:30:11.200Z"
     },
     {
-      "id": "aeizbs",
-      "title": "Avengers: Doomsday Co-Director Joe Russo Thinks Fans Forget Marvel Makes Movies For Kids",
-      "url": "https://www.slashfilm.com/2355895/avengers-doomsday-fans-forget-marvel-movies-kids/",
-      "excerpt": "One of Avengers: Doomsday's directors reminds people the movie is for kids, but it sounds like he's making an excuse and contradicting an earlier statement.",
-      "content": "One of Avengers: Doomsday's directors reminds people the movie is for kids, but it sounds like he's making an excuse and contradicting an earlier statement.",
-      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-co-director-joe-russo-thinks-fans-forget-marvel-makes-movies-for-kids/l-intro-1798060427.jpg",
-      "images": [
-        {
-          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-co-director-joe-russo-thinks-fans-forget-marvel-makes-movies-for-kids/l-intro-1798060427.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://www.slashfilm.com/img/gallery/avengers-doomsday-co-director-joe-russo-thinks-fans-forget-marvel-makes-movies-for-kids/intro-1798060427.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-24T17:00:00.000Z",
-      "sourceId": "slashfilm",
-      "source": "SlashFilm",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-24T21:30:11.200Z"
-    },
-    {
       "id": "5dmfxl",
       "title": "2026 was the year I got into MOBAs, but only one managed to stick",
       "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
@@ -70407,21 +71522,6 @@
       "addedAt": "2026-12-24T21:30:11.200Z"
     },
     {
-      "id": "4n5fxt",
-      "title": "TV’s Yule Log Turns 60 This Christmas",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/tv-yule-log-60-christmas-1236783665/",
-      "excerpt": "How a short, jerky 16mm clip of a cozy fireplace became an American tradition — and evolved into a multiverse of branded tie-ins for streaming’s passive-viewing communities.",
-      "content": "How a short, jerky 16mm clip of a cozy fireplace became an American tradition — and evolved into a multiverse of branded tie-ins for streaming’s passive-viewing communities.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-24T16:46:25.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-24T21:30:11.200Z"
-    },
-    {
       "id": "gngm6g",
       "title": "How to Record a Karaoke Video on Your iPhone",
       "url": "https://www.macrumors.com/how-to/record-karaoke-video-iphone/",
@@ -70523,41 +71623,6 @@
       "source": "BBC Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-24T21:30:11.200Z"
-    },
-    {
-      "id": "1spfe9j",
-      "title": "The New ‘Harry Potter’ Trio Prepares to Stupefy Us All",
-      "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-actors-interview-tv-series-dominic-mclaughlin-1236778255/",
-      "excerpt": "Dominic McLaughlin (Harry Potter), Alastair Stout (Ron Weasley) and Arabella Stanton (Hermione Granger) tell us about carrying the weight of the Wizarding World on their shoulders, their favorite days from filming and which Hogwarts house they're really in.",
-      "content": "Dominic McLaughlin (Harry Potter), Alastair Stout (Ron Weasley) and Arabella Stanton (Hermione Granger) tell us about carrying the weight of the Wizarding World on their shoulders, their favorite days from filming and which Hogwarts house they're really in.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-24T16:37:09.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-24T21:30:11.200Z"
-    },
-    {
-      "id": "15fblgh",
-      "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
-      "url": "https://variety.com/2026/film/news/king-review-1236984165/",
-      "excerpt": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title role — echoing his real-world nickname…",
-      "content": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title role — echoing his real-world nickname, “King Khan” — Siddharth Anand’s unpleasant action outing “King” is more meta-text than actual […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/SRK-King-poster.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/SRK-King-poster.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-24T16:33:50.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-24T21:30:11.200Z"
     },
     {
