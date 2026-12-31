@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T18:37:29.075Z",
-  "tookMs": 8168,
+  "generatedAt": "2026-12-31T20:12:06.637Z",
+  "tookMs": 9137,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,8 +24,8 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 265,
-    "games": 575,
+    "ai": 269,
+    "games": 585,
     "announces": 12,
     "mobile": 0,
     "releases": 32,
@@ -33,17 +33,17 @@
     "software": 61,
     "science": 131,
     "entertainment": 600,
-    "ports": 303,
+    "ports": 306,
     "pc": 91,
-    "consoles": 267,
-    "hardware": 142,
-    "industry": 22,
+    "consoles": 269,
+    "hardware": 144,
+    "industry": 23,
     "updates": 27,
     "aimods": 9,
-    "aisoft": 101,
-    "cars": 379,
-    "war": 557,
-    "total": 3583
+    "aisoft": 103,
+    "cars": 381,
+    "war": 558,
+    "total": 3610
   },
   "sourceCount": 89,
   "sources": [
@@ -695,7 +695,7 @@
     {
       "source": "r/emulation",
       "url": "https://www.reddit.com/r/emulation/new/.rss",
-      "error": "HTTP 429"
+      "error": "HTTP 404"
     },
     {
       "source": "Kyiv Independent",
@@ -710,17 +710,805 @@
   ],
   "items": [
     {
-      "id": "gh-1468850493",
-      "title": "TheBozos/Shinobido_WOTN_Recomp: Native PC port of Shinobido: Way of the Ninja (PS2, SCES-53931): static recompilation on BozoEngine",
-      "url": "https://github.com/TheBozos/Shinobido_WOTN_Recomp",
-      "excerpt": "Native PC port of Shinobido: Way of the Ninja (PS2, SCES-53931): static recompilation on BozoEngine",
+      "id": "gh-1443817458",
+      "title": "bossman-CT/sfassault-recomp: Native PC port of Star Fox Assault (GameCube) via static recompilation with gcn-recomp. Bring your own disc; no game data included.",
+      "url": "https://github.com/bossman-CT/sfassault-recomp",
+      "excerpt": "Native PC port of Star Fox Assault (GameCube) via static recompilation with gcn-recomp. Bring your own disc; no game data included.",
       "image": "",
-      "publishedAt": "2026-12-31T18:32:32Z",
-      "addedAt": "2026-12-31T18:37:24.334Z",
+      "publishedAt": "2026-12-31T20:03:01Z",
+      "addedAt": "2026-12-31T20:12:00.803Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
       "lang": "en"
+    },
+    {
+      "id": "gh-1519883462",
+      "title": "hypnomalice/Vita3DS: Clean-room MIT Nintendo 3DS-on-PS Vita static recompilation SDK & CTR OS HLE runtime (ARMv6K+VFPv2 .cci/.3dsx -> ARMv7 + VitaPICA)",
+      "url": "https://github.com/hypnomalice/Vita3DS",
+      "excerpt": "Clean-room MIT Nintendo 3DS-on-PS Vita static recompilation SDK & CTR OS HLE runtime (ARMv6K+VFPv2 .cci/.3dsx -> ARMv7 + VitaPICA)",
+      "image": "",
+      "publishedAt": "2026-12-31T20:01:29Z",
+      "addedAt": "2026-12-31T20:12:00.803Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-148203956",
+      "title": "ArnoAnsems/CatacombGL: CatacombGL is a source port with OpenGL graphics for Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) and The Catacomb Apocalypse (1993).",
+      "url": "https://github.com/ArnoAnsems/CatacombGL",
+      "excerpt": "CatacombGL is a source port with OpenGL graphics for Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) and The Catacomb Apocalypse (1993).",
+      "image": "",
+      "publishedAt": "2026-12-31T19:21:08Z",
+      "addedAt": "2026-12-31T20:12:00.420Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "yrwwg7",
+      "title": "Фанатский ремастер MechCommander 2 Plus с кампанией наемников и видом из кабины нацелен на релиз в январе",
+      "url": "https://www.playground.ru/mechcommander_2/news/fanatskij_remaster_mechcommander_2_plus_s_kampaniej_naemnikov_i_vidom_iz_kabiny_natselen_na_reliz_v_yanvare-1905158",
+      "excerpt": "Энтузиаст под ником WedgeXe представил обновленный трейлер фанатского ремастера и расширения MechCommander 2 Plus для культовой тактической стратегии MechCommander 2 2001 года. Бесплатный проект создается на базе открытого исходного кода Microsoft и…",
+      "content": "Энтузиаст под ником WedgeXe представил обновленный трейлер фанатского ремастера и расширения MechCommander 2 Plus для культовой тактической стратегии MechCommander 2 2001 года. Бесплатный проект создается на базе открытого исходного кода Microsoft и переработанного открытого движка...",
+      "image": "https://i.playground.ru/e/GUxLsFcPOQVkMOgSRch1Pw.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/GUxLsFcPOQVkMOgSRch1Pw.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T20:05:06.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "1hb1d1c",
+      "title": "‘Pendulum’ Director Mark Heyman Turned His New Age Cult Upbringing Into Psychological Horror",
+      "url": "https://www.hollywoodreporter.com/movies/movie-features/pendulum-mark-heyman-horror-movie-1236787434/",
+      "excerpt": "The ‘Black Swan’ co-writer draws on a family history stranger than fiction for his feature directorial debut, starring Joseph Gordon-Levitt and Phoebe Dynevor.",
+      "content": "The ‘Black Swan’ co-writer draws on a family history stranger than fiction for his feature directorial debut, starring Joseph Gordon-Levitt and Phoebe Dynevor.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T20:00:16.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "4wlqkn",
+      "title": "Palm Springs Film Awards: Emily Blunt to Present ‘The Odyssey’ Ensemble Performance Award to Elliot Page, Jon Bernthal and More (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/the-odyssey-ensemble-performance-award-palm-springs-1236987060/",
+      "excerpt": "Jon Bernthal, Lupita Nyong’o, Elliot Page and Himesh Patel will attend the Palm Springs International Film Awards on Jan. 7 to receive the Ensemble Performance Award for Christopher Nolan’s “The Odyssey.” They will join previously announced cast members Matt…",
+      "content": "Jon Bernthal, Lupita Nyong’o, Elliot Page and Himesh Patel will attend the Palm Springs International Film Awards on Jan. 7 to receive the Ensemble Performance Award for Christopher Nolan’s “The Odyssey.” They will join previously announced cast members Matt Damon, John Leguizamo, Samantha Morton and casting director John Papsidera. Emily Blunt, who starred in Nolan’s […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDODYS-UV031-MCDODYS-UV034-1000.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/MCDODYS-UV031-MCDODYS-UV034-1000.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T20:00:00.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "jrwlex",
+      "title": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
+      "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
+      "excerpt": "\"A matter of interpretation, I’d say\". Game of the Year articles are always such a joy to put together. Reflecting on gaming’s best moments over the past 12 months really puts into perspective just how many amazing things this industry can push out in just…",
+      "content": "\"A matter of interpretation, I’d say\".\n\nGame of the Year articles are always such a joy to put together.\n\nReflecting on gaming’s best moments over the past 12 months really puts into perspective just how many amazing things this industry can push out in just one short calendar year.\n\nRead the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/67d16d8bcc974/small.jpg",
+      "images": [
+        {
+          "url": "https://images.pushsquare.com/67d16d8bcc974/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.pushsquare.com/67d16d8bcc974/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T20:00:00.000Z",
+      "sourceId": "pushsquare",
+      "source": "Push Square",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "33323h",
+      "title": "Вышла сборка модов Zenderal 1.0 для Enderal с новой боевой системой, огнестрелом и кооперативом",
+      "url": "https://www.playground.ru/elder_scrolls_5_skyrim/news/vyshla_sborka_modov_zenderal_1_0_dlya_enderal_s_novoj_boevoj_sistemoj_ognestrelom_i_kooperativom-1905156",
+      "excerpt": "Моддер под ником Zen, известный по каналу Zenematics, выпустил релизную версию 1.0 глобальной сборки Zenderal для ролевой игры Enderal: Forgotten Stories (Special Edition). Масштабный проект, распространяемый через автоматический установщик Wabbajack, призван…",
+      "content": "Моддер под ником Zen, известный по каналу Zenematics, выпустил релизную версию 1.0 глобальной сборки Zenderal для ролевой игры Enderal: Forgotten Stories (Special Edition). Масштабный проект, распространяемый через автоматический установщик Wabbajack, призван полностью осовременить культовую тотальную...",
+      "image": "https://i.playground.ru/e/4fJFIN5qEo3wjUD1ysz2Wg.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/4fJFIN5qEo3wjUD1ysz2Wg.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T19:58:40.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "842d01",
+      "title": "How to Watch ‘New Year’s Eve Live: Nashville’s Big Bash’ 2027 Online",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-new-years-eve-live-nashvilles-big-bash-2027-cbs-free-1236787515/",
+      "excerpt": "Little Big Town will host, while Blake Shelton, Ella Langley, Darius Rucker, Miranda Lambert and Keith Urban are among the evening's lengthy performer lineup. Here's how to stream the special, including for free.",
+      "content": "Little Big Town will host, while Blake Shelton, Ella Langley, Darius Rucker, Miranda Lambert and Keith Urban are among the evening's lengthy performer lineup. Here's how to stream the special, including for free.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T19:55:00.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "1gxrfi9",
+      "title": "Экс-игрок в Grey Goo показал трейлер своей бесплатной RTS Engines of Reclamation",
+      "url": "https://www.playground.ru/misc/news/eks_igrok_v_grey_goo_pokazal_trejler_svoej_besplatnoj_rts_engines_of_reclamation-1905154",
+      "excerpt": "В сети появился ранний геймплейный трейлер Engines of Reclamation - научно-фантастической стратегии в реальном времени для ПК, которую в одиночку создает бывший киберспортсмен по Grey Goo и игрок в Age of Empires 4 Янош Хуньяди...",
+      "content": "В сети появился ранний геймплейный трейлер Engines of Reclamation - научно-фантастической стратегии в реальном времени для ПК, которую в одиночку создает бывший киберспортсмен по Grey Goo и игрок в Age of Empires 4 Янош Хуньяди...",
+      "image": "https://i.playground.ru/e/U_zZWIObZda_7p9Sgan0iA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/U_zZWIObZda_7p9Sgan0iA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T19:52:58.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "7tq4g7",
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "excerpt": "In a follow-up to a December 2 Joint Statement, five U.S. federal agencies warned on December 30 that the private sector should accelerate its transition to post-quantum cryptography ( PQC ) due to undisclosed weaknesses in public-key cryptography uncovered…",
+      "content": "In a follow-up to a December 2 Joint Statement, five U.S. federal agencies warned on December 30 that the private sector should accelerate its transition to post-quantum cryptography ( PQC ) due to undisclosed weaknesses in public-key cryptography uncovered by frontier AI. The agencies' warning specifically called for mitigation of DSA , deprecated Diffie-Hellman groups, elliptic curve pairing-based cryptography, and cryptography based on prime field elliptic curves (other than P-384 or P-521).\n\nThese four categories of algorithms underpin web and infrastructure security. RSA cryptography , which is generally deprecated but still utilized in services like Cloudflare Privacy Pass and iCloud Private Relay, did not appear in the agencies' report. Despite its call for an accelerated PQC transition, the U.S. government maintains that the threat that AI poses to traditional encryption methods is not \"immediate and widespread.\" The joint statement, issued by the Office of the Director of National Intelligence (ODNI), Office of the National Cyber Director (ONCD), National Security Agency (NSA), Cybersecurity and Infrastructure Security Agency (CISA), and National Institute of Standards and Technology (NIST), resolves nearly a month of rumors and speculation about which cryptographic algorithms are most vulnerable to AI.\n\nOlder algorithms like DSA and those that use pairing-based elliptic curve cryptography were presumed to be covered in the U.S. government's push for PQC, though the inclusion of algorithms based on P-256 is a watershed moment. NIST's roadmap previously projected that P-256 and other public-key algorithms should be disallowed by 2035. The December 30 statement shows that the U.S. government is concerned enough to encourage industries to adopt a much more condensed, albeit informal, transition timeline. P-256 is the backbone of modern cryptography — it's widely used by websites and institutions across the internet, it's built into smartphones and laptops at a hardware level, and it defends small devices that people rarely associate with cryptography, such as Bluetooth headphones or digital car keys.\n\nSeveral large companies, including Cloudflare, Google, and Mozilla, anticipated the P-256 recommendation and announced accelerated quantum-safe transition timelines in early December. Leading browsers, specifically Chrome, Edge, and Firefox, will no longer trust P-256 certificate authorities on March 15, 2027, effectively forcing the web to catch up. Smaller organizations will likely require guidance from NIST and other federal organizations during the PQC transition.\n\nThe U.S. government did not reveal whether public-key cryptography weaknesses reported by Anthropic or OpenAI constitute a formal \"crack,\" or whether threat actors could utilize such weaknesses practically. Vulnerabilities recently discovered in RSA encryption , for example, appeared to be too impractical for an attack.\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T19:52:04.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "129thgo",
+      "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+      "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/",
+      "excerpt": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for…",
+      "content": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for reporting tools.\n\nBy Renato Losio",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T19:52:00.000Z",
+      "sourceId": "infoq-ai",
+      "source": "InfoQ AI/ML",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "9yqz2q",
+      "title": "Jill Townsend, Actress in ‘Cimarron Strip’ and ‘Alfie Darling,’ Dies at 81",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/jill-townsend-dead-cimarron-strip-alfie-darling-1236787964/",
+      "excerpt": "She also appeared with second husband Nicol Williamson on Broadway and in ‘The Seven-Per-Cent Solution’ and starred on the BBC series ‘Poldark.’",
+      "content": "She also appeared with second husband Nicol Williamson on Broadway and in ‘The Seven-Per-Cent Solution’ and starred on the BBC series ‘Poldark.’",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T19:48:30.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "86uk8y",
+      "title": "Digital Extremes рассказала о планах Warframe на 2027 год: сложность, переработка Loki и усиление Заражённых",
+      "url": "https://www.playground.ru/warframe/news/digital_extremes_rasskazala_o_planah_warframe_na_2027_god_slozhnost_pererabotka_loki_i_usilenie_zarazhyonnyh-1905153",
+      "excerpt": "Warframe существует более десяти лет и за это время прошла через множество эпох. В последней версии игры урон резко вырос, а новые варфреймы получили способности, позволяющие быстро зачищать помещения - старые персонажи с ними уже...",
+      "content": "Warframe существует более десяти лет и за это время прошла через множество эпох. В последней версии игры урон резко вырос, а новые варфреймы получили способности, позволяющие быстро зачищать помещения - старые персонажи с ними уже...",
+      "image": "https://i.playground.ru/e/oB43QtcfB0cyjUACus7XFg.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/oB43QtcfB0cyjUACus7XFg.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T19:47:03.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "40awg5",
+      "title": "Peter Walker, Marlboro Man and ‘Somerset’ Actor, Dies at 99",
+      "url": "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749/",
+      "excerpt": "Peter Walker, the actor and face of the 1950s “Marlboro Man” advertisement, died Dec. 12 at the West Haven VA Medical Center in Connecticut. He was 99. Walker’s niece, Susan Thomas Walker, confirmed his death to Variety. On the day of his death, she shared an…",
+      "content": "Peter Walker, the actor and face of the 1950s “Marlboro Man” advertisement, died Dec. 12 at the West Haven VA Medical Center in Connecticut. He was 99. Walker’s niece, Susan Thomas Walker, confirmed his death to Variety. On the day of his death, she shared an Instagram post in tribute, with the caption: “Filled with […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Uncle-Peter.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/Uncle-Peter.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T19:40:45.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "1d86pii",
+      "title": "Heroes of Might and Magic II (1996) получила 3D-рендерер: классика теперь с объёмной картой, битвами и городами",
+      "url": "https://www.playground.ru/heroes_of_might_and_magic_3/news/heroes_of_might_and_magic_ii_1996_poluchila_3d_renderer_klassika_teper_s_obyomnoj_kartoj_bitvami_i_gorodami-1905151",
+      "excerpt": "Фанатский проект Heroes2 3D добавляет в Heroes of Might and Magic II (1996) полноценный трёхмерный рендерер на базе fheroes2 - бесплатного движка оригинальной игры. Правила, ИИ, карты и сохранения остаются прежними, как и весь знакомый...",
+      "content": "Фанатский проект Heroes2 3D добавляет в Heroes of Might and Magic II (1996) полноценный трёхмерный рендерер на базе fheroes2 - бесплатного движка оригинальной игры. Правила, ИИ, карты и сохранения остаются прежними, как и весь знакомый...",
+      "image": "https://i.playground.ru/e/zstqqCyf0gcyof0CyZObpw.png",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/zstqqCyf0gcyof0CyZObpw.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T19:36:18.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "vtbyj1",
+      "title": "Andy Cohen Is Engaged to Kevin Sobieski",
+      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/andy-cohen-engaged-kevin-sobieski-1236787934/",
+      "excerpt": "The Bravo boss shared the news just ahead of his and Anderson Cooper's 10th time hosting CNN's 'New Year’s Eve Live' on Thursday night.",
+      "content": "The Bravo boss shared the news just ahead of his and Anderson Cooper's 10th time hosting CNN's 'New Year’s Eve Live' on Thursday night.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T19:30:59.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "1vyttmf",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "content": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "sourceId": "techcrunch-ai",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "doxh8v",
+      "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
+      "url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027/",
+      "excerpt": "Faster charging, bigger stations, and more retail locations are on the way.",
+      "content": "Faster charging, bigger stations, and more retail locations are on the way.",
+      "image": "https://cdn.motor1.com/images/mgl/JO66kE/s3/2027-mercedes-benz-cla-350-electric.jpg",
+      "images": [
+        {
+          "url": "https://cdn.motor1.com/images/mgl/JO66kE/s3/2027-mercedes-benz-cla-350-electric.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T19:24:47.000Z",
+      "sourceId": "insideevs",
+      "source": "InsideEVs",
+      "category": "cars",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "49izf0",
+      "title": "Jon Bernthal Reveals Side Hustle as Elite Middle School Football Coach",
+      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/jon-bernthal-sidwell-friends-middle-school-football-coach-1236787864/",
+      "excerpt": "The 'Odyssey’ and ‘The Punisher' star has returned to his alma mater, the pricey Sidwell Friends School in Washington, D.C., to channel his best Knute Rockne on the sidelines.",
+      "content": "The 'Odyssey’ and ‘The Punisher' star has returned to his alma mater, the pricey Sidwell Friends School in Washington, D.C., to channel his best Knute Rockne on the sidelines.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T19:18:15.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "jq4fiz",
+      "title": "Grand Theft Auto 6 стала самой обсуждаемой игрой в СМИ по итогам 2026 года",
+      "url": "https://www.playground.ru/gta_6/news/grand_theft_auto_6_stala_samoj_obsuzhdaemoj_igroj_v_smi_po_itogam_2026_goda-1905148",
+      "excerpt": "Согласно годовому аналитическому отчету агентства ICO Partners, в 2026 году мировые профильные медиа опубликовали о Grand Theft Auto 6 рекордные 87 178 материалов. По сравнению с показателями прошлого года количество статей о проекте Rockstar Games...",
+      "content": "Согласно годовому аналитическому отчету агентства ICO Partners, в 2026 году мировые профильные медиа опубликовали о Grand Theft Auto 6 рекордные 87 178 материалов. По сравнению с показателями прошлого года количество статей о проекте Rockstar Games...",
+      "image": "https://i.playground.ru/e/G69xuaa1FxGy7bC1hTBPWg.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/G69xuaa1FxGy7bC1hTBPWg.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T19:10:53.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "135seiu",
+      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
+      "excerpt": "At an event last summer, Alexandr Wang, Meta's chief AI officer, used a slur to refer to humans in comparison to AI. \"We're such re***ds,\" he said. \"Humans are so stupid. AI is definitely going to be better at building businesses than humans.\" The New York…",
+      "content": "At an event last summer, Alexandr Wang, Meta's chief AI officer, used a slur to refer to humans in comparison to AI. \"We're such re***ds,\" he said. \"Humans are so stupid. AI is definitely going to be better at building businesses than humans.\" The New York Times obtained leaked audio from the event, during which Wang repeatedly emphasized that AI will replace human workers. He initially told the Times his words were taken out of context, but he has since apologized on X.\n\nWang, 29, was appointed to lead the Meta Superintelligence Labs last year, picked out by Mark Zuckerberg himself. Last summer, he spoke during a retreat for startup founders, hosted by a venture capital firm. The audio recording covers 45 minutes of discussion around AI, its role in society, and the future. Wang told the room that \"AI is going to be better at making money than us.\"\n\nHe also described tech giants like Meta as a \"siphon\" that \"slowly hollowed out the entirety of human society and economy.\" He likened the process to \"slurping a bone marrow.\" He said that he joined Meta because he expects the company to become one of a small number of AI labs that will be in a position to control the global economy. Wang said his choice was between being \"left as a skeleton\" and being \"part of the most important event in the history of humanity.\"\n\nAccording to snippets shared by The New York Times, Meta's chief of AI believes that AI will generate abundant wealth. Still, it's unclear how humanity can benefit from it, considering that he also emphasized the need for people to try to stay relevant during a time when AI can replace them. This rings true within Meta's ranks, where the company cut 8,000 jobs to pay for AI infrastructure earlier in the year.\n\nWhen asked what founders could do to create a better future, Wang spoke about making sure that humanity didn't let AI go off the rails. Some of the risks he spoke of include \"bio-risk, societal collapse, macro war with China that just kills a bunch of people.\"\n\nAlexandr Wang issued his first explanation right there in the Times article, explaining that he was specifically asked to explore provocative scenarios about the future of AI with the goal of challenging the group. This has since been backed up by people involved with the company that hosted the event, including Neil Mehta, founder of Greenoaks.\n\nWang then followed up with a public apology on X, using a lot of the same wording as in the article. \"It was totally dumb and wrong, and that's on me,\" he wrote.\n\nThe views discussed during the private event don't really align with Mark Zuckerberg's current vision for Meta. Zuckerberg shared a long statement in August 2026, arguing that superintelligence should empower people instead of replacing them. He predicted that jobs will change rather than disappear. Behind closed doors, Zuckerberg has also been more candid about how Meta's AI push is going, saying that the development of agentic AI hasn't accelerated \"in the way we expected\" (via Reuters ).\n\nNo matter the vision of any executive, AI is reshaping the job market, for better or worse. Earlier this week, the CEO of the UK's biggest recruiting firm said that jobs are being \"devoured\" by AI , with graduate roles advertised on Reed's website falling from 180,000 to 40,000 over the last four years.\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/E839RUJ5DNvmszthN99j2m-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/E839RUJ5DNvmszthN99j2m-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T19:07:12.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "fs8rrh",
+      "title": "Дрон РФ во время перемирия ударил по авто в Харькове: погиб ребенок",
+      "url": "https://www.dw.com/ru/%D0%B4%D1%80%D0%BE%D0%BD-%D1%80%D1%84-%D0%B2%D0%BE-%D0%B2%D1%80%D0%B5%D0%BC%D1%8F-%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B8%D1%80%D0%B8%D1%8F-%D1%83%D0%B4%D0%B0%D1%80%D0%B8%D0%BB-%D0%BF%D0%BE-%D0%B0%D0%B2%D1%82%D0%BE-%D0%B2-%D1%85%D0%B0%D1%80%D1%8C%D0%BA%D0%BE%D0%B2%D0%B5-%D0%BF%D0%BE%D0%B3%D0%B8%D0%B1-%D1%80%D0%B5%D0%B1%D0%B5%D0%BD%D0%BE%D0%BA/a-80327642?maca=rus-rss-ru-all-1126-rdf",
+      "excerpt": "В первый день новогоднего перемирия российский дрон типа \"Молния\" попал в частный автомобиль в Немышлянском районе Харькова. Один человек погиб, двое ранены, сообщил мэр города Игорь Терехов.",
+      "content": "В первый день новогоднего перемирия российский дрон типа \"Молния\" попал в частный автомобиль в Немышлянском районе Харькова. Один человек погиб, двое ранены, сообщил мэр города Игорь Терехов.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T19:07:00.000Z",
+      "sourceId": "dw-ru",
+      "source": "DW Russian",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "3uq48e",
+      "title": "В сеть утек предполагаемый сюжет перезапуска \"Людей Икс\" от Marvel Studios",
+      "url": "https://www.playground.ru/misc/news/v_set_utek_predpolagaemyj_syuzhet_perezapuska_lyudej_iks_ot_marvel_studios-1905143",
+      "excerpt": "В сети появились неподтвержденные подробности сюжета будущего фильма \"Люди Икс\" в рамках киновселенной Marvel (КВМ), включая описание ключевых героев, главного антагониста и сцен после титров. Информация основана на данных инсайдеров и на данный момент…",
+      "content": "В сети появились неподтвержденные подробности сюжета будущего фильма \"Люди Икс\" в рамках киновселенной Marvel (КВМ), включая описание ключевых героев, главного антагониста и сцен после титров. Информация основана на данных инсайдеров и на данный момент имеет...",
+      "image": "https://i.playground.ru/e/xKbrfqAW_A5UdRHfrOyIVA.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/xKbrfqAW_A5UdRHfrOyIVA.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T19:04:35.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "witvv6",
+      "title": "Media Stocks 2026 Winners & Losers: Netflix and Skydance Stumble, Disney Climbs, Lionsgate and Starz Soar, and More",
+      "url": "https://variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996/",
+      "excerpt": "This year was a mixed bag for Hollywood stocks, as the streaming revolution continued in full swing, AI prompted new fears of disruption, and major M&A deals shifted the calculus for media investors and strategists. The biggest losers through the close of…",
+      "content": "This year was a mixed bag for Hollywood stocks, as the streaming revolution continued in full swing, AI prompted new fears of disruption, and major M&A deals shifted the calculus for media investors and strategists. The biggest losers through the close of trading Dec. 30: Netflix was down 33.6% for the year, while shares of […]",
+      "image": "https://variety.com/wp-content/uploads/2024/12/Media-stocks-NYSE.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2024/12/Media-stocks-NYSE.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/Media-Stocks-2026-YTD-Graph.png?w=1024&h=1000",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T19:03:32.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "srlldw",
+      "title": "Caroline Thompson, ‘Nightmare Before Christmas’ and ‘Edward Scissorhands’ Screenwriter, Dies at 70",
+      "url": "https://variety.com/2026/film/people-news/caroline-thompson-dead-nightmare-before-christmas-1236987097/",
+      "excerpt": "Screenwriter Caroline Thompson, who penned Tim Burton’s “Edward Scissorhands” and “The Nightmare Before Christmas,” died of ALS on Dec. 29 at her ranch in Santa Ynez, California. She was 70. Thompson also collaborated with Burton on “Corpse Bride.” Her…",
+      "content": "Screenwriter Caroline Thompson, who penned Tim Burton’s “Edward Scissorhands” and “The Nightmare Before Christmas,” died of ALS on Dec. 29 at her ranch in Santa Ynez, California. She was 70. Thompson also collaborated with Burton on “Corpse Bride.” Her additional credits include “The Addams Family,” “The Secret Garden” and “Homeward Bound: The Incredible Journey.” She […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/IMG_5806-rotated.jpeg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/IMG_5806-rotated.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T19:03:17.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "29cr9o",
+      "title": "GameSir Reveals Project Tarantula 2, A Controller Than Can Swap Between Xbox And PlayStation Layouts",
+      "url": "https://www.purexbox.com/news/2026/12/gamesir-reveals-project-tarantula-2-a-controller-than-can-swap-between-xbox-and-playstation-layouts",
+      "excerpt": "You can swap ABXY display buttons for custom animations. GameSir recently unveiled Project Tarantula 2 - a reimagining of its popular Taratula Series third-party controllers. Whilst previous iterations of the 'Pro' gamepad were coined as having \"the best Xbox…",
+      "content": "You can swap ABXY display buttons for custom animations.\n\nGameSir recently unveiled Project Tarantula 2 - a reimagining of its popular Taratula Series third-party controllers.\n\nWhilst previous iterations of the 'Pro' gamepad were coined as having \"the best Xbox controller in symmetry\", GameSir says Project Tarantula 2 has reached \"the next level\" in its arachnid design.\n\nRead the full article on purexbox.com",
+      "image": "https://images.purexbox.com/f8981e3a3ff18/small.jpg",
+      "images": [
+        {
+          "url": "https://images.purexbox.com/f8981e3a3ff18/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.purexbox.com/f8981e3a3ff18/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T19:00:00.000Z",
+      "sourceId": "purexbox",
+      "source": "Pure Xbox",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "1i6pjre",
+      "title": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences",
+      "url": "https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100/",
+      "excerpt": "Millions of viewers who’ve watched “The Mis-Adventures of Cliff Booth” on Netflix or in theaters have come away asking a crucial question: Is the title character alive or dead at the end of the movie? (Or, if the answer might be barely alive, what are his…",
+      "content": "Millions of viewers who’ve watched “The Mis-Adventures of Cliff Booth” on Netflix or in theaters have come away asking a crucial question: Is the title character alive or dead at the end of the movie? (Or, if the answer might be barely alive, what are his prospects for even surviving through the length of the […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-31-Dec-2026-10-48-AM-6053.jpg",
+      "images": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/MixCollage-31-Dec-2026-10-48-AM-6053.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://variety.com/wp-content/uploads/2026/12/9780063591059.avif?h=1000",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T18:58:30.000Z",
+      "sourceId": "variety",
+      "source": "Variety",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "lnaibk",
+      "title": "Bob Iger Bids Adieu to Disney as He Steps Down From Board: “Filled With Gratitude and Optimism”",
+      "url": "https://www.hollywoodreporter.com/business/business-news/bob-iger-steps-down-disney-board-directors-1236787885/",
+      "excerpt": "Iger stepped down as CEO earlier this year, but remained on its board until New Year's Eve.",
+      "content": "Iger stepped down as CEO earlier this year, but remained on its board until New Year's Eve.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T18:57:27.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "xanrit",
+      "title": "Власти США начали масштабную проверку Tesla из-за дверных ручек: под подозрением 3,7 млн электромобилей",
+      "url": "https://5koleso.ru/articles/novosti/vlasti-ssha-nachali-masshtabnuyu-proverku-tesla-iz-za-dvernyh-ruchek-pod-podozreniem-37-mln-elektromobilej/",
+      "excerpt": "Национальное управление безопасности дорожного движения США (NHTSA) перевело расследование в отношении электронных дверных ручек автомобилей Tesla на новый, более серьезный уровень. Изначально оно исследовало Model Y 2021 года. Однако теперь регулятор…",
+      "content": "Национальное управление безопасности дорожного движения США (NHTSA) перевело расследование в отношении электронных дверных ручек автомобилей Tesla на новый, более серьезный уровень. Изначально оно исследовало Model Y 2021 года. Однако теперь регулятор проверяет практически все автомобили марки, проданные на американском рынке с 2013 года: по оценкам ведомства, речь идет примерно о 3,7 миллиона электрокаров.\n\nПод подозрение попали даже Model S и X, являющиеся флагманами Tesla . Причиной столь резкого расширения масштабов проверки стало конструктивное сходство всех автомобилей. них установлены наружные дверные ручки с электроприводом, не имеющие дублирующего механизма снаружи. И это несет большие риски.\n\nКогда основная батарея электрокаров отключена или переведена в спящий режим, питание электроприводов замков и ручек осуществляется исключительно от стандартного 12-вольтового бортового аккумулятора. Как отмечают специалисты NHTSA, при падении напряжения или полном разряде этой вспомогательной батареи наружные ручки перестают работать. Из-за этого невозможно попасть в салон снаружи к к специальным аварийным клеммам для «прикуривания».\n\nОсобое внимание регулятор обращает на одну ситуацию, когда заряда аккумулятора хватает ровно на одно открытие двери. Опасность представляют случаи, когда водитель сажает в салон ребенка и закрывает автомобиль. Если аккумулятор обесточен, то малыш в итоге окажется заперт внутри электрокара. Хотя в салоне Tesla предусмотрены механические тросики аварийного открытия дверей, в NHTSA подчеркивают, что многие пассажиры не знают все конструкции особенности автомобилей американской марки.\n\nРасследование в отношении электрокаров началось еще в 2025 году. Тогда появились первые данные о том, что люди не могли выбраться из обесточенных после аварий машин. Однако текущая проверка касается именно проблем с 12-вольтовой сети в повседневной эксплуатации.\n\nК настоящему моменту в NHTSA поступило 34 официальные жалобы от владельцев, причем в 29 из них прямо сообщается о блокировке людей внутри салона. При этом реальное количество сбоев может быть существенно больше. В отчете регулятора указано, что сама компания Tesla передала ведомству внутреннюю статистику, подтверждающую наличие дополнительных аналогичных инцидентов. Отметим, что эта проблема носит глобальный характер. Ранее в Китае на отзыв было отправлено почти 3 миллиона электрокаров Tesla/",
+      "image": "https://5koleso.ru/wp-content/uploads/2026/12/tesla_model_y_1263544.jpg",
+      "images": [
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/tesla_model_y_1263544.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/tesla_model_y_1263543-1.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/tesla-model-s-1024x622.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2026/12/4-1-1024x576.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T18:56:54.000Z",
+      "sourceId": "5koleso",
+      "source": "5 колесо",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "35z0sr",
+      "title": "Психологический хоррор The Pines получил рождественский тизер",
+      "url": "https://www.playground.ru/the_pines/news/psihologicheskij_horror_the_pines_poluchil_rozhdestvenskij_tizer-1905140",
+      "excerpt": "У The Pines вышел 35-секундный рождественский тизер. Studio Abattoir разрабатывает игру как сюжетную хоррор-RPG с видом от третьего лица, в которой решения игрока имеют последствия.",
+      "content": "У The Pines вышел 35-секундный рождественский тизер. Studio Abattoir разрабатывает игру как сюжетную хоррор-RPG с видом от третьего лица, в которой решения игрока имеют последствия.",
+      "image": "https://i.playground.ru/e/SMqgTn9kGmYAigEkwNxBEQ.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/SMqgTn9kGmYAigEkwNxBEQ.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T18:54:16.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "cgd268",
+      "title": "Caroline Thompson Dies: ‘Edward Scissorhands’ & ‘The Nightmare Before Christmas’ Writer Was 70",
+      "url": "https://deadline.com/2026/12/caroline-thompson-dead-1237260827/",
+      "excerpt": "Caroline Thompson, the screenwriter and frequent collaborator of director Tim Burton whose credits include Edward Scissorhands and Henry Selick’s The Nightmare Before Christmas, died Tuesday, December 29, of ALS (Amyotrophic Lateral Sclerosis) at her ranch in…",
+      "content": "Caroline Thompson, the screenwriter and frequent collaborator of director Tim Burton whose credits include Edward Scissorhands and Henry Selick’s The Nightmare Before Christmas, died Tuesday, December 29, of ALS (Amyotrophic Lateral Sclerosis) at her ranch in Santa Ynez, California. She was 70 years old. Her death was announced by her friend and publicist Jane Ayer, […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/MCDEDSC-FE006-1500.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/MCDEDSC-FE006-1500.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T18:52:41.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "1pg0eim",
+      "title": "Target Just Released a Massive Bravo Collection That Celebrates the Channel’s Best Reality Series",
+      "url": "https://www.hollywoodreporter.com/lifestyle/shopping/target-bravo-collection-where-to-buy-merch-online-1236787523/",
+      "excerpt": "From beauty products to collectibles, the exclusive collaboration brings Bravo’s on-screen world into your everyday life.",
+      "content": "From beauty products to collectibles, the exclusive collaboration brings Bravo’s on-screen world into your everyday life.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T18:48:55.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "16serc2",
+      "title": "Бывшие разработчики Naughty Dog сравнили фирменный движок студии с Unreal Engine и Unity",
+      "url": "https://www.playground.ru/misc/news/byvshie_razrabotchiki_naughty_dog_sravnili_firmennyj_dvizhok_studii_s_unreal_engine_i_unity-1905137",
+      "excerpt": "Бывший художник по визуальным эффектам Uncharted 4 Мэтт Рэдфорд в подборке интервью на канале Kiwi Talkz рассказал, что проприетарный движок Naughty Dog на деле представлял собой набор разрозненных инструментов, написанных программистами под конкретные…",
+      "content": "Бывший художник по визуальным эффектам Uncharted 4 Мэтт Рэдфорд в подборке интервью на канале Kiwi Talkz рассказал, что проприетарный движок Naughty Dog на деле представлял собой набор разрозненных инструментов, написанных программистами под конкретные запросы. По...",
+      "image": "https://i.playground.ru/e/cTmXOQFA3NhAvHPFcDvDJQ.jpeg",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/cTmXOQFA3NhAvHPFcDvDJQ.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T18:45:17.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "1e6ypkj",
+      "title": "A Look Ahead: What’s Next For Politics & Media In 2027",
+      "url": "https://deadline.com/2026/12/politics-media-2027-whats-ahead-1237260098/",
+      "excerpt": "It was kind of fitting that 2026 would end with a wave of stories about AI and the very imminent warning that without some kind of aggressive intervention, we’re all doomed. The year was filled with all sorts of anxieties about what’s next, largely driven by…",
+      "content": "It was kind of fitting that 2026 would end with a wave of stories about AI and the very imminent warning that without some kind of aggressive intervention, we’re all doomed. The year was filled with all sorts of anxieties about what’s next, largely driven by a tone-deaf class of tech titans who must be […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/2027-A-Look-Ahead-Ted-Johnson-.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/2027-A-Look-Ahead-Ted-Johnson-.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/Sean-Astin-Ron-Howard-and-Jeremy-Renner.jpg?w=1024&h=1000",
+          "alt": ""
+        },
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/08/GettyImages-2262365040.jpg?w=1024&h=1000",
+          "alt": ""
+        },
+        {
+          "url": "https://deadline.com/wp-content/uploads/2026/12/trump-xmas-2026.jpg?w=1024&h=1000",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T18:45:00.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "14yh24l",
+      "title": "Тэцуя Номура объяснил, почему поменял причёску Клауда в Final Fantasy 7 с чёрных зачёсанных волос на светлые шипы",
+      "url": "https://www.playground.ru/final_fantasy_7_part_3/news/tetsuya_nomura_obyasnil_pochemu_pomenyal_prichyosku_klauda_v_final_fantasy_7_s_chyornyh_zachyosannyh_volos_na_svetlye_shipy-1905135",
+      "excerpt": "Дизайнер персонажей и креативный директор трилогии ремейков Final Fantasy 7 Тэцуя Номура раскрыл историю создания одного из самых узнаваемых образов в истории видеоигр. В беседе с журналом Game Informer разработчик рассказал, что изначально задумывал…",
+      "content": "Дизайнер персонажей и креативный директор трилогии ремейков Final Fantasy 7 Тэцуя Номура раскрыл историю создания одного из самых узнаваемых образов в истории видеоигр. В беседе с журналом Game Informer разработчик рассказал, что изначально задумывал главного...",
+      "image": "https://i.playground.ru/e/L2o1YtMIRblWRX-f14Z2tA.webp",
+      "images": [
+        {
+          "url": "https://i.playground.ru/e/L2o1YtMIRblWRX-f14Z2tA.webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-31T18:43:04.000Z",
+      "sourceId": "playground",
+      "source": "Playground",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "uzgosi",
+      "title": "Caroline Thompson, ‘Edward Scissorhands’ and ‘Nightmare Before Christmas’ Screenwriter, Dies at 70",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/caroline-thompson-dead-edward-scissorhands-addams-family-1236787897/",
+      "excerpt": "She also wrote on ‘Corpse Bride, ‘The Addams Family,’ ‘The Secret Garden’ and ‘Welcome to Marwen' and directed and wrote ‘Black Beauty’ and ‘Buddy.’",
+      "content": "She also wrote on ‘Corpse Bride, ‘The Addams Family,’ ‘The Secret Garden’ and ‘Welcome to Marwen' and directed and wrote ‘Black Beauty’ and ‘Buddy.’",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T18:39:56.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "rttca2",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "content": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "sourceId": "techcrunch-ai",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "1av5atx",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "excerpt": "",
+      "content": "",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "sourceId": "hf-blog",
+      "source": "Hugging Face",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "1sj7r84",
+      "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+      "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+      "excerpt": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
+      "content": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-24T16:20:18.000Z",
+      "sourceId": "stackoverflow",
+      "source": "Stack Overflow",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "1jqhxz8",
+      "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
+      "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
+      "excerpt": "GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site. Read more",
+      "content": "GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/Brenda-and-John-Romero.jpeg?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/Brenda-and-John-Romero.jpeg?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-24T13:17:00.000Z",
+      "sourceId": "gamesindustry",
+      "source": "GamesIndustry.biz",
+      "category": "industry",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
+    },
+    {
+      "id": "166eevt",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what…",
+      "content": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened. He prioritizes his son above all, and his job gives him the autonomy to do so. Using Claude enabled him to bring value into the world while also preserving his leisure and his family bonds.\n\nA counterpoint—perhaps the most extreme counterpoint possible—to this story made headlines just a month later. An artificial-intelligence researcher named Jacob Coxon resigned from Anthropic, declaring on X that the leading AI labs are “racing straight to self-improving superintelligence and gambling with our lives.” Surprising some, Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development.\n\nSome commentators saw that as a convenient ploy to offload responsibility for a deceleration that might come anyway if rising interest rates, data center cancellations, and worries about the AI firms’ mounting debts force the field to hit the brakes. Others saw industry calls for regulation as a strategy to control whatever rules end up being created and, for example, set up barriers to entry for competitors and upstarts.\n\nBut clearly people in many corners of society believe that this technology poses very real threats. Our culture today is full of scary stories about the harms—some quite immediate—that it’s bringing into the world, including undermining education, killing critical thinking, destroying markets for art and design, exacerbating environmental destruction, spreading misinformation and algorithmic discrimination, making infrastructure more fragile, and amplifying cybersecurity threats. The list goes on.\n\nSome sense that AI is changing our lives faster than technology ever has before, leaving our institutions, laws, and norms in the dust. Is it? The perception of an unusually rapid rate of progress is one the world has experienced before. And there is no one objective measure that can be used to rank the AI era against previous periods of upheaval like the early to mid-20th century, which in a few decades brought us cars, airplanes, widespread electrification, plastics, powerful pharmaceuticals and fertilizers, radio, television, computers, and more.\n\nRegardless of how the coming years play out, though, many feel that the changes wrought by AI are already happening faster than we can really handle. A tremendous amount of uncertainty hangs over this moment. AI tools could open up new possibilities and create new value, all while giving us more free time—just as they have for Lou Hyman. But they could also ruin work for many people—making it more intense, stressful, mind-numbing, or scarce—or lead to even worse disasters, as Coxon and other AI researchers warn. Recent books, like Cory Doctorow’s The Reverse Centaur’s Guide to Life After AI: How to Think About Artificial Intelligence—Before It’s Too Late and Christopher Kelty’s The Internet We Could Have Had , make clear that these concerns reflect deeper issues around how societies adopt technologies. Perhaps our best available antidote to fear is understanding that both technological and political change come in recurring cycles, and we are only in the first stage. Often our creaky political systems and regulatory frameworks catch up as we watch, experiment, voice our likes and dislikes about technological systems, and advocate for reform.\n\nShock wave\n\nThe feeling that technology is racing ahead, going beyond the control of even its makers, is hardly a new one. In the 1920s, the American sociologist William Fielding Ogburn coined the term “cultural lag” to describe periods when, as he put it, “the material conditions change and the changes in the adaptive culture follow later.” Lots of damage can fill that gap. In the 1960s, the futurist Alvin Toffler created another, more memorable term for this sensation, which became the title of his best-selling 1970 book, Future Shock . Future shock, as one dictionary defines it, is “the physical and psychological distress suffered by one who is unable to cope with the rapidity of social and technological changes.” Are you feeling it now? Many people clearly are.\n\nThere is a heightened state of tension in moments like the one we’re in. For one thing, the technology is still changing; we do not know the final forms it will take. Companies all over the world are pushing and experimenting on all fronts, and it will take years, maybe decades, for these experiments to settle down and yield something coherent.\n\nPerhaps even more important, it is never clear how people—or organizations, like governments, that can foist systems on the public whether they like it or not—will end up using a new technology. Finding use cases is its own socially mediated process of experimentation, discovery, and learning. It takes time to learn where tools are genuinely useful and productivity-enhancing; maybe that’s even more true with something as nebulous, weird, and often unreliable as generative AI can be. In his famous 1990 essay, “The Dynamo and the Computer,” the economist Paul David argued that it takes decades for the full economic and social effects of a given technology to emerge.\n\nPerhaps the main place most of us will see these questions play out is at work, whether we are required to use a technology or opt to do so ourselves. (If your employer has never required you to use a crappy tool or software package that makes your life worse, you are very lucky indeed.) Experts currently have little sense of how much technology adoption in workplaces is bottom-up and how much is top-down. But it is clear that both types of processes are currently happening with AI.\n\nThe feeling that technology is racing ahead, going beyond the control of even its makers, is hardly a new one.\n\nYou can see this tension play out in the opening pages of Doctorow’s book. As a successful author and activist, Doctorow is a lot like Louis Hyman. He can set his own agenda. He uses AI to benefit and enrich his life. One example he provides is that he used OpenAI’s Whisper, an open-source model that can transcribe speech, to search for a quotation in 30 or 40 hours of podcasts he listened to. The tool did just what Doctorow asked it to. It found the quote, which he then used in an article he was writing. He writes, “This was a great experience. It was a great AI experience.”\n\nBut Doctorow goes on to compare his experience with that of Marco Buscaglia, a Chicago-based freelance writer who briefly became internet famous in 2025 when the Chicago Sun-Times published a syndicated summer reading guide containing 10 books that did not exist. The reading guide was one of several lists in a 64-page “Best of Summer” newspaper supplement, most of which was produced by Buscaglia. Doctorow himself used to write lists and product reviews like this for Wired magazine, and he points out that doing one such feature properly can take a month of work, including lots of back and forth with editors and fact checkers.\n\n“To be frank, there’s no way that Buscaglia could have written all those lists and summer guides,” Doctorow concludes, suggesting that any editor who assigned such a volume of work is “either tacitly or explicitly” inviting a writer to use a chatbot. And we have lots of other stories about companies that are requiring their workers to use AI tools.\n\nSuch developments give rise to Doctorow’s concept of the “reverse centaur.” A “centaur,” as he defines it, is a person who uses technology to get things done. But a reverse centaur, Doctorow writes, “is a human who is conscripted into acting as an assistant to a machine.” Asking who will end up in a reverse centaur position requires us to examine what kinds of jobs people have—in particular, how much autonomy they have to set their pace and do the work the way they see fit.\n\nEven people who feel they have autonomy can be affected. In a paper posted to the arXiv preprint server in 2025, Gabriel Alcaras and Donato Ricci, sociology and design experts based in France, studied professionals who were using LLMs and found that even those who considered the tools useful felt that their work had become what the researchers called “desaturated”—flatter, degraded, more boring.\n\nAnd these technologies tend to have a ratcheting effect. In her 1983 book More Work for Mother , the historian Ruth Cowan famously argued that early-20th-century domestic cleaning technologies, like washing machines and vacuum cleaners, ushered in rising cleanliness standards, reinforcing the feeling that a woman’s work was never done. If AI tools are accompanied by expectations of increased output, will we all end up in this position? When I led a discussion about AI at Virginia Tech, where I teach, one of my colleagues worried, justifiably, that the productivity gains from AI tools would only further contribute to cultures of overwork.\n\nTaming the change\n\nOften enough, new technologies have consequences that harm not only users, including workers, but also nonusers. Early steam boilers, trains, cars, planes, electrical systems, and so many other technologies killed, maimed, and polluted, among other injurious effects. Moreover, taking the lead in using or producing a technology can enable firms to gain monopolistic power, which they can use to jack up prices and degrade product quality.\n\nThe economist Karl Polanyi memorably described a “double movement” in periods of economic change: In the first phase, capitalists introduce innovations that break free of traditional bonds and norms. These innovations can also cause damage. Only then, in reaction, does a second movement emerge, as activists and influential elites tame the change and bring it more in line with their values. Put another way, regulation typically takes time. This is perhaps particularly true in the United States. The US legislative system was designed to be conservative, slow, and built upon consensus—both about what a problem is and about how it might be solved. For example, it took Congress 58 years to establish federal automotive standards after the introduction of the Model T Ford, and meaningful automotive pollution regulations took even longer.\n\nThis lack of hope, the belief that industrial elites will have their way, is probably the darkest and most worrying aspect of AI’s emergence.\n\nIf anything, we should be impressed by how quickly people have mobilized against data center construction and by how many are calling for immediate regulation of AI. Part of the speedy and widespread backlash against AI no doubt stems from our current understanding of the way technology influences economic and social power.\n\nPublic outcry against Big Tech and influential writings on the subject have been rolling for a good decade or so already. In The Internet We Could Have Had , one of the latest entries, the information studies scholar Christopher Kelty reminds readers of the values that surrounded early thinking about the internet. “It was open, participatory, decentralized, flexible, modifiable, extensible, complex, emergent, spontaneous: a space of endless possibility,” he writes. What we got instead, Kelty argues, were giant firms like Google, Amazon, and Meta; walled gardens; centralized, monopolistic platforms; surveillance capitalism that tracks our every click; and “social media” that feels a lot more like traditional broadcast media than something participatory.\n\nThe current dominance of oligopolistic “frontier labs” in AI has spurred others to ima",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+      "images": [
+        {
+          "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+          "alt": "book cover"
+        },
+        {
+          "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.kelty_.jpg?w=840",
+          "alt": "book cover"
+        },
+        {
+          "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2286055476.jpg?w=840",
+          "alt": "\"\""
+        },
+        {
+          "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AdobeStock_333412767.jpg?w=840",
+          "alt": "Vintage Ford Model T Automobile"
+        }
+      ],
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "sourceId": "mit-ai",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2026-12-31T20:11:57.500Z"
     },
     {
       "id": "gh-1323425152",
@@ -728,7 +1516,20 @@
       "url": "https://github.com/OpenPhantom/OpenPhantom",
       "excerpt": "Star Wars Episode I: The Phantom Menace (1999) PC modernized with online co-op multiplayer for up to 4 players. Play on Windows 10/11, Steam Deck and Proton with a modern installer, widescreen and ultrawide support, uncapped FPS, FOV fixes, improved controls, restored music and video, engine reimplementation and modding tools.",
       "image": "",
-      "publishedAt": "2026-12-31T18:28:53Z",
+      "publishedAt": "2026-12-31T19:42:30Z",
+      "addedAt": "2026-12-31T18:37:24.334Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1468850493",
+      "title": "TheBozos/Shinobido_WOTN_Recomp: Native PC port of Shinobido: Way of the Ninja (PS2, SCES-53931): static recompilation on BozoEngine",
+      "url": "https://github.com/TheBozos/Shinobido_WOTN_Recomp",
+      "excerpt": "Native PC port of Shinobido: Way of the Ninja (PS2, SCES-53931): static recompilation on BozoEngine",
+      "image": "",
+      "publishedAt": "2026-12-31T18:32:32Z",
       "addedAt": "2026-12-31T18:37:24.334Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -767,7 +1568,7 @@
       "url": "https://github.com/MoonCellar-Team/Glassline",
       "excerpt": "Unofficial port of Mirror's Edge (iPad, 2010) to Linux, Windows, Steam Deck and Android",
       "image": "",
-      "publishedAt": "2026-12-31T17:53:30Z",
+      "publishedAt": "2026-12-31T19:07:33Z",
       "addedAt": "2026-12-31T18:37:23.516Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -2759,8 +3560,8 @@
       "id": "1nvj6ds",
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "excerpt": "Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 844 # Comments: 322",
-      "content": "Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass\n\nComments URL: https://news.ycombinator.com/item?id=51133672\n\nPoints: 844\n\n# Comments: 322",
+      "excerpt": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1069 # Comments: 382",
+      "content": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332\n\nComments URL: https://news.ycombinator.com/item?id=51133672\n\nPoints: 1069\n\n# Comments: 382",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-31T15:01:25.000Z",
@@ -4308,12 +5109,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1410247473",
-      "title": "robongrui/derp: Doom Engine Remaster Project (DERP) — an enhanced / experimental Doom source port featuring dynamic lighting, weather simulation, physics, reflections and more.",
-      "url": "https://github.com/robongrui/derp",
-      "excerpt": "Doom Engine Remaster Project (DERP) — an enhanced / experimental Doom source port featuring dynamic lighting, weather simulation, physics, reflections and more.",
+      "id": "gh-1401537770",
+      "title": "Elthial/Crescent-Hawks-Inception-sdl-port: Crescent Hawks’ Inception — C17/SDL3 Preservation Port",
+      "url": "https://github.com/Elthial/Crescent-Hawks-Inception-sdl-port",
+      "excerpt": "Crescent Hawks’ Inception — C17/SDL3 Preservation Port",
       "image": "",
-      "publishedAt": "2026-12-31T12:10:09Z",
+      "publishedAt": "2026-12-31T18:53:14Z",
       "addedAt": "2026-12-31T12:11:53.389Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -4321,12 +5122,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1401537770",
-      "title": "Elthial/Crescent-Hawks-Inception-sdl-port: Crescent Hawks’ Inception — C17/SDL3 Preservation Port",
-      "url": "https://github.com/Elthial/Crescent-Hawks-Inception-sdl-port",
-      "excerpt": "Crescent Hawks’ Inception — C17/SDL3 Preservation Port",
+      "id": "gh-1410247473",
+      "title": "robongrui/derp: Doom Engine Remaster Project (DERP) — an enhanced / experimental Doom source port featuring dynamic lighting, weather simulation, physics, reflections and more.",
+      "url": "https://github.com/robongrui/derp",
+      "excerpt": "Doom Engine Remaster Project (DERP) — an enhanced / experimental Doom source port featuring dynamic lighting, weather simulation, physics, reflections and more.",
       "image": "",
-      "publishedAt": "2026-12-31T11:24:26Z",
+      "publishedAt": "2026-12-31T12:10:09Z",
       "addedAt": "2026-12-31T12:11:53.389Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -5559,6 +6360,21 @@
       "lang": "en"
     },
     {
+      "id": "tcl3o",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "excerpt": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL…",
+      "content": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl...\n\nComments URL: https://news.ycombinator.com/item?id=51134890\n\nPoints: 264\n\n# Comments: 468",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-31T16:22:24.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2026-12-31T10:37:27.508Z"
+    },
+    {
       "id": "mpes4q",
       "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
       "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
@@ -6562,21 +7378,6 @@
       "source": "За рулём",
       "category": "cars",
       "lang": "ru",
-      "addedAt": "2026-12-31T10:37:27.508Z"
-    },
-    {
-      "id": "tcl3o",
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "excerpt": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 1220 # Comments: 412",
-      "content": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence\n\nComments URL: https://news.ycombinator.com/item?id=51130170\n\nPoints: 1220\n\n# Comments: 412",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-31T08:50:46.000Z",
-      "sourceId": "hn",
-      "source": "Hacker News",
-      "category": "aisoft",
-      "lang": "en",
       "addedAt": "2026-12-31T10:37:27.508Z"
     },
     {
@@ -8174,11 +8975,11 @@
       "url": "https://www.omgubuntu.co.uk/2026/12/flathub-1-billion-app-updates-2026",
       "excerpt": "Flathub broke the 1 billion barrier for app updates in 2026, up from 728 million the year before, according to stats in the software store’s annual year in review. New downloads rose too, passing 520 million, a 19 percent increase on 2025. Updates grew at an…",
       "content": "Flathub broke the 1 billion barrier for app updates in 2026, up from 728 million the year before, according to stats in the software store’s annual year in review. New downloads rose too, passing 520 million, a 19 percent increase on 2025. Updates grew at an even faster rate (45 percent), but it was an update-heavy year, likely because of AI – both directly (LLM coding) and indirectly (security flaws). The following chart, er, charts the growth in both app downloads (inner bar) and update downloads (outer bar) on Flathub between 2020 and 2026: Updates (millions) App downloads (millions) 90.3M […]\n\nYou're reading Flathub delivered over 1 BILLION app updates in 2026 , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.",
-      "image": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2024/11/flatpak-apps.jpg?resize=406%2C232&ssl=1",
+      "image": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/flathub-milestone.webp?resize=406%2C232&ssl=1",
       "images": [
         {
-          "url": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2024/11/flatpak-apps.jpg?resize=406%2C232&ssl=1",
-          "alt": ""
+          "url": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/flathub-milestone.webp?resize=406%2C232&ssl=1",
+          "alt": "Flathub and Flatpak logos on stacked boxes."
         }
       ],
       "publishedAt": "2026-12-31T01:52:54.000Z",
@@ -12504,7 +13305,7 @@
       "url": "https://github.com/ChupathingyCE/chupathingyce",
       "excerpt": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-31T11:29:45Z",
+      "publishedAt": "2026-12-31T19:50:12Z",
       "addedAt": "2026-12-30T16:57:24.698Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -18180,7 +18981,7 @@
       "url": "https://github.com/openQ4/openQ4",
       "excerpt": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, Steam Deck and macOS.",
       "image": "",
-      "publishedAt": "2026-12-31T17:50:05Z",
+      "publishedAt": "2026-12-31T20:05:43Z",
       "addedAt": "2026-12-30T08:39:10.566Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -18435,7 +19236,7 @@
       "url": "https://github.com/Cirno-Labs/opentouhou",
       "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
       "image": "",
-      "publishedAt": "2026-12-31T18:32:19Z",
+      "publishedAt": "2026-12-31T20:09:34Z",
       "addedAt": "2026-12-30T08:35:20.817Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -18448,7 +19249,7 @@
       "url": "https://github.com/rams95blue/rawdanger-recomp",
       "excerpt": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements and more.",
       "image": "",
-      "publishedAt": "2026-12-31T02:45:38Z",
+      "publishedAt": "2026-12-31T19:32:11Z",
       "addedAt": "2026-12-30T08:35:20.817Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -20755,7 +21556,7 @@
       "url": "https://github.com/Vasin228/f4-nx",
       "excerpt": "Experimental native AArch64 Nintendo Switch port of Fallout 4 PC 1.10.163.0 (f4_decomp + exact MSVC ARM64 ABI + libnx/deko3d). No game code or assets included.",
       "image": "",
-      "publishedAt": "2026-12-30T21:38:40Z",
+      "publishedAt": "2026-12-31T19:04:38Z",
       "addedAt": "2026-12-30T01:36:30.156Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -41280,7 +42081,7 @@
       "url": "https://github.com/TheGh0stShip/RenegadeVita",
       "excerpt": "Native PS Vita and PSTV port of Command & Conquer: Renegade using the original EA/Westwood engine. Experimental campaign build • M13 and M01 completed on Vita • PC game files required.",
       "image": "",
-      "publishedAt": "2026-12-31T18:31:12Z",
+      "publishedAt": "2026-12-31T19:43:58Z",
       "addedAt": "2026-12-28T09:41:21.460Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -51968,7 +52769,7 @@
       "url": "https://github.com/EtherAura/xenogears-pc",
       "excerpt": "Native Xenogears port from matching C. Android, FreeBSD, Linux, and Windows releases.",
       "image": "",
-      "publishedAt": "2026-12-31T18:13:52Z",
+      "publishedAt": "2026-12-31T18:42:30Z",
       "addedAt": "2026-12-27T05:33:47.727Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -54206,7 +55007,7 @@
       "url": "https://github.com/Furion-93/lamorn-archive",
       "excerpt": "Metroid Prime 4: Beyond decompilation and native PC port for Windows and Linux: 4K, 120+ FPS, ultrawide, mouse & keyboard, FOV, photo mode, randomizer. Unofficial test version, no game data, your own dump required.",
       "image": "",
-      "publishedAt": "2026-12-31T17:26:29Z",
+      "publishedAt": "2026-12-31T20:01:13Z",
       "addedAt": "2026-12-26T19:42:25.684Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -56223,12 +57024,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1510799959",
-      "title": "Ogrueb/SC4-Alpaca: Alpaca is a free and open port of SimCity 4 Deluxe, rebuilt from scratch for stability, compatibility and quality of life.",
-      "url": "https://github.com/Ogrueb/SC4-Alpaca",
-      "excerpt": "Alpaca is a free and open port of SimCity 4 Deluxe, rebuilt from scratch for stability, compatibility and quality of life.",
+      "id": "gh-1512373167",
+      "title": "satperm/boletarian-apple: Demon's Souls (PS5) running natively on Apple Silicon: the game's own code recompiled to arm64 on your Mac, drawn with Metal 4. Bring your own copy, no game files included.",
+      "url": "https://github.com/satperm/boletarian-apple",
+      "excerpt": "Demon's Souls (PS5) running natively on Apple Silicon: the game's own code recompiled to arm64 on your Mac, drawn with Metal 4. Bring your own copy, no game files included.",
       "image": "",
-      "publishedAt": "2026-12-30T07:53:00Z",
+      "publishedAt": "2026-12-31T19:04:46Z",
       "addedAt": "2026-12-26T15:16:20.992Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -56236,12 +57037,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1512373167",
-      "title": "satperm/boletarian-apple: Demon's Souls (PS5) running natively on Apple Silicon: the game's own code recompiled to arm64 on your Mac, drawn with Metal 4. Bring your own copy, no game files included.",
-      "url": "https://github.com/satperm/boletarian-apple",
-      "excerpt": "Demon's Souls (PS5) running natively on Apple Silicon: the game's own code recompiled to arm64 on your Mac, drawn with Metal 4. Bring your own copy, no game files included.",
+      "id": "gh-1510799959",
+      "title": "Ogrueb/SC4-Alpaca: Alpaca is a free and open port of SimCity 4 Deluxe, rebuilt from scratch for stability, compatibility and quality of life.",
+      "url": "https://github.com/Ogrueb/SC4-Alpaca",
+      "excerpt": "Alpaca is a free and open port of SimCity 4 Deluxe, rebuilt from scratch for stability, compatibility and quality of life.",
       "image": "",
-      "publishedAt": "2026-12-28T20:11:46Z",
+      "publishedAt": "2026-12-30T07:53:00Z",
       "addedAt": "2026-12-26T15:16:20.992Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -59610,7 +60411,7 @@
       "url": "https://github.com/Indie-Modding-Games/dw-engine",
       "excerpt": "dw engine",
       "image": "",
-      "publishedAt": "2026-12-31T16:54:54Z",
+      "publishedAt": "2026-12-31T20:11:28Z",
       "addedAt": "2026-12-26T08:32:20.666Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -59636,7 +60437,7 @@
       "url": "https://github.com/rigaz29/Ascension-R",
       "excerpt": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
       "image": "",
-      "publishedAt": "2026-12-30T00:44:16Z",
+      "publishedAt": "2026-12-31T18:56:32Z",
       "addedAt": "2026-12-26T08:32:20.269Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -61084,7 +61885,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2026-12-31T18:30:53Z",
+      "publishedAt": "2026-12-31T20:11:13Z",
       "addedAt": "2026-12-26T01:45:40.384Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -64584,7 +65385,7 @@
       "url": "https://github.com/Torisutan/racers2-pc-sdl",
       "excerpt": "Portable engine fork of racers2-pc-decomp for Windows, Linux and other systems (planned) (LEGO Racers 2 PC decompilation). No game data.",
       "image": "",
-      "publishedAt": "2026-12-31T18:14:22Z",
+      "publishedAt": "2026-12-31T20:07:50Z",
       "addedAt": "2026-12-25T16:32:32.746Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -71468,21 +72269,6 @@
       "addedAt": "2026-12-25T08:54:18.141Z"
     },
     {
-      "id": "1eyp481",
-      "title": "When and Where to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Reboot",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
-      "excerpt": "The adaptation's inaugural season pulls from the first of seven 'Harry Potter' books.",
-      "content": "The adaptation's inaugural season pulls from the first of seven 'Harry Potter' books.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-25T02:56:45.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-25T08:54:18.141Z"
-    },
-    {
       "id": "1g1xzqn",
       "title": "Бельгия одобрила передачу Украине десяти истребителей F-16",
       "url": "https://www.dw.com/ru/%D0%B1%D0%B5%D0%BB%D1%8C%D0%B3%D0%B8%D1%8F-%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B8%D0%BB%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%87%D1%83-%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B5-%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D0%B8-%D0%B8%D1%81%D1%82%D1%80%D0%B5%D0%B1%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-f-16/a-80293709?maca=rus-rss-ru-all-1126-rdf",
@@ -71794,105 +72580,6 @@
       "lang": "en"
     },
     {
-      "id": "1n9vw2p",
-      "title": "Book-To-Movie Adaptations Coming Out In 2027",
-      "url": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
-      "excerpt": "With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins’ Hunger Games prequel novel, Sunrise on the Reaping, dominated at the box office after it hit theaters Nov. 20…",
-      "content": "With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins’ Hunger Games prequel novel, Sunrise on the Reaping, dominated at the box office after it hit theaters Nov. 20. Denis Villeneuve’s third Dune film will take elements from Frank Herbert’s […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Book-Adaptations-2027-Children-Blood-Bone-Nightingale.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Book-Adaptations-2027-Children-Blood-Bone-Nightingale.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/07/CBNB_05648R.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/10/Screenshot-2026-10-13-at-11.20.35-AM-e1791915879804.png?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/11/Nightingale-Edmond-Elle.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-10.41.38-AM-e1796928898481.png?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2025/06/PWMOV-Emily-Henry-copy.jpg?w=1000&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2025/12/margot-robbie-wuthering-heights.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/02/GOAT-Group-Shot.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/03/MCDREOF_UV010.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2025/06/Project-Hail-Mary.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2025/11/Screenshot-2025-11-12-at-9.09.31%E2%80%AFAM.png?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/02/RBC_227_E006C005_250415_R36R_2.38.1_Graded_R_NJ.jpg?w=1024&h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-29T20:45:59.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
-      "id": "v270jg",
-      "title": "Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: “You Feel Protected”",
-      "url": "https://deadline.com/2026/12/brittany-snow-prefers-filming-intimate-scenes-women-1237258460/",
-      "excerpt": "With plenty a steamy scene in The Hunting Wives, Brittany Snow feels fortunate to have an acting partner like Malin Åkerman. The actress noted that she feels “protected” while filming intimate scenes with her co-star, noting that female co-stars are often…",
-      "content": "With plenty a steamy scene in The Hunting Wives, Brittany Snow feels fortunate to have an acting partner like Malin Åkerman. The actress noted that she feels “protected” while filming intimate scenes with her co-star, noting that female co-stars are often “more sensitive to our surroundings,” while men sometimes “don’t take the consideration” for their […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/The_Hunting_Wives_n_S2_E5_00_08_39_10RC_C.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/The_Hunting_Wives_n_S2_E5_00_08_39_10RC_C.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-25T01:37:09.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
-      "id": "7olbv2",
-      "title": "Please Stop Messing With ‘Fairytale of New York’",
-      "url": "https://www.hollywoodreporter.com/music/music-news/fairytale-of-new-york-best-christmas-holiday-song-pogues-1236783842/",
-      "excerpt": "Most holiday covers are chill, but it’s time to go Scrooge on this recent trend.",
-      "content": "Most holiday covers are chill, but it’s time to go Scrooge on this recent trend.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-25T01:16:16.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
       "id": "jj0obo",
       "title": "What new Google Messages features are rolling out [December 2026]",
       "url": "https://9to5google.com/2026/12/24/new-google-messages-features/",
@@ -71930,46 +72617,6 @@
       "source": "Playground",
       "category": "games",
       "lang": "ru",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
-      "id": "plxlq6",
-      "title": "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”",
-      "url": "https://deadline.com/2026/12/artificial-ike-barinholtz-elon-musk-portrayal-not-impression-1237258457/",
-      "excerpt": "Although Elon Musk has proven a tough critic when it comes to celebrity impressions of himself, Ike Barinholtz went for a less obvious approach. The Emmy nominee, who plays Musk in Luca Guadagnino’s Artificial, explained that he didn’t “want to do just a…",
-      "content": "Although Elon Musk has proven a tough critic when it comes to celebrity impressions of himself, Ike Barinholtz went for a less obvious approach. The Emmy nominee, who plays Musk in Luca Guadagnino’s Artificial, explained that he didn’t “want to do just a straight impression” of the trillionaire SpaceX mogul for the film about his […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Ike-Barinholtz-Artificial.png",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Ike-Barinholtz-Artificial.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-25T01:08:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
-      "id": "4qtarz",
-      "title": "Five Anime TV Series & Movies Poised To Take Off In 2027",
-      "url": "https://deadline.com/2026/12/anime-movies-tv-series-to-watch-2027-1237255529/",
-      "excerpt": "The year 2027 is set to be a strong on in the world of anime, with several high-profile and long-running properties hitting screens alongside original ideas from buzzy directors. We have collated five anime TV shows and movies that should be on your radar in…",
-      "content": "The year 2027 is set to be a strong on in the world of anime, with several high-profile and long-running properties hitting screens alongside original ideas from buzzy directors. We have collated five anime TV shows and movies that should be on your radar in the new year. Scroll down to check them out. ‘Window […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Anime.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Anime.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-25T01:00:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-25T01:44:06.101Z"
     },
     {
@@ -72013,50 +72660,6 @@
       "addedAt": "2026-12-25T01:44:06.101Z"
     },
     {
-      "id": "jth2o2",
-      "title": "Werwulf Ending Explained: Does The Curse Lift?",
-      "url": "https://www.slashfilm.com/2356234/werwulf-ending-explained/",
-      "excerpt": "Like other Robert Eggers films, Werwulf has an ambiguous relationship with the supernatural, as evidenced by its ending.",
-      "content": "Like other Robert Eggers films, Werwulf has an ambiguous relationship with the supernatural, as evidenced by its ending.",
-      "image": "https://www.slashfilm.com/img/gallery/werwulf-ending-explained-does-the-curse-lift/l-intro-1798123988.jpg",
-      "images": [
-        {
-          "url": "https://www.slashfilm.com/img/gallery/werwulf-ending-explained-does-the-curse-lift/l-intro-1798123988.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://www.slashfilm.com/img/gallery/werwulf-ending-explained-does-the-curse-lift/intro-1798123988.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-25T00:00:00.000Z",
-      "sourceId": "slashfilm",
-      "source": "SlashFilm",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
-      "id": "1yzqs0w",
-      "title": "Film & TV-Themed Yule Logs: Where To Watch & How To Stream Them",
-      "url": "https://deadline.com/2026/12/yule-logs-film-tv-themed-1237258413/",
-      "excerpt": "Christmas isn’t just for giving anymore, it’s also for streaming. And while there will be HBO’s new Harry Potter series and an NBA quintiple-header on ABC and ESPN, some folks prefer tradition. For that there is the Yule Log. The Original The original, of…",
-      "content": "Christmas isn’t just for giving anymore, it’s also for streaming. And while there will be HBO’s new Harry Potter series and an NBA quintiple-header on ABC and ESPN, some folks prefer tradition. For that there is the Yule Log. The Original The original, of course, is the WPIX Yule Log, a three-hour-long loop of a […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/yule-log-bridgerton.png",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/yule-log-bridgerton.png",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-24T23:27:05.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
       "id": "f498p7",
       "title": "Как в ChatGPT Pro от $100 генерировать изображения без расхода основного лимита и активировать бесплатные API‑кредиты",
       "url": "https://habr.com/ru/articles/1124890/",
@@ -72074,113 +72677,6 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
-      "id": "108bl30",
-      "title": "Rick Du Brow, Longtime Hollywood Writer and Columnist, Dies at 94",
-      "url": "https://www.hollywoodreporter.com/news/general-news/rick-du-brow-dead-los-angeles-herald-examiner-times-upi-1236783803/",
-      "excerpt": "The journalist worked for the Los Angeles Herald Examiner and Los Angeles Times after two decades at United Press International.",
-      "content": "The journalist worked for the Los Angeles Herald Examiner and Los Angeles Times after two decades at United Press International.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-24T23:11:32.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
-      "id": "1m8j4h4",
-      "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)",
-      "url": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/",
-      "excerpt": "Ichinose Kana, the voice actor known for “Frieren: Beyond Journey’s End,” “Mobile Suit Gundam: The Witch from Mercury” and “Medalist,” has been cast as the lead of “Otaku Vampire’s Love Bite,” the TV anime based on Julietta Suzuki’s supernatural romantic…",
-      "content": "Ichinose Kana, the voice actor known for “Frieren: Beyond Journey’s End,” “Mobile Suit Gundam: The Witch from Mercury” and “Medalist,” has been cast as the lead of “Otaku Vampire’s Love Bite,” the TV anime based on Julietta Suzuki’s supernatural romantic comedy manga. Viz Media revealed the casting on Dec. 24. Ichinose plays Hina Alucard, a […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Ichinose-Kana-Otaku-Vampires-Love-Bite.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/Ichinose-Kana-Otaku-Vampires-Love-Bite.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-24T23:00:00.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
-      "id": "1bfye3x",
-      "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
-      "url": "https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/",
-      "excerpt": "SPOILER ALERT: This article contains light spoilers for the final season of “Emily in Paris,” now streaming on Netflix. You could find a worse way to track the decline of the American dream than the arc of the Darren Star heroine. After cutting his teeth on…",
-      "content": "SPOILER ALERT: This article contains light spoilers for the final season of “Emily in Paris,” now streaming on Netflix. You could find a worse way to track the decline of the American dream than the arc of the Darren Star heroine. After cutting his teeth on primetime soaps, the prolific showrunner pivoted to cable with […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/EIP_Unit_03467R.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/EIP_Unit_03467R.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-24T23:00:00.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
-      "id": "d8tlks",
-      "title": "‘Artificial’ Gets Real In Buzzy Limited Opening – Specialty Preview",
-      "url": "https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/",
-      "excerpt": "Artificial beams onto the big screen Friday with Mubi’s Coward, also in limited releases, and Focus Features’ arthouse gore-fest Werewulf opening wide. A24’s The Debut by Jesse Eisenberg expands to 1,227 theaters this holiday weekend. Neon is sending…",
-      "content": "Artificial beams onto the big screen Friday with Mubi’s Coward, also in limited releases, and Focus Features’ arthouse gore-fest Werewulf opening wide. A24’s The Debut by Jesse Eisenberg expands to 1,227 theaters this holiday weekend. Neon is sending Artificial, the Luca Guadagnino film that Amazon produced then dropped (for its unflattering portrayal of a key […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Artificial.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Artificial.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-24T23:00:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
-      "id": "xuep8p",
-      "title": "‘Emily In Paris’ Stars Lily Collins & Ashley Park Discuss “Delicious” Cameos In Show’s Final Season: “It Felt Like A Breath Of Fresh Air”",
-      "url": "https://deadline.com/2026/12/emily-in-paris-season-6-cameos-wallace-shawn-ken-jeong-1237257695/",
-      "excerpt": "SPOILER ALERT: This post spoils some plot points for Season 6 of Emily in Paris. It may be the sixth and final season of Emily in Paris, but there are still some surprise guests to look forward to. A gruff jeweler, whom Emily meets with on a park bench…",
-      "content": "SPOILER ALERT: This post spoils some plot points for Season 6 of Emily in Paris. It may be the sixth and final season of Emily in Paris, but there are still some surprise guests to look forward to. A gruff jeweler, whom Emily meets with on a park bench monthly to give him Trader Joe’s […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Emily_in_Paris_n_S6_00_02_33_20R-1-e1798067116306.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Emily_in_Paris_n_S6_00_02_33_20R-1-e1798067116306.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Emily_in_Paris_n_00_01_52_22R.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/08/EIP_Unit_03005R.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/Emily_in_Paris_n_00_27_06_02R_8bef9d.jpg?w=1024&h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-24T23:00:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-25T01:44:06.101Z"
     },
     {
@@ -72266,30 +72762,6 @@
       "source": "DW Russian",
       "category": "war",
       "lang": "ru",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
-      "id": "1qeiq65",
-      "title": "The Top Late-Night Moments Of 2026",
-      "url": "https://deadline.com/2026/12/best-late-night-tv-moments-2026-1237254677/",
-      "excerpt": "Late-night faced its biggest challenge ever this year with the loss of one of its most storied franchises and a political battle on another. The end of The Late Show, which began airing in 1993, took place on May 21 with Stephen Colbert going out in style. In…",
-      "content": "Late-night faced its biggest challenge ever this year with the loss of one of its most storied franchises and a political battle on another. The end of The Late Show, which began airing in 1993, took place on May 21 with Stephen Colbert going out in style. In terms of broadcast television, that only leaves […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/3217085_4214.jpg",
-      "images": [
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/12/3217085_4214.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://deadline.com/wp-content/uploads/2026/06/john-oliver.jpg?w=1024&h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-24T22:30:00.000Z",
-      "sourceId": "deadline",
-      "source": "Deadline",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-25T01:44:06.101Z"
     },
     {
@@ -72505,30 +72977,6 @@
       "addedAt": "2026-12-25T01:44:06.101Z"
     },
     {
-      "id": "164plrg",
-      "title": "Citadel, XO, Kitty, Brothers, and a bunch more series quietly canceled",
-      "url": "https://www.avclub.com/brothers-citadel-xo-kitty-canceled",
-      "excerpt": "Streamers and networks love to announce series cancellations on Friday evenings, when fewer people are paying attention to news that may be interpreted as negative. We now see perhaps the most extreme version of that impulse, with Deadline reporting on…",
-      "content": "Streamers and networks love to announce series cancellations on Friday evenings, when fewer people are paying attention to news that may be interpreted as negative. We now see perhaps the most extreme version of that impulse, with Deadline reporting on Christmas Eve that a whole slew of series, including Prime Video’s über-expensive Citadel , Netflix’s Too All The Boys spin-off XO, Kitty , and Apple TV’s Sugar (starring Colin Farrell), Brothers (starring Woody Harrelson and Matthew McConaughey), Dark Matter and For All Mankind -spinoff Star City . It’s not that all of these shows were canceled today; most of them were quietly dropped over the past few months, or not even officially canceled, simply allowing the cast’s options to lapse. \n\nIn the case of XO, Kitty , there was discussion of a final, wrap-up movie, à la The Summer I Turned Pretty , but Netflix apparently never moved forward with that. The Yahya Abdul-Mateen II-starring Man On Fire has also reportedly been canceled, despite, as Deadline points out, being fairly high-rated for a Netflix series (whatever that means at this point). The Miniature Wife , the Peacock series starring Matthew Macfadyen and Elizabeth Banks, has also been scrapped, which is ultimately not that shocking given that it was based on a short story. The fairly disgusting Ryan Murphy series The Beauty will also not move forward—somewhat expected, since its cast was released in July. Finally, Stephen Knight’s A Thousand Blows is done at Hulu after two seasons. Good luck to all the surviving streaming shows as we move into 2027!",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/24/MixCollage-24-Dec-2026-01-59-PM-7256.jpg",
-      "images": [
-        {
-          "url": "https://www.avclub.com/wp-content/uploads/2026/12/24/MixCollage-24-Dec-2026-01-59-PM-7256.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/09/23014933/Brothers_Photo_010202.jpeg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-24T19:02:47.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-25T01:44:06.101Z"
-    },
-    {
       "id": "7ls7ra",
       "title": "В Fatal Fury: City of the Wolves могут добавить одного из героев Metal Slug",
       "url": "https://stopgame.ru/newsdata/74006/v_fatal_fury_city_of_the_wolves_mogut_dobavit_odnogo_iz_geroev_metal_slug",
@@ -72643,7 +73091,7 @@
       "url": "https://github.com/TGP482/Xbox360XEXRecomp",
       "excerpt": "A tool for statically recompiling original Xbox 360 games into native executables.",
       "image": "",
-      "publishedAt": "2026-12-31T18:37:22Z",
+      "publishedAt": "2026-12-31T19:49:40Z",
       "addedAt": "2026-12-24T21:30:14.511Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -72695,7 +73143,7 @@
       "url": "https://github.com/NL-Retro-Decomps/a2racer2",
       "excerpt": "Matching decompilation of A2 Racer II (Davilex, 1998, Windows) in C++ (Visual C++ 5.0), with a C/SDL2/OpenGL port to Linux and WebAssembly. Needs your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-30T22:28:54Z",
+      "publishedAt": "2026-12-31T20:05:53Z",
       "addedAt": "2026-12-24T21:30:13.658Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
