@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T22:11:19.936Z",
-  "tookMs": 8725,
+  "generatedAt": "2027-01-02T00:08:04.729Z",
+  "tookMs": 38632,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 253,
+    "ai": 254,
     "games": 527,
     "announces": 12,
     "mobile": 0,
     "releases": 34,
     "rumors": 9,
     "software": 57,
-    "science": 119,
+    "science": 120,
     "entertainment": 600,
-    "ports": 312,
+    "ports": 314,
     "pc": 80,
-    "consoles": 263,
+    "consoles": 265,
     "hardware": 142,
     "industry": 24,
-    "updates": 21,
+    "updates": 23,
     "aimods": 8,
-    "aisoft": 107,
-    "cars": 348,
-    "war": 493,
-    "total": 3409
+    "aisoft": 110,
+    "cars": 349,
+    "war": 495,
+    "total": 3423
   },
   "sourceCount": 89,
   "sources": [
@@ -673,9 +673,21 @@
   ],
   "errors": [
     {
+      "source": "DTF",
+      "url": "https://dtf.ru/rss",
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "reused": 10
+    },
+    {
       "source": "IGN",
       "url": "https://feeds.ign.com/ign/games-all",
       "error": "HTTP 403"
+    },
+    {
+      "source": "Playground",
+      "url": "https://www.playground.ru/rss/news.xml",
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "reused": 10
     },
     {
       "source": "Siliconera",
@@ -698,6 +710,18 @@
       "error": "HTTP 429"
     },
     {
+      "source": "5 колесо",
+      "url": "https://www.5koleso.ru/rss/",
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "reused": 10
+    },
+    {
+      "source": "Газета.Ru Авто",
+      "url": "https://www.gazeta.ru/export/rss/auto.xml",
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "reused": 10
+    },
+    {
       "source": "Kyiv Independent",
       "url": "https://kyivindependent.com/feed/",
       "error": "HTTP 404"
@@ -706,15 +730,349 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/ukraine/rss",
       "error": "HTTP 403"
-    },
-    {
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "error": "лента пуста",
-      "reused": 10
     }
   ],
   "items": [
+    {
+      "id": "gh-1521073215",
+      "title": "clove3am/ShoveItRecomp: Shove It! The Warehouse Game (Sega Genesis) ported to Linux and Windows by static recompilation - bring your own ROM",
+      "url": "https://github.com/clove3am/ShoveItRecomp",
+      "excerpt": "Shove It! The Warehouse Game (Sega Genesis) ported to Linux and Windows by static recompilation - bring your own ROM",
+      "image": "",
+      "publishedAt": "2027-01-02T00:03:21Z",
+      "addedAt": "2027-01-02T00:07:30.058Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1519582267",
+      "title": "Nijoja/richter_smw_port: Source-only bring-your-own-media Windows + Linux kit for Richter in Super Mario World (v1.1.1) ............................................... AI (specifically Deepseek v4.1 Flash 1017 & 1214) assisted in this project.",
+      "url": "https://github.com/Nijoja/richter_smw_port",
+      "excerpt": "Source-only bring-your-own-media Windows + Linux kit for Richter in Super Mario World (v1.1.1) ............................................... AI (specifically Deepseek v4.1 Flash 1017 & 1214) assisted in this project.",
+      "image": "",
+      "publishedAt": "2027-01-01T23:21:37Z",
+      "addedAt": "2027-01-02T00:07:29.127Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "1qi78fn",
+      "title": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
+      "url": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
+      "excerpt": "Update: Three more sets listed. : LEGO and The Pokémon Company have already confirmed more \"Smart Play\" Pokémon sets will be arriving in 2027, and to add to this, it looks like another one might have been leaked. Read the full article on nintendolife.com",
+      "content": "Update: Three more sets listed.\n\n:\n\nLEGO and The Pokémon Company have already confirmed more \"Smart Play\" Pokémon sets will be arriving in 2027, and to add to this, it looks like another one might have been leaked.\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/ed2459be60087/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/ed2459be60087/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/ed2459be60087/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "7thpu9",
+      "title": "Talking Point: What Are You Playing This Weekend? - Issue 665",
+      "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-665",
+      "excerpt": "The first of 2027. Welcome to the first WAYP of 2027! This series has been running weekly for over 10 years now, so we’d be crazy to stop at this point. Graham Banas I think it's time to finish off 007 First Light . Gotta get ready for a new Bond coming…",
+      "content": "The first of 2027.\n\nWelcome to the first WAYP of 2027! This series has been running weekly for over 10 years now, so we’d be crazy to stop at this point.\n\nGraham Banas\n\nI think it's time to finish off 007 First Light . Gotta get ready for a new Bond coming sometime relatively soon after all, right?\n\nRead the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/ca39f29dfd489/small.jpg",
+      "images": [
+        {
+          "url": "https://images.pushsquare.com/ca39f29dfd489/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.pushsquare.com/ca39f29dfd489/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "sourceId": "pushsquare",
+      "source": "Push Square",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "1wq973b",
+      "title": "Brendan Dassey’s Life Sentence Commuted; Wisconsin Man Was Featured In ‘Making a Murderer’",
+      "url": "https://deadline.com/2027/01/making-a-murderer-brendan-dassey-sentence-commutation-1237261263/",
+      "excerpt": "Wisconsin’s governor has commuted the sentence of Brendan Dassey, who was given life in prison 20 years ago for his alleged participation in the 2005 death of 25-year-old photographer Teresa Halbach. Dassey was the subject of the 2016 Netflix docuseries…",
+      "content": "Wisconsin’s governor has commuted the sentence of Brendan Dassey, who was given life in prison 20 years ago for his alleged participation in the 2005 death of 25-year-old photographer Teresa Halbach. Dassey was the subject of the 2016 Netflix docuseries Making a Murderer, which went on to win four Emmys. Dassey is now eligible to […]",
+      "image": "https://deadline.com/wp-content/uploads/2016/08/brendan-dassey-making-a-murderer.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2016/08/brendan-dassey-making-a-murderer.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-01T23:40:54.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "1jzfi7w",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "excerpt": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+      "content": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2027-01-01T23:37:25.000Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "category": "war",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "12kjy3z",
+      "title": "The Most Anticipated Horror Movies of 2027",
+      "url": "https://www.hollywoodreporter.com/lists/2027-new-horror-movie-releases/",
+      "excerpt": "From major studio releases and reimagined classics to original projects from rising indie filmmakers, The Hollywood Reporter rounds up scary films debuting this year.",
+      "content": "From major studio releases and reimagined classics to original projects from rising indie filmmakers, The Hollywood Reporter rounds up scary films debuting this year.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2027-01-01T23:00:16.000Z",
+      "sourceId": "hollywoodreporter",
+      "source": "The Hollywood Reporter",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "11g4vit",
+      "title": "GM Envisions A Steering Wheel With Interchangeable Controls",
+      "url": "https://www.motor1.com/news/820561/gm-steering-wheel-patent-wheelchair/",
+      "excerpt": "GM’s patent imagines control pucks and replaceable grips that move between the steering wheel, cabin mounts, and a wheelchair joystick.",
+      "content": "GM’s patent imagines control pucks and replaceable grips that move between the steering wheel, cabin mounts, and a wheelchair joystick.",
+      "image": "https://cdn.motor1.com/images/mgl/JO60GQ/s3/2023-cadillac-xt5-steering-wheel-buttons.jpg",
+      "images": [
+        {
+          "url": "https://cdn.motor1.com/images/mgl/JO60GQ/s3/2023-cadillac-xt5-steering-wheel-buttons.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-01T23:00:00.000Z",
+      "sourceId": "motor1",
+      "source": "Motor1",
+      "category": "cars",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "a1hb49",
+      "title": "Фінляндія приєдналася до системи спостереження за повітряним простором НАТО",
+      "url": "https://www.ukrinform.ua/rubric-world/4201052-finlandia-priednalasa-do-sistemi-sposterezenna-za-povitranim-prostorom-nato.html",
+      "excerpt": "Фінляндія 1 січня долучилася до системи спостереження за повітряним простором у рамках інтегрованої протиповітряної та протиракетної оборони НАТО (IAMD).",
+      "content": "Фінляндія 1 січня долучилася до системи спостереження за повітряним простором у рамках інтегрованої протиповітряної та протиракетної оборони НАТО (IAMD).",
+      "image": "https://static.ukrinform.com/photos/2025_12/thumb_files/630_360_1765356776-132.jpg",
+      "images": [
+        {
+          "url": "https://static.ukrinform.com/photos/2025_12/thumb_files/630_360_1765356776-132.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-01T22:22:00.000Z",
+      "sourceId": "ukrinform",
+      "source": "Ukrinform",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "135lbtk",
+      "title": "‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal",
+      "url": "https://deadline.com/2027/01/twisters-sean-whalen-spoofs-role-tornados-1237261255/",
+      "excerpt": "At least Sean Whalen is finding a little levity amid reports of very extreme weather in Southern California. The actor who played a storm chasing navigator named Allan Sanders in the 1996 movie Twister donned a Hawaiian shirt and a pair of shades before…",
+      "content": "At least Sean Whalen is finding a little levity amid reports of very extreme weather in Southern California. The actor who played a storm chasing navigator named Allan Sanders in the 1996 movie Twister donned a Hawaiian shirt and a pair of shades before supposedly going out to chase tornadoes. In reality, two twisters have […]",
+      "image": "https://deadline.com/wp-content/uploads/2022/10/MSDTWIS_EC049.jpg",
+      "images": [
+        {
+          "url": "https://deadline.com/wp-content/uploads/2022/10/MSDTWIS_EC049.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-01T22:14:18.000Z",
+      "sourceId": "deadline",
+      "source": "Deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "1tc4iiz",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "excerpt": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning…",
+      "content": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in?\n\nComments URL: https://news.ycombinator.com/item?id=51147014\n\nPoints: 106\n\n# Comments: 131",
+      "image": "",
+      "images": [],
+      "publishedAt": "2027-01-01T14:12:19.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "zov7ms",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "excerpt": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI…",
+      "content": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details)\n\nComments URL: https://news.ycombinator.com/item?id=51146566\n\nPoints: 132\n\n# Comments: 89",
+      "image": "",
+      "images": [],
+      "publishedAt": "2027-01-01T13:29:19.000Z",
+      "sourceId": "hn",
+      "source": "Hacker News",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "1497its",
+      "title": "AI is becoming a second brain at the expense of your first one",
+      "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+      "excerpt": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.",
+      "content": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "sourceId": "stackoverflow",
+      "source": "Stack Overflow",
+      "category": "aisoft",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "5r2q7s",
+      "title": "Official PlayStation Podcast Episode 555: GOTY and Holiday Cheer",
+      "url": "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
+      "excerpt": "Email us at PSPodcast@sony.com ! Subscribe via Apple Podcasts , Spotify , or download here Hey, y’all! Sid, Brett, Tim, and I are back this week for the last show of 2026 to talk about our favorite gaming experiences of the year, go over PlayStation Blog GOTW…",
+      "content": "Email us at PSPodcast@sony.com !\n\nSubscribe via Apple Podcasts , Spotify , or download here\n\nHey, y’all! Sid, Brett, Tim, and I are back this week for the last show of 2026 to talk about our favorite gaming experiences of the year, go over PlayStation Blog GOTW awards 2026 winners, and prepare for more gaming discussions in the New Year.\n\nStuff We Talked About\n\n• Holiday Cards — Head to the article to see 100+ greeting cards from some of your favorite publishers and developers.\n\n• Mega Man Dual Override release date — Help celebrate the Blue Bomber’s 40th anniversary when Mega Man: Dual Override launches April 23 on PS5 and PS4. Take on new Robot Masters like Build Men and Sand Woman.\n\n• Fate/Extra Record demo — Try your hand at obtaining the Holy Grail with Fate/Extra Record demo, out now on PS5. Pick your favorite Servant and go to war in the latest entry, featuring a revamped card battle system.\n\n• PlayStation Blog GOTY 2026 Winners — Check out who came out on top in this year’s Game of the Year polls. Did your favorite win? Was there a surprising upset? Head to the blog for the full list of winners.\n\nThe Cast\n\nView and download image\n\nDownload the image\n\nclose\nClose\n\nSid Shuman – Senior Director of Content Communications, SIE\n\nView and download image\n\nDownload the image\n\nclose\nClose\n\nBrett Elston   – Director of Content Communications, SIE\n\nView and download image\n\nDownload the image\n\nclose\nClose\n\nTim Turi – Content Communications Manager, SIE\n\nView and download image\n\nDownload the image\n\nclose\nClose\n\nO’Dell Harmon Jr. – Content Communications Specialist, SIE\n\nThanks to Dormilón for our rad theme song and show music.\n\n[Editor’s note: PSN game release dates are subject to change without notice. Game details are gathered from press releases from their individual publishers and/or ESRB rating descriptions.]",
+      "image": "https://blog.playstation.com/tachyon/2026/09/1c3481bf10fb1f00372ad48b52fcb3e181dfb759.jpg",
+      "images": [
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/09/1c3481bf10fb1f00372ad48b52fcb3e181dfb759.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/12/71c0b26470af2c34c80b5819db58d66359ccca0c.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2026/10/33a0f09765588a834a618c82eab846d6613433a4.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://blog.playstation.com/tachyon/2024/11/ffbf3dfa1a09770e562560053f40c215838e3643.jpeg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T19:32:21.000Z",
+      "sourceId": "ps-blog",
+      "source": "PlayStation Blog",
+      "category": "updates",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "ece6jy",
+      "title": "Share of the Week: Grand Theft Auto VI – Jason and Lucia",
+      "url": "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/",
+      "excerpt": "Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights: BelieveInFate shared Jason and Lucia taking in a Leonida sunset NicoIsHereDude shared…",
+      "content": "Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:\n\nBelieveInFate shared Jason and Lucia taking in a Leonida sunset\n\nNicoIsHereDude shared Jason and Lucia dancing in the club\n\nPhotoModeColin shared Lucia and Jason masks up in front of their pink car\n\nscreengrape shared Lucia and Jason hugging in front of a burning plane\n\n_szilard77 shares Jason and Lucia with long hair under club lights\n\nfz_vp23 shares Jason driving while Lucia leans out the window\n\nSearch #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode . Want to be featured in the next Share of the Week?\n\nTHEME: Share of the Year\nSUBMIT BY: 11:59 PM PT on January 6, 2027\n\nThe year is almost over! Take a look back and share your favorite capture from a game that you played in 2026 using #PSshare #PSBlog for a chance to be featured.",
+      "image": "https://live.staticflickr.com/65535/55714086446_955b20a980_k.jpg",
+      "images": [
+        {
+          "url": "https://live.staticflickr.com/65535/55714086446_955b20a980_k.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55714499535_cd88ca7e81_b.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55714499510_86afa72df1_k.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55714499505_19fc3db356_b.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55714283464_bc3e1fe568_k.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55713104667_f4bb1b5c64_b.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/55714499530_b80590a9d4_k.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T18:00:35.000Z",
+      "sourceId": "ps-blog",
+      "source": "PlayStation Blog",
+      "category": "updates",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "rqd004",
+      "title": "Why Does Nature Rhyme?",
+      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "excerpt": "“History doesn’t repeat itself, but it often rhymes,” the aphorism goes. The same can be said about the universe. I’ve long puzzled over the way equations from different areas of physics can often take the same form, even though they describe unrelated…",
+      "content": "“History doesn’t repeat itself, but it often rhymes,” the aphorism goes. The same can be said about the universe. I’ve long puzzled over the way equations from different areas of physics can often take the same form, even though they describe unrelated phenomena or objects of vastly different scales. Take Newton’s law of gravity, which says the gravitational force between two objects grows…\n\nSource",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
+      "images": [
+        {
+          "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T14:37:27.000Z",
+      "sourceId": "quanta",
+      "source": "Quanta Magazine",
+      "category": "science",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
+    {
+      "id": "1fs80ax",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "excerpt": "",
+      "content": "",
+      "image": "",
+      "images": [],
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "sourceId": "hf-blog",
+      "source": "Hugging Face",
+      "category": "ai",
+      "lang": "en",
+      "addedAt": "2027-01-02T00:07:26.097Z"
+    },
     {
       "id": "gh-1424919705",
       "title": "GaetanVigner/CrackdownRewrite: Crackdown (Xbox 360, 2007), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
@@ -742,12 +1100,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1463971885",
-      "title": "maxyo/seawolves: Seawolves: an unofficial Android port of Sea Dogs: To Each His Own (Корсары: Каждому своё) on a fork of Storm Engine. Needs your own copy of the game.",
-      "url": "https://github.com/maxyo/seawolves",
-      "excerpt": "Seawolves: an unofficial Android port of Sea Dogs: To Each His Own (Корсары: Каждому своё) on a fork of Storm Engine. Needs your own copy of the game.",
+      "id": "gh-1511258119",
+      "title": "Torisutan/racers2-pc-sdl: Portable engine fork of racers2-pc-decomp for Windows, Linux and other systems (planned) (LEGO Racers 2 PC decompilation). No game data.",
+      "url": "https://github.com/Torisutan/racers2-pc-sdl",
+      "excerpt": "Portable engine fork of racers2-pc-decomp for Windows, Linux and other systems (planned) (LEGO Racers 2 PC decompilation). No game data.",
       "image": "",
-      "publishedAt": "2027-01-01T20:50:31Z",
+      "publishedAt": "2027-01-01T23:44:51Z",
       "addedAt": "2027-01-01T22:11:14.428Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -755,12 +1113,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1511258119",
-      "title": "Torisutan/racers2-pc-sdl: Portable engine fork of racers2-pc-decomp for Windows, Linux and other systems (planned) (LEGO Racers 2 PC decompilation). No game data.",
-      "url": "https://github.com/Torisutan/racers2-pc-sdl",
-      "excerpt": "Portable engine fork of racers2-pc-decomp for Windows, Linux and other systems (planned) (LEGO Racers 2 PC decompilation). No game data.",
+      "id": "gh-1463971885",
+      "title": "maxyo/seawolves: Seawolves: an unofficial Android port of Sea Dogs: To Each His Own (Корсары: Каждому своё) on a fork of Storm Engine. Needs your own copy of the game.",
+      "url": "https://github.com/maxyo/seawolves",
+      "excerpt": "Seawolves: an unofficial Android port of Sea Dogs: To Each His Own (Корсары: Каждому своё) on a fork of Storm Engine. Needs your own copy of the game.",
       "image": "",
-      "publishedAt": "2027-01-01T19:31:35Z",
+      "publishedAt": "2027-01-01T22:20:13Z",
       "addedAt": "2027-01-01T22:11:14.428Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -1743,8 +2101,8 @@
       "id": "n7w9ga",
       "title": "Newer Claude seems more willing to implement user tracking",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "excerpt": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 210 # Comments: 68",
-      "content": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking\n\nComments URL: https://news.ycombinator.com/item?id=51148557\n\nPoints: 210\n\n# Comments: 68",
+      "excerpt": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 240 # Comments: 82",
+      "content": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking\n\nComments URL: https://news.ycombinator.com/item?id=51148557\n\nPoints: 240\n\n# Comments: 82",
       "image": "",
       "images": [],
       "publishedAt": "2027-01-01T16:38:30.000Z",
@@ -1782,8 +2140,8 @@
       "id": "1oy24hs",
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
       "url": "https://news.ycombinator.com/item?id=51146328",
-      "excerpt": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 307 # Comments: 648",
-      "content": "Last time I posted this, 11\nmonths ago: https://news.ycombinator.com/item?id=46796779\n\nComments URL: https://news.ycombinator.com/item?id=51146328\n\nPoints: 307\n\n# Comments: 648",
+      "excerpt": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 369 # Comments: 789",
+      "content": "Last time I posted this, 11\nmonths ago: https://news.ycombinator.com/item?id=46796779\n\nComments URL: https://news.ycombinator.com/item?id=51146328\n\nPoints: 369\n\n# Comments: 789",
       "image": "",
       "images": [],
       "publishedAt": "2027-01-01T13:04:49.000Z",
@@ -2085,7 +2443,7 @@
       "url": "https://github.com/0x424a/ngb-nx",
       "excerpt": "Open-source native Nintendo Switch port effort for Ninja Gaiden Black (Xbox). No game data included; bring your own copy.",
       "image": "",
-      "publishedAt": "2027-01-01T21:59:50Z",
+      "publishedAt": "2027-01-01T23:48:42Z",
       "addedAt": "2027-01-01T18:08:56.016Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -3074,8 +3432,8 @@
       "id": "1hmeyz9",
       "title": "The frustrations of Show HN in the AI age",
       "url": "https://timjansen.id/p/feed/post/21",
-      "excerpt": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 229 # Comments: 153",
-      "content": "Article URL: https://timjansen.id/p/feed/post/21\n\nComments URL: https://news.ycombinator.com/item?id=51147905\n\nPoints: 229\n\n# Comments: 153",
+      "excerpt": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 263 # Comments: 167",
+      "content": "Article URL: https://timjansen.id/p/feed/post/21\n\nComments URL: https://news.ycombinator.com/item?id=51147905\n\nPoints: 263\n\n# Comments: 167",
       "image": "",
       "images": [],
       "publishedAt": "2027-01-01T15:42:20.000Z",
@@ -3106,7 +3464,7 @@
       "url": "https://github.com/Schnubbirunkel/hoboken-engine",
       "excerpt": "Play Superhero League of Hoboken (1994) natively on Windows, macOS, Linux and Steam Deck, no DOSBox needed. Sharp scaling, remappable controller support, MT-32 music, cloud saves, auto-updater and a full German text translation. Bring your own game files.",
       "image": "",
-      "publishedAt": "2027-01-01T18:06:43Z",
+      "publishedAt": "2027-01-02T00:04:30Z",
       "addedAt": "2027-01-01T16:01:50.707Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -6422,7 +6780,7 @@
       "url": "https://github.com/bradharding/doomretro",
       "excerpt": "The classic, refined DOOM source port. For Windows PC.",
       "image": "",
-      "publishedAt": "2027-01-01T20:45:18Z",
+      "publishedAt": "2027-01-02T00:01:49Z",
       "addedAt": "2027-01-01T07:34:22.174Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -8211,6 +8569,19 @@
       "lang": "en"
     },
     {
+      "id": "gh-1463042668",
+      "title": "gusdslara/supermonkeyballjr-recomp: Super Monkey Ball Jr. (GBA) recompiled to native code on Wear OS and Android, with gyro tilt controls. Desktop, iOS and web builds run on mGBA. Bring your own ROM.",
+      "url": "https://github.com/gusdslara/supermonkeyballjr-recomp",
+      "excerpt": "Super Monkey Ball Jr. (GBA) recompiled to native code on Wear OS and Android, with gyro tilt controls. Desktop, iOS and web builds run on mGBA. Bring your own ROM.",
+      "image": "",
+      "publishedAt": "2027-01-01T23:03:26Z",
+      "addedAt": "2027-01-01T00:19:58.696Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1509197482",
       "title": "robotdevl1/Siren603: Native PC port of Sega's Emergency Call Ambulance (Model 3, 1999). The PowerPC code is recompiled on your machine from your own ROMs; Vulkan renderer, true widescreen, live shadows. Clean-room, MIT, holds no part of the game. Linux, Windows, Android. Early release.",
       "url": "https://github.com/robotdevl1/Siren603",
@@ -8256,19 +8627,6 @@
       "excerpt": "Unofficial Nintendo Switch port of Metal Gear Solid: The Twin Snakes (GameCube, European and US versions). Native static recompilation, Deko3D. Bring your own discs.",
       "image": "",
       "publishedAt": "2026-12-31T23:17:01Z",
-      "addedAt": "2027-01-01T00:19:58.696Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1463042668",
-      "title": "gusdslara/supermonkeyballjr-recomp: Super Monkey Ball Jr. (GBA) static recompilation for Wear OS, Android, desktop, iOS and web. Gyro tilt controls. Bring your own ROM.",
-      "url": "https://github.com/gusdslara/supermonkeyballjr-recomp",
-      "excerpt": "Super Monkey Ball Jr. (GBA) static recompilation for Wear OS, Android, desktop, iOS and web. Gyro tilt controls. Bring your own ROM.",
-      "image": "",
-      "publishedAt": "2026-12-31T23:09:05Z",
       "addedAt": "2027-01-01T00:19:58.696Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -13616,7 +13974,7 @@
       "url": "https://github.com/scarletnx/xspe",
       "excerpt": "Universal meta-recompiler entirely in Common Lisp",
       "image": "",
-      "publishedAt": "2027-01-01T15:59:40Z",
+      "publishedAt": "2027-01-02T00:07:12Z",
       "addedAt": "2026-12-31T12:11:53.857Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -18753,7 +19111,7 @@
       "url": "https://github.com/NoRain211/Shizzo2U",
       "excerpt": "Native Windows, macOS, Linux and Steam Deck port of an Xbox fighting game, built by static recompilation with a hand-written runtime and rollback netcode. Requires your own copy of the game.",
       "image": "",
-      "publishedAt": "2026-12-31T09:49:30Z",
+      "publishedAt": "2027-01-01T23:47:23Z",
       "addedAt": "2026-12-30T22:26:15.195Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -27535,7 +27893,7 @@
       "url": "https://github.com/openQ4/openQ4",
       "excerpt": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, Steam Deck and macOS.",
       "image": "",
-      "publishedAt": "2027-01-01T22:02:59Z",
+      "publishedAt": "2027-01-02T00:02:48Z",
       "addedAt": "2026-12-30T08:39:10.566Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -27790,7 +28148,7 @@
       "url": "https://github.com/Cirno-Labs/opentouhou",
       "excerpt": "Unofficial native ports of the Touhou Project games for Windows, Linux and macOS. Downloads at opentouhou.org.",
       "image": "",
-      "publishedAt": "2027-01-01T14:54:30Z",
+      "publishedAt": "2027-01-02T00:05:56Z",
       "addedAt": "2026-12-30T08:35:20.817Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -44172,12 +44530,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1476841626",
-      "title": "RedlinkRider/Redlink: A modern Doom source port written in Rust.",
-      "url": "https://github.com/RedlinkRider/Redlink",
-      "excerpt": "A modern Doom source port written in Rust.",
+      "id": "gh-1308504857",
+      "title": "Laeresh/CSVM: Open-source remake of Crimson Skies (2000) — plays the original game using your own files",
+      "url": "https://github.com/Laeresh/CSVM",
+      "excerpt": "Open-source remake of Crimson Skies (2000) — plays the original game using your own files",
       "image": "",
-      "publishedAt": "2027-01-01T20:07:16Z",
+      "publishedAt": "2027-01-01T21:28:15Z",
       "addedAt": "2026-12-28T20:45:22.532Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -44185,12 +44543,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1308504857",
-      "title": "Laeresh/CSVM: Open-source remake of Crimson Skies (2000) — plays the original game using your own files",
-      "url": "https://github.com/Laeresh/CSVM",
-      "excerpt": "Open-source remake of Crimson Skies (2000) — plays the original game using your own files",
+      "id": "gh-1476841626",
+      "title": "RedlinkRider/Redlink: A modern Doom source port written in Rust.",
+      "url": "https://github.com/RedlinkRider/Redlink",
+      "excerpt": "A modern Doom source port written in Rust.",
       "image": "",
-      "publishedAt": "2026-12-31T16:17:16Z",
+      "publishedAt": "2027-01-01T20:07:16Z",
       "addedAt": "2026-12-28T20:45:22.532Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -52773,7 +53131,7 @@
       "url": "https://github.com/jajdp/umvc2-xbox",
       "excerpt": "Run Ultimate Marvel vs. Capcom 2 (UMVC2), djultra64's PC port of the Dreamcast game, on an Xbox Series X|S in Developer Mode: the UWP port, as a recipe you build from its source and play from your own two discs. Not an emulator: 16:9 and 60 FPS. No discs, no game data, no binaries.",
       "image": "",
-      "publishedAt": "2026-12-28T01:56:55Z",
+      "publishedAt": "2027-01-01T23:25:27Z",
       "addedAt": "2026-12-28T02:22:37.250Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -52786,7 +53144,7 @@
       "url": "https://github.com/jajdp/supermetroid-rebirth-xbox",
       "excerpt": "Run Super Metroid: Rebirth on an Xbox Series X|S in Developer Mode: the UWP port of its Godot engine, as a recipe you apply to your own copy of the game. 60 FPS, and it comes back to the room you left. No ROM, no game files, no binaries.",
       "image": "",
-      "publishedAt": "2026-12-28T01:56:21Z",
+      "publishedAt": "2027-01-01T23:24:25Z",
       "addedAt": "2026-12-28T02:22:37.250Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -52799,7 +53157,7 @@
       "url": "https://github.com/jajdp/smw-remastered-xbox",
       "excerpt": "Run Super Mario World Remastered Plus on an Xbox Series X|S in Developer Mode: a UWP port of Godot 4.7.2 and the game, as a recipe you build yourself. 60 FPS, one to four players, and it comes back to where you were. No ROM, no game files, no binaries.",
       "image": "",
-      "publishedAt": "2026-12-28T01:52:16Z",
+      "publishedAt": "2027-01-01T23:21:24Z",
       "addedAt": "2026-12-28T02:22:37.250Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -55862,11 +56220,11 @@
     },
     {
       "id": "gh-1511644079",
-      "title": "xianliflc/java_port_games: Keypad Era 按键时代: unofficial HD remaster ports of old J2ME Java phone games with bug fixes and new content, playable in browser. 老 Java 手机游戏高清重制移植版：修复、优化、新内容，每天更新，可在线试玩或下载",
+      "title": "xianliflc/java_port_games: Keypad Era 按键时代: unofficial multi-platform HD ports of old J2ME Java phone games (Windows, macOS, Linux, Android, web) with bug fixes and new content. 老 Java 手机游戏多平台高清移植版，可下载，也可在线玩",
       "url": "https://github.com/xianliflc/java_port_games",
-      "excerpt": "Keypad Era 按键时代: unofficial HD remaster ports of old J2ME Java phone games with bug fixes and new content, playable in browser. 老 Java 手机游戏高清重制移植版：修复、优化、新内容，每天更新，可在线试玩或下载",
+      "excerpt": "Keypad Era 按键时代: unofficial multi-platform HD ports of old J2ME Java phone games (Windows, macOS, Linux, Android, web) with bug fixes and new content. 老 Java 手机游戏多平台高清移植版，可下载，也可在线玩",
       "image": "",
-      "publishedAt": "2027-01-01T21:27:34Z",
+      "publishedAt": "2027-01-01T23:27:15Z",
       "addedAt": "2026-12-27T16:56:23.948Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -63491,12 +63849,12 @@
       "addedAt": "2026-12-26T23:37:42.935Z"
     },
     {
-      "id": "gh-1490000845",
-      "title": "MoAttic/MonkeyWars: Turok: Rage Wars (1999) for the Nintendo 64, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
-      "url": "https://github.com/MoAttic/MonkeyWars",
-      "excerpt": "Turok: Rage Wars (1999) for the Nintendo 64, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+      "id": "gh-1436168144",
+      "title": "victor-takai/rogue-galaxy-recomp: Rogue Galaxy (PS2) as a native game for Windows, Linux and Steam Deck: a static recompilation on PS2Recomp, built from your own disc.",
+      "url": "https://github.com/victor-takai/rogue-galaxy-recomp",
+      "excerpt": "Rogue Galaxy (PS2) as a native game for Windows, Linux and Steam Deck: a static recompilation on PS2Recomp, built from your own disc.",
       "image": "",
-      "publishedAt": "2027-01-01T09:34:41Z",
+      "publishedAt": "2027-01-01T23:53:21Z",
       "addedAt": "2026-12-26T19:42:26.660Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -63504,12 +63862,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1436168144",
-      "title": "victor-takai/rogue-galaxy-recomp: Rogue Galaxy (PS2) as a native game for Windows, Linux and Steam Deck: a static recompilation on PS2Recomp, built from your own disc.",
-      "url": "https://github.com/victor-takai/rogue-galaxy-recomp",
-      "excerpt": "Rogue Galaxy (PS2) as a native game for Windows, Linux and Steam Deck: a static recompilation on PS2Recomp, built from your own disc.",
+      "id": "gh-1490000845",
+      "title": "MoAttic/MonkeyWars: Turok: Rage Wars (1999) for the Nintendo 64, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+      "url": "https://github.com/MoAttic/MonkeyWars",
+      "excerpt": "Turok: Rage Wars (1999) for the Nintendo 64, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
       "image": "",
-      "publishedAt": "2026-12-26T19:37:39Z",
+      "publishedAt": "2027-01-01T09:34:41Z",
       "addedAt": "2026-12-26T19:42:26.660Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -63561,7 +63919,7 @@
       "url": "https://github.com/Furion-93/lamorn-archive",
       "excerpt": "Metroid Prime 4: Beyond decompilation and native PC port for Windows and Linux: 4K, 120+ FPS, ultrawide, mouse & keyboard, FOV, photo mode, randomizer. Unofficial test version, no game data, your own dump required.",
       "image": "",
-      "publishedAt": "2027-01-01T22:08:26Z",
+      "publishedAt": "2027-01-01T22:51:58Z",
       "addedAt": "2026-12-26T19:42:25.684Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -64318,46 +64676,6 @@
       "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
-      "id": "1qd3624",
-      "title": "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
-      "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/",
-      "excerpt": "If watching Robert Eggers’ “Werwulf,” starring Aaron Taylor-Johnson, leaves you feeling unholy, grossed-out and even dirty, then the filmmaker and his department heads achieved their goal. Hair and makeup designer Christine Blundell explains their approach…",
-      "content": "If watching Robert Eggers’ “Werwulf,” starring Aaron Taylor-Johnson, leaves you feeling unholy, grossed-out and even dirty, then the filmmaker and his department heads achieved their goal. Hair and makeup designer Christine Blundell explains their approach: “We wanted to almost make this like a scratch-and-sniff film. You want people to feel an emotion when watching it […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/werwulf-WW_TP01_00997_R_rgb.jpg",
-      "images": [
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/werwulf-WW_TP01_00997_R_rgb.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/4251_PP_D003_00035_R.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/4251_D013_00297_R.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/4251_D016_00459_R.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/4251_D008_00254.jpg?w=1024&h=1000",
-          "alt": ""
-        },
-        {
-          "url": "https://variety.com/wp-content/uploads/2026/12/4251_D015_00745_R-1.jpg?w=1024&h=1000",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-26T17:55:18.000Z",
-      "sourceId": "variety",
-      "source": "Variety",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-26T19:42:23.010Z"
-    },
-    {
       "id": "1ddyg1a",
       "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
       "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
@@ -64369,21 +64687,6 @@
       "sourceId": "sciencedaily",
       "source": "ScienceDaily",
       "category": "science",
-      "lang": "en",
-      "addedAt": "2026-12-26T19:42:23.010Z"
-    },
-    {
-      "id": "1jhl9xw",
-      "title": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/",
-      "excerpt": "The four-time Oscar winner's only daughter with actress Frances Fisher, along with several of her half-siblings are remembering their father.",
-      "content": "The four-time Oscar winner's only daughter with actress Frances Fisher, along with several of her half-siblings are remembering their father.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-26T17:44:41.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
       "lang": "en",
       "addedAt": "2026-12-26T19:42:23.010Z"
     },
@@ -64425,30 +64728,6 @@
       "source": "Habr AI",
       "category": "ai",
       "lang": "ru",
-      "addedAt": "2026-12-26T19:42:23.010Z"
-    },
-    {
-      "id": "1bne22w",
-      "title": "Why Professor Quirrell Doesn't Wear His Turban In HBO's Harry Potter Premiere",
-      "url": "https://www.slashfilm.com/2352709/why-professor-quirrell-not-wear-turban-harry-potter-hbo-premiere/",
-      "excerpt": "Professor Quirrell is missing his infamous turban in the premiere for HBO's Harry Potter series, which says a lot about his off-screen adventures.",
-      "content": "Professor Quirrell is missing his infamous turban in the premiere for HBO's Harry Potter series, which says a lot about his off-screen adventures.",
-      "image": "https://www.slashfilm.com/img/gallery/why-professor-quirrell-doesnt-wear-his-turban-in-hbos-harry-potter-premiere/l-intro-1797873488.jpg",
-      "images": [
-        {
-          "url": "https://www.slashfilm.com/img/gallery/why-professor-quirrell-doesnt-wear-his-turban-in-hbos-harry-potter-premiere/l-intro-1797873488.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://www.slashfilm.com/img/gallery/why-professor-quirrell-doesnt-wear-his-turban-in-hbos-harry-potter-premiere/intro-1797873488.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-26T17:30:00.000Z",
-      "sourceId": "slashfilm",
-      "source": "SlashFilm",
-      "category": "entertainment",
-      "lang": "en",
       "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
@@ -69905,7 +70184,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2027-01-01T22:09:49Z",
+      "publishedAt": "2027-01-01T23:08:31Z",
       "addedAt": "2026-12-26T01:45:40.384Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
