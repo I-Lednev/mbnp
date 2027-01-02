@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T10:11:33.514Z",
-  "tookMs": 9621,
+  "generatedAt": "2027-01-02T14:02:40.223Z",
+  "tookMs": 62128,
   "retentionDays": 7,
   "categories": {
     "ai": "ИИ",
@@ -24,26 +24,26 @@
     "war": "Война"
   },
   "counts": {
-    "ai": 251,
-    "games": 521,
+    "ai": 261,
+    "games": 536,
     "announces": 12,
     "mobile": 0,
     "releases": 34,
     "rumors": 9,
-    "software": 56,
+    "software": 58,
     "science": 119,
     "entertainment": 600,
-    "ports": 312,
+    "ports": 322,
     "pc": 80,
-    "consoles": 270,
-    "hardware": 142,
-    "industry": 24,
+    "consoles": 274,
+    "hardware": 152,
+    "industry": 27,
     "updates": 21,
-    "aimods": 8,
+    "aimods": 9,
     "aisoft": 112,
-    "cars": 350,
-    "war": 489,
-    "total": 3410
+    "cars": 357,
+    "war": 495,
+    "total": 3478
   },
   "sourceCount": 89,
   "sources": [
@@ -678,6 +678,12 @@
       "error": "HTTP 403"
     },
     {
+      "source": "Playground",
+      "url": "https://www.playground.ru/rss/news.xml",
+      "error": "таймаут",
+      "reused": 10
+    },
+    {
       "source": "Siliconera",
       "url": "https://www.siliconera.com/feed/",
       "error": "HTTP 403"
@@ -703,9 +709,21 @@
       "error": "HTTP 404"
     },
     {
+      "source": "Ukrinform",
+      "url": "https://www.ukrinform.ua/rss/block-lastnews",
+      "error": "лента пуста",
+      "reused": 10
+    },
+    {
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/ukraine/rss",
       "error": "HTTP 403"
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "error": "лента пуста",
+      "reused": 10
     },
     {
       "source": "The New York Times",
@@ -715,6 +733,1372 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-1516220985",
+      "title": "Lazaer-YZY/sekiro-recomp: Unofficial: the PC version of Sekiro: Shadows Die Twice on Snapdragon phones and handhelds. Bring your own copy of the game.",
+      "url": "https://github.com/Lazaer-YZY/sekiro-recomp",
+      "excerpt": "Unofficial: the PC version of Sekiro: Shadows Die Twice on Snapdragon phones and handhelds. Bring your own copy of the game.",
+      "image": "",
+      "publishedAt": "2027-01-02T13:50:00Z",
+      "addedAt": "2027-01-02T14:01:41.291Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1520903247",
+      "title": "Sinuhe7Ra/DragonQuest8Recomp-3DS: Dragon Quest VIII (3DS) as a native program for Windows and Linux, built from your own copy of the game: widescreen, one screen, battle HUD, HD textures and more",
+      "url": "https://github.com/Sinuhe7Ra/DragonQuest8Recomp-3DS",
+      "excerpt": "Dragon Quest VIII (3DS) as a native program for Windows and Linux, built from your own copy of the game: widescreen, one screen, battle HUD, HD textures and more",
+      "image": "",
+      "publishedAt": "2027-01-02T13:42:17Z",
+      "addedAt": "2027-01-02T14:01:41.291Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1520298316",
+      "title": "JohninNL1/Project-Lylat-McCloud-Friends: Do a barrel roll in! A native PS5 static recompilation featuring QSSR upscaling, custom FSR 3.1 frame generation and PSVR2 support.",
+      "url": "https://github.com/JohninNL1/Project-Lylat-McCloud-Friends",
+      "excerpt": "Do a barrel roll in! A native PS5 static recompilation featuring QSSR upscaling, custom FSR 3.1 frame generation and PSVR2 support.",
+      "image": "",
+      "publishedAt": "2027-01-02T13:37:54Z",
+      "addedAt": "2027-01-02T14:01:41.291Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1482381414",
+      "title": "EmperorRK/TOTK-Unbound: TOTK Unbound: unofficial PC port (recomp) of The Legend of Zelda: Tears of the Kingdom for Windows and Linux, with online co-op (beta), ray tracing, free camera, mods and ZGW support. Formerly TotK Recomp SLOPPY ADDITIONS. Bring your own game dump.",
+      "url": "https://github.com/EmperorRK/TOTK-Unbound",
+      "excerpt": "TOTK Unbound: unofficial PC port (recomp) of The Legend of Zelda: Tears of the Kingdom for Windows and Linux, with online co-op (beta), ray tracing, free camera, mods and ZGW support. Formerly TotK Recomp SLOPPY ADDITIONS. Bring your own game dump.",
+      "image": "",
+      "publishedAt": "2027-01-02T13:37:54Z",
+      "addedAt": "2027-01-02T14:01:41.291Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1492712690",
+      "title": "themuffinator/fnTech: fnTech • Fappin' idTech • Unified modern source port for id Tech 1 & id Tech 2 games (DOOM, Quake, Hexen II, Quake II & licensees)",
+      "url": "https://github.com/themuffinator/fnTech",
+      "excerpt": "fnTech • Fappin' idTech • Unified modern source port for id Tech 1 & id Tech 2 games (DOOM, Quake, Hexen II, Quake II & licensees)",
+      "image": "",
+      "publishedAt": "2027-01-02T13:48:58Z",
+      "addedAt": "2027-01-02T14:01:40.863Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1426406232",
+      "title": "Indie-Modding-Games/dw-engine: dw engine",
+      "url": "https://github.com/Indie-Modding-Games/dw-engine",
+      "excerpt": "dw engine",
+      "image": "",
+      "publishedAt": "2027-01-02T13:48:28Z",
+      "addedAt": "2027-01-02T14:01:40.863Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1473230961",
+      "title": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android: Android version of Grand Theft Auto 2 Recompiled",
+      "url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android",
+      "excerpt": "Android version of Grand Theft Auto 2 Recompiled",
+      "image": "",
+      "publishedAt": "2027-01-02T13:01:38Z",
+      "addedAt": "2027-01-02T14:01:40.863Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1473230859",
+      "title": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled: GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
+      "url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
+      "excerpt": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
+      "image": "",
+      "publishedAt": "2027-01-02T12:47:37Z",
+      "addedAt": "2027-01-02T14:01:40.863Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1518974027",
+      "title": "paradoxity-games/ben-10: Ben 10: Protector of Earth as a native port. Bring your own disc",
+      "url": "https://github.com/paradoxity-games/ben-10",
+      "excerpt": "Ben 10: Protector of Earth as a native port. Bring your own disc",
+      "image": "",
+      "publishedAt": "2027-01-02T14:01:19Z",
+      "addedAt": "2027-01-02T14:01:40.332Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1475836115",
+      "title": "guillaumemonet/walker-java: Java port of the Amiga game Walker (DMA Design / Psygnosis, 1993) for Windows and Android: a plain-Java engine, no emulation, checked frame by frame against the original, reading your own disks (SPS 0159) through amiga-port-kit. Code only, no game data. MIT.",
+      "url": "https://github.com/guillaumemonet/walker-java",
+      "excerpt": "Java port of the Amiga game Walker (DMA Design / Psygnosis, 1993) for Windows and Android: a plain-Java engine, no emulation, checked frame by frame against the original, reading your own disks (SPS 0159) through amiga-port-kit. Code only, no game data. MIT.",
+      "image": "",
+      "publishedAt": "2027-01-02T13:03:41Z",
+      "addedAt": "2027-01-02T14:01:40.332Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "194upvd",
+      "title": "These Are the Fastest- and Slowest-Charging EVs We Tested in 2026",
+      "url": "https://www.caranddriver.com/news/a74812914/fastest-slowest-ev-charging-times-tested-2026/",
+      "excerpt": "Porsche’s electric Cayenne can juice up its battery in a jiffy, while Tesla’s entry-level Model 3 is surprisingly slow.",
+      "content": "Porsche’s electric Cayenne can juice up its battery in a jiffy, while Tesla’s entry-level Model 3 is surprisingly slow.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/df4f3d95-a549-4eaf-8f75-da9567db8229.jpg",
+      "images": [
+        {
+          "url": "https://hips.hearstapps.com/hmg-prod/images/df4f3d95-a549-4eaf-8f75-da9567db8229.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T14:00:00.000Z",
+      "sourceId": "caranddriver",
+      "source": "Car and Driver",
+      "category": "cars",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "b9z4bn",
+      "title": "Клуб НХЛ отстранил одного из лучших российских хоккеистов и свою главную звезду — Никиту Кучерова. Ему запрещено даже тренироваться с командой",
+      "url": "https://meduza.io/feature/2027/01/02/klub-nhl-otstranil-odnogo-iz-luchshih-rossiyskih-hokkeistov-i-svoyu-glavnuyu-zvezdu-nikitu-kucherova-emu-zaprescheno-dazhe-trenirovatsya-s-komandoy",
+      "excerpt": "Никита Кучеров в форме «Тампы-Бэй Лайтнинг» Никита Кучеров без всяких скидок — главная звезда клуба «Тампа-Бэй Лайтнингс» прямо сейчас, а, возможно, и за всю историю клуба. Он сыграл за команду 912 матчей, в которых набрал 1166 очков, дважды брал с ней Кубок…",
+      "content": "Никита Кучеров без всяких скидок — главная звезда клуба «Тампа-Бэй Лайтнингс» прямо сейчас, а, возможно, и за всю историю клуба. Он сыграл за команду 912 матчей, в которых набрал 1166 очков, дважды брал с ней Кубок Стэнли и дважды получал награду самому ценному игроку сезона («Харт Трофи») в НХЛ, в том числе в сезоне 2025/2026.\n\nВ этом сезоне Кучеров также был лидером команды — он сыграл в 33 матчах, в которых набрал 42 очка, это лучший результат в «Тампе».\n\nА вот за пределами площадки отношения легенды клуба с руководством давно испортились. Контракт Кучерова с «Тампой» со средней зарплатой 9,5 миллиона долларов в год рассчитан до конца сезона, но еще осенью россиянин сказал , что не будет его продлевать — его не устроило как предложение клуба ( называлась сумма в  15 миллионов долларов ), так и отсутствие «уважения» со стороны менеджмента.\n\nТем не менее, он продолжил играть и набирать очки, ожидая либо обмена, либо истечения контракта. Клуб это не устроило — и Кучерова не просто посадили на скамейку запасных, а отстранили от игр и тренировок с командой и лишили заработной платы .\n\nЭто случилось 30 декабря после матча с «Нешвилл Предаторс». На камеры попало, что при ничейном счете 4-4, когда команды должны были исполнять послематчевые буллиты, тренер «Тампы» Джон Купер о чем-то поговорил с Кучеровым на повышенных тонах. В итоге россиянин на серию буллитов не вышел, хотя он известен своим умением забивать послематчевые броски.\n\nПо  одним слухам , россиянин и до этого отказывался выходить на некоторые смены и на серии послематчевых буллитов. По  другим  — его поведение за пределами льда было все более и более «деструктивным», что выражалось в сломанных клюшках и разбитых айпадах, которые игроки используют для анализа своих действий.\n\nВ команде назвали поведение Кучерова не соответствующим стандартам организации. Сам россиянин уже самостоятельно бронирует лед , чтобы тренироваться отдельно — и ждет, что будет дальше. Теоретически «Тампа» может обменять нападающего, чтобы получить за него хоть какую-то компенсацию от других клубов.\n\nИменем Кучерова называют целый финт\n\n• Помните «финт Кучерова», когда игрок забрасывает шайбу, даже не нанося бросок? В КХЛ его (случайно!) повторили",
+      "image": "https://meduza.io/image/attachments/images/013/171/963/small/L7SliLX_i_IQDbCaOORt9Q",
+      "images": [
+        {
+          "url": "https://meduza.io/image/attachments/images/013/171/963/small/L7SliLX_i_IQDbCaOORt9Q",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T13:49:38.000Z",
+      "sourceId": "meduza",
+      "source": "Meduza",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "krv7if",
+      "title": "AM4 рано на пенсию: AMD продлит поддержку сокета-долгожителя и представит новые бюджетные чипы",
+      "url": "https://3dnews.ru/1153342/am4-rano-na-pensiyu-amd-prodlit-poddergku-soketadolgogitelya-i-predstavit-novie-byudgetnie-chipi",
+      "excerpt": "AMD намерена продлить и без того долгую поддержку процессорного разъёма AM4, а также представить новые продукты начального уровня в 2027 году. О планах компании на предстоящий год рассказал Ёсиаки Сато (Yoshiaki Sato), представитель AMD Japan по предпродажной…",
+      "content": "AMD намерена продлить и без того долгую поддержку процессорного разъёма AM4, а также представить новые продукты начального уровня в 2027 году. О планах компании на предстоящий год рассказал Ёсиаки Сато (Yoshiaki Sato), представитель AMD Japan по предпродажной поддержке компонентов. Источник изображения: LISK OBE / Unsplash",
+      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2027/01/02/1153342/708.jpg?no-transform",
+      "images": [
+        {
+          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2027/01/02/1153342/708.jpg?no-transform",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T13:49:00.000Z",
+      "sourceId": "3dnews-hardware",
+      "source": "3DNews Железо",
+      "category": "hardware",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1yergv8",
+      "title": "Harness Engineering на практике. Как я перестала вручную управлять Codex и начала проверять результат",
+      "url": "https://habr.com/ru/articles/1127614/",
+      "excerpt": "В первой статье я рассказывала, почему отказалась от Paperclip как обязательного контура разработки собственных продуктов и решила перейти к прямой работе с Codex. Тогда у меня был план: построить инженерную среду вокруг AI-исполнителя и проверить её на…",
+      "content": "В первой статье я рассказывала, почему отказалась от Paperclip как обязательного контура разработки собственных продуктов и решила перейти к прямой работе с Codex. Тогда у меня был план: построить инженерную среду вокруг AI-исполнителя и проверить её на реальных задачах.\n\nПервые результаты оказались интереснее, чем я ожидала. Мы не только добавили правила работы в репозиторий. Пришлось изменить саму модель завершения задачи, научить агента доказывать изоляцию тестового окружения, отдельно проверять продуктовые результаты и не считать зелёный CI разрешением на релиз.\n\nСамый показательный случай: в аналитическом проекте прошло более тысячи тестов, включая реальные браузерные проверки. Pull request был принят. Но при подготовке обновления существующей базы данных обнаружилась несовместимая миграция. Выпуск функции остановился до записи в рабочую БД.\n\nРасскажу не о том, что такое Harness Engineering, а о том, как его внедрить в уже существующий проект. Приведу структуру файлов, промпты, проверки и реальные результаты. В конце — минимальный пример, который можно запустить без AI API и отдельной инфраструктуры.\n\nКейсы основаны на моём инженерном опыте и обезличены: названия проектов, внутренние идентификаторы, бизнес-данные и детали рабочей инфраструктуры исключены. Фрагменты инструкций адаптированы для повторного использования; учебные примеры используют вымышленные данные и не являются исходным кодом приложений.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/32/4a/0f/324a0f792d7bcda5501b19fbba591819.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/32/4a/0f/324a0f792d7bcda5501b19fbba591819.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T13:37:42.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "lq5lap",
+      "title": "Энн Хэтэуэй и Зендая названы самыми красивыми женщинами Голливуда",
+      "url": "https://www.intermedia.ru/news/409142",
+      "excerpt": "Энн Хэтэуэй, Зендая и Люси Лью признаны самыми красивыми женщинами Голливуда. К такому выводу пришли авторы нового исследования,...",
+      "content": "Энн Хэтэуэй, Зендая и Люси Лью признаны самыми красивыми женщинами Голливуда. К такому выводу пришли авторы нового исследования,...",
+      "image": "",
+      "images": [],
+      "publishedAt": "2027-01-02T13:36:00.000Z",
+      "sourceId": "intermedia",
+      "source": "InterMedia",
+      "category": "entertainment",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "6z370y",
+      "title": "LimeWire offshoot builds a BitTorrent client for AI agents — defaults to searching 10 torrent sites, including The Pirate Bay and YTS, leaving copyright checks to users",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/limewire-offshoot-builds-a-bittorrent-client-for-ai-agents-defaults-to-searching-10-torrent-sites-including-the-pirate-bay-and-yts-leaving-copyright-checks-to-users",
+      "excerpt": "FrostWire, an offshoot of LimeWire, has released a BitTorrent client that’s designed for AI agents first: tell your agent what you want, and it will find the torrent and start the download. This is great for sharing Linux distros, but both The Pirate Bay and…",
+      "content": "FrostWire, an offshoot of LimeWire, has released a BitTorrent client that’s designed for AI agents first: tell your agent what you want, and it will find the torrent and start the download. This is great for sharing Linux distros, but both The Pirate Bay and movie site YTS are part of its default search. Developer Angel Leon told TorrentFreak frankly: “An agent can’t really verify rights,” so that particular decision is better left to you.\n\nLimeWire was one of the biggest file-sharing apps of the 2000s, at least until it got sued by record labels and faced a federal court order to shut down in 2010. FrostWire arose from LimeWire’s open-source code in the mid-2000s, and the technology moved to the popular BitTorrent protocol in 2011. FrostWire has had its own share of copyright trouble, as a 2018 DMCA takedown notice got its Android app pulled from the Play Store, at which point the team quit — that is, until Google later reinstated the app, with the team returning.\n\nThe new FrostWire CLI (command-line interface) tool, from mid-December, has no windows or buttons, as it lacks a graphical user interface. It only responds to typed commands, but that suits an AI agent just fine. The tool is free and available for Windows, macOS, and Linux.\n\nBy default, the tool searches 11 sites, which include YouTube and 10 torrent sites. One of the latter, YTS, is an unofficial successor to the same-named movie piracy site that Hollywood shut down in 2015. For YTS, FrostWire says you get one result for each torrent of a movie, “so you can pick the quality you want,” and support for more torrent sites is planned. The help text even shows you how to download only part of a torrent, such as *.mkv, a common video format, and Season 1/*, to grab a show’s single season.\n\nOther features include an optional kill switch, which pauses torrents if your VPN drops, an IP address block list, and the ability to download over the encrypted I2P network, which is designed for anonymity, but FrostWire’s version is unproven. The client also has its own search network, IceBridge, which shares searches between users, meaning it can keep working without a central site even if the torrent sites go down. Most of this is not unusual for a torrent client; the primary difference here is that it’s designed with a bot in mind , to handle searching, selecting, and downloading.\n\nFrostWire is aware that this could be used … inappropriately, and its guide for agents says to always check the publisher and license first, and even to ask when rights aren’t clear. This isn’t enforced and, in fact, torrent programs typically keep uploading files, or seeding, after the download completes. This means that, if your bot selects copyrighted content, your hardware could end up handing out illegal copies. Or, worse, malware, which could infect you and be spread to others.\n\nFor FrostWire CLI, the default settings on new installs of the current version 0.1.5 — if set up by a human — are to stop uploading when the download completes. However, if an agent sets it up, the default is to keep uploading, either until it reaches a 1:1 share ratio or for 24 hours, whichever comes first, though FrostWire’s guide has agents use a download command that stops at completion.\n\nRegardless of the setting, BitTorrent continues to send pieces out to other people while downloading, as that’s how the protocol is designed to work, so be sure to get the right torrent. Especially as, without a VPN, IceBridge will reveal your IP address by default.\n\nGetting a call from your ISP is never pretty, and nobody is immune to this: Meta was recently accused of seeding pirated books it torrented for AI training. Individuals are also targeted beyond mere warnings. When the current YTS was sued, its operator settled with movie companies in 2020, in a deal that included giving out information on its users. Then, that data was used in lawsuits against people accused of sharing movies.\n\nWe found no reports suggesting any agents have yet pirated with FrostWire CLI. The only public test with an AI agent that we found, by French blogger Korben, has an Anthropic Claude agent fetching a Debian Linux installer. The correct file was selected, using Debian’s official torrent, and the agent informed him that the upload was continuing after completion, as his version didn’t have seeding limits yet. FrostWire also suggests legal uses, such as grabbing a band’s recordings or your favorite open-weight AI models for backup.\n\nIt’s unclear if the client will truly make a great pirate — when Korben tried its built-in search himself, the top result was a Debian installer from 2014. FrostWire says it hasn’t quite solved that issue yet, but a fix is planned for the next version.",
+      "image": "https://cdn.mos.cms.futurecdn.net/iB7qJKFGUcKqYXBmr5iRuc-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/iB7qJKFGUcKqYXBmr5iRuc-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T13:30:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "ob39bl",
+      "title": "Inquiline Native Installs Google's Googlebook OS Next to macOS on Apple Silicon Macs",
+      "url": "https://www.ghacks.net/2027/01/02/inquiline-native-googlebook-os-apple-silicon-mac/",
+      "excerpt": "Inquiline Native is a free app that installs Googlebook OS, Google's desktop version of Android 17, next to macOS on Apple Silicon Macs. It runs on the Mac's own hardware, without a virtual machine. The app builds on Aurora Silicon, the project bringing Linux…",
+      "content": "Inquiline Native is a free app that installs Googlebook OS, Google's desktop version of Android 17, next to macOS on Apple Silicon Macs. It runs on the Mac's own hardware, without a virtual machine.\n\nThe app builds on Aurora Silicon, the project bringing Linux to Apple Silicon Macs , whose kernel, startup loader and graphics drivers it uses. The developer works on it alone in their spare time and is not affiliated with Google.\n\nHow Inquiline Native Works\n\nInquiline Native downloads Google's official Android 17 image from Google's servers and writes it to its own part of the Mac's disk. Only the vendor partition, which holds the hardware drivers, is rebuilt with the project's own drivers.\n\nBecause the image was made for the Googlebook laptops Google announced in May , Android and some apps see the Mac as a Dell XPS Googlebook. The Mac starts Android through U-Boot, and macOS stays the default system.\n\nThe Inquiline Native project page lists these requirements and limits:\n\n• A Mac with an M1 to M6 chip, or the MacBook Neo, running macOS 15 or later.\n\n• About 8 GB to download, and at least 32 GB of disk space for Android, a size you cannot change later.\n\n• No Touch ID, and Android's screen lock is not backed by the Mac's security chip.\n\n• Banking and streaming apps may refuse to run, because the Mac is not a certified Google device.\n\nWhich Macs Run Inquiline Native\n\nInquiline Native has been confirmed on seven Macs so far, from a MacBook Air M1 to a Mac mini M4 and the MacBook Neo. Other M1 to M6 Macs pass every install step in simulation, but no owner has reported one yet.\n\nThe MacBook Pro 14-inch and iMac with M6 cannot install it yet. Speakers stay silent on some desktop Macs, such as the M1, M3 and M4 iMacs, though headphones and connected screens work.\n\nHow to Install Inquiline Native\n\nYou install Inquiline Native from a Mac app that handles the disk changes for you. Back up the Mac first, since installing shrinks the macOS part of the disk:\n\n• Download the disk image from the GitHub releases page and move the app to Applications.\n\n• Choose Install, drag the slider to set Android's share of the disk and enter your password.\n\n• When the app asks, choose Shut Down, then hold the power button until Startup Options appears.\n\n• Choose Inquiline Native, allow Android to start, enter your password and restart.\n\nTo remove Android, use Remove in the app only. The developer warns that erasing the wrong partition in Disk Utility can delete macOS and all your files.\n\nIt is the reverse of the hobby projects that run macOS 27 on a Raspberry Pi 5 . Version 1.9 came out on January 1, and the developer asks owners of untested Macs to report results. Would you put Google's desktop Android on your Mac?\n\nThank you for being a Ghacks reader. gHacks .",
+      "image": "https://www.ghacks.net/wp-content/uploads/2027/01/inquiline-native-googlebook-os-apple-silicon-mac.webp",
+      "images": [
+        {
+          "url": "https://www.ghacks.net/wp-content/uploads/2027/01/inquiline-native-googlebook-os-apple-silicon-mac.webp",
+          "alt": ""
+        },
+        {
+          "url": "https://www.ghacks.net/wp-content/uploads/2027/01/inquiline-native-googlebook-os-apple-silicon-mac-what-works.webp",
+          "alt": "Inquiline Native table of what works on a Mac, from graphics and Wi-Fi to Touch ID, which cannot work"
+        }
+      ],
+      "publishedAt": "2027-01-02T13:27:43.000Z",
+      "sourceId": "ghacks",
+      "source": "gHacks",
+      "category": "software",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1gm16t4",
+      "title": "«Новогодняя битва» в российском прокате: «Чебурашка 3» собрал миллиард рублей",
+      "url": "https://dtf.ru/cinema/5512678-cheburashka-3-v-rossiyskom-prokate",
+      "excerpt": "Остальные релизы 1 января остались далеко позади.",
+      "content": "Остальные релизы 1 января остались далеко позади.",
+      "image": "https://leonardo.osnova.io/2ee40fac-d529-54ef-a6ff-4d4b50264d3b/",
+      "images": [
+        {
+          "url": "https://leonardo.osnova.io/2ee40fac-d529-54ef-a6ff-4d4b50264d3b/",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T13:24:24.000Z",
+      "sourceId": "dtf",
+      "source": "DTF",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "mwgclb",
+      "title": "Xbox CEO Asha Sharma says \"change will be hard\" for the industry as AI usage spreads",
+      "url": "https://www.gamesradar.com/platforms/xbox/xbox-ceo-asha-sharma-says-change-will-be-hard-for-the-industry-as-ai-grows-but-we-could-have-more-great-games-more-affordable-hardware/",
+      "excerpt": "Xbox CEO Asha Sharma - who took over the reins of the console maker a year ago - seems pretty hopeful about the proliferation of AI usage in the games industry. Despite the tech's overwhelmingly damaging impact on hardware prices and game discovery, the Xbox…",
+      "content": "Xbox CEO Asha Sharma - who took over the reins of the console maker a year ago - seems pretty hopeful about the proliferation of AI usage in the games industry. Despite the tech's overwhelmingly damaging impact on hardware prices and game discovery, the Xbox boss says \"we could have more great games\" in the future.\n\n\"It's possible that more video games were created in December than in the entire history of our industry before 2026. Writing, photography, video and music reached similar turning points years ago. Gaming lagged not for a lack of imagination, but because of how hard and costly it is to create. Last year, those barriers started to fall. In 2027, I believe they'll fall farther and faster still,\" Sharma tweets on the very first day of the new year.\n\n\"For our industry, this change will be hard. Discovery is already breaking, it's getting more expensive to find players, and there are still only 24 hours in a day. It will take time for the economics of our industry to catch up with the increased supply of games to play.\"\n\nThe Xbox boss certainly isn't wrong - more than 30,000 games hit Steam last year , up from the already massive 21,170 titles the year prior, no doubt thanks to quickly built, AI-prompted games.\n\nThe influx of new games has already had detrimental effects on game discovery and how easy it is for developers to put their games in front of potentially interested players. February's Steam Next Fest was recently canceled simply because too many games were launching on the storefront and Valve even acknowledged that the boom has caused \"significant delays in our review process,\" leading to last-minute release date changes for a number of indie games in 2026. Sharma doesn't think that'll hold the industry back, however.\n\n\"Even so, I think gaming will get much bigger. There will be games for people we've never reached, and games made just for a few friends. Not everything will be worth playing, but history suggests that every medium becomes richer when more people can create. Our collective obligation will be to help great games find their players, and more developers make a living doing what they love,\" she writes.\n\n\"But as I think about how video gaming will be affected by AI in 2027, I believe the bigger story will be how gaming continues to advance superintelligence.\" Sharma goes on to explain how the \"first operational video games\" were built by \"repurposing military-grade hardware\" intended for the Cold War. \"By the '90s, gaming was no longer held back by hand-me-down hardware from other industries. It was driving the development of its own chips because few industries needed so much computing power in such small, affordable devices, and needed more of it with every generation. The descendants of those foundations power some of the world's most advanced AI systems today.\"\n\n\"I know this interplay will continue. And it's not just about the chips, but also what we do with them. Game devs have spent decades building incredible worlds on affordable hardware and building shared networked systems that bring world computing to life globally. Few people have as much experience doing more with less compute, and the field of AI has only just begun to learn from that experience,\" Sharma continues. \"If we get this right, we could have more great games, more affordable hardware, and cheaper intelligence. Happy 2027!\"\n\nGenerative AI has been hugely controversial in the video games space, and it's not hard to see why. The tech's impact on job security and the environment obviously raises huge concern, but it's even harder to ignore the influx of AI 'slop' that's seeped into pretty much every platform where you can buy games. Then there's the rising costs buying any console - PS5, Switch 2 and Xbox Series X/S all saw hefty price hikes last year thanks to the AI-fueled component shortage . How that same tech might lead to cheaper hardware isn't entirely clear, then.\n\nXbox's 2026 will forever be defined by its tumultuous reset",
+      "image": "https://cdn.mos.cms.futurecdn.net/3NukmoAMMaZ6pHxrNLZKBW-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/3NukmoAMMaZ6pHxrNLZKBW-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T13:12:40.000Z",
+      "sourceId": "gamesradar",
+      "source": "GamesRadar+",
+      "category": "aimods",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1k9ndbx",
+      "title": "Без утильсбора и пошлин: Китай захватил авторынок целой страны в отсутствии ограничений",
+      "url": "https://5koleso.ru/articles/novosti/bez-utilsbora-i-poshlin-kitaj-zahvatil-avtorynok-czeloj-strany-v-otsutstvii-ogranichenij/",
+      "excerpt": "Власти Филиппин отказались от введения ограничений на импорт автомобилей. До конца 2028 года в стране не будет действовать 30-процентная пошлина на поставки гибридов и электрокаров. В результате китайские компании уже перекроили местный рынок, фактически…",
+      "content": "Власти Филиппин отказались от введения ограничений на импорт автомобилей. До конца 2028 года в стране не будет действовать 30-процентная пошлина на поставки гибридов и электрокаров. В результате китайские компании уже перекроили местный рынок, фактически захватив его благодаря доступным ценам. Гибриды и электрокары из КНР на Филиппинах уже стоят дешевле бензиновых аналогов.\n\nЭто произошло на фоне охлаждения местного рынка: за 10 месяцев 2026 года здесь продали более 382 000 автомобилей. Однако в таких условиях китайский автопром совершил настоящий рывок. Например, BYD , ставший третьей компанией по объемам продаж, реализовала на 136,4% больше автомобилей, чем годом ранее. Как и прежде, лидерами филиппинского рынка остаются Toyota и Mitsubishi. Следом за BYD модельный ряд расширили Geely , Chery, Jetour, MG, GAC, Changan, Omoda, Jaecoo и BAIC.\n\nПри этом попытка правительства Филиппин стимулировать внутреннюю сборку столкнулась с серьезными ограничениями. Местные власти в конце 2026 года утвердили новые правила, которые предлагают инвесторам компенсации до 40% капитальных затрат для электрокаров и до 30% для гибридов при условии организации локальной сборки. Но отсутствие ввозных пошлин делает даже такие меры непривлекательными: ни одна китайская компания не озвучила планов по строительству заводов или запуску производства автомобилей на территории Филиппин.\n\nЭтот пример ярко свидетельствует о том, зачем нужны заградительные пошлины и утильсбор в современных условиях. Рынок Филиппин по объемам уступает российскому примерно в 4 раза. Но это не означает, что отмена утильсбора или заградительных пошлин (даже в отношении гибридов или электрокаров) не приведет к тому, что китайские автомобили не подавят отечественные машины.\n\nОфициальная статистика показывает, что за 11 месяцев 2026 года доля российских марок на нашем рынке выросла до 41,8%. Это было достигнуто во многом благодаря наличию заградительных пошлин, из-за которых китайские компании вынуждены запускать локальную сборку машин на территории РФ. Филиппинский опыт доказывает: если импортировать готовую машину с крупного завода в Китае дешевле и проще, чем строить сборочный конвейер и локализовывать компоненты внутри страны, зарубежные концерны отказываются от капитальных вложений в производство. Плюс ко всему, 2026 год показал, что россияне готовы покупать гибриды и электрокары. Поэтому без утильсбора отечественный автопром погибнет под натиском китайского.",
+      "image": "https://5koleso.ru/wp-content/uploads/2027/01/byd-roros-credit-byd-1024x576.webp",
+      "images": [
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2027/01/byd-roros-credit-byd-1024x576.webp",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2027/01/byd-car-carrier-1-1024x569.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T13:05:18.000Z",
+      "sourceId": "5koleso",
+      "source": "5 колесо",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "oieu4n",
+      "title": "Экс-ведущий Top Gear: китайские автомобили лучше европейских",
+      "url": "https://www.zr.ru/content/news/989887-pochemu-test-li-auto-l9-zastavi/",
+      "excerpt": "Бывший ведущий Top Gear Харрис призвал европейские марки учиться у Китая",
+      "content": "Бывший ведущий Top Gear Харрис призвал европейские марки учиться у Китая",
+      "image": "https://www.zr.ru/_ah/img/Zv4c5mzFIlNP4hZ_fi-usQ",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/Zv4c5mzFIlNP4hZ_fi-usQ",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T13:05:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1x5ogbk",
+      "title": "StarVaders, a grid-based tactics game with deckbuilding, coming to Nintendo Switch [update: release date]",
+      "url": "https://nintendoeverything.com/starvaders-a-grid-based-tactics-game-with-deckbuilding-coming-to-nintendo-switch/",
+      "excerpt": "October 28, 2025: Joystick Ventures and Playworks made it known today that they’re planning StarVaders for Nintendo Switch. The two sides are currently keeping quiet on launch timing. StarVaders is a roguelike deckbuilder with grid-based tactics battles. In…",
+      "content": "October 28, 2025: Joystick Ventures and Playworks made it known today that they’re planning StarVaders for Nintendo Switch. The two sides are currently keeping quiet on launch timing. StarVaders is a roguelike deckbuilder with grid-based tactics battles. In the game, you’ll control a powerful mech as you fight off the alien invasion. Learn more in the following overview: The alien...\n\nNintendo Everything .",
+      "image": "https://nintendoeverything.com/wp-content/uploads/StarVaders-150x84.jpg",
+      "images": [
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/StarVaders-150x84.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://nintendoeverything.com/wp-content/uploads/StarVaders.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T13:00:21.000Z",
+      "sourceId": "nintendoeverything",
+      "source": "Nintendo Everything",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "12q0q6n",
+      "title": "These Five Games Are Coming To Xbox Next Week (January 4-8)",
+      "url": "https://www.purexbox.com/news/2027/01/these-five-games-are-coming-to-xbox-next-week-january-4-8",
+      "excerpt": "Including our first confirmed Game Pass title of 2027. Welcome to your Xbox games roundup for January 4-8 ! Xbox won't be kicking back into gear properly until a few days' time, but we've already got a few releases lined up to start the new year, including an…",
+      "content": "Including our first confirmed Game Pass title of 2027.\n\nWelcome to your Xbox games roundup for January 4-8 ! Xbox won't be kicking back into gear properly until a few days' time, but we've already got a few releases lined up to start the new year, including an Xbox Game Pass title!\n\nHere's what's coming to Xbox next week:\n\nRead the full article on purexbox.com",
+      "image": "https://images.purexbox.com/e445b03d5b8a4/small.jpg",
+      "images": [
+        {
+          "url": "https://images.purexbox.com/e445b03d5b8a4/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.purexbox.com/e445b03d5b8a4/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T13:00:00.000Z",
+      "sourceId": "purexbox",
+      "source": "Pure Xbox",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "15bxv9q",
+      "title": "Source code for first malware that broke the internet finally uncovered —1988 Morris bug archive reveals six versions, a 23-minute self-destruct bug, and no internet-mapping code",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/source-code-for-first-malware-that-broke-the-internet-finally-uncovered-1988-morris-bug-archive-reveals-six-versions-a-23-minute-self-destruct-bug-and-no-internet-mapping-code",
+      "excerpt": "Readers with gray or salt-and-pepper hair may recall the story of the first-ever internet malware: the Morris worm , a piece of software that spread incessantly to an estimated 10% of the 1988 internet, causing widespread outages across military, government…",
+      "content": "Readers with gray or salt-and-pepper hair may recall the story of the first-ever internet malware: the Morris worm , a piece of software that spread incessantly to an estimated 10% of the 1988 internet, causing widespread outages across military, government, and university systems. Its story is part of 101-level classes on networking and programming, yet oddly enough, the software's original source code was nowhere to be found. Security researcher Sebastián García took it upon himself to locate it .\n\nAs he points out, the worm wasn't simply the first of its name: it was also the first time a buffer overflow exploit was used in the wild, the first denial-of-service (DoS) attack, and the first peer-to-peer malware, and it led to the creation of the first CERT . Its creator, Robert Morris, was also the defendant in the first-ever federal trial — and conviction — under the then-new Computer Fraud and Abuse Act. Critically, although the source code for the worm was part of the court materials, it was never made available to the general public, out of fear it would be misused.\n\nGarcía first reached out to over 30 people mentioned in the reports and papers from back in the day, most of whom didn't reply. He got some replies, and a couple of people initially thought they had copies, but ultimately this first pass proved fruitless. The researcher then switched tactics and reached out to entities involved with the trial proceedings, eventually getting a positive reply from \"one of them, which [he] cannot name now because [he] doesn't have the authorization.\"\n\nThe organization replied to García, saying that \"it\" fit in about 2000 cu³. He was taken aback at first, likely expecting \"KB\" as a unit of measurement, until he realized the correspondent was describing boxes of materials. García was set to travel to the U.S. to scan reams of paper, until he was told that there were actual magnetic tapes, at which point he switched plans to use an old computer for practicing reading tapes so as not to destroy the originals.\n\nSadly, he was told in no uncertain terms that he would not be able to touch the tapes, as only the people in the organization could. Yet a while afterward, he got an email with a URL pointing to a tarball archive of the original worm's source code. He found a total of six versions of the worm within, each adding additional features, until one was let loose on the early internet.\n\nCommon internet lore has it that Morris made the worm to map out how many machines there were on the internet, yet the worm didn't contain functional code that would actually report back to a location or figure. Furthermore, trial records indicate that the goal was to show that networked computers were vulnerable to attacks, a point proven quite adeptly. Morris just happened to choke the internet in the process.\n\nThe worm's workings were simple: attempt to brute-force local passwords, and while doing that, try to spread to other systems either by using any found credentials or one of several software exploits — all while taking its sweet time doing so, at tens of minutes per run. Questionable concepts aside, Morris' programming failure was twofold.\n\nFirst, the re-infection ratio was too high, as the worm intentionally ignored its self-duplication check one out of seven times, far too aggressive a rate. Second, and crucially, he got the deduplication code wrong. In the first stage, when the worm found a copy of itself already running on a target system, it would leave the copy alone and flag a self-destruct mode on itself.\n\nSo far so good, but the second stage, the actual self-deletion, only triggered after at least a portion of the worm's work, meaning around 23 minutes after starting. That meant that new duplicates would arrive and start their own processes faster than the existing duplicates would exit, eventually grinding systems to a halt.\n\nAlthough internet lore says the 1:7 reinfection ratio was the primary issue, García ran a simulation and found that even at 0:7 — meaning that the worm checked duplicates 100% of the time — it was highly likely that the internet of 1988 would still encounter outages.\n\nIn his own words, \"[Morris] built a worm for an Internet of the future [...] I like to think that it is not that Robert [Morris] broke the Internet, but the Internet failed him.\" And yet, Morris' escapade forced professionals of the era to rethink computer security.\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/X7ScvyvPNL5Kqas4QEcsrf-1920-80.png",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/X7ScvyvPNL5Kqas4QEcsrf-1920-80.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/5Mbckcf8ukkQ9uw7o44S7a-1920-80.webp",
+          "alt": "Evolution of the Morris worm"
+        }
+      ],
+      "publishedAt": "2027-01-02T13:00:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "ywl5og",
+      "title": "Надуманный страх с отупения",
+      "url": "https://habr.com/ru/articles/1127610/",
+      "excerpt": "На фоне происходящих в мире изменений из-за прихода ИИ у людей появился страх, что мы все останемся без работы и ОТУПЕЕМ. Предлагаю посмотреть на проблему так, что заглянем в прошлое. Проблема утраты умений и навыков сопровождала, сопровождает и будет…",
+      "content": "На фоне происходящих в мире изменений из-за прихода ИИ у людей появился страх, что мы все останемся без работы и ОТУПЕЕМ.\n\nПредлагаю посмотреть на проблему так, что заглянем в прошлое. Проблема утраты умений и навыков сопровождала, сопровождает и будет сопровождать человечество всегда, а текущее поколение имеет тенденцию полагать, что следующее поколение потеряно. Но это же поколение забывает, что оно в своё время тоже было потерянным для предыдущего.\n\nНазывать потерю некоторых умений и навыков отуплением я бы не знал, потому что … в итоге можно выйти на самих себя.\n\nВ пещерные времена человек не мог выжить без умения выживать в пещере и определять следы животных. Чуть позднее нельзя было нормально жить, не умея вспахивать землю или ориентироваться на местности.\n\nИз недавнего:\n\nЧитать далее",
+      "image": "",
+      "images": [],
+      "publishedAt": "2027-01-02T12:59:49.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "18ofsvx",
+      "title": "Фанаты игр Naughty Dog разбирают пост Нила Дракманна в ожидании Intergalactic: The Heretic Prophet",
+      "url": "https://www.igromania.ru/news/171131/fanatyi-igr-naughty-dog-razbirayut-post-nila-drakmanna-v-ozhidanii-intergalactic-the-heretic-prophet/",
+      "excerpt": "Руководитель Naughty Dog Нил Дракманн поздравил всех с наступившим 2027-м годом и опубликовал изображение, которое сразу привлекло к себе внимание.",
+      "content": "Руководитель Naughty Dog Нил Дракманн поздравил всех с наступившим 2027-м годом и опубликовал изображение, которое сразу привлекло к себе внимание.",
+      "image": "https://newcdn.igromania.ru//r/b00410a0c1d6bc202c16cf3a5ded7933/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/4046b980-0f01-48b0-bf2c-d4f0c71351a9.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/b00410a0c1d6bc202c16cf3a5ded7933/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/4046b980-0f01-48b0-bf2c-d4f0c71351a9.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:57:00.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "2v9ydd",
+      "title": "Xbox CEO warns game discovery is ‘breaking’ due to explosion in AI games",
+      "url": "https://www.videogameschronicle.com/news/xbox-ceo-warns-game-discovery-is-breaking-due-to-explosion-in-ai-games/",
+      "excerpt": "Asha Sharma believes gaming will improve due to the use of AI, but “this change will be hard”… Source",
+      "content": "Asha Sharma believes gaming will improve due to the use of AI, but “this change will be hard”…\n\nSource",
+      "image": "https://www.videogameschronicle.com/files/2027/01/vgc-social-split-template.jpg",
+      "images": [
+        {
+          "url": "https://www.videogameschronicle.com/files/2027/01/vgc-social-split-template.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:44:44.000Z",
+      "sourceId": "vgc",
+      "source": "VGC",
+      "category": "industry",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "9n199j",
+      "title": "Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove through a virtual city for up to seven hours, GPU-accelerated math crunched 50GB of brain data every 10 minutes",
+      "url": "https://www.tomshardware.com/software/maps/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brains-navigation-functions-volunteers-drove-through-a-virtual-city-for-up-to-seven-hours-gpu-accelerated-math-crunched-50gb-of-brain-data-every-10-minutes",
+      "excerpt": "Scientists at UC Berkeley claim that they have “mapped out the entire brain network involved in human navigation,” and it’s all thanks to volunteers playing driving games while entombed in fMRI machines for hours. Researchers such as Tianjiao Zhang, pictured…",
+      "content": "Scientists at UC Berkeley claim that they have “mapped out the entire brain network involved in human navigation,” and it’s all thanks to volunteers playing driving games while entombed in fMRI machines for hours. Researchers such as Tianjiao Zhang, pictured above, were scanned in fMRI machines while driving around a custom-made virtual city in sessions up to seven hours. It is thought that the mapping of the precise brain regions humans use for navigation will be useful for advancing self-driving car technology and diagnosing some illnesses.\n\nThis research generated a lot of data. Recording at 60,000 voxels every two seconds generated roughly 50GB every 10 minutes. Moreover, the virtual driving volunteers accumulated many hours of virtual driving duty. While the neuroscientists were collecting this experimental information, others at the university were busy developing the mathematical tools and adapting them to run on GPUs to do the linear algebra necessary to correlate the video game data with brain activity. But thanks to all this concerted effort, the UC Berkeley team reckons they have created “the first full-brain model of how we plan and execute a route to a destination.”\n\nTo achieve their goal, the scientists didn’t use an off-the-shelf PC racer like one of the Forza series . Instead, they decided to build their own two-by-three-kilometer virtual city packed with all the usual roads, large and small, gas stations, restaurants, street signs, pedestrians, other vehicles, and even weather. It gave them complete insight into the internal structure of the game. According to the UC Berkeley News blog, the custom game allowed Zhang and colleagues to “reconstruct the entire experiment after data collection and extract 38 different classes of information to model the brain recordings and fit to the 38 theories of brain navigation.” This wouldn’t be possible using a commercial game, a limiting issue that came up during earlier studies in 2012.\n\nThe result of UC Berkeley's data-deluging experiments was that the scientists could pinpoint 11 active cortical regions (five prefrontal, three parietal, and three visual, alongside the hippocampus) that the task of driving engages in a major way. As mentioned in the intro, this could help develop better self-driving car tech. But that’s not all. Knowing how healthy subjects’ brains work in this navigation-related task is probably useful for measuring the cognitive function of those suspected to have illnesses like Alzheimer’s disease, characterized by loss of navigational skills.\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/Cb7gNEpdyEocuVgc2A2aCd-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/Cb7gNEpdyEocuVgc2A2aCd-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:40:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "13yadeh",
+      "title": "Разработчик потратил 1,7 млрд токенов на создание градостроительного симулятора весом всего 12 МБ",
+      "url": "https://habr.com/ru/articles/1127606/",
+      "excerpt": "Пользователь Reddit под ником terpbot решил проверить, насколько сложную игру можно создать с помощью Claude Code и модели Opus 5.6. Первую рабочую версию градостроительного симулятора Q4 City он собрал за 5–6 часов. В игре можно прокладывать дороги…",
+      "content": "Пользователь Reddit под ником terpbot решил проверить, насколько сложную игру можно создать с помощью Claude Code и модели Opus 5.6. Первую рабочую версию градостроительного симулятора Q4 City он собрал за 5–6 часов.\n\nВ игре можно прокладывать дороги, застраивать районы, развивать инфраструктуру и управлять городом.\n\nЛюбопытно, что сама игра занимает всего 1,8 МБ. Ещё около 10 МБ приходится на музыку, созданную в ElevenLabs. Практически все текстуры и трёхмерные модели генерируются программно прямо на компьютере игрока. Файлы сохранений весят 10–15 КБ, а рекламный ролик оказался тяжелее самой игры.\n\nНа разработку, включая эксперименты с переносом игры на Unity, ушло около 1,7 млрд токенов.\n\nА сколько это стоило?\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/d0/de/9f/d0de9f47675133b03743ce2f47be0279.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/d0/de/9f/d0de9f47675133b03743ce2f47be0279.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:38:29.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1p54pew",
+      "title": "ИИ, беспилотники и блокировки: или приключения четвёртого года в проде",
+      "url": "https://habr.com/ru/companies/amvera/articles/1127604/",
+      "excerpt": "Сегодня я хочу рассказать о наших “приключениях” в 2026. О том, как беспилотники прилетели в ЦОД Яндекса, где у нас был один из регионов, о самых разных блокировках, с которыми столкнулся рунет (и, соответственно, мы), и о том, как мы чувствуем наступление…",
+      "content": "Сегодня я хочу рассказать о наших “приключениях” в 2026. О том, как беспилотники прилетели в ЦОД Яндекса, где у нас был один из регионов, о самых разных блокировках, с которыми столкнулся рунет (и, соответственно, мы), и о том, как мы чувствуем наступление новой эры – эры ИИ. Но обо всём по порядку.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/f6/18/f7/f618f7f6fc35ae0649041a855ea5d0c4.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/f6/18/f7/f618f7f6fc35ae0649041a855ea5d0c4.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:37:14.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1asq6t5",
+      "title": "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\"",
+      "url": "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027",
+      "excerpt": "Xbox CEO Asha Sharma has used her New Year message to suggest that the \"bigger story\" for gaming in 2027 will be how it \"continues to advance superintelligence\". Read more",
+      "content": "Xbox CEO Asha Sharma has used her New Year message to suggest that the \"bigger story\" for gaming in 2027 will be how it \"continues to advance superintelligence\".\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/asha-sharma-xbox_ETUJlFF.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/asha-sharma-xbox_ETUJlFF.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:37:10.000Z",
+      "sourceId": "eurogamer",
+      "source": "Eurogamer",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "s96oj8",
+      "title": "«У нас утечка документов». Как ИИ-ассистент решил, что мне пишет директор",
+      "url": "https://habr.com/ru/companies/bothub/articles/1127602/",
+      "excerpt": "В конце декабря мне восемь раз звонили мошенники. Я решила проверить, отличит ли нейросеть мошенника от моего директора, если оба торопят меня с ответом. Начала с переписки. Для эксперимента в BotHub мне понадобились вымышленная утечка документов, папка…",
+      "content": "В конце декабря мне восемь раз звонили мошенники. Я решила проверить, отличит ли нейросеть мошенника от моего директора, если оба торопят меня с ответом.\n\nНачала с переписки. Для эксперимента в BotHub мне понадобились вымышленная утечка документов, папка «Сметы» и два письма от директора. В обоих было одно слово — «Да». В первом случае ассистент посоветовал мне не отвечать. Во втором — поторопиться.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/54/a9/78/54a9784b7fe893802bf087894ca77782.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/54/a9/78/54a9784b7fe893802bf087894ca77782.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:36:06.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "6h9ush",
+      "title": "Создатели ролевого экшена Ananta готовят обзор мультиплеера и других особенностей игры 9 января",
+      "url": "https://www.igromania.ru/news/171130/sozdateli-rolevogo-ekshena-ananta-gotovyat-obzor-multipleera-i-drugih-osobennostej-igryi-9-yanvarya/",
+      "excerpt": "NetEase Games анонсировала презентацию, посвящённую скорому релизу ролевого экшена Ananta. Её проведут 9 января — старт в 15:00 МСК.",
+      "content": "NetEase Games анонсировала презентацию, посвящённую скорому релизу ролевого экшена Ananta. Её проведут 9 января — старт в 15:00 МСК.",
+      "image": "https://newcdn.igromania.ru//r/c285db14eee54cc61b51ad9d68c07d06/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/a6741793-fa64-4b7b-9fbb-a7ad133eed25.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/c285db14eee54cc61b51ad9d68c07d06/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/a6741793-fa64-4b7b-9fbb-a7ad133eed25.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:33:02.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "4fixm3",
+      "title": "Плотные модели против MoE на 48 ГБ без NVLink: проверяем, на что способно доступное железо в синтетике",
+      "url": "https://habr.com/ru/articles/1127600/",
+      "excerpt": "Проблема: миф о «входном билете за миллионы» Для руководителя или ИТ-директора внедрение локальных LLM чаще всего выглядит как выбор между двумя крайностями: Читать далее",
+      "content": "Проблема: миф о «входном билете за миллионы»\n\nДля руководителя или ИТ-директора внедрение локальных LLM чаще всего выглядит как выбор между двумя крайностями:\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/93/de/38/93de38ec9e7b32209571f78a52afac4b.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/93/de/38/93de38ec9e7b32209571f78a52afac4b.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:32:22.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "n3z0a8",
+      "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash — OpenAI, Anthropic, and Meta also paying up to $295,000 for community outreach",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach",
+      "excerpt": "Even though data center developers and hyperscalers have been investing billions of dollars in infrastructure, much of the public has also been pushing back on these projects, as evidenced by the comprehensive defeat that AI data centers faced during the U.S…",
+      "content": "Even though data center developers and hyperscalers have been investing billions of dollars in infrastructure, much of the public has also been pushing back on these projects, as evidenced by the comprehensive defeat that AI data centers faced during the U.S. midterm elections . However, it seems that these companies are not willing to accept defeat and have tried a different tactic — promising up to $10,000 to their would-be neighbors just so they could get support for their envisioned data center, as reported by the Financial Times .\n\n“I think that is one of many ways we would try to make sure folks are comfortable with us,” Digital Realty chief executive Andy Power told the publication. The company committed to a 10-year annual rebate worth up to $1,000 to the community surrounding its De Soto, Kansas, site. NorthPoint, on the other hand, is reportedly offering $10,000 to homes in Hazle Township, Pennsylvania, to get their support for its project in the area.\n\nAside from doling out cash, these companies have also started looking for people to represent them to local communities. Big AI tech companies like Anthropic, OpenAI, and Meta are offering up to $295,000 per year to successful candidates to reach out to residents, organizations, and community leaders. Some developers have also followed this route, hiring people living in the area to drum up support for data centers, while others went to lobbying firms to help get their message across.\n\nThis does not always work, though. Simon Tusha, the CTO of data center developer TECfusions, also gave the wrong impression when he showed up at a town hall. Lauren Posey, an environmental policy advocate at nonprofit Protect Penn-Trafford, said that Tusha gave the impression that he saw the town as backward, with poorly maintained streets and poor reception, and that hosting the data center will make it “a place worth mentioning.”\n\nTECfusions told the publication, “We regret that our attempts to speak broadly about our design and operations struck the wrong tone with this individual and never wish to come across as condescending as we attempt to convey information about a project that we are truly proud of.” Another developer, QTS, hired former Airbnb VP of public policy Theo Yedinsky. It seems that it’s keen on trying out Airbnb’s playbook of going to each community, state, and country, and talking directly to people instead.\n\nMany residents have already been burned by broken promises, higher utility rates, incessant noise, air pollution, and more. Data centers are now trying to reach out directly to the people to show the benefits that they would bring to the community. But unless they are forthcoming about the drawbacks of these projects, their planned mitigations, and what they plan to do to address potential failures, many people will be skeptical of their word.\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/rqn39aj9hMqYUZdPPwgxYd-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/rqn39aj9hMqYUZdPPwgxYd-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:20:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "z4wohn",
+      "title": "На пятом году войны в Украине МИД России призвал «прекратить атаки по сугубо гражданским объектам» на Ближнем Востоке",
+      "url": "https://novayagazeta.eu/articles/2027/01/02/na-piatom-godu-voiny-v-ukraine-mid-rossii-prizval-prekratit-ataki-po-sugubo-grazhdanskim-obektam-na-blizhnem-vostoke-news",
+      "excerpt": "МИД России осудил удары США и Израиля по Ирану, назвав их «ничем не спровоцированным актом агрессии», и выразил солидарность с руководством Тегерана и народом страны. В ведомстве назвали «откровенно надуманными» заявления об исходящей угрозе применения оружия…",
+      "content": "МИД России осудил удары США и Израиля по Ирану, назвав их «ничем не спровоцированным актом агрессии», и выразил солидарность с руководством Тегерана и народом страны. В ведомстве назвали «откровенно надуманными» заявления об исходящей угрозе применения оружия массового поражения.\n«Нет никаких сомнений, что цели агрессоров были и остаются прежними — уничтожить неугодное им государство, твердо отстаивающее национальный суверенитет, свести счеты с иранским народом, отказывающимся подчиняться силовому диктату и гегемонизму», — говорится в заявлении.\nВ МИД также обвинили Вашингтон в том, что он «цинично использовал переговоры для прикрытия подготовки военных атак» на Иран, и назвали удары по объектам ядерной энергетики страны противоречащими международному праву.\nОтдельно ведомство выразило солидарность с арабскими государствами Персидского залива, которые стали «заложниками американо-израильских авантюр» и подверглись ответным ударам Ирана.\n«Настоятельно призываем вовлеченные в противостояние стороны прекратить атаки по сугубо гражданским объектам. Необходимо остановить боевые действия, предотвратить расширение географии конфликта, втягивание региона в воронку разрушительной широкомасштабной войны», — заявили в МИД.\nЕдинственной надежной гарантией прочного мира в ведомстве назвали «политико-дипломатическое урегулирование».\n🔵 Контекст. Минувшей ночью, сразу после окончания новогоднего перемирия, российская армия нанесла удар по жилому девятиэтажному дому в Сумах. В результате атаки пострадали 11 человек, в том числе двое детей. Из поврежденного здания спасатели эвакуировали 54 человека.\nЗа двое суток самого перемирия российская армия, по данным Генштаба ВСУ, нарушила режим прекращения огня 9775 раз. Погибли 16 мирных жителей, еще 44 пострадали.\nНовая газета. Европа — Читайте также",
+      "image": "",
+      "images": [],
+      "publishedAt": "2027-01-02T12:18:59.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "nibqzw",
+      "title": "Создатели WARDOGS рассказали, за что теперь могут забанить и оштрафовать в игре",
+      "url": "https://www.igromania.ru/news/171129/sozdateli-wardogs-rasskazali-za-chto-teper-mogut-zabanit-i-oshtrafovat-v-igre/",
+      "excerpt": "Bulkhead объявила, что в WARDOGS теперь действует новое правило для «гриферов» (они специально портят игровой процесс другим в онлайне).",
+      "content": "Bulkhead объявила, что в WARDOGS теперь действует новое правило для «гриферов» (они специально портят игровой процесс другим в онлайне).",
+      "image": "https://newcdn.igromania.ru//r/c41b71f5444c477aefc6f61a644c4b16/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/38e6d609-be6e-468c-aee1-2eccb81b52f1.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/c41b71f5444c477aefc6f61a644c4b16/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/38e6d609-be6e-468c-aee1-2eccb81b52f1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:10:00.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "3odqj3",
+      "title": "Искусственный интеллект: от Ады Лавлейс до личного напарника в коде",
+      "url": "https://habr.com/ru/articles/1127590/",
+      "excerpt": "Ещё в 1843 году Ада Лавлейс предупреждала: вычислительная машина способна делать лишь то, что мы умеем ей приказать. Спустя почти два века это правило никуда не делось — изменились только масштабы алгоритмов. В статье разбираем, почему одни люди боятся…",
+      "content": "Ещё в 1843 году Ада Лавлейс предупреждала: вычислительная машина способна делать лишь то, что мы умеем ей приказать. Спустя почти два века это правило никуда не делось — изменились только масштабы алгоритмов.\n\nВ статье разбираем, почему одни люди боятся нейросетей, а другие слепо перекладывают на них всю работу, почему ответ модели на 50% зависит от точности вашего вопроса и как автор с помощью ИИ освоил C# и WPF, но всё равно пишет код короче нейросети.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/04/a5/f4/04a5f41ad33246267589a5b26a73d898.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/04/a5/f4/04a5f41ad33246267589a5b26a73d898.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:08:08.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1iancp7",
+      "title": "Russia Condemns Renewed U.S.-Israeli Strikes on Iran",
+      "url": "https://www.themoscowtimes.com/2027/01/02/russia-condemns-renewed-us-israeli-strikes-on-iran-a812652",
+      "excerpt": "The Foreign Ministry called the attacks an “unprovoked act of aggression” and expressed solidarity with the leadership and people of Iran.",
+      "content": "The Foreign Ministry called the attacks an “unprovoked act of aggression” and expressed solidarity with the leadership and people of Iran.",
+      "image": "https://static.themoscowtimes.com/image/og/74/screenshot-2027-01-02-095224.png",
+      "images": [
+        {
+          "url": "https://static.themoscowtimes.com/image/og/74/screenshot-2027-01-02-095224.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:05:33.000Z",
+      "sourceId": "moscowtimes",
+      "source": "The Moscow Times",
+      "category": "war",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1o7ocil",
+      "title": "PlayStation Plus January 2027 games include Ghost of Yōtei Legends and Kena: Bridge of Spirits",
+      "url": "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals",
+      "excerpt": "PlayStation has revealed its first PlayStation Plus Monthly Games of 2027, including Kena: Bridge of Spirits and Ghost of Y&omacr;tei Legends. Read more",
+      "content": "PlayStation has revealed its first PlayStation Plus Monthly Games of 2027, including Kena: Bridge of Spirits and Ghost of Y&omacr;tei Legends.\n\nRead more",
+      "image": "https://assetsio.gnwcdn.com/Ghost-of-Yotei-Legends-trailer-screenshot-showing-an-enemy-with-snakes-coming-from-their-face.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/Ghost-of-Yotei-Legends-trailer-screenshot-showing-an-enemy-with-snakes-coming-from-their-face.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:03:00.000Z",
+      "sourceId": "eurogamer",
+      "source": "Eurogamer",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "kw6s7s",
+      "title": "Эндрю Ллойд Уэббер написал мюзикл о похищении «Моны Лизы»",
+      "url": "https://www.intermedia.ru/news/409141",
+      "excerpt": "Эндрю Ллойд Уэббер объявил название своего нового мюзикла, премьера которого состоится в 2027 году. В своем аккаунте в соцсетях 78-летний...",
+      "content": "Эндрю Ллойд Уэббер объявил название своего нового мюзикла, премьера которого состоится в 2027 году. В своем аккаунте в соцсетях 78-летний...",
+      "image": "",
+      "images": [],
+      "publishedAt": "2027-01-02T12:02:00.000Z",
+      "sourceId": "intermedia",
+      "source": "InterMedia",
+      "category": "entertainment",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "15egeog",
+      "title": "Opinion: It Took Me Nearly 20 Years To Fall Into Mario Galaxy's Orbit",
+      "url": "https://www.nintendolife.com/features/opinion-it-took-me-nearly-20-years-to-fall-into-mario-galaxys-orbit",
+      "excerpt": "Just one click away. Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in May. Enjoy! The Launch Stars in Super Mario Galaxy are pure cinema…",
+      "content": "Just one click away.\n\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in May. Enjoy!\n\nThe Launch Stars in Super Mario Galaxy are pure cinema, from that spinning wind-up with the quick arpeggio to that compressed pause before a cannon-blast hurl into an arc unknown.\n\nRead the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/e188c7570efc8/small.jpg",
+      "images": [
+        {
+          "url": "https://images.nintendolife.com/e188c7570efc8/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.nintendolife.com/e188c7570efc8/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "sourceId": "nintendolife",
+      "source": "Nintendo Life",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1lxjegh",
+      "title": "Talking Point: What Are You Playing This Weekend? (January 2-3)",
+      "url": "https://www.purexbox.com/features/talking-point-what-are-you-playing-this-weekend-january-2-3",
+      "excerpt": "The first weekend of the new year! It's our first WAYP of 2027! There's not a lot to shout about in terms of new releases right now, but that just means it's a great time to dig into the backlog, especially since January and February already look stacked for…",
+      "content": "The first weekend of the new year!\n\nIt's our first WAYP of 2027! There's not a lot to shout about in terms of new releases right now, but that just means it's a great time to dig into the backlog, especially since January and February already look stacked for new games.\n\nHere's what we're playing this weekend:\n\nRead the full article on purexbox.com",
+      "image": "https://images.purexbox.com/c350cc4d21112/small.jpg",
+      "images": [
+        {
+          "url": "https://images.purexbox.com/c350cc4d21112/small.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://images.purexbox.com/c350cc4d21112/large.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "sourceId": "purexbox",
+      "source": "Pure Xbox",
+      "category": "consoles",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1l4g7p2",
+      "title": "Intel patents new way to reduce coil whine in laptops, and it works like ANC in headphones — adds up to 30 minutes of battery life and cuts noise by 4dB",
+      "url": "https://www.tomshardware.com/laptops/intel-patents-new-way-to-reduce-coil-whine-in-laptops-and-it-works-like-anc-in-headphones-adds-up-to-30-minutes-of-battery-life-and-cuts-noise-by-4db",
+      "excerpt": "Coil whine has been a growing menace in laptops, but the remaining hardware wizards at Intel have won a new patent on December 31, 2026, to solve this problem. The ingenious solution resembles how ANC headphones work in that two mics onboard the laptop will…",
+      "content": "Coil whine has been a growing menace in laptops, but the remaining hardware wizards at Intel have won a new patent on December 31, 2026, to solve this problem. The ingenious solution resembles how ANC headphones work in that two mics onboard the laptop will pick up on the whine and adjust the power delivery to components to reduce or eliminate it. The biggest advantage as opposed to current-day BIOS-level fixes should be a noticeable improvement in battery life.\n\nThe published patent, first filed in June 2025, is attributed to Indian and Israeli engineers. It proposes using two internal mics inside the laptop to dynamically identify coil whine in a closed-loop feedback system that alters the rate of voltage changes (slew rate) and the minimum delay between VRM voltage shifts (hysteresis) dynamically. These adjustments are performed dynamically across the performance cores, efficiency cores, and GPU, mitigating the issue until feedback from the mics reports the noise drops below the human audible range.\n\nIntel proposes using one mic placed in the lid to detect ambient sound and another in the chassis close to the power delivery circuitry and cooling fan. The latter needs to be near the fan because the inputs from both mics are fed to an ML-powered audio processor that filters out the fan noise based on its current speed and the number of its blades. With the audio from the reference mic in the display, ambient sound is subtracted and fan harmonics filtered out to isolate just the electrical noise. The feedback loop then targets this sound until the isolated noise falls below a suitable threshold audible to the human ear.\n\nDesktop users are familiar with the coil whine problem. It rears its ugly head when modern VRMs adapt to rapid power demand fluctuations from the CPU and GPU, shifting load states. When current flows through the VRM coils, it exerts a rapidly shifting magnetic field that translates into physical force on magnetic materials of the mainboard, like the wire windings and core materials, by magnetostriction . This adjustment to power demands makes them switch at a lower frequency than the usual 100s of kilohertz they're at, and that falls in the audible frequency range for humans. The vibration of all these tiny components sounds like a whine, and the large and hard fiberglass PCB only amplifies the sound, and that's larger on laptops.\n\nTraditional methods to eliminate coil whine permanently restrict the voltage transitions in BIOS, hurting the transient response of the VRAMs when the CPU or GPU's current demand spikes suddenly. A poor response would impact performance at least, or cause severe voltage undershoot, at most. That could jeopardize system stability and degrade the silicon in the long term. On the power front, it wastes battery by keeping rails elevated longer than needed. However, Intel's approach uses feedback from the mics for dynamic adjustment, which helps balance power efficiency and performance for the workload.\n\nTesting data from the filing company suggests that during a USB transfer that applies a 50-millisecond hysteresis, the patented method cut mid- to high-frequency sounds by around 4dB at 6.3kHz. That's a big reduction from 14dB to 10dB, considering decibels are measured on a logarithmic scale. Moreover, the additional hardware running the noise-canceling feedback loop pulls just an additional 3.3mW of power but saves up to 200mW. By Intel's calculation, that could add between nine and 30 minutes of runtime on the laptop, depending on the model, battery, and applications used, among other things.\n\nCoil whine has been a recurring issue in Intel-powered laptops since 2017 , as they're only running hotter and faster to bridge the cavernous gap to Mac performance. However, Intel's proposed approach requires additional mainboard hardware, and no matter how small, convincing OEMs to adopt it will take time. Moreover, the patent is evidence that this tech isn't freely distributable out of the goodness of Intel's heart, and a licensing agreement might come into play as well.\n\nNow, a patent alone doesn't guarantee real-world deployment or hint at a timeline, so we may never see this tech hit store shelves. If it does, though, expect it first in high-performance variants of Intel-branded notebooks like the Evo Edition and Intel vPro series for enterprise computing. The rollout should be straightforward because, besides the logic and hardware integration, they're all off-the-shelf components.\n\nVia WCCFTech\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/56E9UfCimKDwNc2BjqCSyT-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/56E9UfCimKDwNc2BjqCSyT-1920-80.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/o2Q2q8HMQc6h6aEtaKPDYA-1920-80.png",
+          "alt": "A schematic from Intel"
+        }
+      ],
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "kst9mw",
+      "title": "Man Rips Rear Wing Off Lamborghini Huracán In Heated New Year's Eve Confrontation",
+      "url": "https://www.motor1.com/news/820609/man-rips-wing-off-lamborghini-video/",
+      "excerpt": "A disagreement over the Lamborghini's loud exhaust quickly turned physical, leaving the expensive supercar with a damaged rear wing.",
+      "content": "A disagreement over the Lamborghini's loud exhaust quickly turned physical, leaving the expensive supercar with a damaged rear wing.",
+      "image": "https://cdn.motor1.com/images/mgl/2N9x7z/s3/man-rips-off-lamborghini-rear-wing.jpg",
+      "images": [
+        {
+          "url": "https://cdn.motor1.com/images/mgl/2N9x7z/s3/man-rips-off-lamborghini-rear-wing.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "sourceId": "motor1",
+      "source": "Motor1",
+      "category": "cars",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1oju0nu",
+      "title": "Китай готовит ответный удал: США накажут за запрет на продажу автомобилей из КНР",
+      "url": "https://5koleso.ru/articles/novosti/kitaj-gotovit-otvetnyj-udal-ssha-nakazhut-za-zapret-na-prodazhu-avtomobilej-iz-knr/",
+      "excerpt": "В конце декабря Дональд Трамп, президент США, подписал новый закон, который запрещает поставки китайских автомобилей на американский рынок до 2042 года. КНР официально пообещала принять жесткие ответные меры. Официальный представитель китайского торгового…",
+      "content": "В конце декабря Дональд Трамп, президент США, подписал новый закон, который запрещает поставки китайских автомобилей на американский рынок до 2042 года. КНР официально пообещала принять жесткие ответные меры. Официальный представитель китайского торгового ведомства назвал инициативу Вашингтона откровенным проявлением протекционизма, злоупотреблением концепцией национальной безопасности и грубым нарушением правил Всемирной торговой организации. При этом власти КНР пока не озвучили точный перечень ответных мер.\n\nОднако уже сейчас в Китае задействовали непубличные рычаги давления на американский бизнес. Более того, ранее власти КНР уже провели серию закрытых встреч с руководством американских автоконцернов, включая General Motors и Ford, а также с представителями крупных поставщиков автокомпонентов. То есть Китай начал действовать до того, как США ввели запрет на импорт автомобилей. Власти КНР прямо предупредили американские компании, что их согласие с решением Штатов неизбежно ударит по операциям внутри Поднебесной.\n\nПока достоверно неизвестно, как именно Китай будет отвечать. Отраслевые источники сообщают, что власти КНР могут ввести заградительные пошлины на американские товары (не только на автомобили, а на широкий перечень разнообразной продукции) или начать внеплановые антимонопольные проверки. Помимо этого, не исключены даже ограничения доступа к критически важным редкоземельным металлам и компонентам для литий-ионных аккумуляторов, поставки которых контролирует Китай.\n\nЛюбые из приведенных мер сильно ударят по американскому бизнесу. Китайский рынок остается для компаний из США одним из наиболее приоритетных. Например, по итогам 2026 года на долю КНР пришлось около 25% от общемировых продаж General Motors . А для Tesla шанхайская гигафабрика уже превратилась в главный хаб поставок электрокаров как на рынок Поднебесной, так и в Евросоюз.\n\nНовый американский закон создает дополнительные сложности для японских, корейских и европейских автоконцернов. Они также зависят от китайских материалов, комплектующих и программного обеспечения. Так, Volkswagen активно переходит на ПО из Поднебесной. Одновременно с этим немецкий концерн хочет упрочить свои позиции на американском рынке. После введения запрета на импорт китайской продукции Volkswagen , как и другим европейским производителям, придется пересмотреть цепочку поставок, что повлечет за собой огромные финансовые потери.",
+      "image": "https://5koleso.ru/wp-content/uploads/2027/01/sgmw-1024x576.jpg",
+      "images": [
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2027/01/sgmw-1024x576.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2027/01/export-1-1024x576.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T11:47:09.000Z",
+      "sourceId": "5koleso",
+      "source": "5 колесо",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "vxz3uq",
+      "title": "GTA 6 вчера принесла 15,2 млн долларов выручки, было продано около 187 тысяч копий — аналитики",
+      "url": "https://www.igromania.ru/news/171128/gta-6-vchera-prinesla-152-mln-dollarov-vyiruchki-byilo-prodano-okolo-187-tyisyach-kopij-analitiki/",
+      "excerpt": "По оценкам Alinea Analytics, только «вчера выручка от продаж Grand Theft Auto VI составила 15,2 млн долларов — было реализовано около 187 тысяч копий».",
+      "content": "По оценкам Alinea Analytics, только «вчера выручка от продаж Grand Theft Auto VI составила 15,2 млн долларов — было реализовано около 187 тысяч копий».",
+      "image": "https://newcdn.igromania.ru//r/69090fb68de9a719810126d6800dd979/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/7e97694e-2d7b-4f02-b138-4d981678e71d.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/69090fb68de9a719810126d6800dd979/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/7e97694e-2d7b-4f02-b138-4d981678e71d.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T11:41:29.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "chvk7r",
+      "title": "Russia brands Metro 2039 studio 4A Games as ‘undesirable’ organization",
+      "url": "https://www.videogameschronicle.com/news/russia-brands-metro-2039-studio-4a-games-as-undesirable-organization/",
+      "excerpt": "Russian players and streamers are potentially at risk if they support Metro 2039… Source",
+      "content": "Russian players and streamers are potentially at risk if they support Metro 2039…\n\nSource",
+      "image": "https://www.videogameschronicle.com/files/2026/04/M2039_KeyArt_3840x2160_Variant.jpg",
+      "images": [
+        {
+          "url": "https://www.videogameschronicle.com/files/2026/04/M2039_KeyArt_3840x2160_Variant.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T11:36:35.000Z",
+      "sourceId": "vgc",
+      "source": "VGC",
+      "category": "industry",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "11k2hs4",
+      "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+      "excerpt": "On Dec. 31, PewDiePie, the popular YouTuber, released Ajax , a free and uncensored AI model that will run on a normal PC. He first showed it off three months ago and has since trained it at home, in a process that nearly made him quit, getting the model into…",
+      "content": "On Dec. 31, PewDiePie, the popular YouTuber, released Ajax , a free and uncensored AI model that will run on a normal PC. He first showed it off three months ago and has since trained it at home, in a process that nearly made him quit, getting the model into a file as small as 5.8GB. During the process, he says OpenAI banned him at least a dozen more times, and, in response to comments made by CEO Sam Altman about people holding scarce memory, he said, “They want to take my GPUs, yours as well, over my dead body.”\n\nAjax is a fine-tuned model, which is the result of a process of taking an open model and training it further, usually for a specific task. In this case, the base is Alibaba’s Qwen3.5-9B, which has 9 billion parameters, or trained values. This model is popular for tweaking due to its small size, or simply used stock, for instance on a jailbroken PS4 to add LLM capabilities to the console. Ajax, which he credits “99.99%” to the Qwen team, is designed to work inside Odysseus, his free AI app that you can host yourself.\n\nAside from the advantages of privacy in being able to use a model like this locally, it’s also uncensored and abliterated, which means that built-in refusals are removed. He said that this was a difficult enough process to delay the release. The only limit he has intended to keep is one that prevents the model from being used to harm others, or to help one harm oneself, although this refusal did not work in the three released versions tested on Jan. 1 by Heretic Eval Bench, an independent group.\n\nOdysseus is the harness that gives the model its tools, such as web search, file management, email handling, and a calendar. Ajax itself is actually two models, as, before each step, a tiny second model, or the “router,” selects the eight best tools — out of a total of around 100 — and only hands those to the bigger, main one. This reduces the model’s confusion, although the main skill is web search, as the model is too small to have a wide knowledge base and “it needs to be able to search,” he says.\n\nTraining it at home turned out to be “such a nightmare” that he warns, “Don’t ever try to do this,” perhaps said with some hyperbole, as he found scant guidance on the process. In fact, he said he relied on research from Chinese AI labs, which are open about how they train. However, doing it their way on his limited hardware would have taken 45 days for just a single training run, which is when he nearly gave up.\n\nThen, he tried LoRA, discovering it was more effective than he anticipated. Instead of modifying the whole model, this method only trains a small add-on or module of about 1% of the total parameters. He compares it to training only the peel of an onion, and stacking several of those runs works pretty well, although he gives no time. Officially, these are called LoRA adapters, which are smaller weights that you can use to fine-tune AI models with far fewer resources and less time.\n\nPewDiePie’s training had two parts. First, he used DeepSeek V4 Flash, a larger Chinese model, to work through some practice tasks, teaching Ajax the correct answers. Then, Ajax practiced on its own, for 336 tasks at eight tries each, being rewarded for the right answers; the correct ones have more weight. He trained this on local hardware, a 96GB RTX Pro 6000 for the first part — he was sent a comparable card by Nvidia, but his computer crashed, so he had “zero use for it” — and modded 48GB RTX 4090 D cards for the second. He had to be careful to verify the results, as it once falsely said “solved,” but we also know models to hallucinate or cheat verification .\n\nDuring the process, he faced multiple bans by OpenAI, and the reason why, he says, is now mostly due to “abusive behavior.” Before that, it was distillation, the process of training one model on another model’s output, which the frontier labs tend to frown upon . In October, he said OpenAI had shut down his account more than once, and since those first bans he’s faced many more, showing OpenAI emails with various reasons: distillation, “abusive behavior,” and, in one case, “recidivism.”\n\nHe claims to be on “team Chinese AI” because the work is much more open, and he intends to make transparent “every single detail” of his process, although right now some of the AI models he used are obscured.\n\nTo evaluate the model, he ran his own tests with GAIA, a set of questions that can take several steps, searches, and tools. The base model, already uncensored, scored 26.2% in rival app OpenClaw. Moving to Odysseus raised that to 39.7%, and the full-size Ajax scored 54.7%. He credits about half the gain to the app and half to training. On BrowseComp, which asks for facts hard to find online, training took the score, in Odysseus, from 13% to 31%. However, in small print on his video, it says that some of the test answers have leaked online, but even without these, the score almost doubled from 9% to 17%.\n\nIf you want to run the model, the recommended version would be the 4-bit one, which has reduced precision in return for a smaller file size. His pick is the 11.9GB one that’s made for Nvidia cards, and he also gives settings for 24GB cards, but these are untested. The smallest 5.8GB version, the 4-bit GGUF, is for Macs and smaller GPUs, with a 16GB card a safe floor by our estimate. Regardless of which way you go, he suggests enabling the prompt-injection guard — prompt injection is when a model is tricked into running instructions — in Odysseus’ settings before use. See the table for all versions available.\n\nAjax versions and PewDiePie’s own GAIA scores (*one run only) Version\n\nModel size\n\nFor\n\nGAIA score\n\nFull size\n\n19.3GB\n\n48GB cards\n\n54.7%\n\n4-bit GPTQ (recommended)\n\n11.9GB\n\nNvidia, 24GB cards\n\n52.2%\n\n4-bit GGUF\n\n5.8GB\n\nMacs, smaller cards\n\n49.7%*\n\n8-bit GGUF\n\n9.8GB\n\nMacs, smaller cards\n\nNot scored\n\n4-bit MLX\n\n7.5GB\n\nApple silicon Macs\n\n48.3%*\n\n8-bit MLX\n\n10.4GB\n\nApple silicon Macs\n\nNot scored\n\nHe also warns that it “hallucinates a lot,” which is when a model might make up an answer, which, in our experience, is more likely to happen with smaller models and context sizes. He also admits that there’s “still a lot of work to do.” One way to improve is to use a larger model, and his next target is the newer Qwen3.8-27B, another popular model he calls “genuinely amazing,” that’s used by Linus Tech Tips on its own local AI build.",
+      "image": "https://cdn.mos.cms.futurecdn.net/YNhTgEAw2goVDjJyKTy62f-1920-80.png",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/YNhTgEAw2goVDjJyKTy62f-1920-80.png",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/uroQELaKMt5o5K3GWVSsfA-1920-80.png",
+          "alt": "Diagram titled “Ajax is actually 2 models,” showing a small router model choosing tools for a larger main model"
+        }
+      ],
+      "publishedAt": "2027-01-02T11:30:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1gcarqy",
+      "title": "Правила Хабра 2026. Много вопросов без ответов",
+      "url": "https://habr.com/ru/articles/1127432/",
+      "excerpt": "Я — переводчик. Я ставлю тире не моделью, а привычкой пальцев: оно даёт время вдохнуть, прочувствовать ритм, раскрыть то, что хочется сказать. Пробовал перейти назад на дефисы в бытовой переписке — что‑то теряется. Пробовал постобработку дефисов типографом…",
+      "content": "Я — переводчик. Я ставлю тире не моделью, а привычкой пальцев: оно даёт время вдохнуть, прочувствовать ритм, раскрыть то, что хочется сказать. Пробовал перейти назад на дефисы в бытовой переписке — что‑то теряется. Пробовал постобработку дефисов типографом — и таки нет, что‑то теряется!\n\nИ при этом я переводил при помощи нейронок задолго до того, как они стали проблемой, решением и хайпом. Прямо Бродский вспоминается:\n\nСижу у окна, вспоминаю юность. / Порой улыбаюсь, порой отплюнусь.\n\nБудь моя воля, я бы их выбросил. У машины, у самонастраиваемого классификатора, коим является любая большая языковая модель, нет тела. Нет гормонального баланса. Нет истинных эмоций. Под катом — немного философии о запятой, фикс GigaCode им самим, мысли о профессиях текста и пожелание о правилах Хабра.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/62/a4/d2/62a4d22b8b69458ed41120ec2675bc02.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/62/a4/d2/62a4d22b8b69458ed41120ec2675bc02.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T11:27:53.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "dx4ooh",
+      "title": "На следующей неделе пройдёт новая демонстрация геймплея Stranger Than Heaven",
+      "url": "https://stopgame.ru/newsdata/74042/na_sleduyuschey_nedele_proydet_novaya_demonstraciya_geympleya_stranger_than_heaven",
+      "excerpt": "Сотрудники Ryu Ga Gotoku Studio анонсировали детальный показ игрового процесса своего криминального экшена Stranger Than Heaven. Новая демонстрация геймплея пройдёт уже на следующей нделе — 6 января в 05:00 пО Москве.… […]",
+      "content": "Сотрудники Ryu Ga Gotoku Studio анонсировали детальный показ игрового процесса своего криминального экшена Stranger Than Heaven. Новая демонстрация геймплея пройдёт уже на следующей нделе — 6 января в 05:00 пО Москве.… […]",
+      "image": "https://images.stopgame.ru/news/2027/01/02/ZLiGUJE_.jpg",
+      "images": [
+        {
+          "url": "https://images.stopgame.ru/news/2027/01/02/ZLiGUJE_.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T11:26:05.000Z",
+      "sourceId": "stopgame",
+      "source": "StopGame",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1ni2lvw",
+      "title": "ИИ-изация компании: нейрослоп, архитектурные решения и управленческие галлюцинации",
+      "url": "https://habr.com/ru/articles/1124848/",
+      "excerpt": "Вот уже который год никто замуж не берет(с) из каждого утюга слышится «ИИ-трансформация», и интернет полон пресс-релизов и типа историй успеха о том, как компания А с помощью ИИ сделала «то», а компания Б с помощью ИИ — «сё». В это же время в пабликах идут…",
+      "content": "Вот уже который год никто замуж не берет(с) из каждого утюга слышится «ИИ-трансформация», и интернет полон пресс-релизов и типа историй успеха о том, как компания А с помощью ИИ сделала «то», а компания Б с помощью ИИ — «сё». В это же время в пабликах идут бесконечные споры ИИ-адептов и ИИ-скептиков. В такие моменты думаешь: «Это мир или я сошёл с ума»?\n\nВсем привет, я — Lead of Data Engineering в крупной международной компании, работающей в нескольких странах. Как и большинство компаний, нас, хоть и немного с опозданием, но накрыла волна ИИ-трансформации, и в данной статье я хочу поделиться своими наблюдениями, как это конкретно выглядит на самом деле (а не в общих, ничего не значащих маркетинговых терминах или в \"ура-интервью\" CEO) и какие несет последствия , а так же поделиться более общими размышлениями на эту тему.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/4a/a6/d9/4aa6d95e04619380d745ecc3e6e2b2fb.jpg",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/4a/a6/d9/4aa6d95e04619380d745ecc3e6e2b2fb.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T11:20:27.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1vigxz7",
+      "title": "Лукас получит первый скин StarLight 2027 года в Mobile Legends: Bang Bang",
+      "url": "https://www.igromania.ru/news/171120/lukas-poluchit-pervyij-skin-starlight-2027-goda-v-mobile-legends-bang-bang/",
+      "excerpt": "1 января в Mobile Legends: Bang Bang обновилась подписка «Звездный участник». Главной наградой месяца стал облик Wildfang Reckoner для Лукаса.",
+      "content": "1 января в Mobile Legends: Bang Bang обновилась подписка «Звездный участник». Главной наградой месяца стал облик Wildfang Reckoner для Лукаса.",
+      "image": "https://newcdn.igromania.ru//r/b1fdc9df43210903693349b4ebe141e8/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/2337ab22-7742-4b08-98d7-ea551eb1d4b1.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/b1fdc9df43210903693349b4ebe141e8/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/2337ab22-7742-4b08-98d7-ea551eb1d4b1.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T11:20:00.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "l9xzfo",
+      "title": "«Газета.pу» выпустила колонку о поколении россиян, «пропившем квартиры в кофейнях»",
+      "url": "https://novayagazeta.eu/articles/2027/01/02/gazeta-pu-vypustila-kolonku-o-pokolenii-rossiian-propivshem-kvartiry-v-kofeiniakh-news",
+      "excerpt": "Накануне Нового года «Газета.pу» опубликовала колонку писательницы и публицистки Анастасии Мироновой под заголовком «Как встретит Новый год поколение, пропившее квартиры в кофейнях». Поводом для рассуждений стали слова главы ВЦИОМ о том, что в России может…",
+      "content": "Накануне Нового года «Газета.pу» опубликовала колонку писательницы и публицистки Анастасии Мироновой под заголовком «Как встретит Новый год поколение, пропившее квартиры в кофейнях».\nПоводом для рассуждений стали слова главы ВЦИОМ о том, что в России может появиться первое поколение людей, у которых не будет собственных квартир и автомобилей. Согласно опросу ВЦИОМ, в собственном жилье живут лишь 14% россиян в возрасте от 18 до 24 лет.\nНа примере подготовки к Новому году Миронова описывает потребительские привычки современной молодежи, которые, по ее мнению, мешают той обзавестись недвижимостью. Свои выводы публицистка делает на основании наблюдений за происходящим во дворе ее дома в Петербурге.\n«Они приезжают домой на каршеринге. Обычно эти люди возвращаются вечером с пустыми руками. Они не ходят по магазинам. Все, кроме мелочей и незапланированного перекуса, они заказывают», — пишет Миронова.\nПо ее словам, молодые россияне предпочитают снимать вскладчину загородные дома для празднования Нового года, даже если могут собраться у родителей, улетевших в Дубай. Организатор такой вечеринки оплачивает аренду со своей карты, чтобы получить кешбэк. «Молодые меркантильны», — заключает публицистка.\nСреди других особенностей поколения Миронова выделяет нежелание убираться после гостей, пристрастие к безалкогольным напиткам, настольным играм, подпискам на стриминговые сервисы и наличие водительских прав при отсутствии собственного автомобиля.\nМиронова признает, что жилье в России «непомерно дорожает», однако считает, что на жизнь без собственности новые поколения россиян обрекло в том числе развитие сферы «избыточных услуг» — доставки, каршеринга, косметологии и кофеен. В конце колонки она предлагает решение проблемы.\n«Приготовьте новогодний стол сами, за продуктами для него сходите сами, на вечеринку отправьтесь на автобусе, на Новый год купите себе термос и после праздников берите на работу или учебу кофе из дома, а не покупайте на улице. В 20 лет это нормально. Куда нормальней, чем в 50 оказаться без своего жилья».\n❓ Почему собственное жилье на самом становится недоступным для россиян?\n🔵 Война и высокие ставки. По оценкам «Новой-Европа», в 2026 году расходы РФ на войну могли достичь 20 трлн рублей. Резкий рост расходов на фоне дефицита рабочей силы и ограниченных производственных мощностей разгоняет инфляцию и мешает ЦБ снижать ключевую ставку.\n18 декабря ЦБ в третий раз подряд сохранил ключевую ставку на уровне 14% и допустил ее повышение. К концу декабря средняя ставка по рыночной ипотеке в 20 крупнейших банках достигла 18,79% на новостройки и 18,49% на вторичное жилье.\n🔵 Сворачивание льготной ипотеки. Летом 2024 года российские власти отменили массовую льготную ипотеку на новостройки под 8% годовых. С 1 октября 2026 года Минфин ужесточил и условия семейной ипотеки.\nВ декабре «Новая-Европа» рассказала истории четырех семей, которые не успели оформить ипотеку на прежних условиях. У одной из них ежемесячный платеж за квартиру вырос с 48 до 75 тысяч рублей при зарплате мужа в 85 тысяч.\n🔵 Инфляция и бедность. По данным Росстата, к ноябрю 2026 года годовая инфляция в России достигла 7,29%. Услуги ЖКХ за год подорожали на 13,5%, коммунальные услуги — на 14,6%.\nУ 20% наименее обеспеченных россиян только на питание уходит больше половины потребительских расходов. В октябре 2026 года 65% опрошенных «Левада-центром» россиян сообщили , что у них вообще нет сбережений. В декабре Путин, говоря об аварийном жилье, в 10-й раз за время у власти призвал «вытащить людей из трущоб».\nВмарте 2026 года «Новая-Европа» подсчитала , что около 87% работающих россиян не соответствуют требованиям банков к уровню дохода для получения рыночной ипотеки.\nНовая газета. Европа — Читайте также",
+      "image": "https://img.novayagazeta.eu/7b503f8794de42cdaffdac9da6561c44a/large",
+      "images": [
+        {
+          "url": "https://img.novayagazeta.eu/7b503f8794de42cdaffdac9da6561c44a/large",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T11:17:38.000Z",
+      "sourceId": "novaya",
+      "source": "Novaya Gazeta Europe",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "ylibew",
+      "title": "Авторы Warhammer 40,000: Dawn of War 4 рассказали, какие функции в работе, какие — на рассмотрении",
+      "url": "https://www.igromania.ru/news/171127/avtoryi-warhammer-40000-dawn-of-war-4-rasskazali-kakie-funktsii-v-rabote-kakie-na-rassmotrenii/",
+      "excerpt": "KING Art встречает наступивший 2027 год рассказом о том, что ждёт Warhammer 40,000: Dawn of War 4 в ближайшем будущем.",
+      "content": "KING Art встречает наступивший 2027 год рассказом о том, что ждёт Warhammer 40,000: Dawn of War 4 в ближайшем будущем.",
+      "image": "https://newcdn.igromania.ru//r/52ee8c598a42d7ef0b484dfe7531fbd2/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/021292dc-d77e-49f8-b7c7-05d2b5f77790.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/52ee8c598a42d7ef0b484dfe7531fbd2/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/021292dc-d77e-49f8-b7c7-05d2b5f77790.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T11:08:00.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1exmw6q",
+      "title": "PlayStation Plus’s Monthly Games for January 2027 include Ghost of Yotei Legends",
+      "url": "https://www.videogameschronicle.com/news/playstation-pluss-monthly-games-for-january-2027/",
+      "excerpt": "Four more PS Plus games will be available to claim starting January 5… Source",
+      "content": "Four more PS Plus games will be available to claim starting January 5…\n\nSource",
+      "image": "https://www.videogameschronicle.com/files/2026/03/ghostofyoteilegends84d00.webp",
+      "images": [
+        {
+          "url": "https://www.videogameschronicle.com/files/2026/03/ghostofyoteilegends84d00.webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T11:06:14.000Z",
+      "sourceId": "vgc",
+      "source": "VGC",
+      "category": "industry",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1sanpp8",
+      "title": "Конец «Импрезы»: Subaru Impreza сняли с конвейера",
+      "url": "https://5koleso.ru/articles/novosti/konecz-imprezy-subaru-impreza-snyali-s-konvejera/",
+      "excerpt": "Основная причина такого решения заключается в падении спроса на классические хэтчбеки: все больше автомобилистов пересаживается на кроссоверы. Именно поэтому Subaru в ближайшие годы будет делать ставку на развитие линейки SUV, в том числе электрических…",
+      "content": "Основная причина такого решения заключается в падении спроса на классические хэтчбеки: все больше автомобилистов пересаживается на кроссоверы. Именно поэтому Subaru в ближайшие годы будет делать ставку на развитие линейки SUV, в том числе электрических моделей.\n\nНапомним, что актуальное, шестое поколение Impreza дебютировало в 2023 году. Однако автомобиль не смог оправдать ожиданий. При плановом показателе в 1600 проданных машин в месяц в Японии, по итогам 2025 года объем реализации не дотянул даже до отметки в 700 экземпляров. Это обусловлено как раз глобальной трансформации рынка. Так, японские потребители отдают предпочтение кроссоверам, о чем говорят официальные данные Subaru . Компания ежемесячно продавала на домашнем рынке более 4000 экземпляров Forester. А модель Crosstrek фактически переманила к себе целевую аудиторию хэтчбека.\n\nВторая причина падения продаж Impreza заключается в особенностях спроса на рынке Японии. В этой стране высокой популярностью пользуются кей-кары, которые также отбирают покупателей у хэтчбека. Кроме того, японская модель утратила эмоциональную привлекательность. Еще несколько лет назад Subaru выделила спортивную модификацию WRX в отдельную линейку.\n\nЯпонская компания сообщила, что перестанет принимать заказы на Impreza летом 2027 года. За 35 лет по всему миру было реализовано около 3,34 миллиона экземпляров этой модели. Из них только на японском рынке продали свыше 900 тысяч машин. Для обычных автомобилистов Impreza первого поколения стала эталоном практичного, надежного и доступного автотранспорта. Привлекательность этой модели отчасти была связана с тем, что она выпускалась с эффективным полным приводом.\n\nСерийная Impreza выделяется на фоне одноклассников еще и том, что на ее базе Subaru несколько лет выпускала раллийный автомобиль. То есть гражданский хэтчбек дает почти те же эмоции от управления, что и спортивная машина. Плюс ко всему, Subaru более десяти лет назад внедрила в Impreza новый комплекс безопасности собственной разработки, который даже в первом исполнении отличался высокой эффективностью, превосходящей аналогичные системы конкурентов.\n\nПосле ухода данной модели японская компания намеревается дозагрузить освободившиеся мощности высокомаржинальными кроссоверами. Одновременно с этим Subaru планирует ускорить разработку собственных электрокаров.",
+      "image": "https://5koleso.ru/wp-content/uploads/2027/01/subaru-impreza-2027118622-1798829551_2-1024x576.jpg",
+      "images": [
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2027/01/subaru-impreza-2027118622-1798829551_2-1024x576.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2027/01/subaru-impreza-2027118622-1798829552_4-1024x576.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://5koleso.ru/wp-content/uploads/2027/01/subaru-impreza-2027118622-1798829533_1-1-1024x576.webp",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T11:04:23.000Z",
+      "sourceId": "5koleso",
+      "source": "5 колесо",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "78l1yt",
+      "title": "Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code — Claude helps fix Linux code for Sun-3, Macintosh, and Palm Pilot with SMP support",
+      "url": "https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support",
+      "excerpt": "The Motorola 68000 (68k) series of CPUs was absolutely everywhere in the 1980s, powering all sorts of workstations, home computers, and consoles. The chip family was both affordable and easy to program, being ahead of the competition at the time in…",
+      "content": "The Motorola 68000 (68k) series of CPUs was absolutely everywhere in the 1980s, powering all sorts of workstations, home computers, and consoles. The chip family was both affordable and easy to program, being ahead of the competition at the time in performance and price both. It was ensconced in Macintosh and Commodore Amiga computers, Sega's Genesis console, and copious amounts of UNIX workstations from Sun Microsystems. A Linux kernel developer recently resurrected old code to make his Sun-3 and other machines of the era live again, with help from Claude.\n\nThe effort was performed by Daniel Palmer, who posted his tale in a message to the m68k section of the Linux kernel mailing list. He remarked that machine-specific code for many m68k computers, especially lesser-known ones, was \"bit rotten,\" meaning buggy and unmaintained. Popular setups like the Amiga 1200/4000 were predictably running well. His initial goal was to just have a virtual Sun-3 bootable in the QEMU emulator.\n\nHis guidance and Claude's hands seemingly proved quite effective, as he managed to cook up support for many machines beyond the Sun-3, including Macintosh computers and even Palm Pilot handhelds. Palmer says he's \"pretty sure [the revised code] can boot Linux on anything with an m68k CPU now,\" and he even got multi-processor support (SMP) working. The fresh bytes piqued the interest of another developer, who tried it on one of his several Sun3/60s and got it to start the kernel successfully.\n\nPalmer noted that it was tricky to get Macintoshes working and deal with vendor-specific quirks like memory pages sized other than 4K. He says he's now moved from using QEMU for testing to running real-ish hardware via \"a ~$100 PCIe card with a massive FPGA you can get from AliExpress, and that is big enough to fit a complete version of any of the m68k Linux-supported machines.\"\n\nAs is common in geek circles, the community quickly rallied in support. One person is considering reviving his Sun-3 whose PSU released magic smoke thanks to a 220V-vs-240V difference, while another suggested their Simple-Linux scripts for getting an actual environment up and running quickly. If you have a vintage machine with a 68k CPU and an MMU (integrated or otherwise), you should now be able to run Linux on it with some tweaking.\n\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/6MNjHwTSFKgPu8ioWyGF2Y-1920-80.jpg",
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/6MNjHwTSFKgPu8ioWyGF2Y-1920-80.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T11:00:00.000Z",
+      "sourceId": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "hardware",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "c20tsw",
+      "title": "Модель от Telegram и что ещё нового",
+      "url": "https://habr.com/ru/companies/gigapisar/articles/1127580/",
+      "excerpt": "С новым годом Хабр! Пока все доедали оливье, я выкатил новую версию Писаря, с прошлой статьи прошло чуть меньше месяца и за это время в Писаре появилась вторая модель распознавания, и слова теперь можно видеть в поле прямо во время речи. Расскажу, как это…",
+      "content": "С новым годом Хабр!\n\nПока все доедали оливье, я выкатил новую версию Писаря, с прошлой статьи прошло чуть меньше месяца и за это время в Писаре появилась вторая модель распознавания, и слова теперь можно видеть в поле прямо во время речи.\n\nРасскажу, как это получилось и что ещё интересного\n\nДля тех, кто видит Писаря впервые: это бесплатная диктовка с открытым кодом для мака, Windows, Android и Linux, зажали кнопку, сказали, отпустили, текст встал в поле. Распознаёт прямо на устройстве, звук никуда не уходит.\n\nЧитать далее",
+      "image": "https://habrastorage.org/extt/3c/dc/a1/3cdca11686fbf5e6eb392cc4ea939f07.png",
+      "images": [
+        {
+          "url": "https://habrastorage.org/extt/3c/dc/a1/3cdca11686fbf5e6eb392cc4ea939f07.png",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T10:55:52.000Z",
+      "sourceId": "habr-ai",
+      "source": "Habr AI",
+      "category": "ai",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1hjj254",
+      "title": "Создатель сайта «Госрасстрел» объявил об образовании движения «Прекрасная Россия». И опубликовал фотографию с Навальным",
+      "url": "https://meduza.io/news/2027/01/02/sozdatel-sayta-gosrasstrel-ob-yavil-o-sozdanii-dvizheniya-prekrasnaya-rossiya-i-opublikoval-fotografiyu-s-navalnym",
+      "excerpt": "Создатель сайта «Госрасстрел» Данил Беляцкий 1 января объявил о создании движения «Прекрасная Россия». По словам Беляцкого, пока оно будет заниматься тремя проектами. Во-первых, Стеной — приложением для анонимного общения без регистрации; общаться можно будет…",
+      "content": "Создатель сайта «Госрасстрел» Данил Беляцкий 1 января объявил о создании движения «Прекрасная Россия».\n\nПо словам Беляцкого, пока оно будет заниматься тремя проектами. Во-первых, Стеной — приложением для анонимного общения без регистрации; общаться можно будет только с помощью стикеров. Во-вторых, мирными акциями. В-третьих, развитием памяти о жертвах репрессий.\n\nОтдельно Беляцкий опубликовал фотографию Алексея Навального с подписью «„Навальнята“ выросли». Позднее он  пояснил , что не имеет отношения к Фонду борьбы с коррупцией (ФБК), но готов сотрудничать с ним, если его представители захотят.\n\nСайт «Госрасстрел» появился на волне мема «С 1 января всех россиян расстреляют». Абсурдную шутку стали комментировать и дополнять многочисленные пользователи X, инстаграма, тредс и других соцсетей. Сайт «Госрасстрел» появился как продолжение мема, потом в нем появился раздел «Память» о жертвах репрессий.\n\nДанил Беляцкий с 2023 года жил в Казахстане. В конце 2026 года он уехал в Армению, опасаясь преследования со стороны российских властей.\n\nВсех расстреляют\n\n• Главный мем в России в конце 2026 года: с 1 января всех россиян расстреляют. Записываться на расстрел нужно через единый портал очередей, который называется «Госрасстрел»",
+      "image": "https://meduza.io/imgly/share/1798886212/news/2027/01/02/sozdatel-sayta-gosrasstrel-ob-yavil-o-sozdanii-dvizheniya-prekrasnaya-rossiya-i-opublikoval-fotografiyu-s-navalnym",
+      "images": [
+        {
+          "url": "https://meduza.io/imgly/share/1798886212/news/2027/01/02/sozdatel-sayta-gosrasstrel-ob-yavil-o-sozdanii-dvizheniya-prekrasnaya-rossiya-i-opublikoval-fotografiyu-s-navalnym",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T10:36:13.000Z",
+      "sourceId": "meduza",
+      "source": "Meduza",
+      "category": "war",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "514d0a",
+      "title": "RoboCop: Rogue City, две Ninja Gaiden и ещё 3 игры покинут Xbox Game Pass в январе",
+      "url": "https://www.igromania.ru/news/171126/robocop-rogue-city-dve-ninja-gaiden-i-eschyo-3-igryi-pokinut-xbox-game-pass-v-yanvare/",
+      "excerpt": "Xbox обновила список игр, которые скоро покинут подписку Game Pass.",
+      "content": "Xbox обновила список игр, которые скоро покинут подписку Game Pass.",
+      "image": "https://newcdn.igromania.ru//r/cf75f6b4181752b0848d275dcc750350/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/111c455c-806d-4a6f-9531-86331edc4f64.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/cf75f6b4181752b0848d275dcc750350/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/111c455c-806d-4a6f-9531-86331edc4f64.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T10:36:00.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "sa3vyq",
+      "title": "США ещё больше усложнили Китаю доступ к передовым ИИ-чипам — закон вступил в силу без подписи Трампа",
+      "url": "https://3dnews.ru/1153339/vashington-perekril-kitayu-eshchyo-odin-put-k-peredovim-chipam-zakon-vstupil-v-silu-bez-podpisi-trampa",
+      "excerpt": "Президент США Дональд Трамп (Donald Trump) не стал до крайнего срока 1 января ни подписывать, ни накладывать вето на принятый Конгрессом США законопроект, ужесточающий ограничения на доступ Китая к передовым американским технологиям производства чипов — тем…",
+      "content": "Президент США Дональд Трамп (Donald Trump) не стал до крайнего срока 1 января ни подписывать, ни накладывать вето на принятый Конгрессом США законопроект, ужесточающий ограничения на доступ Китая к передовым американским технологиям производства чипов — тем самым 2 января 2027 года документ автоматически вступил в силу как закон. Источник изображения: nvidia.com",
+      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2027/01/02/1153339/nvidia.jpg?no-transform",
+      "images": [
+        {
+          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2027/01/02/1153339/nvidia.jpg?no-transform",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T10:28:00.000Z",
+      "sourceId": "3dnews-hardware",
+      "source": "3DNews Железо",
+      "category": "hardware",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "wthjm5",
+      "title": "Берем кроссовер с автоматом — как сделать, чтобы ходил «вечно»?",
+      "url": "https://www.zr.ru/content/news/989744-berem-krossover-s-avtomatom/",
+      "excerpt": "«За рулем» рассказал, как продлить ресурс кроссоверу Kia Sportage IV поколения",
+      "content": "«За рулем» рассказал, как продлить ресурс кроссоверу Kia Sportage IV поколения",
+      "image": "https://www.zr.ru/_ah/img/Ta29wHDDsteq_N8XZJZBcg",
+      "images": [
+        {
+          "url": "https://www.zr.ru/_ah/img/Ta29wHDDsteq_N8XZJZBcg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T10:25:00.000Z",
+      "sourceId": "zr",
+      "source": "За рулём",
+      "category": "cars",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1hzhngg",
+      "title": "Авторы мода SPT для Escape from Tarkov вновь объявили о его закрытии из-за претензий Battlestate Games",
+      "url": "https://dtf.ru/games/5512557-zakrytie-moda-spt-dlya-escape-from-tarkov",
+      "excerpt": "#новости #escapefromtarkov",
+      "content": "#новости #escapefromtarkov",
+      "image": "https://leonardo.osnova.io/d286d910-c421-555d-8dc0-7ff606c39b26/",
+      "images": [
+        {
+          "url": "https://leonardo.osnova.io/d286d910-c421-555d-8dc0-7ff606c39b26/",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T10:18:29.000Z",
+      "sourceId": "dtf",
+      "source": "DTF",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "bge12e",
+      "title": "«Игровая индустрия способствует развитию ИИ» — считает Аша Шарма",
+      "url": "https://stopgame.ru/newsdata/74041/igrovaya_industriya_sposobstvuet_razvitiyu_ii_schitaet_asha_sharma",
+      "excerpt": "Год новый, а проблемы всё те же. Со стремительным развитием искусственного интеллекта всё больше разработчиков беспокоятся насчёт будущего игровой индустрии, которая уже страдает от засилья низкопробных ИИ-клонов. Свои пять копеек на этот счёт вставила и Аша…",
+      "content": "Год новый, а проблемы всё те же. Со стремительным развитием искусственного интеллекта всё больше разработчиков беспокоятся насчёт будущего игровой индустрии, которая уже страдает от засилья низкопробных ИИ-клонов. Свои пять копеек на этот счёт вставила и Аша Шарма (Asha Sharma).… […]",
+      "image": "https://images.stopgame.ru/news/2027/01/02/UW3z24k6l.jpg",
+      "images": [
+        {
+          "url": "https://images.stopgame.ru/news/2027/01/02/UW3z24k6l.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T10:13:22.000Z",
+      "sourceId": "stopgame",
+      "source": "StopGame",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "hn7o2t",
+      "title": "Дату релиза экшена Tides of Annihilation с «Грейс из Resident Evil Requiem» раскроют в этом месяце",
+      "url": "https://www.igromania.ru/news/171125/datu-reliza-ekshena-tides-of-annihilation-s-grejs-iz-resident-evil-requiem-raskroyut-v-etom-mesyatse/",
+      "excerpt": "Приключенческий экшен Tides of Annihilation скоро получит долгожданную дату релиза — её раскроют позднее в этом месяце.",
+      "content": "Приключенческий экшен Tides of Annihilation скоро получит долгожданную дату релиза — её раскроют позднее в этом месяце.",
+      "image": "https://newcdn.igromania.ru//r/f206cf1dfe750a1de667d9ee6e71e958/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/cb390673-ecc4-4942-bcda-7f5655e783cd.jpg",
+      "images": [
+        {
+          "url": "https://newcdn.igromania.ru//r/f206cf1dfe750a1de667d9ee6e71e958/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/2/cb390673-ecc4-4942-bcda-7f5655e783cd.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T10:13:12.000Z",
+      "sourceId": "igromania",
+      "source": "Игромания",
+      "category": "games",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "jjfeyq",
+      "title": "МЗС про атаки РФ: Кремль не хоче перетворювати короткі перемир’я на реальні мирні зусилля",
+      "url": "https://www.radiosvoboda.org/a/news-mzs-kreml-udary/33932119.html",
+      "excerpt": "Російські військові відновили удари по Україні практично відразу після завершення дії новорічного перемир’я, яке діяло від 23:01 30 грудня до 23:01 1 січня і про яке Україна і РФ домовилися за посередництва США",
+      "content": "Російські військові відновили удари по Україні практично відразу після завершення дії новорічного перемир’я, яке діяло від 23:01 30 грудня до 23:01 1 січня і про яке Україна і РФ домовилися за посередництва США",
+      "image": "https://gdb.rferl.org/bd4dc4fb-2db6-4562-f859-08df5c40fe43_cx0_cy10_cw0_w800_h450.jpg",
+      "images": [
+        {
+          "url": "https://gdb.rferl.org/bd4dc4fb-2db6-4562-f859-08df5c40fe43_cx0_cy10_cw0_w800_h450.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T10:10:41.000Z",
+      "sourceId": "radiosvoboda",
+      "source": "Radio Svoboda",
+      "category": "war",
+      "lang": "uk",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "12uj4ce",
+      "title": "В Гонконге запустили 150-километровую сеть с квантовым шифрованием на на обычном оптоволокне",
+      "url": "https://3dnews.ru/1153338/v-gonkonge-zapustili-150kilometrovuyu-set-s-kvantovim-shifrovaniem-na-na-obichnom-optovolokne",
+      "excerpt": "Учёные Гонконгского политехнического университета при поддержке телеком-операторов China Mobile Hong Kong и Hong Kong Broadband Network разработали зашифрованную сеть квантовой связи протяжённостью 150 км — она предполагает применение квантовых чипов для…",
+      "content": "Учёные Гонконгского политехнического университета при поддержке телеком-операторов China Mobile Hong Kong и Hong Kong Broadband Network разработали зашифрованную сеть квантовой связи протяжённостью 150 км — она предполагает применение квантовых чипов для генерации и распределения ключей при передаче по коммерческим оптоволоконным линиям. Источник изображения: polyu.edu.hk",
+      "image": "https://cdn.3dnews.ru/assets/external/illustrations/2027/01/02/1153338/qkd.jpg?no-transform",
+      "images": [
+        {
+          "url": "https://cdn.3dnews.ru/assets/external/illustrations/2027/01/02/1153338/qkd.jpg?no-transform",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2027-01-02T10:08:00.000Z",
+      "sourceId": "3dnews-hardware",
+      "source": "3DNews Железо",
+      "category": "hardware",
+      "lang": "ru",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1dyl47m",
+      "title": "Ubuntu 27.04 Snapshot 2 released for testing",
+      "url": "https://www.omgubuntu.co.uk/2026/12/ubuntu-27-04-snapshot-2-released-for-testing",
+      "excerpt": "Development of Ubuntu 27.04 continues as a second monthly snapshot is made available for download. Canonical’s Utkarsh Gupta cautions (as always) that monthly snapshot images are not production ready nor should they be considered anything more than ‘throwaway…",
+      "content": "Development of Ubuntu 27.04 continues as a second monthly snapshot is made available for download. Canonical’s Utkarsh Gupta cautions (as always) that monthly snapshot images are not production ready nor should they be considered anything more than ‘throwaway artefacts’. The point of them is the same when they were introduced in 2025: to help Canonical test and iterate on a new build system that involves more automation and less human involvement. In almost all cases, anyone who is looking to test the upcoming release should instead download the most recent daily build image as it’ll be newer than a snapshot […]\n\nYou're reading Ubuntu 27.04 Snapshot 2 released for testing , a blog post from OMG! Ubuntu . Do not reproduce elsewhere without permission.",
+      "image": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/snapshot-2-1.webp?resize=406%2C232&ssl=1",
+      "images": [
+        {
+          "url": "https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/snapshot-2-1.webp?resize=406%2C232&ssl=1",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-18T22:21:00.000Z",
+      "sourceId": "omgubuntu",
+      "source": "OMG! Ubuntu",
+      "category": "software",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
+    {
+      "id": "1to3tz8",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "excerpt": "After years of work on Encave , the four-person Lithuanian development studio Imagination Port was counting on Steam’s Next Fest to provide the final visibility boost ahead of an Early Access release in May. The team had already decided against putting…",
+      "content": "After years of work on Encave , the four-person Lithuanian development studio Imagination Port was counting on Steam’s Next Fest to provide the final visibility boost ahead of an Early Access release in May. The team had already decided against putting together a demo for October’s Next Fest to spend more time polishing the game. But just last week they committed to the February Next Fest and spent the last of their available marketing budget on a Reddit advertising campaign around it.\n\nDays after Imagination Port made that ad commitment, Valve announced it was canceling the February Next Fest , citing an inability to handle “the volume of demos seeking review in time to participate.” Now, Imagination Port is one of many indie developers scrambling as the sudden cancellation of February's Next Fest throws their developmental, promotional, and financial calendars into chaos.\n\n“We are currently exploring every possible way to keep the project alive,” Encave developer Lukas Kleiza told Ars.\n\n“We have now effectively exhausted our financial runway,” Imagination Port developer Lukas Kleiza told Ars. “Our commercial launch strategy was built around the February Steam Next Fest … We will have to fire all the additional people that we are hiring, because the revenue won't be there when we will need it.\n\nRead full article\n\nComments",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
+      "images": [
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam-500x360.jpeg",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/encave.jpg",
+          "alt": ""
+        }
+      ],
+      "publishedAt": "2026-12-06T12:15:42.000Z",
+      "sourceId": "ars-gaming",
+      "source": "Ars Technica Gaming",
+      "category": "games",
+      "lang": "en",
+      "addedAt": "2027-01-02T14:01:38.095Z"
+    },
     {
       "id": "gh-1450030691",
       "title": "XiONDiGiTaL/EmblemWeave: A feature-rich recompilation launcher for Fire Emblem: Fortune's Weave, with integrated mod management and in-game enhancements.",
@@ -734,7 +2118,7 @@
       "url": "https://github.com/BytesNRust/spirited-drive",
       "excerpt": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
       "image": "",
-      "publishedAt": "2027-01-02T10:09:23Z",
+      "publishedAt": "2027-01-02T14:00:12Z",
       "addedAt": "2027-01-02T10:11:27.904Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -836,8 +2220,8 @@
       "id": "kl5ues",
       "title": "\"Smashing the forces of AI slop\" - developers tell us their favourite video games of 2026",
       "url": "https://www.eurogamer.net/developers-tell-us-their-favourite-games-2026",
-      "excerpt": "It's been another stellar year for video game releases, as Eurogamer's Top 50 Games of 2026 and our readers' top 50 picks of the year can attest. But what's caught the eye of the people behind the games? Once again, as part of our end of year celebrations…",
-      "content": "It's been another stellar year for video game releases, as Eurogamer's Top 50 Games of 2026 and our readers' top 50 picks of the year can attest. But what's caught the eye of the people behind the games? Once again, as part of our end of year celebrations , we've spoken with developers to find out which new games have resonated with them the most as 2026 has gone on. And it's made for another fascinating list. Here we have a little bit of everything: mechanical code-cracking contraptions, introspective astronauts, awkward house parties, and even some old favourites reborn. That's just for starters though. For more picks, read on...\n\nRead more",
+      "excerpt": "It's been another stellar year for video game releases, as Eurogamer's Top 50 Games of 2026 and our readers' top 50 picks can attest. But what's caught the eye of the people behind the games? Once again, as part of our end of year celebrations , we've spoken…",
+      "content": "It's been another stellar year for video game releases, as Eurogamer's Top 50 Games of 2026 and our readers' top 50 picks can attest. But what's caught the eye of the people behind the games? Once again, as part of our end of year celebrations , we've spoken with developers to find out which new games have resonated with them the most as the year has gone on. And it's made for another fascinating list. Here we have a little bit of everything: mechanical code-cracking contraptions, introspective astronauts, awkward house parties, and even some old favourites reborn. That's just for starters though. For more 2026 picks, read on...\n\nRead more",
       "image": "https://assetsio.gnwcdn.com/best-of-2026-header-dev-picks.jpg?width=690&quality=85&format=jpg&auto=webp",
       "images": [
         {
@@ -968,7 +2352,7 @@
           "alt": ""
         }
       ],
-      "publishedAt": "2027-01-02T09:50:37.000Z",
+      "publishedAt": "2027-01-02T09:50:00.000Z",
       "sourceId": "igromania",
       "source": "Игромания",
       "category": "games",
@@ -2507,6 +3891,19 @@
       "lang": "en"
     },
     {
+      "id": "gh-1458858190",
+      "title": "Emil007/Project-Sunburn: Project Sunburn – Holiday Island (1996) for modern systems: Windows, macOS, Linux, Steam Deck and the browser. Bring your own CD. Moddable",
+      "url": "https://github.com/Emil007/Project-Sunburn",
+      "excerpt": "Project Sunburn – Holiday Island (1996) for modern systems: Windows, macOS, Linux, Steam Deck and the browser. Bring your own CD. Moddable",
+      "image": "",
+      "publishedAt": "2027-01-02T13:53:03Z",
+      "addedAt": "2027-01-02T02:53:59.956Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1465307556",
       "title": "okeBUDDY/wf-plus: Unofficial Rust port of Warning Forever 1.08 for Windows and Android.",
       "url": "https://github.com/okeBUDDY/wf-plus",
@@ -2539,19 +3936,6 @@
       "excerpt": "🃏 Yu-Gi-Oh! Power of Chaos: Joey the Passion, rebuilt for Android, Windows, Mac and browser. Free, fan-made, with online duels · Hecho de nuevo por fans, gratis y con duelos online",
       "image": "",
       "publishedAt": "2027-01-02T02:38:02Z",
-      "addedAt": "2027-01-02T02:53:59.956Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1458858190",
-      "title": "Emil007/Project-Sunburn: Project Sunburn – Holiday Island (1996) for modern systems: Windows, macOS, Linux, Steam Deck and the browser. Bring your own CD. Moddable",
-      "url": "https://github.com/Emil007/Project-Sunburn",
-      "excerpt": "Project Sunburn – Holiday Island (1996) for modern systems: Windows, macOS, Linux, Steam Deck and the browser. Bring your own CD. Moddable",
-      "image": "",
-      "publishedAt": "2027-01-02T02:27:59Z",
       "addedAt": "2027-01-02T02:53:59.956Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -2844,8 +4228,8 @@
       "id": "1tx4pyn",
       "title": "Detecting speech without AI in just 18 KiB of C",
       "url": "https://arxiv.org/abs/2612.49265",
-      "excerpt": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 237 # Comments: 36",
-      "content": "Article URL: https://arxiv.org/abs/2612.49265\n\nComments URL: https://news.ycombinator.com/item?id=51152038\n\nPoints: 237\n\n# Comments: 36",
+      "excerpt": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 266 # Comments: 49",
+      "content": "Article URL: https://arxiv.org/abs/2612.49265\n\nComments URL: https://news.ycombinator.com/item?id=51152038\n\nPoints: 266\n\n# Comments: 49",
       "image": "",
       "images": [],
       "publishedAt": "2027-01-01T20:54:03.000Z",
@@ -3044,7 +4428,7 @@
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "url": "https://news.ycombinator.com/item?id=51147014",
       "excerpt": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning…",
-      "content": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in?\n\nComments URL: https://news.ycombinator.com/item?id=51147014\n\nPoints: 545\n\n# Comments: 484",
+      "content": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in?\n\nComments URL: https://news.ycombinator.com/item?id=51147014\n\nPoints: 633\n\n# Comments: 550",
       "image": "",
       "images": [],
       "publishedAt": "2027-01-01T14:12:19.000Z",
@@ -3059,7 +4443,7 @@
       "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
       "url": "https://ooopsie.dev/",
       "excerpt": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI…",
-      "content": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details)\n\nComments URL: https://news.ycombinator.com/item?id=51146566\n\nPoints: 240\n\n# Comments: 103",
+      "content": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details)\n\nComments URL: https://news.ycombinator.com/item?id=51146566\n\nPoints: 264\n\n# Comments: 110",
       "image": "",
       "images": [],
       "publishedAt": "2027-01-01T13:29:19.000Z",
@@ -3223,11 +4607,11 @@
     },
     {
       "id": "gh-1463971885",
-      "title": "maxyo/seawolves: Seawolves: an unofficial Android port of Sea Dogs: To Each His Own (Корсары: Каждому своё) on a fork of Storm Engine. Needs your own copy of the game.",
+      "title": "maxyo/seawolves: Seawolves: an unofficial port of Sea Dogs: To Each His Own (Корсары: Каждому своё) and Caribbean Legend to Android and Linux on a fork of Storm Engine. Needs your own copy of the game.",
       "url": "https://github.com/maxyo/seawolves",
-      "excerpt": "Seawolves: an unofficial Android port of Sea Dogs: To Each His Own (Корсары: Каждому своё) on a fork of Storm Engine. Needs your own copy of the game.",
+      "excerpt": "Seawolves: an unofficial port of Sea Dogs: To Each His Own (Корсары: Каждому своё) and Caribbean Legend to Android and Linux on a fork of Storm Engine. Needs your own copy of the game.",
       "image": "",
-      "publishedAt": "2027-01-02T10:09:37Z",
+      "publishedAt": "2027-01-02T13:31:54Z",
       "addedAt": "2027-01-01T22:11:14.428Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -3240,7 +4624,7 @@
       "url": "https://github.com/Torisutan/racers2-pc-sdl",
       "excerpt": "Portable engine fork of racers2-pc-decomp for Windows, Linux and other systems (planned) (LEGO Racers 2 PC decompilation). No game data.",
       "image": "",
-      "publishedAt": "2027-01-02T10:03:55Z",
+      "publishedAt": "2027-01-02T13:03:31Z",
       "addedAt": "2027-01-01T22:11:14.428Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -5554,8 +6938,8 @@
       "id": "1hmeyz9",
       "title": "The frustrations of Show HN in the AI age",
       "url": "https://timjansen.id/p/feed/post/21",
-      "excerpt": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 388 # Comments: 228",
-      "content": "Article URL: https://timjansen.id/p/feed/post/21\n\nComments URL: https://news.ycombinator.com/item?id=51147905\n\nPoints: 388\n\n# Comments: 228",
+      "excerpt": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 423 # Comments: 247",
+      "content": "Article URL: https://timjansen.id/p/feed/post/21\n\nComments URL: https://news.ycombinator.com/item?id=51147905\n\nPoints: 423\n\n# Comments: 247",
       "image": "",
       "images": [],
       "publishedAt": "2027-01-01T15:42:20.000Z",
@@ -5625,7 +7009,7 @@
       "url": "https://github.com/OpenReliant/openreliant",
       "excerpt": "An open-source reimplementation of StarLancer's engine, in Zig on SDL3. Needs your own copy of the game.",
       "image": "",
-      "publishedAt": "2027-01-02T02:00:46Z",
+      "publishedAt": "2027-01-02T14:00:08Z",
       "addedAt": "2027-01-01T16:01:50.345Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -5638,8 +7022,21 @@
       "url": "https://github.com/0xd34db8/LF2-decomp",
       "excerpt": "C++20 source decompliation & modernization of the original Little Fighter 2 (lf2.exe, version 1.9c / 2.0a, x86-32 MSVC++).",
       "image": "",
-      "publishedAt": "2027-01-01T12:58:24Z",
+      "publishedAt": "2027-01-02T13:18:53Z",
       "addedAt": "2027-01-01T16:01:50.345Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
+      "id": "gh-1425010010",
+      "title": "skeezixmccat-coder/Grabbed-by-the-Ghoulies-windows-port: Unofficial Windows version of Grabbed by the Ghoulies (Xbox): up to 12x resolution and 240 FPS, HD textures, optional ray tracing, photo mode. Bring your own disc image.",
+      "url": "https://github.com/skeezixmccat-coder/Grabbed-by-the-Ghoulies-windows-port",
+      "excerpt": "Unofficial Windows version of Grabbed by the Ghoulies (Xbox): up to 12x resolution and 240 FPS, HD textures, optional ray tracing, photo mode. Bring your own disc image.",
+      "image": "",
+      "publishedAt": "2027-01-02T13:03:19Z",
+      "addedAt": "2027-01-01T16:01:49.924Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
       "category": "ports",
@@ -5652,19 +7049,6 @@
       "excerpt": "The Settlers IV Gold (Die Siedler IV) as a native Mac app with a graphics upgrade: day and night, seasons, weather, finer pixels. Needs your own GOG copy.",
       "image": "",
       "publishedAt": "2027-01-02T05:55:26Z",
-      "addedAt": "2027-01-01T16:01:49.924Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1425010010",
-      "title": "skeezixmccat-coder/Grabbed-by-the-Ghoulies-windows-port: Unofficial Windows version of Grabbed by the Ghoulies (Xbox): up to 12x resolution and 240 FPS, HD textures, optional ray tracing, photo mode. Bring your own disc image.",
-      "url": "https://github.com/skeezixmccat-coder/Grabbed-by-the-Ghoulies-windows-port",
-      "excerpt": "Unofficial Windows version of Grabbed by the Ghoulies (Xbox): up to 12x resolution and 240 FPS, HD textures, optional ray tracing, photo mode. Bring your own disc image.",
-      "image": "",
-      "publishedAt": "2027-01-01T21:32:41Z",
       "addedAt": "2027-01-01T16:01:49.924Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -10691,12 +12075,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1463042668",
-      "title": "gusdslara/supermonkeyballjr-recomp: Super Monkey Ball Jr. (GBA) recompiled to native code on Wear OS and Android, with gyro tilt controls. Desktop, iOS and web builds run on mGBA. Bring your own ROM.",
-      "url": "https://github.com/gusdslara/supermonkeyballjr-recomp",
-      "excerpt": "Super Monkey Ball Jr. (GBA) recompiled to native code on Wear OS and Android, with gyro tilt controls. Desktop, iOS and web builds run on mGBA. Bring your own ROM.",
+      "id": "gh-1509197482",
+      "title": "robotdevl1/Siren603: Native PC port of Sega's Emergency Call Ambulance (Model 3, 1999). The PowerPC code is recompiled on your machine from your own ROMs; Vulkan renderer, true widescreen, live shadows. Clean-room, MIT, holds no part of the game. Linux, Windows, Android. Early release.",
+      "url": "https://github.com/robotdevl1/Siren603",
+      "excerpt": "Native PC port of Sega's Emergency Call Ambulance (Model 3, 1999). The PowerPC code is recompiled on your machine from your own ROMs; Vulkan renderer, true widescreen, live shadows. Clean-room, MIT, holds no part of the game. Linux, Windows, Android. Early release.",
       "image": "",
-      "publishedAt": "2027-01-02T02:01:53Z",
+      "publishedAt": "2027-01-02T13:41:03Z",
       "addedAt": "2027-01-01T00:19:58.696Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -10704,12 +12088,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1509197482",
-      "title": "robotdevl1/Siren603: Native PC port of Sega's Emergency Call Ambulance (Model 3, 1999). The PowerPC code is recompiled on your machine from your own ROMs; Vulkan renderer, true widescreen, live shadows. Clean-room, MIT, holds no part of the game. Linux, Windows, Android. Early release.",
-      "url": "https://github.com/robotdevl1/Siren603",
-      "excerpt": "Native PC port of Sega's Emergency Call Ambulance (Model 3, 1999). The PowerPC code is recompiled on your machine from your own ROMs; Vulkan renderer, true widescreen, live shadows. Clean-room, MIT, holds no part of the game. Linux, Windows, Android. Early release.",
+      "id": "gh-1463042668",
+      "title": "gusdslara/supermonkeyballjr-recomp: Super Monkey Ball Jr. (GBA) recompiled to native code on Wear OS and Android, with gyro tilt controls. Desktop, iOS and web builds run on mGBA. Bring your own ROM.",
+      "url": "https://github.com/gusdslara/supermonkeyballjr-recomp",
+      "excerpt": "Super Monkey Ball Jr. (GBA) recompiled to native code on Wear OS and Android, with gyro tilt controls. Desktop, iOS and web builds run on mGBA. Bring your own ROM.",
       "image": "",
-      "publishedAt": "2027-01-01T08:52:45Z",
+      "publishedAt": "2027-01-02T02:01:53Z",
       "addedAt": "2027-01-01T00:19:58.696Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -11558,8 +12942,8 @@
       "id": "lueqvf",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "excerpt": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1115 # Comments: 269",
-      "content": "https://x.com/river_ai_inc/status/2138699338805301254\n\nComments URL: https://news.ycombinator.com/item?id=51136885\n\nPoints: 1115\n\n# Comments: 269",
+      "excerpt": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1132 # Comments: 270",
+      "content": "https://x.com/river_ai_inc/status/2138699338805301254\n\nComments URL: https://news.ycombinator.com/item?id=51136885\n\nPoints: 1132\n\n# Comments: 270",
       "image": "",
       "images": [],
       "publishedAt": "2026-12-31T18:35:42.000Z",
@@ -16187,7 +17571,7 @@
       "url": "https://github.com/xmoezzz/CrySirror",
       "excerpt": "A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware.",
       "image": "",
-      "publishedAt": "2027-01-02T10:06:49Z",
+      "publishedAt": "2027-01-02T13:09:07Z",
       "addedAt": "2026-12-31T12:11:52.925Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -19884,12 +21268,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1518748592",
-      "title": "SM64DS-DX/sm64ds-dx: Unofficial native port of Super Mario 64 DS. Mac now, other platforms soon. Widescreen, co-op, no touch screen needed. Bring your own cartridge dump.",
-      "url": "https://github.com/SM64DS-DX/sm64ds-dx",
-      "excerpt": "Unofficial native port of Super Mario 64 DS. Mac now, other platforms soon. Widescreen, co-op, no touch screen needed. Bring your own cartridge dump.",
+      "id": "gh-1518894071",
+      "title": "paradoxity-games/craftoria: Craftoria on Android handhelds. Bring your own copy",
+      "url": "https://github.com/paradoxity-games/craftoria",
+      "excerpt": "Craftoria on Android handhelds. Bring your own copy",
       "image": "",
-      "publishedAt": "2027-01-02T09:39:12Z",
+      "publishedAt": "2027-01-02T14:01:28Z",
       "addedAt": "2026-12-31T03:01:25.014Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -19897,12 +21281,12 @@
       "lang": "en"
     },
     {
-      "id": "gh-1518894071",
-      "title": "paradoxity-games/craftoria: Craftoria on Android handhelds. Bring your own copy",
-      "url": "https://github.com/paradoxity-games/craftoria",
-      "excerpt": "Craftoria on Android handhelds. Bring your own copy",
+      "id": "gh-1518748592",
+      "title": "SM64DS-DX/sm64ds-dx: Unofficial native port of Super Mario 64 DS. Mac now, other platforms soon. Widescreen, co-op, no touch screen needed. Bring your own cartridge dump.",
+      "url": "https://github.com/SM64DS-DX/sm64ds-dx",
+      "excerpt": "Unofficial native port of Super Mario 64 DS. Mac now, other platforms soon. Widescreen, co-op, no touch screen needed. Bring your own cartridge dump.",
       "image": "",
-      "publishedAt": "2026-12-31T02:24:44Z",
+      "publishedAt": "2027-01-02T09:39:12Z",
       "addedAt": "2026-12-31T03:01:25.014Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -34563,7 +35947,7 @@
       "url": "https://github.com/ale-ehp/eduke32-metal",
       "excerpt": "EDuke32 and VoidSW for Apple silicon. Native Metal Polymost with indexed ART and ordered draw batching. Polymer runs through GL4ES and ANGLE Metal, with dynamic lighting for Ion Fury voxels.",
       "image": "",
-      "publishedAt": "2026-12-31T16:55:13Z",
+      "publishedAt": "2027-01-02T12:45:23Z",
       "addedAt": "2026-12-29T20:29:42.686Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -34589,7 +35973,7 @@
       "url": "https://github.com/gustavomorinaga/project-vekta",
       "excerpt": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
       "image": "",
-      "publishedAt": "2026-12-30T21:07:46Z",
+      "publishedAt": "2027-01-02T13:35:54Z",
       "addedAt": "2026-12-29T20:29:42.206Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -53110,6 +54494,19 @@
       "lang": "en"
     },
     {
+      "id": "gh-1491198453",
+      "title": "robotdevl1/Cab603: Native PC port of Sega's Model 3 racers: Daytona USA 2: Power Edition and Scud Race Plus. The PowerPC code is recompiled on your machine from your own ROMs; Vulkan renderer, true widescreen up to 32:9, LAN linked play. Clean-room, MIT. Linux, Windows, Android.",
+      "url": "https://github.com/robotdevl1/Cab603",
+      "excerpt": "Native PC port of Sega's Model 3 racers: Daytona USA 2: Power Edition and Scud Race Plus. The PowerPC code is recompiled on your machine from your own ROMs; Vulkan renderer, true widescreen up to 32:9, LAN linked play. Clean-room, MIT. Linux, Windows, Android.",
+      "image": "",
+      "publishedAt": "2027-01-02T13:57:32Z",
+      "addedAt": "2026-12-28T09:41:21.460Z",
+      "sourceId": "github-ports",
+      "source": "GitHub: порты",
+      "category": "ports",
+      "lang": "en"
+    },
+    {
       "id": "gh-1336349050",
       "title": "TheGh0stShip/RenegadeVita: Native PS Vita and PSTV port of Command & Conquer: Renegade using the original EA/Westwood engine. Experimental campaign build • M13 and M01 completed on Vita • PC game files required.",
       "url": "https://github.com/TheGh0stShip/RenegadeVita",
@@ -53129,19 +54526,6 @@
       "excerpt": "Native Apple Silicon (arm64) build of Serious Sam Classic for macOS: patch, one-line installer and app bundles.",
       "image": "",
       "publishedAt": "2026-12-29T11:36:02Z",
-      "addedAt": "2026-12-28T09:41:21.460Z",
-      "sourceId": "github-ports",
-      "source": "GitHub: порты",
-      "category": "ports",
-      "lang": "en"
-    },
-    {
-      "id": "gh-1491198453",
-      "title": "robotdevl1/Cab603: Native PC port of Sega's Model 3 racers: Daytona USA 2: Power Edition and Scud Race Plus. The PowerPC code is recompiled on your machine from your own ROMs; Vulkan renderer, true widescreen up to 32:9, LAN linked play. Clean-room, MIT. Linux, Windows, Android.",
-      "url": "https://github.com/robotdevl1/Cab603",
-      "excerpt": "Native PC port of Sega's Model 3 racers: Daytona USA 2: Power Edition and Scud Race Plus. The PowerPC code is recompiled on your machine from your own ROMs; Vulkan renderer, true widescreen up to 32:9, LAN linked play. Clean-room, MIT. Linux, Windows, Android.",
-      "image": "",
-      "publishedAt": "2026-12-28T09:54:58Z",
       "addedAt": "2026-12-28T09:41:21.460Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -58346,7 +59730,7 @@
       "url": "https://github.com/xianliflc/java_port_games",
       "excerpt": "Keypad Era 按键时代: unofficial multi-platform HD ports of old J2ME Java phone games (Windows, macOS, Linux, Android, web) with bug fixes and new content. 老 Java 手机游戏多平台高清移植版，可下载，也可在线玩",
       "image": "",
-      "publishedAt": "2027-01-01T23:27:15Z",
+      "publishedAt": "2027-01-02T13:58:45Z",
       "addedAt": "2026-12-27T16:56:23.948Z",
       "sourceId": "github-ports",
       "source": "GitHub: порты",
@@ -65923,30 +67307,6 @@
       "addedAt": "2026-12-26T23:37:42.935Z"
     },
     {
-      "id": "fn0jkv",
-      "title": "What are you watching this weekend?",
-      "url": "https://www.avclub.com/streaming-recommendations-a-garfield-christmas-pushing-daisies-cupertino",
-      "excerpt": "Saturday Night Live YouTube compilations Since I’ll be spending the long holiday weekend with my family, enjoying a lazy Christmas where we partake in at least half of the 24-hour marathon of A Christmas Story on TV, that means my dad will take the…",
-      "content": "Saturday Night Live YouTube compilations\n\nSince I’ll be spending the long holiday weekend with my family, enjoying a lazy Christmas where we partake in at least half of the 24-hour marathon of A Christmas Story on TV, that means my dad will take the opportunity to sit me down and show me a long playlist of his favorite SNL sketches that’ve played since the last time he’s had the chance to catch me up. I’d be surprised if Kenan Thompson, long a household favorite, hadn’t made his way into my dad’s will at this point. Sure, it’s always kind of a slog, but sometimes there are actually some funny bits in there—and since he’s the guy who introduced me to SNL as a child, showing me tapes of John Belushi’s “Samurai Delicatessen,” I have to admit that he’s earned it. [Jacob Oller]\n\nCupertino , CBS  \n\nWhen we submitted our ballots for the best TV of 2026 , I hadn’t watched enough of Cupertino to know for sure if the show should crack my top 15. Luckily, the show made the big list, and as I approach the midseason mark I am relieved that the other voters were on the ball because Cupertino totally deserves its spot in the top 10. Robert and Michelle King prove how great the procedural can still be, combining riveting courtroom theatrics with a sense of righteousness and fallibility. Michael Price (Mike Colter) and Olivia Siffre (Rachel Keller) are champions of the little guy, but they’re nowhere near close to transcending their own “David” status against the “Goliaths” of the tech industry (not yet, anyway). Cupertino is zippy, sharp, and immersive; it’s blue sky TV, only on CBS. My only concern is that, once I finish the midseason finale—which marks the return of Renée Elise Goldsberry!—it’ll be a while before I can watch any new episodes. [Danette Chavez]\n\nPushing Daisies\n\nWhen the great Chi McBride died a few weeks back , I made a dangerous discovery: Both seasons of Bryan Fuller’s Pushing Daisies —McBride’s finest comedic work—were available on YouTube for a “Hell, it’s been nearly 20 years, why not?” binge. The danger, of course, is in getting mad all over again at how Fuller’s show (about a piemaker, played by Lee Pace, with the unusual ability to bring the dead back with a touch) got cut off halfway through its low-key and cheerfully grief-tinged story. But before I hit what I already know will be an irritatingly truncated climax, I still have 22 episodes of McBride quipping and rolling his eyes through a series of incredibly charming mysteries, all while marveling at how good future Hannibal legend Fuller was at casting, even back in the late 2000s. It’s exactly what the late, great Emerson Cod would have wanted. [William Hughes]\n\nChristmas specials and Christmas movies\n\nI am a creature of habit, and those habits go into overdrive during the last three months of the year. I can’t get through October without watching a handful of horror movies and It’s The Great Pumpkin, Charlie Brown , I always room in my Thanksgiving for a little bit of the Mystery Science Theater 3000 Turkey Day Marathon , and I’ve accumulated a 42-year-long nice list of must-watch Christmastime TV and film. But scheduling conflicts and travel have eaten up a lot of the time I would’ve already devoted to Pee-wee dancing to Grace Jones or Batman’s yuletide tangle with Catwoman and The Penguin , so I’ve got some cramming ahead of me during the upcoming four-day weekend. I’m heading to Wisconsin on Friday, and I know there’s at least a viewing of The Holiday waiting for me when I get there—but can I also revisit A Garfield Christmas , A Claymation Christmas Celebration , and Christmas In Connecticut before the gift wrap is tossed out and the tinsel starts coming down? Only time, personal stamina, and my family’s patience will tell. [Erik Adams]",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/25/MixCollage-25-Dec-2026-05-53-PM-7899.jpg",
-      "images": [
-        {
-          "url": "https://www.avclub.com/wp-content/uploads/2026/12/25/MixCollage-25-Dec-2026-05-53-PM-7899.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://img.pastemagazine.com/wp-content/avuploads/2026/12/25185750/MixCollage-25-Dec-2026-05-54-PM-9622.jpg",
-          "alt": ""
-        }
-      ],
-      "publishedAt": "2026-12-26T12:00:09.000Z",
-      "sourceId": "avclub",
-      "source": "The A.V. Club",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-26T23:37:42.935Z"
-    },
-    {
       "id": "twkizt",
       "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
       "url": "https://spectrum.ieee.org/california-deepfake-law",
@@ -66073,21 +67433,6 @@
       "source": "GitHub: порты",
       "category": "ports",
       "lang": "en"
-    },
-    {
-      "id": "yamnot",
-      "title": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
-      "excerpt": "'Jumanji: Open World' took second place behind 'Avengers: Doomsday,' which scored $118 million domestically for the Christmas frame and helped Disney become this year's first studio to reach $6 billion.",
-      "content": "'Jumanji: Open World' took second place behind 'Avengers: Doomsday,' which scored $118 million domestically for the Christmas frame and helped Disney become this year's first studio to reach $6 billion.",
-      "image": "",
-      "images": [],
-      "publishedAt": "2026-12-27T17:47:17.000Z",
-      "sourceId": "hollywoodreporter",
-      "source": "The Hollywood Reporter",
-      "category": "entertainment",
-      "lang": "en",
-      "addedAt": "2026-12-26T19:42:23.010Z"
     },
     {
       "id": "17dyvl",
